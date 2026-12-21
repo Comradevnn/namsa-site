@@ -1,0 +1,174 @@
+---
+// One program's full nameplate (HANDOFF §8): what it is, who may apply with the quote it rests on,
+// every deadline with its quote, the application status, cost and stipend, and the official page.
+// Quotes are shown exactly as stored. Pass only programs that passed `programCheck`.
+import FactPlate from "./FactPlate.astro";
+import FactRow from "./FactRow.astro";
+import EligibilityBadge from "./EligibilityBadge.astro";
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+import { formatDate, isoDay, relativeDays } from "../lib/dates";
+import { applicationStatusText, showCptHint } from "../lib/program-directory";
+import type { Program } from "../lib/schemas";
+import type { CheckView } from "../lib/display-rule";
+
+interface Props {
+  program: Program;
+  check: CheckView;
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+}
+const { program, check, today } = Astro.props;
+const cpt = showCptHint(program);
+const money = [
+  { label: "Cost", value: program.cost },
+  { label: "Stipend", value: program.stipend },
+].filter((m) => m.value !== undefined);
+---
+
+<div class="program-facts">
+  <FactPlate>
+    <FactRow label="What it is">
+      <span class="plain">{program.summary}</span>
+    </FactRow>
+    <FactRow label="Who may apply">
+      <EligibilityBadge f1={program.f1} officialUrl={program.officialUrl} check={check} showQuote={true} />
+    </FactRow>
+    <FactRow label="Deadlines">
+      {program.deadlines.length === 0 ? (
+        <span class="plain">No deadline given</span>
+      ) : (
+        <ul class="deadlines">
+          {program.deadlines.map((d) => (
+            <li>
+              <p class="dl-head">
+                <span class="dl-label">{d.label}</span>
+                {d.date !== null ? (
+                  <span class="dl-when">
+                    <time class="mono" datetime={isoDay(d.date)}>{formatDate(d.date)}</time>
+                    <span class="rel">{relativeDays(d.date, today)}</span>
+                  </span>
+                ) : (
+                  <span class="dl-when">{d.rolling ? "Rolling" : "No date given"}</span>
+                )}
+              </p>
+              {d.quote !== "" && (
+                <blockquote class="quote">
+                  <p>{d.quote}</p>
+                </blockquote>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
+    </FactRow>
+    <FactRow label="Applications">
+      <span class="plain">{applicationStatusText(program.applicationStatus)}</span>
+      {program.applicationStatusQuote && (
+        <blockquote class="quote">
+          <p>{program.applicationStatusQuote}</p>
+        </blockquote>
+      )}
+    </FactRow>
+    {money.map((m) => (
+      <FactRow label={m.label}>
+        <span class="plain">{m.value!.text}</span>
+        <blockquote class="quote">
+          <p>{m.value!.quote}</p>
+        </blockquote>
+      </FactRow>
+    ))}
+    {program.location && (
+      <FactRow label="Location">
+        <span class="plain">{program.location}</span>
+      </FactRow>
+    )}
+    {program.format && (
+      <FactRow label="Format">
+        <span class="plain">{program.format}</span>
+      </FactRow>
+    )}
+  </FactPlate>
+  {cpt && (
+    <p class="cpt">
+      <Icon name="info" size={18} />
+      <a href={withBase("/resources/immigration/working-on-f1/")}>Paid and off-campus? You'll usually need CPT; ask your DSO</a>
+    </p>
+  )}
+  <p class="go">
+    <a class="btn" href={program.officialUrl} rel="noopener">
+      Official page <Icon name="external" size={18} />
+    </a>
+  </p>
+</div>
+
+<style>
+  .program-facts {
+    display: grid;
+    gap: var(--s-4);
+  }
+  .plain {
+    font-weight: 400;
+    color: var(--ink);
+  }
+  .deadlines {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--s-3);
+  }
+  .dl-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--s-1) var(--s-4);
+    margin: 0;
+  }
+  .dl-label {
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .dl-when {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--s-1) var(--s-3);
+    color: var(--pen);
+    font-weight: 650;
+  }
+  .rel {
+    font-size: var(--fs-label);
+    color: var(--ink-2);
+    font-weight: 650;
+  }
+  .quote {
+    margin: var(--s-2) 0 0;
+    padding: 0 0 0 var(--s-3);
+    border-left: 3px solid var(--pen);
+    color: var(--ink);
+    font-size: var(--fs-sm);
+    font-weight: 400;
+    max-width: 60ch;
+  }
+  .quote p {
+    margin: 0;
+  }
+  .cpt {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--s-2);
+    margin: 0;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+  }
+  .cpt :global(svg) {
+    flex: none;
+    margin-top: 2px;
+    color: var(--pen);
+  }
+  .go {
+    margin: 0;
+  }
+</style>

@@ -1,0 +1,44 @@
+{
+  "slug": "example-summer-session",
+  "name": "Example Summer Session",
+  "org": "Example University",
+  "pillar": "summer",
+  "kind": "program",
+  "officialUrl": "https://www.example.org/summer/",
+  "summary": "A sample summer session open to visiting students from other colleges.",
+  "location": "Example City",
+  "format": "In person",
+  "ccFriendly": true,
+  "cost": {
+    "text": "$1,200 per course",
+    "quote": "Tuition is $1,200 per course for visiting students.",
+    "amount": 1200,
+    "currency": "USD"
+  },
+  "deadlines": [
+    {
+      "label": "Early registration",
+      "date": "2027-02-15",
+      "rolling": false,
+      "rawText": "Early registration closes February 15.",
+      "quote": "Early registration closes February 15."
+    },
+    {
+      "label": "Final registration",
+      "date": "2027-04-01",
+      "rolling": false,
+      "rawText": "Final registration closes April 1.",
+      "quote": "Final registration closes April 1."
+    }
+  ],
+  "applicationStatus": "open",
+  "f1": {
+    "label": "open",
+    "quote": "Students from any country may enroll in summer courses as visiting students.",
+    "sourceUrl": "https://www.example.org/summer/visiting/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-summer-session",
+  "tags": []
+}

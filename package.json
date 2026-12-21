@@ -40,6 +40,7 @@
   "scripts": {
     "seed": "tsx scripts/seed.ts",
     "dev": "astro dev",
+    "dev:fixtures": "node scripts/dev-fixtures.mjs",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",

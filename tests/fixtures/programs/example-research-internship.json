@@ -1,0 +1,37 @@
+{
+  "slug": "example-research-internship",
+  "name": "Example Research Internship",
+  "org": "Example Laboratory",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://www.example.org/research/internship/",
+  "summary": "A sample paid summer research internship hosted at an off-campus laboratory.",
+  "location": "Example City",
+  "paid": true,
+  "offCampus": true,
+  "stipend": {
+    "text": "$7,500 for ten weeks",
+    "quote": "Interns receive a $7,500 stipend for the ten-week program.",
+    "amount": 7500,
+    "currency": "USD"
+  },
+  "deadlines": [
+    {
+      "label": "Application deadline",
+      "date": "2027-01-15",
+      "rolling": false,
+      "rawText": "Applications are due January 15.",
+      "quote": "Applications are due January 15."
+    }
+  ],
+  "applicationStatus": "opens_soon",
+  "f1": {
+    "label": "open",
+    "quote": "Applicants need not be U.S. citizens, but must hold valid F-1 status.",
+    "sourceUrl": "https://www.example.org/research/internship/apply/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-research-internship",
+  "tags": []
+}

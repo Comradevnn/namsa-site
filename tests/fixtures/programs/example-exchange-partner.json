@@ -1,0 +1,19 @@
+{
+  "slug": "example-exchange-partner",
+  "name": "Example Exchange Partner Term",
+  "org": "Example International Office",
+  "pillar": "exchange",
+  "kind": "program",
+  "officialUrl": "https://www.example.edu/exchange/",
+  "summary": "A sample one-term exchange at a partner university abroad.",
+  "format": "Exchange semester",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-exchange-partner",
+  "tags": []
+}

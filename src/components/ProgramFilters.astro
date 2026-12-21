@@ -1,0 +1,207 @@
+---
+// The directory's filters. Rendered hidden: the island script reveals them, so a visitor without
+// JavaScript never sees controls that do nothing. Native inputs, real labels, 44px targets.
+import Icon from "./Icon.astro";
+
+interface Props {
+  pathways: { pillar: string; title: string }[];
+}
+const { pathways } = Astro.props;
+
+// The wording is the badge text from HANDOFF §6.
+const f1Labels = [
+  { value: "open", text: "Open to F-1 students" },
+  { value: "restricted", text: "US citizens / PRs only" },
+  { value: "check_with_program", text: "Depends: check with program" },
+  { value: "unclear", text: "Not stated: ask the program" },
+];
+---
+
+<div class="filters" id="program-filters" hidden data-pagefind-ignore>
+  <details class="disclosure" open>
+    <summary>
+      <Icon name="search" size={18} /> Filters
+    </summary>
+    <form class="form" id="filter-form" role="search" aria-label="Filter programs" autocomplete="off">
+      <div class="field">
+        <label for="f-q">Search programs</label>
+        <input id="f-q" name="q" type="search" placeholder="Name, organisation or summary" />
+      </div>
+
+      <label class="check toggle">
+        <input type="checkbox" name="f1only" />
+        <span>Open to F-1 students only</span>
+      </label>
+
+      <fieldset>
+        <legend>Pathway</legend>
+        {pathways.map((p) => (
+          <label class="check">
+            <input type="checkbox" name="pillar" value={p.pillar} />
+            <span>{p.title}</span>
+          </label>
+        ))}
+      </fieldset>
+
+      <fieldset>
+        <legend>F-1 eligibility</legend>
+        {f1Labels.map((l) => (
+          <label class="check">
+            <input type="checkbox" name="f1" value={l.value} />
+            <span>{l.text}</span>
+          </label>
+        ))}
+      </fieldset>
+
+      <fieldset>
+        <legend>Also show only</legend>
+        <label class="check">
+          <input type="checkbox" name="cc" />
+          <span>CC-friendly</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" name="paid" />
+          <span>Paid</span>
+        </label>
+      </fieldset>
+
+      <div class="field">
+        <label for="f-window">Next deadline</label>
+        <select id="f-window" name="window">
+          <option value="0">Any date</option>
+          <option value="30">In the next 30 days</option>
+          <option value="60">In the next 60 days</option>
+          <option value="90">In the next 90 days</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="f-status">Applications</label>
+        <select id="f-status" name="status">
+          <option value="">Any status</option>
+          <option value="open">Open now</option>
+          <option value="opens_soon">Opens soon</option>
+          <option value="closed">Closed</option>
+          <option value="unknown">Not stated</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="f-sort">Sort by</label>
+        <select id="f-sort" name="sort">
+          <option value="deadline">Next deadline</option>
+          <option value="name">Name, A to Z</option>
+        </select>
+      </div>
+
+      <button type="button" class="btn-quiet reset" id="filter-reset">Reset filters</button>
+    </form>
+  </details>
+</div>
+
+<style>
+  .filters {
+    font-size: var(--fs-sm);
+  }
+  .disclosure > summary {
+    display: none;
+  }
+  .form {
+    display: grid;
+    gap: var(--s-4);
+  }
+  .field {
+    display: grid;
+    gap: var(--s-1);
+  }
+  label,
+  legend {
+    font-weight: 650;
+    color: var(--ink);
+  }
+  input[type="search"],
+  select {
+    min-height: 44px;
+    padding: 0 var(--s-3);
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 var(--fs-sm) / 1.3 var(--font-sans);
+    width: 100%;
+  }
+  input[type="search"]::placeholder {
+    color: var(--ink-2);
+    opacity: 1;
+  }
+  fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  legend {
+    padding: 0;
+    margin-bottom: var(--s-1);
+  }
+  .check {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+    min-height: 44px;
+    font-weight: 400;
+    cursor: pointer;
+  }
+  .check input {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    accent-color: var(--cover);
+  }
+  .toggle {
+    padding: 0 var(--s-3);
+    border: 1.5px solid var(--cover);
+    border-radius: 8px;
+    background: var(--cover-tint);
+    font-weight: 650;
+  }
+  .reset {
+    justify-self: start;
+    font-size: var(--fs-sm);
+    cursor: pointer;
+  }
+  @media (min-width: 1024px) {
+    .filters {
+      position: sticky;
+      top: var(--s-4);
+      max-height: calc(100vh - 2 * var(--s-4));
+      overflow-y: auto;
+      padding: 4px 6px 4px 4px;
+    }
+  }
+  @media (max-width: 1023px) {
+    .disclosure {
+      border: 1.5px solid var(--cover);
+      border-radius: 12px;
+      padding: 0 var(--s-4);
+      background: var(--paper);
+    }
+    .disclosure > summary {
+      display: flex;
+      align-items: center;
+      gap: var(--s-2);
+      min-height: 48px;
+      cursor: pointer;
+      font-weight: 750;
+      color: var(--ink);
+    }
+    .disclosure[open] > summary {
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: var(--s-4);
+    }
+    .form {
+      padding-bottom: var(--s-4);
+    }
+  }
+</style>

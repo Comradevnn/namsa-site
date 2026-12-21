@@ -1,0 +1,316 @@
+---
+// The programs directory (HANDOFF §8): published programs that pass the display rule, grouped under
+// the month of their next deadline, with a filter island and a detail drawer at `?p=<slug>`.
+// Everything is in the server-rendered HTML; the island only narrows, sorts and opens the drawer.
+// No program is published yet, so the page says so and sends visitors to the six pathways.
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PathwayIndex from "../../../components/PathwayIndex.astro";
+import ProgramRow from "../../../components/ProgramRow.astro";
+import ProgramFilters from "../../../components/ProgramFilters.astro";
+import Icon from "../../../components/Icon.astro";
+import { loadChecks } from "../../../lib/state";
+import { isoDay } from "../../../lib/dates";
+import { countLabel, groupByDeadline, selectPublished, toItem } from "../../../lib/program-directory";
+import type { PublishedProgram } from "../../../lib/program-directory";
+
+const today = isoDay(new Date());
+
+let programs = (await getCollection("programs")).map((e) => e.data);
+let checks = loadChecks();
+
+// Design review only: the dev server can show eight made-up programs (`npm run dev:fixtures`).
+// `import.meta.env.DEV` is false in a build, so this branch and its import are removed from it.
+let fixtureMode = false;
+if (import.meta.env.DEV && process.env.NAMSA_FIXTURES === "1") {
+  const fx = await import("../../../lib/program-fixtures");
+  programs = fx.loadFixturePrograms();
+  checks = fx.loadFixtureChecks();
+  fixtureMode = true;
+}
+
+const published = selectPublished(programs, checks);
+const bySlug = new Map<string, PublishedProgram>(published.map((p) => [p.program.slug, p]));
+const groups = groupByDeadline(published.map((p) => toItem(p.program, today)));
+
+const pathwayPages = (await getCollection("pages"))
+  .filter((p) => p.filePath?.includes("/pathways/") && p.data.hook && p.data.order !== undefined && p.data.pillar)
+  .map((p) => ({
+    slug: p.data.slug,
+    title: p.data.title,
+    hook: p.data.hook!,
+    order: p.data.order!,
+    pillar: p.data.pillar!,
+  }))
+  .sort((a, b) => a.order - b.order);
+const pathwayByPillar = new Map(pathwayPages.map((p) => [p.pillar, { slug: p.slug, title: p.title }]));
+---
+
+<BaseLayout
+  title="Programs"
+  description="Programs, scholarships and deadlines for Malaysian students in the US, each with its F-1 eligibility, its source and when it was last checked."
+  current="/resources/programs/"
+>
+  <div class:list={["wrap", "directory", { empty: published.length === 0 }]}>
+    <header class="head">
+      <h1>Programs</h1>
+      <p class="lede">
+        Programs and scholarships for Malaysian students in the US, listed by their next deadline, each with who may
+        apply, the source for it and when it was last checked.
+      </p>
+      {fixtureMode && (
+        <p class="fixture-note" role="note">
+          <Icon name="info" size={18} /> Sample programs for design review. Not real programs.
+        </p>
+      )}
+    </header>
+
+    {published.length === 0 ? (
+      <section class="empty-state" aria-labelledby="empty-h">
+        <h2 id="empty-h" class="visually-hidden">No programs yet</h2>
+        <p>
+          No programs are listed yet. Programs appear here once a NAMSA volunteer has checked each one against its
+          official page and approved it. Until then, the pathways below explain each route.
+        </p>
+      </section>
+      <PathwayIndex pathways={pathwayPages} />
+    ) : (
+      <>
+        <aside class="filter-col" aria-label="Filter programs">
+          <ProgramFilters pathways={pathwayPages.map((p) => ({ pillar: p.pillar, title: p.title }))} />
+        </aside>
+        <div class="results" id="results" data-today={today}>
+          <p class="count" id="result-count" aria-live="polite">{countLabel(published.length)}</p>
+          <div class="no-match" id="no-match" hidden>
+            <p>No programs match these filters.</p>
+            <button type="button" class="btn-quiet" id="no-match-reset">Reset filters</button>
+          </div>
+          <div id="groups">
+            {groups.map((g) => (
+              <section class="group" data-group={g.key} aria-labelledby={`g-${g.key}`}>
+                <h2 id={`g-${g.key}`}>{g.title}</h2>
+                <ol class="list" data-group-list={g.key}>
+                  {g.items.map((item, i) => {
+                    const entry = bySlug.get(item.slug)!;
+                    return (
+                      <li data-group={g.key} data-order={`${g.key}:${String(i).padStart(4, "0")}`}>
+                        <ProgramRow
+                          program={entry.program}
+                          check={entry.check}
+                          pathway={pathwayByPillar.get(entry.program.pillar)}
+                          today={today}
+                        />
+                      </li>
+                    );
+                  })}
+                </ol>
+              </section>
+            ))}
+          </div>
+          <ol class="list flat" id="flat-list" hidden></ol>
+        </div>
+
+        <dialog class="drawer" id="program-drawer" aria-labelledby="drawer-title">
+          <div class="drawer-head">
+            <h2 id="drawer-title"></h2>
+            <button type="button" class="btn-quiet close" id="drawer-close" aria-label="Close program details">
+              Close
+            </button>
+          </div>
+          <div class="drawer-body" id="drawer-body"></div>
+        </dialog>
+      </>
+    )}
+  </div>
+</BaseLayout>
+
+<script>
+  import "../../../scripts/programs-island";
+</script>
+
+<style>
+  .directory {
+    padding-top: var(--s-6);
+    padding-bottom: var(--s-8);
+  }
+  .directory:not(.empty) {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-areas:
+      "filters head"
+      "filters results";
+    column-gap: var(--s-7);
+    align-items: start;
+  }
+  .head {
+    grid-area: head;
+  }
+  h1 {
+    margin: 0 0 var(--s-3);
+    font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+  }
+  .lede {
+    max-width: 62ch;
+    margin: 0 0 var(--s-4);
+    font-size: var(--fs-md);
+    line-height: 1.5;
+  }
+  .fixture-note {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-2);
+    margin: 0 0 var(--s-4);
+    padding: var(--s-2) var(--s-3);
+    border: 1.5px dotted var(--depends-fg);
+    border-radius: 8px;
+    background: var(--depends-bg);
+    color: var(--depends-fg);
+    font-weight: 650;
+  }
+  .empty-state {
+    max-width: 70ch;
+    margin: var(--s-5) 0 0;
+    padding: var(--s-5) 0;
+    border-block: 1.5px dotted var(--rule-strong);
+  }
+  .empty-state p {
+    margin: 0;
+  }
+  .filter-col {
+    grid-area: filters;
+    align-self: start;
+    position: sticky;
+    top: var(--s-4);
+  }
+  .results {
+    grid-area: results;
+    min-width: 0;
+  }
+  .count {
+    margin: 0 0 var(--s-3);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .no-match {
+    margin: 0 0 var(--s-5);
+    padding: var(--s-5);
+    border-block: 1.5px dotted var(--rule-strong);
+  }
+  .no-match p {
+    margin: 0 0 var(--s-3);
+    font-weight: 650;
+  }
+  .group h2 {
+    margin: var(--s-6) 0 var(--s-2);
+    font-size: var(--fs-lg);
+  }
+  .group:first-child h2 {
+    margin-top: var(--s-3);
+  }
+  .list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  .list > li {
+    border-top: 1px solid var(--rule);
+  }
+  .list > li:first-child {
+    border-top: 1px solid var(--rule-strong);
+  }
+  .flat {
+    margin-top: var(--s-3);
+  }
+
+  /* The drawer: the one floating surface (DESIGN.md), a sheet on the right. */
+  .drawer {
+    position: fixed;
+    inset: 0 0 0 auto;
+    margin: 0;
+    padding: 0;
+    width: min(560px, 100vw);
+    max-width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border: 0;
+    border-left: 1.5px solid var(--cover);
+    background: var(--paper);
+    color: var(--ink);
+    overflow-y: auto;
+    box-shadow: -12px 0 32px rgb(20 33 61 / 0.18);
+  }
+  .drawer::backdrop {
+    background: rgb(20 33 61 / 0.28);
+  }
+  .drawer-head {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--s-4);
+    padding: var(--s-4) var(--s-5);
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  .drawer-head h2 {
+    margin: 0;
+    font-size: var(--fs-md);
+  }
+  .close {
+    flex: none;
+    cursor: pointer;
+    padding: 0 var(--s-4);
+  }
+  .drawer-body {
+    padding: var(--s-5);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .drawer[open] {
+      animation: sheet-in 260ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+  }
+  @keyframes sheet-in {
+    from {
+      transform: translateX(40px);
+    }
+  }
+
+  @media (max-width: 1199px) {
+    .directory:not(.empty) {
+      grid-template-columns: 240px minmax(0, 1fr);
+      column-gap: var(--s-6);
+    }
+  }
+  @media (max-width: 1023px) {
+    .directory:not(.empty) {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas:
+        "head"
+        "filters"
+        "results";
+    }
+    .filter-col {
+      position: static;
+      margin-bottom: var(--s-4);
+    }
+  }
+  @media (max-width: 767px) {
+    .drawer {
+      width: 100vw;
+      border-left: 0;
+    }
+    .drawer-head,
+    .drawer-body {
+      padding-inline: var(--s-4);
+    }
+  }
+</style>
+
+<style is:global>
+  body:has(#program-drawer[open]) {
+    overflow: hidden;
+  }
+</style>

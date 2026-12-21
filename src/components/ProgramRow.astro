@@ -1,0 +1,236 @@
+---
+// One program in the directory (the spec's ProgramCard), written as a ruled row: the next deadline
+// in the date column, then name, organisation, pathway and the eligibility label with its source and
+// checked state, then cost, tags and the official page. The full facts sit in a native <details>, so
+// every fact is reachable without JavaScript. Pass only programs that passed `programCheck`.
+import EligibilityBadge from "./EligibilityBadge.astro";
+import ProgramFacts from "./ProgramFacts.astro";
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+import { formatDate, isoDay, relativeDays } from "../lib/dates";
+import { itemToData, toItem, applicationStatusText } from "../lib/program-directory";
+import type { Program } from "../lib/schemas";
+import type { CheckView } from "../lib/display-rule";
+
+interface Props {
+  program: Program;
+  check: CheckView;
+  /** The pathway page this program belongs to, when there is one. */
+  pathway?: { slug: string; title: string };
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+}
+const { program, check, pathway, today } = Astro.props;
+const item = toItem(program, today);
+const slug = encodeURIComponent(program.slug);
+const href = withBase(`/resources/programs/?p=${slug}#p-${slug}`);
+const money = [
+  { label: "Cost", value: program.cost },
+  { label: "Stipend", value: program.stipend },
+].filter((m) => m.value !== undefined);
+const showStatus = program.applicationStatus !== "unknown";
+---
+
+<article id={`p-${program.slug}`} class="program-row" {...itemToData(item)}>
+  <div class="when">
+    {item.kind === "date" ? (
+      <>
+        <time class="mono date" datetime={isoDay(item.nextDate)}>{formatDate(item.nextDate)}</time>
+        <span class="rel">{relativeDays(item.nextDate, today)}</span>
+      </>
+    ) : item.kind === "rolling" ? (
+      <span class="date-text">Rolling</span>
+    ) : (
+      <span class="date-text">No date listed</span>
+    )}
+  </div>
+  <div class="main">
+    <h3 class="name">
+      <a class="name-link" href={href}>{program.name}</a>
+    </h3>
+    <p class="meta">{program.org}{pathway && <> · {pathway.title}</>}</p>
+    <EligibilityBadge f1={program.f1} officialUrl={program.officialUrl} check={check} showQuote={false} compact={true} />
+  </div>
+  <div class="side">
+    {money.map((m) => (
+      <p class="money">
+        <span class="k">{m.label}</span> {m.value!.text}
+      </p>
+    ))}
+    {showStatus && (
+      <p class="app-status">
+        <span class="k">Applications</span> {applicationStatusText(program.applicationStatus)}
+      </p>
+    )}
+    {program.ccFriendly && <p class="tag">CC-friendly</p>}
+    {/* M2.7 adds "Add to calendar" here. */}
+    <a class="official" href={program.officialUrl} rel="noopener">
+      Official page <Icon name="external" size={16} />
+      <span class="visually-hidden">: {program.name}</span>
+    </a>
+  </div>
+  <details class="more">
+    <summary>All facts and quotes<span class="visually-hidden">: {program.name}</span></summary>
+    <ProgramFacts program={program} check={check} today={today} />
+  </details>
+</article>
+
+<style>
+  .program-row {
+    display: grid;
+    grid-template-columns: 8.75rem minmax(0, 1fr) minmax(11rem, 15rem);
+    grid-template-areas:
+      "when main side"
+      "more more more";
+    column-gap: var(--s-5);
+    row-gap: var(--s-2);
+    padding: var(--s-3) var(--s-2);
+    scroll-margin-top: var(--s-4);
+  }
+  .program-row:target {
+    background: var(--pen-tint);
+  }
+  .program-row:hover {
+    background: var(--pen-tint);
+  }
+  .when {
+    grid-area: when;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    padding-top: 2px;
+  }
+  .date {
+    font-weight: 650;
+    color: var(--pen);
+    white-space: nowrap;
+  }
+  .rel {
+    font-size: var(--fs-label);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .date-text {
+    font-weight: 650;
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+  }
+  .main {
+    grid-area: main;
+    display: grid;
+    gap: var(--s-1);
+    justify-items: start;
+    min-width: 0;
+  }
+  .name {
+    margin: 0;
+    font-size: 1.25rem;
+    letter-spacing: 0;
+  }
+  .name-link {
+    font-weight: 750;
+    color: var(--pen);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .name-link:hover {
+    text-decoration-thickness: 2px;
+  }
+  .meta {
+    margin: 0;
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+  }
+  .side {
+    grid-area: side;
+    display: grid;
+    gap: var(--s-1);
+    justify-items: start;
+    align-content: start;
+    font-size: var(--fs-sm);
+  }
+  .side p {
+    margin: 0;
+  }
+  .k {
+    font-size: var(--fs-label);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .tag {
+    padding: 1px 8px;
+    border: 1.5px solid var(--cover);
+    border-radius: 999px;
+    background: var(--cover-tint);
+    color: var(--ink);
+    font-size: var(--fs-label);
+    font-weight: 650;
+  }
+  .official {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 32px;
+    font-weight: 650;
+  }
+  .more {
+    grid-area: more;
+    padding-left: calc(8.75rem + var(--s-5));
+  }
+  .more summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    cursor: pointer;
+    color: var(--pen);
+    font-size: var(--fs-sm);
+    font-weight: 650;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .more[open] summary {
+    margin-bottom: var(--s-3);
+  }
+  @media (max-width: 1100px) {
+    .program-row {
+      grid-template-columns: 7.5rem minmax(0, 1fr) minmax(10rem, 13rem);
+      column-gap: var(--s-4);
+    }
+    .more {
+      padding-left: calc(7.5rem + var(--s-4));
+    }
+  }
+  @media (max-width: 1023px) {
+    .program-row {
+      grid-template-columns: 8.75rem minmax(0, 1fr) minmax(11rem, 15rem);
+      column-gap: var(--s-5);
+    }
+    .more {
+      padding-left: calc(8.75rem + var(--s-5));
+    }
+  }
+  @media (max-width: 767px) {
+    .program-row {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas:
+        "when"
+        "main"
+        "side"
+        "more";
+      row-gap: var(--s-2);
+    }
+    .when {
+      flex-direction: row;
+      align-items: baseline;
+      justify-content: flex-start;
+      gap: var(--s-3);
+      text-align: left;
+    }
+    .more {
+      padding-left: 0;
+    }
+  }
+</style>

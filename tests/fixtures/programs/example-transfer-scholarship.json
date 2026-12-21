@@ -1,0 +1,34 @@
+{
+  "slug": "example-transfer-scholarship",
+  "name": "Example Transfer Scholarship",
+  "org": "Example University",
+  "pillar": "university_transfer",
+  "kind": "scholarship",
+  "officialUrl": "https://www.example.edu/aid/transfer-scholarship/",
+  "summary": "A sample merit scholarship for incoming transfer students.",
+  "stipend": {
+    "text": "Up to $5,000 per year",
+    "quote": "Awards of up to $5,000 per year are renewable for two years.",
+    "amount": 5000,
+    "currency": "USD"
+  },
+  "deadlines": [
+    {
+      "label": "Scholarship deadline",
+      "date": "2027-03-15",
+      "rolling": false,
+      "rawText": "The scholarship application closes on March 15.",
+      "quote": "The scholarship application closes on March 15."
+    }
+  ],
+  "applicationStatus": "opens_soon",
+  "f1": {
+    "label": "restricted",
+    "quote": "This scholarship is limited to U.S. citizens and permanent residents.",
+    "sourceUrl": "https://www.example.edu/aid/transfer-scholarship/rules/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-transfer-scholarship",
+  "tags": []
+}

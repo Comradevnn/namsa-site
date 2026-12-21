@@ -1,0 +1,30 @@
+{
+  "slug": "example-research-fellowship",
+  "name": "Example Research Fellowship",
+  "org": "Example Institute",
+  "pillar": "research",
+  "kind": "scholarship",
+  "officialUrl": "https://www.example.org/fellowship/",
+  "summary": "A sample undergraduate research fellowship funded by a federal grant.",
+  "paid": true,
+  "applicationStatusQuote": "The application period has ended.",
+  "deadlines": [
+    {
+      "label": "Application deadline",
+      "date": "2027-01-30",
+      "rolling": false,
+      "rawText": "The application deadline is January 30.",
+      "quote": "The application deadline is January 30."
+    }
+  ],
+  "applicationStatus": "closed",
+  "f1": {
+    "label": "restricted",
+    "quote": "Fellows must be U.S. citizens or nationals.",
+    "sourceUrl": "https://www.example.org/fellowship/eligibility/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-research-fellowship",
+  "tags": []
+}

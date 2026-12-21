@@ -1,0 +1,35 @@
+{
+  "slug": "example-summer-bridge",
+  "name": "Example Summer Bridge",
+  "org": "Example College",
+  "pillar": "summer",
+  "kind": "program",
+  "officialUrl": "https://www.example.edu/bridge/",
+  "summary": "A sample bridge program that prepares incoming students before fall term.",
+  "paid": true,
+  "cost": {
+    "text": "$450 program fee",
+    "quote": "The program fee is $450.",
+    "amount": 450,
+    "currency": "USD"
+  },
+  "deadlines": [
+    {
+      "label": "Registration",
+      "date": null,
+      "rolling": true,
+      "rawText": "Register any time before the term starts.",
+      "quote": "Register any time before the term starts."
+    }
+  ],
+  "applicationStatus": "open",
+  "f1": {
+    "label": "check_with_program",
+    "quote": "Whether international students may take part depends on the housing option chosen.",
+    "sourceUrl": "https://www.example.edu/bridge/housing/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-summer-bridge",
+  "tags": []
+}

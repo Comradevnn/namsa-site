@@ -1,0 +1,34 @@
+{
+  "slug": "example-cc-transfer-guarantee",
+  "name": "Example Transfer Admission Guarantee",
+  "org": "Example Community College",
+  "pillar": "cc_adtp_transfer",
+  "kind": "program",
+  "officialUrl": "https://www.example.edu/transfer/guarantee/",
+  "summary": "A sample guaranteed-admission agreement for community college students moving to a four-year campus.",
+  "ccFriendly": true,
+  "cost": {
+    "text": "No application fee",
+    "quote": "There is no fee to apply to the guarantee."
+  },
+  "applicationStatusQuote": "The application is now open for fall transfer.",
+  "deadlines": [
+    {
+      "label": "Priority deadline",
+      "date": "2027-02-01",
+      "rolling": false,
+      "rawText": "Applications received by February 1 receive priority review.",
+      "quote": "Applications received by February 1 receive priority review."
+    }
+  ],
+  "applicationStatus": "open",
+  "f1": {
+    "label": "open",
+    "quote": "International students holding F-1 status are eligible to apply to the guarantee.",
+    "sourceUrl": "https://www.example.edu/transfer/guarantee/eligibility/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-cc-transfer-guarantee",
+  "tags": []
+}

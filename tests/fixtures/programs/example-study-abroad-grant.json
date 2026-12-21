@@ -1,0 +1,29 @@
+{
+  "slug": "example-study-abroad-grant",
+  "name": "Example Study Abroad Grant",
+  "org": "Example Foundation",
+  "pillar": "study_abroad",
+  "kind": "scholarship",
+  "officialUrl": "https://www.example.org/abroad/grant/",
+  "summary": "A sample grant toward the cost of a semester abroad.",
+  "paid": true,
+  "deadlines": [
+    {
+      "label": "Applications reviewed",
+      "date": null,
+      "rolling": true,
+      "rawText": "Applications are reviewed on a rolling basis.",
+      "quote": "Applications are reviewed on a rolling basis."
+    }
+  ],
+  "applicationStatus": "open",
+  "f1": {
+    "label": "check_with_program",
+    "quote": "Eligibility for international students depends on the funding source for each cohort.",
+    "sourceUrl": "https://www.example.org/abroad/grant/faq/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-01",
+  "approvedEvidenceHash": "hash-example-study-abroad-grant",
+  "tags": []
+}

@@ -1,0 +1,51 @@
+{
+  "program:example-cc-transfer-guarantee": {
+    "url": "https://www.example.edu/transfer/guarantee/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-20T06:00:00Z",
+    "consecutiveFailures": 0,
+    "lastOkAt": "2026-12-20T06:00:00Z",
+    "latestEvidenceHash": "hash-example-cc-transfer-guarantee"
+  },
+  "program:example-transfer-scholarship": {
+    "url": "https://www.example.edu/aid/transfer-scholarship/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-20T06:00:00Z",
+    "consecutiveFailures": 0,
+    "latestEvidenceHash": "hash-changed-page",
+    "pendingSince": "2026-12-10T06:00:00Z",
+    "lastOkAt": "2026-12-20T06:00:00Z"
+  },
+  "program:example-summer-session": {
+    "url": "https://www.example.org/summer/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-20T06:00:00Z",
+    "consecutiveFailures": 3,
+    "lastOkAt": "2026-11-20T06:00:00Z",
+    "httpStatus": 503
+  },
+  "program:example-research-internship": {
+    "url": "https://www.example.org/research/internship/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-20T06:00:00Z",
+    "consecutiveFailures": 0,
+    "lastOkAt": "2026-12-20T06:00:00Z",
+    "latestEvidenceHash": "hash-example-research-internship"
+  },
+  "program:example-research-fellowship": {
+    "url": "https://www.example.org/fellowship/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-20T06:00:00Z",
+    "consecutiveFailures": 0,
+    "needsManualCheck": "blocked",
+    "lastOkAt": "2026-12-01T06:00:00Z"
+  },
+  "program:example-exchange-partner": {
+    "url": "https://www.example.edu/exchange/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-20T06:00:00Z",
+    "consecutiveFailures": 0,
+    "lastOkAt": "2026-12-20T06:00:00Z",
+    "latestEvidenceHash": "hash-example-exchange-partner"
+  }
+}

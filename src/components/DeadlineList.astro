@@ -47,7 +47,9 @@ const rows = [...items].sort((a, b) => a.date.localeCompare(b.date));
           <div class="what">
             <a
               class="prog"
-              href={withBase(`/resources/programs/?p=${encodeURIComponent(d.programSlug)}`)}
+              href={withBase(
+                `/resources/programs/?p=${encodeURIComponent(d.programSlug)}#p-${encodeURIComponent(d.programSlug)}`,
+              )}
             >
               {d.programName}
             </a>
