@@ -18,10 +18,10 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md` (146dff5, 03e151f)
 - [x] M1.1b One look at 6 to 8 popular resource sites (student, funding and clear-information sites), ideas only, notes kept outside the repo in `.runs/INSPIRATION.md`
 - [x] M1.2 Design system built around the NAMSA logo (only the logo is fixed; `PRODUCT.md`, HANDOFF §11); layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11) (b5e11aa; search page and Pagefind wiring in M1.7)
-- [ ] M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
+- [x] M1.3 Root placeholder `/` and hub home `/resources/` (static parts) (this commit; shared date helpers, Markdown section helpers, header nav fallback, component render tests)
 - [ ] M1.4 Six pathway pages
 - [ ] M1.4b Summer Programs and Undergraduate Research read as options for students at any US school: what anyone can apply to comes first, what is for community college students only is labelled so. Every program named is confirmed at its official page; nothing is added that is not.
-- [ ] M1.5 Immigration landing (banner, guide cards, links directory) and six guides
+- [~] claimed: Claude Code 2026-12-21 · M1.5 Immigration landing (banner, guide cards, links directory) and six guides
 - [ ] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG
 - [ ] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1
 

@@ -2,6 +2,7 @@ import { defineConfig } from "astro/config";
 import { unified } from "@astrojs/markdown-remark";
 import { site } from "./src/config/site";
 import rehypeBaseLinks from "./src/lib/rehype-base-links";
+import rehypeCallouts from "./src/lib/rehype-callouts";
 import verifyGuard from "./src/integrations/verify-guard";
 
 const base = site.basePath;
@@ -15,6 +16,6 @@ export default defineConfig({
   integrations: [verifyGuard()],
   // Content files use canonical /resources/… links; this prefixes the base path at build time (HANDOFF §8).
   markdown: {
-    processor: unified({ rehypePlugins: [[rehypeBaseLinks, { base }]] }),
+    processor: unified({ rehypePlugins: [[rehypeBaseLinks, { base }], rehypeCallouts] }),
   },
 });

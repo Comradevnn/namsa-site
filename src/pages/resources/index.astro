@@ -1,0 +1,189 @@
+---
+import { getCollection, getEntry } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Icon from "../../components/Icon.astro";
+import PathwayIndex from "../../components/PathwayIndex.astro";
+import DeadlineList from "../../components/DeadlineList.astro";
+import ChangeList from "../../components/ChangeList.astro";
+import { withBase } from "../../lib/paths";
+import { isoDay } from "../../lib/dates";
+import { renderMarkdown, splitSections } from "../../lib/markdown-sections";
+
+const home = await getEntry("pages", "home");
+if (!home) throw new Error("src/content/pages/home.md is missing");
+const { intro, sections } = splitSections(home.body ?? "");
+const introHtml = await renderMarkdown(intro);
+const section = async (heading: string) => {
+  const s = sections.find((x) => x.heading === heading);
+  if (!s) throw new Error(`home.md has no "## ${heading}" section`);
+  return { ...s, html: await renderMarkdown(s.markdown) };
+};
+const current = await section("Kept current, checked by people");
+const visa = await section("Your visa status comes first");
+
+const pathways = (await getCollection("pages"))
+  .filter((p) => p.filePath?.includes("/pathways/") && p.data.hook && p.data.order !== undefined)
+  .map((p) => ({
+    slug: p.data.slug,
+    title: p.data.title,
+    hook: p.data.hook!,
+    order: p.data.order!,
+  }));
+
+if (pathways.length === 0)
+  throw new Error("No pathway pages found: check src/content/pages/pathways/");
+
+const today = isoDay(new Date());
+---
+
+<BaseLayout title="NAMSA Resource Hub" description={home.data.description} current="/resources/">
+  <div class="wrap hub">
+    <div class="first">
+      <div class="lead">
+        <h1>{home.data.title}</h1>
+        <div class="prose intro" set:html={introHtml} />
+        <p class="action">
+          <a class="btn" href={withBase("/resources/programs/")}>
+            Find a program <Icon name="arrow-right" size={20} />
+          </a>
+        </p>
+        <PathwayIndex pathways={pathways} />
+      </div>
+      <aside class="side" aria-label="Upcoming deadlines">
+        <DeadlineList items={[]} today={today} />
+      </aside>
+    </div>
+
+    <div class="more">
+      <div class="col">
+        <section aria-labelledby="changes-h">
+          <h2 id="changes-h">What changed recently</h2>
+          <ChangeList items={[]} />
+        </section>
+        <section aria-labelledby={current.id}>
+          <h2 id={current.id}>{current.heading}</h2>
+          <div class="prose" set:html={current.html} />
+        </section>
+      </div>
+      <div class="col">
+        <section aria-labelledby={visa.id}>
+          <h2 id={visa.id}>{visa.heading}</h2>
+          <div class="prose" set:html={visa.html} />
+          <div class="tracker">
+            <p>Policy items appear here once a NAMSA volunteer has reviewed them.</p>
+            <p class="go">
+              <a href={withBase("/resources/immigration/")}>Open Immigration &amp; Status</a>
+            </p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="subscribe" aria-labelledby="subscribe-h">
+      <div>
+        <h2 id="subscribe-h">Get deadlines in your calendar</h2>
+        <p>Calendar feeds for every deadline, and RSS feeds for changes.</p>
+      </div>
+      <a class="btn" href={withBase("/resources/subscribe/")}>
+        <Icon name="calendar" size={20} /> Subscribe
+      </a>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .hub {
+    padding-bottom: var(--s-8);
+  }
+  .first {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    column-gap: var(--s-8);
+    align-items: start;
+    padding-top: var(--s-6);
+  }
+  h1 {
+    margin: 0 0 var(--s-4);
+    font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+  }
+  .intro {
+    font-size: var(--fs-md);
+    line-height: 1.5;
+  }
+  .intro :global(p) {
+    margin-bottom: var(--s-5);
+  }
+  .action {
+    margin: 0;
+  }
+  .side {
+    position: sticky;
+    top: var(--s-4);
+    margin-top: var(--s-3);
+  }
+  .more {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--s-8);
+    margin-top: var(--s-8);
+    padding-top: var(--s-2);
+    border-top: 1px solid var(--rule-strong);
+  }
+  .more h2 {
+    font-size: var(--fs-lg);
+    margin: var(--s-6) 0 var(--s-3);
+  }
+  .tracker {
+    margin-top: var(--s-4);
+    padding: var(--s-4) var(--s-5);
+    border: 1.5px dotted var(--rule-strong);
+    border-radius: 12px;
+  }
+  .tracker p {
+    margin: 0 0 var(--s-2);
+  }
+  .tracker .go {
+    margin: 0;
+    font-weight: 600;
+  }
+  .subscribe {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-6);
+    margin-top: var(--s-8);
+    padding: var(--s-5) var(--s-6);
+    background: var(--cover-tint);
+    border: 1.5px solid var(--cover);
+    border-radius: 12px;
+  }
+  .subscribe h2 {
+    margin: 0 0 var(--s-1);
+    font-size: var(--fs-lg);
+  }
+  .subscribe p {
+    margin: 0;
+  }
+  @media (max-width: 1023px) {
+    .first {
+      grid-template-columns: 1fr;
+    }
+    .side {
+      position: static;
+      margin-top: var(--s-7);
+    }
+    .first :global(.pathways) {
+      margin-bottom: 0;
+    }
+  }
+  @media (max-width: 767px) {
+    .more {
+      grid-template-columns: 1fr;
+    }
+    .subscribe {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: var(--s-5);
+    }
+  }
+</style>

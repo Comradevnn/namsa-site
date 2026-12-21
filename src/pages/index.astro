@@ -1,9 +1,77 @@
 ---
+import { getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import { withBase } from "../lib/paths";
+import { renderMarkdown, splitSections } from "../lib/markdown-sections";
+
+const root = await getEntry("pages", "root");
+if (!root) throw new Error("src/content/pages/root.md is missing");
+const { intro } = splitSections(root.body ?? "");
+const h1 = /^#\s+(.+)$/m.exec(root.body ?? "")?.[1] ?? root.data.title;
+const [lead = "", hubPara = "", ...rest] = intro.split(/\n{2,}/);
+// The hub paragraph reads: **[Label →](/resources/)** description
+const m = /^\*\*\[(.+?)\s*→\]\((.+?)\)\*\*\s*([\s\S]*)$/.exec(hubPara);
+if (!m) throw new Error("root.md: the Resource Hub paragraph changed shape");
+const [, hubLabel = "", hubHref = "/resources/", hubText = ""] = m;
+const leadHtml = await renderMarkdown(lead);
+const restHtml = await renderMarkdown(rest.join("\n\n"));
 ---
 
-<BaseLayout title="NAMSA Resource Hub" description="NAMSA Resource Hub, for Malaysian students in the US.">
-  <div class="wrap">
-    <h1>NAMSA's new home is being built</h1>
+<BaseLayout title="NAMSA Resource Hub" description={root.data.description}>
+  <div class="wrap root">
+    <h1>{h1}</h1>
+    <div class="prose" set:html={leadHtml} />
+    <a class="hub-link" href={withBase(hubHref)}>
+      <span class="hub-name">
+        {hubLabel} <Icon name="arrow-right" size={36} />
+      </span>
+      <span class="hub-text">{hubText}</span>
+    </a>
+    <div class="prose rest" set:html={restHtml} />
   </div>
 </BaseLayout>
+
+<style>
+  .root {
+    padding-block: var(--s-6) var(--s-8);
+  }
+  h1 {
+    margin: 0 0 var(--s-4);
+    font-size: clamp(2.25rem, 4vw, 3.5rem);
+    max-width: 22ch;
+  }
+  .hub-link {
+    display: block;
+    max-width: 52rem;
+    margin-block: var(--s-6);
+    padding: var(--s-6);
+    border: 1.5px solid var(--cover);
+    border-radius: 12px;
+    background: var(--cover-tint);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .hub-name {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+    font-size: var(--fs-xl);
+    font-weight: 750;
+    color: var(--cover);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
+  .hub-text {
+    display: block;
+    margin-top: var(--s-3);
+    max-width: 60ch;
+  }
+  .hub-link:hover {
+    background: var(--paper);
+  }
+  .rest {
+    margin-top: var(--s-5);
+  }
+</style>

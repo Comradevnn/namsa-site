@@ -1,0 +1,62 @@
+---
+import { withBase } from "../lib/paths";
+import { formatDate, isoDay } from "../lib/dates";
+
+export interface ChangeItem {
+  date: string;
+  summary: string;
+  href: string;
+}
+interface Props {
+  items: ChangeItem[];
+}
+const { items } = Astro.props;
+---
+
+{items.length === 0 ? (
+  <p class="empty">Nothing has changed yet. Approved changes are listed here with their date.</p>
+) : (
+  <ul class="changes">
+    {items.map((c) => (
+      <li>
+        <time class="mono date" datetime={isoDay(c.date)}>
+          {formatDate(c.date)}
+        </time>
+        <a href={withBase(c.href)}>{c.summary}</a>
+      </li>
+    ))}
+  </ul>
+)}
+<p class="more">
+  <a href={withBase("/resources/updates/")}>See the updates page</a>
+</p>
+
+<style>
+  .empty {
+    margin: 0 0 var(--s-3);
+    padding: var(--s-3) 0;
+    border-block: 1.5px dotted var(--rule-strong);
+  }
+  .changes {
+    list-style: none;
+    margin: 0 0 var(--s-3);
+    padding: 0;
+  }
+  .changes li {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    column-gap: var(--s-4);
+    padding: var(--s-2) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .date {
+    text-align: right;
+    color: var(--pen);
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .more {
+    margin: 0;
+    font-weight: 600;
+  }
+</style>

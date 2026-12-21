@@ -36,28 +36,50 @@ const isCurrent = (href: string) => {
       <span class="hub-name">Resource Hub</span>
     </div>
 
+    {/* From 768px up: a plain nav. Under 768px: the Menu disclosure. CSS hides the other one, so only one is in the accessibility tree. */}
+    <nav class="nav-wide" aria-label="Main">
+      <ul>
+        {links.map((l) => (
+          <li>
+            <a href={withBase(l.href)} aria-current={isCurrent(l.href) ? "page" : undefined}>
+              {l.label}
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href={site.mainSiteUrl} class="ext">
+            mynamsa.org <Icon name="external" size={16} />
+          </a>
+        </li>
+      </ul>
+    </nav>
+
     <details class="menu">
-      <summary><Icon name="menu" /> <span>Menu</span></summary>
+      <summary>
+        <Icon name="menu" /> <span>Menu</span>
+      </summary>
       <nav aria-label="Main">
         <ul>
-          {
-            links.map((l) => (
-              <li>
-                <a href={withBase(l.href)} aria-current={isCurrent(l.href) ? "page" : undefined}>
-                  {l.label}
-                </a>
-              </li>
-            ))
-          }
+          {links.map((l) => (
+            <li>
+              <a href={withBase(l.href)} aria-current={isCurrent(l.href) ? "page" : undefined}>
+                {l.label}
+              </a>
+            </li>
+          ))}
           <li>
-            <a href={site.mainSiteUrl} class="ext">mynamsa.org <Icon name="external" size={16} /></a>
+            <a href={site.mainSiteUrl} class="ext">
+              mynamsa.org <Icon name="external" size={16} />
+            </a>
           </li>
         </ul>
       </nav>
     </details>
 
     <form class="search" role="search" action={withBase("/resources/search/")} method="get">
-      <label for="hub-search" class="visually-hidden">Search the hub</label>
+      <label for="hub-search" class="visually-hidden">
+        Search the hub
+      </label>
       <input id="hub-search" type="search" name="q" placeholder="Search programs and guides" />
       <button type="submit" class="search-btn">
         <Icon name="search" />
@@ -104,18 +126,12 @@ const isCurrent = (href: string) => {
     border-left: 1px solid var(--rule);
     line-height: 40px;
   }
+  .nav-wide {
+    grid-area: menu;
+  }
   .menu {
     grid-area: menu;
-    display: contents;
-  }
-  .menu summary {
     display: none;
-  }
-  .menu::details-content {
-    display: contents;
-  }
-  nav {
-    grid-area: menu;
   }
   nav ul {
     list-style: none;
@@ -186,10 +202,10 @@ const isCurrent = (href: string) => {
         "search";
       padding-block: var(--s-3);
     }
-    .menu {
-      display: block;
+    .nav-wide {
+      display: none;
     }
-    .menu::details-content {
+    .menu {
       display: block;
     }
     .menu summary {

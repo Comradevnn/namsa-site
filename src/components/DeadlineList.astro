@@ -1,0 +1,184 @@
+---
+import Icon from "./Icon.astro";
+import EligibilityMark from "./EligibilityMark.astro";
+import type { F1Label } from "./EligibilityMark.astro";
+import { withBase } from "../lib/paths";
+import { formatDate, isoDay, relativeDays } from "../lib/dates";
+
+export interface DeadlineItem {
+  date: string;
+  programName: string;
+  programSlug: string;
+  deadlineLabel: string;
+  f1Label: F1Label;
+}
+interface Props {
+  items: DeadlineItem[];
+  today: string;
+  headingLevel?: 2 | 3;
+}
+const { items, today, headingLevel = 2 } = Astro.props;
+const Heading = `h${headingLevel}` as "h2" | "h3";
+const rows = [...items].sort((a, b) => a.date.localeCompare(b.date));
+---
+
+<section class="deadlines" aria-labelledby="deadlines-title">
+  <Heading id="deadlines-title" class="deadlines-title">
+    Deadlines in the next 60 days
+  </Heading>
+  {rows.length === 0 ? (
+    <p class="empty">
+      No deadlines to show yet. Deadlines appear here once NAMSA volunteers approve the first
+      program checks.
+    </p>
+  ) : (
+    <ul class="rows">
+      {rows.map((d) => (
+        <li class="row">
+          <p class="when">
+            <time class="mono date" datetime={isoDay(d.date)}>
+              {formatDate(d.date)}
+            </time>
+            <span class="rel">{relativeDays(d.date, today)}</span>
+          </p>
+          <div class="what">
+            <a
+              class="prog"
+              href={withBase(`/resources/programs/?p=${encodeURIComponent(d.programSlug)}`)}
+            >
+              {d.programName}
+            </a>
+            <span class="label">{d.deadlineLabel}</span>
+          </div>
+          <div class="mark">
+            {/* M2.5: show the label with its source link and checked state (display rule, HANDOFF §6). */}
+            <EligibilityMark label={d.f1Label} compact />
+          </div>
+          <a class="cal" href={withBase(`/resources/calendar/programs/${d.programSlug}.ics`)}>
+            <Icon name="calendar" size={16} />
+            <span>
+              Add to calendar<span class="visually-hidden">: {d.programName}</span>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+  <p class="feeds">
+    <a href={withBase("/resources/calendar/all.ics")}>
+      <Icon name="calendar" size={18} /> Add all deadlines to your calendar
+    </a>
+    <a href={withBase("/resources/subscribe/")}>How calendar feeds work</a>
+  </p>
+</section>
+
+<style>
+  .deadlines {
+    border: 1.5px solid var(--cover);
+    border-radius: 12px;
+    padding: var(--s-5) var(--s-5) var(--s-4);
+    background: var(--paper);
+  }
+  .deadlines-title {
+    margin: 0 0 var(--s-4);
+    font-size: var(--fs-lg);
+  }
+  .empty {
+    margin: 0 0 var(--s-4);
+    padding: var(--s-4) 0;
+    border-block: 1.5px dotted var(--rule-strong);
+    color: var(--ink);
+  }
+  .rows {
+    list-style: none;
+    margin: 0 0 var(--s-4);
+    padding: 0;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    grid-template-areas:
+      "when what"
+      "when mark"
+      "when cal";
+    column-gap: var(--s-4);
+    row-gap: var(--s-1);
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .when {
+    grid-area: when;
+    margin: 0;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  .date {
+    font-weight: 650;
+    color: var(--pen);
+    white-space: nowrap;
+  }
+  .rel {
+    font-size: var(--fs-label);
+    color: var(--ink-2);
+  }
+  .what {
+    grid-area: what;
+    display: flex;
+    flex-direction: column;
+  }
+  .prog {
+    font-weight: 650;
+  }
+  .label {
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+  }
+  .mark {
+    grid-area: mark;
+  }
+  .cal {
+    grid-area: cal;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: var(--fs-sm);
+    min-height: 32px;
+  }
+  .feeds {
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-1);
+    margin: 0;
+    padding-top: var(--s-3);
+    border-top: 1px solid var(--rule);
+    font-weight: 600;
+  }
+  .feeds a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+  }
+  @media (max-width: 479px) {
+    .deadlines {
+      padding-inline: var(--s-4);
+    }
+    .row {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "when"
+        "what"
+        "mark"
+        "cal";
+    }
+    .when {
+      flex-direction: row;
+      justify-content: flex-start;
+      align-items: baseline;
+      gap: var(--s-3);
+      text-align: left;
+    }
+  }
+</style>

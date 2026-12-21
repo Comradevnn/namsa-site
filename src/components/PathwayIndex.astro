@@ -1,0 +1,108 @@
+---
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+
+export interface PathwayItem {
+  slug: string;
+  title: string;
+  hook: string;
+  order: number;
+}
+interface Props {
+  pathways: PathwayItem[];
+}
+const { pathways } = Astro.props;
+const items = [...pathways].sort((a, b) => a.order - b.order);
+---
+
+<div id="pathways" class="pathways">
+  <h2 class="visually-hidden">Pathways</h2>
+  <ul class="index">
+    {items.map((p) => (
+      <li>
+        <a class="pathway" href={withBase(`/resources/pathways/${p.slug}/`)}>
+          <span class="p-title">{p.title}</span>
+          <span class="p-hook">{p.hook}</span>
+          <span class="p-go">
+            <Icon name="arrow-right" size={20} />
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</div>
+
+<style>
+  .pathways {
+    margin-top: var(--s-6);
+    scroll-margin-top: var(--s-5);
+  }
+  .index {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  .index li {
+    border-top: 1px solid var(--rule-strong);
+  }
+  .pathway {
+    display: grid;
+    grid-template-columns: 15rem 1fr 24px;
+    column-gap: var(--s-5);
+    align-items: baseline;
+    padding: 10px var(--s-2);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .p-title {
+    font-weight: 750;
+    color: var(--pen);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .p-hook {
+    font-size: var(--fs-sm);
+    line-height: 1.45;
+    color: var(--ink-2);
+    max-width: 62ch;
+  }
+  .p-go {
+    align-self: center;
+    color: var(--pen);
+  }
+  .pathway:hover {
+    background: var(--pen-tint);
+  }
+  .pathway:hover .p-title {
+    text-decoration-thickness: 2px;
+  }
+  .pathway:focus-visible {
+    outline-offset: -3px;
+  }
+  @media (max-width: 1100px) {
+    .pathway {
+      grid-template-columns: 13rem 1fr 24px;
+      column-gap: var(--s-4);
+    }
+  }
+  @media (max-width: 767px) {
+    .pathway {
+      grid-template-columns: 1fr 24px;
+      grid-template-areas:
+        "title go"
+        "hook go";
+      row-gap: var(--s-1);
+    }
+    .p-title {
+      grid-area: title;
+    }
+    .p-hook {
+      grid-area: hook;
+    }
+    .p-go {
+      grid-area: go;
+    }
+  }
+</style>
