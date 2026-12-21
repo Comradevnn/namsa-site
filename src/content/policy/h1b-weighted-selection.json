@@ -9,12 +9,12 @@
     {
       "date": "2025-12-29",
       "event": "Final rule published.",
-      "sourceUrl": null
+      "sourceUrl": "https://www.federalregister.gov/d/2025-23853"
     },
     {
       "date": "2026-02-27",
       "event": "Rule takes effect.",
-      "sourceUrl": null
+      "sourceUrl": "https://www.federalregister.gov/d/2025-23853"
     },
     {
       "date": "2026-03-31",
@@ -23,6 +23,10 @@
     }
   ],
   "officialSources": [
+    {
+      "label": "Federal Register: weighted selection final rule (document 2025-23853)",
+      "url": "https://www.federalregister.gov/d/2025-23853"
+    },
     {
       "label": "USCIS: H-1B specialty occupations",
       "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
@@ -36,5 +40,5 @@
   ],
   "published": false,
   "needsVerification": true,
-  "verificationNotes": "Add the Federal Register final rule and USCIS's H-1B registration page as official sources, and quote the entry weighting."
+  "verificationNotes": "Add the Federal Register final rule and USCIS's H-1B registration page as official sources, and quote the entry weighting. M2.2 check, 2026-12-21: the Federal Register API confirms the final rule (document 2025-23853, published Dec 29, 2025, effective Feb 27, 2026), which implements 'a weighted selection process that will generally favor the allocation of H-1B visas to higher-skilled and higher-paid aliens'. Status in_effect confirmed. Still to quote: the one-to-four entry weighting and USCIS's FY 2027 selection date (March 31, 2026)."
 }

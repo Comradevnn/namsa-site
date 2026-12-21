@@ -111,6 +111,14 @@ The 18 seed programs without an official URL were looked up from their `findHint
 ### Watched sources (M2.2 slice 3, 2026-12-21)
 All 16 sources in `data/seed/sources.seed.json` were loaded once. 13 load and are the right page for their label; the Federal Register API answers the documented query without a key. 3 are on hosts that refuse automated requests (travel.state.gov twice, my.usembassy.gov), so the watcher lists them for a manual check. Each result is in the source's `urlCheck`.
 
+### Policy items (M2.2 slice 2, 2026-12-21)
+Each item's evidence is in its `verificationNotes` in `data/seed/policy-items.seed.json`. All 11 stay unpublished.
+- Confirmed at the Federal Register (API): `opt-fees-proposal` (proposed), `h1b-cap-petition-fee-proposal` (proposed; the summary now follows the rule's own wording), `h1b-weighted-selection` (in effect), `entry-restrictions-39-countries` (in effect). Federal Register documents were added as official sources.
+- Set to `unclear` because the status was seen only through trackers: `ds-fixed-admission-rule` (court vacatur), `cpt-sevp-guidance-2026` (broadcasts and court stay), `h1b-100k-payment` (court rulings).
+- Set to `unclear` because the official host refuses automated requests: `visa-interview-waiver-narrowed`, `online-presence-review`, `visa-integrity-fee`.
+
+**Manual checks needed** (a person, or the pipeline's browser fetch in M3.1; `PLACEHOLDER: crawl-blocked`): the court orders for the D/S rule, the CPT broadcasts and the $100,000 payment; travel.state.gov and my.usembassy.gov pages for the visa items.
+
 ### Review fixes to the copy (M1.7, 2026-12-21)
 A fresh review of the built pages asked for these. Policy statements in the guides are now dated, and anything not confirmed at an official source was taken out rather than attributed.
 - 2026-12-21 · working-on-f1 (CPT caution) · secondary sources only · changed · the August 2026 SEVP guidance and the Nov 17 court pause were seen only through trackers, so the specifics came out; the caution now says the current federal guidance couldn't be confirmed at an official source as of Dec 21, 2026, that schools may handle it differently, and to ask the DSO. Re-check when the policy item `cpt-sevp-guidance-2026` is confirmed.

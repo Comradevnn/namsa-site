@@ -1,7 +1,7 @@
 {
   "slug": "visa-interview-waiver-narrowed",
   "title": "In-person interviews for most visa applicants, including renewals",
-  "status": "in_effect",
+  "status": "unclear",
   "summary": "Since Sept 2, 2025, nearly all nonimmigrant visa applicants, including people renewing an F-1 visa, need an in-person interview with a consular officer. Interview waivers are limited to narrow categories.",
   "whoItAffects": "F-1 students renewing a visa, and first-time applicants such as ADTP students.",
   "whatToDo": "Plan for an in-person interview at the US Embassy in Kuala Lumpur, and book as early as you can. For anything about your own status or travel, talk to the DSO at the school that issued your I-20.",
@@ -16,5 +16,5 @@
   "trackers": [],
   "published": false,
   "needsVerification": true,
-  "verificationNotes": "Find the State Department's interview waiver update (summer 2025) and the US Embassy KL instructions; quote both. Remove this item if the policy has changed."
+  "verificationNotes": "Find the State Department's interview waiver update (summer 2025) and the US Embassy KL instructions; quote both. Remove this item if the policy has changed. M2.2 check, 2026-12-21: travel.state.gov and my.usembassy.gov refuse automated requests, so the waiver rules could not be read at an official source. A search points to a Sept 18, 2025 update (effective Oct 1, 2025) that replaced the Sept 2 one; confirm the dates and quote it. Status set to unclear (seeded as in_effect) until then; listed for a manual check."
 }

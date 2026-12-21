@@ -1,7 +1,7 @@
 {
   "slug": "online-presence-review",
   "title": "Online presence review for student visa applicants",
-  "status": "in_effect",
+  "status": "unclear",
   "summary": "The State Department reviews the online presence of F, M and J visa applicants as part of visa screening, and applicants list their social media identifiers on the DS-160 application form.",
   "whoItAffects": "First-time F-1 applicants and anyone renewing an F-1 visa.",
   "whatToDo": "Fill in the DS-160's social media section completely and accurately. For questions about the process, contact EducationUSA Malaysia (MACEE) or the US Embassy in Kuala Lumpur. For anything about your own status or travel, talk to the DSO at the school that issued your I-20.",
@@ -16,5 +16,5 @@
   "trackers": [],
   "published": false,
   "needsVerification": true,
-  "verificationNotes": "Find the State Department's June 2025 announcement on expanded screening and vetting for F, M and J applicants, confirm the date, and quote it. Match the summary wording to the official text, and don't add details the announcement doesn't state."
+  "verificationNotes": "Find the State Department's June 2025 announcement on expanded screening and vetting for F, M and J applicants, confirm the date, and quote it. Match the summary wording to the official text, and don't add details the announcement doesn't state. M2.2 check, 2026-12-21: travel.state.gov refuses automated requests; a search points to a State Department media note of June 18, 2025, which could not be loaded. Confirm the date and quote it. Status set to unclear (seeded as in_effect) until then; listed for a manual check."
 }

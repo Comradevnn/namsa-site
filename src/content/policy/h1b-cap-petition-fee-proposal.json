@@ -2,17 +2,27 @@
   "slug": "h1b-cap-petition-fee-proposal",
   "title": "Proposed $103,265 fee on cap-subject H-1B petitions",
   "status": "proposed",
-  "summary": "An Aug 25, 2026 DHS proposal would charge $103,265 for each cap-subject H-1B petition filed after lottery selection. It is a proposal only and isn't in effect. Universities and other cap-exempt employers don't file cap-subject petitions, so it wouldn't apply to their H-1B hires.",
+  "summary": "An Aug 25, 2026 DHS proposal would set a $103,265 fee, payable at the time of filing, for each cap-subject H-1B petition, on top of other fees. It is a proposal only and isn't in effect. Universities and other cap-exempt employers don't file cap-subject petitions, so it wouldn't apply to their H-1B hires.",
   "whoItAffects": "Future H-1B workers selected in the lottery, and their employers.",
   "whatToDo": "Nothing to do now. If you're job-hunting for after OPT, ask employers' immigration counsel how they're planning for it. For anything about your own OPT or status, talk to your DSO.",
   "timeline": [
     {
       "date": "2026-08-25",
       "event": "DHS proposes the fee.",
-      "sourceUrl": null
+      "sourceUrl": "https://www.federalregister.gov/d/2026-17324"
+    },
+    {
+      "date": "2026-09-24",
+      "event": "Public comment period closes.",
+      "sourceUrl": "https://www.federalregister.gov/d/2026-17324"
     }
   ],
-  "officialSources": [],
+  "officialSources": [
+    {
+      "label": "Federal Register: Fee for Certain H-1B Petitions (document 2026-17324)",
+      "url": "https://www.federalregister.gov/d/2026-17324"
+    }
+  ],
   "trackers": [
     {
       "label": "AIP: $100,000 H-1B fee",
@@ -24,6 +34,6 @@
     }
   ],
   "published": false,
-  "needsVerification": true,
-  "verificationNotes": "Find the Federal Register proposed rule (Aug 2026), confirm the amount, scope and comment period, and quote it."
+  "needsVerification": false,
+  "verificationNotes": "Find the Federal Register proposed rule (Aug 2026), confirm the amount, scope and comment period, and quote it. M2.2 check, 2026-12-21: the Federal Register API confirms the proposed rule (document 2026-17324, published Aug 25, 2026, comments closed Sept 24, 2026): DHS 'proposes to establish a $103,265 fee, payable at the time of filing, for all H-1B cap-subject petitions, including those eligible for the advanced degree exemption, which would be imposed in addition to all other applicable fees or payments.' The seed's 'filed after lottery selection' wording is not in the source and was taken out of the summary. No final rule in a Federal Register search on 2026-12-21."
 }

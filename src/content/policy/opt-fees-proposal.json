@@ -30,5 +30,5 @@
   ],
   "published": false,
   "needsVerification": false,
-  "verificationNotes": "Confirm the fee amounts, the prospective-application language and the CPT exclusion by quoting the Federal Register document."
+  "verificationNotes": "Confirm the fee amounts, the prospective-application language and the CPT exclusion by quoting the Federal Register document. M2.2 check, 2026-12-21: the Federal Register API confirms the proposed rule (document 2026-20660, published Oct 8, 2026): 'The following fees would apply for each F-1 nonimmigrant student to engage in OPT through a Student and Exchange Visitor Program-certified institution: $70,000 for initial OPT; and $30,000 for any subsequent OPT.' The rule text says 'The OPT fee of $70,000 would start to apply for F-1 nonimmigrant students who will receive a DSO recommendation for any type of OPT that is dated on or after the effective date of the final rule.' No final rule in a Federal Register search on 2026-12-21. The CPT exclusion and the Nov 9 comment date are not yet quoted."
 }

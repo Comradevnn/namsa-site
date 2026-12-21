@@ -1,7 +1,7 @@
 {
   "slug": "cpt-sevp-guidance-2026",
   "title": "SEVP guidance narrowing Curricular Practical Training (CPT)",
-  "status": "paused_by_court",
+  "status": "unclear",
   "summary": "In broadcast messages on Aug 12 and Aug 24, 2026 (2608-01 and 2608-02), SEVP told schools to authorize CPT only when the training is required for all students in the degree program, and said elective courses don't qualify. On Nov 17, 2026, a federal court in Massachusetts stayed both messages nationwide while the case continues, so they can't be enforced for now.",
   "whoItAffects": "F-1 students seeking CPT for internships, co-ops or paid off-campus research.",
   "whatToDo": "Ask your DSO what your school's CPT policy is right now before you accept an offer that depends on CPT.",
@@ -31,5 +31,5 @@
   ],
   "published": false,
   "needsVerification": true,
-  "verificationNotes": "Find official sources: the SEVP broadcast messages (ICE/Study in the States) and the Nov 17, 2026 court order (case name and number). Quote the stay language."
+  "verificationNotes": "Find official sources: the SEVP broadcast messages (ICE/Study in the States) and the Nov 17, 2026 court order (case name and number). Quote the stay language. M2.2 check, 2026-12-21: broadcast messages 2608-01 and 2608-02 and the Nov 17 stay were found only in secondary sources (case reported as AAU et al. v. DHS, No. 1:26-cv-14520, D. Mass.; reports differ on the stay's scope). No official source yet: find the broadcasts on ICE or Study in the States and the court order, and quote them. Status set to unclear (seeded as paused_by_court) until then; listed for a manual check."
 }

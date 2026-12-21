@@ -31,5 +31,5 @@
   ],
   "published": false,
   "needsVerification": true,
-  "verificationNotes": "Confirm the Federal Register document number and proclamation number, quote the F/M/J coverage of partial restrictions, and confirm Malaysia remains absent from both lists."
+  "verificationNotes": "Confirm the Federal Register document number and proclamation number, quote the F/M/J coverage of partial restrictions, and confirm Malaysia remains absent from both lists. M2.2 check, 2026-12-21: the Federal Register API confirms Proclamation 10998, signed Dec 16, 2025 and published Dec 19, 2025 (document 2025-23570). Status in_effect confirmed. Still to quote: the Jan 1, 2026 effective date, the 39-country count, the F, M and J coverage, and Malaysia's absence from both lists."
 }

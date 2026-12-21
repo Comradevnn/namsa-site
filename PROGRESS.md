@@ -23,11 +23,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M1.4b (ab15833) Summer Programs and Undergraduate Research read as options for students at any US school: what anyone can apply to comes first, what is for community college students only is labelled so. Every program named is confirmed at its official page; nothing is added that is not.
 - [x] M1.5 Immigration landing (banner, guide cards, links directory) and six guides (c2fc769; shared reading layout `DocLayout` with contents, checked state and sources; callouts)
 - [x] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG (3a0c38f; `{#id}` heading ids)
-- [x] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1 (Pagefind 985e742, `DESIGN.md` 39d7e5b; the reviewer found no blockers, and its should-fix items and nits are fixed in the commit after 6b87e62, "Fix the M0–M1 review findings"; Lighthouse at desktop: 100 for accessibility, best practices and SEO on the hub home, a guide and About)
+- [x] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1 (Pagefind 985e742, `DESIGN.md` 39d7e5b; the reviewer found no blockers, and its should-fix items and nits are fixed in 677a918; Lighthouse at desktop: 100 for accessibility, best practices and SEO on the hub home, a guide and About)
 
 ### M2: Data and live UI
 - [x] M2.1 `npm run seed` (drafts only; §12) (c8c621c)
-- [~] M2.2 source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files (done: official URLs 7437826, DSO wording 16a3d33, sources 3570431; next: apply the policy-item check, 4 statuses confirmed and 7 unclear, to `policy-items.seed.json`)
+- [x] M2.2 source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files (official URLs 7437826, DSO wording 16a3d33, sources 3570431, policy items: see the commit "Apply the policy-item check to the policy seed"; 4 statuses confirmed at the Federal Register, 6 set to `unclear` and listed for a manual check, 1 confirmed earlier)
 - [ ] M2.3 Display rule and EligibilityBadge, reading `data/state/checks.json` (§6)
 - [ ] M2.4 Programs directory: rendered list, filter island, sort, `?p=` drawer, CPT hint (§8)
 - [ ] M2.5 Live program lists on pathway pages (left out when empty); hub-home "next 60 days" and "what changed"

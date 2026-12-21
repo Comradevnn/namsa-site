@@ -1,7 +1,7 @@
 {
   "slug": "ds-fixed-admission-rule",
   "title": "Fixed admission periods instead of \"duration of status\" (D/S)",
-  "status": "vacated",
+  "status": "unclear",
   "summary": "A DHS final rule published July 17, 2026 would have replaced duration of status for F, J and I visa holders with fixed admission periods, generally capped at four years. A federal court in Massachusetts postponed the rule on Sept 14, 2026, a day before it was due to take effect, and vacated it on Nov 16, 2026. Duration of status still applies. The government can still appeal.",
   "whoItAffects": "F-1 students, J-1 exchange visitors and I (foreign media) visa holders.",
   "whatToDo": "Nothing changes for you right now. Before you travel or make plans that depend on your I-20 end date, check this tracker and talk to your DSO.",
@@ -9,7 +9,7 @@
     {
       "date": "2025-08-28",
       "event": "DHS proposes ending duration of status.",
-      "sourceUrl": null
+      "sourceUrl": "https://www.federalregister.gov/d/2026-14439"
     },
     {
       "date": "2026-07-17",
@@ -49,6 +49,6 @@
     }
   ],
   "published": false,
-  "needsVerification": false,
-  "verificationNotes": "Federal Register link confirmed 2026-12-21: 91 FR 44976, published July 17, 2026, effective Sept 15, 2026; it says 'DHS is replacing D/S with an admission for a fixed time period for F, J, and I nonimmigrants.' The Nov 16 vacatur is reported by several higher-ed and law-firm sources. Attach quotes from the trackers and find a source for the Aug 28, 2025 proposal date."
+  "needsVerification": true,
+  "verificationNotes": "Federal Register link confirmed 2026-12-21: 91 FR 44976, published July 17, 2026, effective Sept 15, 2026; it says 'DHS is replacing D/S with an admission for a fixed time period for F, J, and I nonimmigrants.' The Nov 16 vacatur is reported by several higher-ed and law-firm sources. Attach quotes from the trackers and find a source for the Aug 28, 2025 proposal date. M2.2 check, 2026-12-21: the Federal Register API confirms the final rule (document 2026-14439, published July 17, 2026, effective Sept 15, 2026), and its abstract says the proposed rule 'was published in the Federal Register on August 28, 2025'. The lawsuit, the Sept 14 postponement and the Nov 16 vacatur were seen only through trackers, not in a court order; find the order (for example on CourtListener) and quote it. Status set to unclear (seeded as vacated) until then; listed for a manual check."
 }
