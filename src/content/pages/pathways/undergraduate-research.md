@@ -26,7 +26,7 @@ verify: []
 # Undergraduate Research
 
 ## Why this path
-Research is often assumed to belong to students who are already at research universities. It doesn't have to. There are real, funded pipelines built specifically for community college and international students, and most of them stay invisible unless someone points you to them.
+Research is often assumed to belong to students who are already at research universities. It doesn't have to. There are real, funded summer programs that take students from other colleges, some of them open to international students, and others built specifically for community college students. Most of them stay invisible unless someone points you to them.
 
 ## On campus
 The standard move is a short, personal email to a professor whose recent work genuinely interests you. Two short paragraphs are enough: who you are, what specifically drew you to their research, and a clear ask (a meeting or a position), with your resume attached. Skip anything that reads like a form letter; professors notice and discard those first.
@@ -38,11 +38,17 @@ At community colleges, course-based research (CUREs) is the most common way in, 
 - **[NSF's ETAP portal](https://etap.nsf.gov/) and REU site listings:** NSF's Education & Training Application (ETAP) is a system some REU sites use to manage applications; otherwise follow each site's own instructions.
 
 ## Programs worth knowing
-- **NSF REU:** the flagship: paid summer research programs at many sites, with student stipends expected to be approximately $700 per student per week, according to NSF's solicitation.
-- **DREU:** a 10-week summer research program that welcomes community college students and needs no prior research experience. Open only to US citizens, permanent residents and nationals.
-- **RECCS (CU Boulder):** a paid summer research internship for community college students in Colorado, Nebraska, Kansas, Wyoming and New Mexico. Open only to US citizens and permanent residents.
+
+### Open to international students
 - **Cold Spring Harbor Laboratory URP:** open to students of any nationality, with a stipend and on-campus housing. Non-US students must be enrolled full-time at a US college.
-- **Caltech SURF:** international students can take part on the Caltech campus; SURF placements at JPL are limited to US citizens and permanent residents.
+- **Caltech SURF:** open to visiting students from other colleges as well as Caltech's own. International students can take part on the Caltech campus; SURF placements at JPL are limited to US citizens and permanent residents. Caltech says international students at another US school must have off-campus work authorization approved before SURF begins, so talk to your DSO as soon as you apply.
+
+### Open only to US citizens and permanent residents
+- **NSF REU:** the flagship: paid summer research programs at many sites, with student stipends expected to be approximately $700 per student per week, according to NSF's solicitation.
+- **DREU:** a 10-week summer research program that welcomes community college and four-year college students and needs no prior research experience. Open only to US citizens, permanent residents and nationals.
+
+### For community college students only
+- **RECCS (CU Boulder):** a paid summer research internship for community college students in Colorado, Nebraska, Kansas, Wyoming and New Mexico. Open only to US citizens and permanent residents.
 
 The live list below shows each program's current deadlines and whether it's open to F-1 students, quoted from its own page.
 

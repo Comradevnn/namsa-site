@@ -94,6 +94,14 @@ Notes for Revnn and future volunteers. Claude Code adds to the "Verification log
 - 2026-12-21 · working-on-f1#4 · https://studyinthestates.dhs.gov/stem-opt-frequently-asked-questions · ok · E-Verify and Form I-983 confirmed; 24 months on the STEM OPT Hub; source added.
 - 2026-12-21 · working-on-f1#5 · USCIS OPT page and STEM OPT Hub · ok · both resolve.
 
+### Summer and research for students at any US school (M1.4b, 2026-12-21)
+Both pages now put what students at any US college can apply to first, and label what is for community college students only. No program was added; each one named was confirmed in the M1.1 checks above, and these points were checked again at the official pages:
+- 2026-12-21 · summer-programs · https://cccp.ucla.edu/?p=141 · changed · added that CCCP is for California community college students who are California residents, and that students on an F-1 or other US visa aren't eligible
+- 2026-12-21 · summer-programs · structure · changed · "Open to students at any US college" comes first; the pipelines are under "For community college students only"; the pre-college aid note is labelled for high school students
+- 2026-12-21 · undergraduate-research · https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements · changed · SURF takes visiting students from other colleges; international students at another US school need off-campus work authorization approved before SURF begins
+- 2026-12-21 · undergraduate-research · https://cra.org/cra-wp/dreu/ · changed · DREU encourages community college and four-year college students
+- 2026-12-21 · undergraduate-research · structure · changed · programs grouped as open to international students, US citizens and permanent residents only, and community college students only; the intro no longer says programs are built for international students
+
 ### Link-checker notes
 Sites that block bots; exclusion candidates for M4.3:
 - ecfr.gov
