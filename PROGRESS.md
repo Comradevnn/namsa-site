@@ -12,7 +12,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M0.1 Init Astro (TypeScript strict), ESLint, Prettier, Vitest, Playwright and axe; `npm run check` / `e2e`; `ci.yml` for human PRs (§13: least-privilege permissions, pinned actions)
 - [x] M0.2 Move the inputs: `content/site/**` → `src/content/pages/**`, `content/editor-notes.md` → `docs/editor-notes.md`, `data/*.json` → `data/seed/` (§12)
 - [ ] M0.3 Content collections with zod schemas for pages, programs, policy, updates, links and sources (§6); the prod-build guard on inline `TODO(verify` (§12)
-- [ ] M0.4 `src/config/site.ts` with every placeholder from PLACEHOLDERS.md; `npm run placeholders`; base-path helper and rehype link-prefix plugin (§8, §14)
+- [x] M0.4 `src/config/site.ts` with every placeholder from PLACEHOLDERS.md; `npm run placeholders`; base-path helper and rehype link-prefix plugin (§8, §14)
 
 ### M1: Content site
 - [~] claimed: source-checker 2026-12-21 · M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md`
@@ -84,6 +84,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Tool versions** are newer than the spec was written against: Astro 7.5, zod 4.6 (the same instance Astro uses, so `src/lib/schemas.ts` imports plain `zod`), Vitest 5, ESLint 10 flat config, TypeScript 6 (`@astrojs/check` doesn't accept 7 yet).
 - 2026-12-21: **Added `@eslint/js`** (ESLint's own recommended-rules package, the official companion of `eslint`) so the lint config can use `js.configs.recommended`. Playwright's Chromium comes from `npx playwright install chromium`; CI installs it the same way.
 - 2026-12-21: **Ports:** Playwright serves the built site on `127.0.0.1:4331`; dev servers use 4330–4339.
+- 2026-12-21: **Markdown runs on Astro's `unified` processor.** Astro 7 renders Markdown with Sätteri by default and only accepts rehype plugins through `@astrojs/markdown-remark` (Astro's own optional peer package), so it was added for the base-path rehype plugin (HANDOFF §8).
+- 2026-12-21: **Placeholders** live in `src/config/site.ts`, one `// PLACEHOLDER: <id>` per PLACEHOLDERS.md row; a unit test fails if the code and the table drift apart.
+- 2026-12-21: **Published policy items must send students to their DSO:** the policy schema rejects `published: true` when `whatToDo` doesn't mention the DSO. Four seed items need their `whatToDo` reworded before they can be published (M2.2).
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).
