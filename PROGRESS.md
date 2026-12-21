@@ -18,15 +18,15 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md` (146dff5, 03e151f)
 - [x] M1.1b One look at 6 to 8 popular resource sites (student, funding and clear-information sites), ideas only, notes kept outside the repo in `.runs/INSPIRATION.md`
 - [x] M1.2 Design system built around the NAMSA logo (only the logo is fixed; `PRODUCT.md`, HANDOFF §11); layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11) (b5e11aa; search page and Pagefind wiring in M1.7)
-- [ ] M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
+- [~] claimed: Claude Code 2026-12-21. M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
 - [ ] M1.4 Six pathway pages
 - [ ] M1.4b Summer Programs and Undergraduate Research read as options for students at any US school: what anyone can apply to comes first, what is for community college students only is labelled so. Every program named is confirmed at its official page; nothing is added that is not.
-- [ ] M1.5 Immigration landing (banner, guide cards, links directory) and six guides
+- [~] claimed: Claude Code 2026-12-21. M1.5 Immigration landing (banner, guide cards, links directory) and six guides
 - [ ] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG
 - [ ] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1
 
 ### M2: Data and live UI
-- [ ] M2.1 `npm run seed` (drafts only; §12)
+- [x] M2.1 `npm run seed` (drafts only; §12) (commit in the next entry)
 - [ ] M2.2 source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files
 - [ ] M2.3 Display rule and EligibilityBadge, reading `data/state/checks.json` (§6)
 - [ ] M2.4 Programs directory: rendered list, filter island, sort, `?p=` drawer, CPT hint (§8)
@@ -98,6 +98,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Type: Atkinson Hyperlegible Next and Mono** (OFL, self-hosted through `@fontsource-variable/*`, the same Fontsource mechanism §11 names), chosen for legibility for readers with English as a second language. Mono is used only for dates and data in columns.
 - 2026-12-21: **Header has two tiers at every width from 768 up** (logo, hub name and search; then the nav), so seven links never squeeze; under 768 the nav sits in a no-JS `<details>` menu. Search is a plain GET form to `/resources/search/`; M1.7 adds that page with Pagefind.
 - 2026-12-21: **Ideas from other sites** (looked at once, nothing copied): one fact strip (eligibility, deadline, who it is for, official link) on every program card and the drawer; quick pillar chips and a result count above the programs filters; guides with contents beside the text and plain-heading sections; "last checked" plus "report a wrong detail" at the end of guides, the drawer and policy items; a dated "what changed" strip on the hub home.
+- 2026-12-21: **Seeds import with nothing taken on trust.** `npm run seed` writes every program as a draft with `f1: unclear` and no quote, deadline, cost or stipend: the seed has no verbatim quotes with source links, so the first bot run proposes them from the official pages. Research text and the expected label stay in `seedMeta` (never rendered). The schema needs a summary, so drafts carry "<name>, run by <org>." until a reviewer writes one. 18 programs with no official URL are left out until M2.2 resolves them from `findHint`. Files a volunteer approved are never overwritten.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

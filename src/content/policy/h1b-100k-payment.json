@@ -1,0 +1,55 @@
+{
+  "slug": "h1b-100k-payment",
+  "title": "$100,000 payment for certain new H-1B petitions",
+  "status": "not_being_enforced",
+  "summary": "A Sept 19, 2025 presidential proclamation required a $100,000 payment with certain new H-1B petitions. USCIS said in October 2025 that it applies to new petitions for workers outside the US, not to people already in the US who change status (for example, from F-1 to H-1B). A federal court in Massachusetts vacated the payment requirement on June 8, 2026, and an appeals court declined to pause that ruling on July 24, 2026. A September 2026 proclamation extended the requirement, and another court blocked it on Sept 30, 2026. As of late November 2026, trackers reported that the payment was not being collected.",
+  "whoItAffects": "Future H-1B workers and their employers, mainly when the worker is outside the US.",
+  "whatToDo": "If you're planning to move from OPT to H-1B, ask your employer's immigration attorney and your DSO how this affects your case.",
+  "timeline": [
+    {
+      "date": "2025-09-19",
+      "event": "Proclamation requires a $100,000 payment with certain new H-1B petitions.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2025-10-20",
+      "event": "USCIS guidance: applies to new petitions for workers outside the US; change of status inside the US is not covered.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-06-08",
+      "event": "Federal court in Massachusetts vacates the payment requirement (State of California v. Mullin).",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-07-24",
+      "event": "First Circuit declines to stay the June 8 ruling.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-09-18",
+      "event": "A new proclamation extends the requirement for another year.",
+      "sourceUrl": "https://www.aip.org/research/visa-immigration/h-1b-fee"
+    },
+    {
+      "date": "2026-09-30",
+      "event": "A federal court issues a preliminary injunction against the fee (Global Nurse Force case).",
+      "sourceUrl": "https://www.aip.org/research/visa-immigration/h-1b-fee"
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "USCIS: H-1B specialty occupations",
+      "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+    }
+  ],
+  "trackers": [
+    {
+      "label": "AIP: $100,000 H-1B fee",
+      "url": "https://www.aip.org/research/visa-immigration/h-1b-fee"
+    }
+  ],
+  "published": false,
+  "needsVerification": true,
+  "verificationNotes": "The Sept 18, 2026 proclamation and the Sept 30, 2026 injunction come from one tracker (AIP, updated Nov 23, 2026). Confirm them against the proclamation text and court orders, confirm USCIS's current collection status, and add official sources for each timeline row."
+}

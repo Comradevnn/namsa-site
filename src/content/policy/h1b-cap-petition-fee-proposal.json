@@ -1,0 +1,29 @@
+{
+  "slug": "h1b-cap-petition-fee-proposal",
+  "title": "Proposed $103,265 fee on cap-subject H-1B petitions",
+  "status": "proposed",
+  "summary": "An Aug 25, 2026 DHS proposal would charge $103,265 for each cap-subject H-1B petition filed after lottery selection. It is a proposal only and isn't in effect. Universities and other cap-exempt employers don't file cap-subject petitions, so it wouldn't apply to their H-1B hires.",
+  "whoItAffects": "Future H-1B workers selected in the lottery, and their employers.",
+  "whatToDo": "Nothing to do now. If you're job-hunting for after OPT, ask employers' immigration counsel how they're planning for it.",
+  "timeline": [
+    {
+      "date": "2026-08-25",
+      "event": "DHS proposes the fee.",
+      "sourceUrl": null
+    }
+  ],
+  "officialSources": [],
+  "trackers": [
+    {
+      "label": "AIP: $100,000 H-1B fee",
+      "url": "https://www.aip.org/research/visa-immigration/h-1b-fee"
+    },
+    {
+      "label": "Higher Ed Immigration Portal: federal policies",
+      "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/"
+    }
+  ],
+  "published": false,
+  "needsVerification": true,
+  "verificationNotes": "Find the Federal Register proposed rule (Aug 2026), confirm the amount, scope and comment period, and quote it."
+}

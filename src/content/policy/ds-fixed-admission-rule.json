@@ -1,0 +1,54 @@
+{
+  "slug": "ds-fixed-admission-rule",
+  "title": "Fixed admission periods instead of \"duration of status\" (D/S)",
+  "status": "vacated",
+  "summary": "A DHS final rule published July 17, 2026 would have replaced duration of status for F, J and I visa holders with fixed admission periods, generally capped at four years. A federal court in Massachusetts postponed the rule on Sept 14, 2026, a day before it was due to take effect, and vacated it on Nov 16, 2026. Duration of status still applies. The government can still appeal.",
+  "whoItAffects": "F-1 students, J-1 exchange visitors and I (foreign media) visa holders.",
+  "whatToDo": "Nothing changes for you right now. Before you travel or make plans that depend on your I-20 end date, check this tracker and talk to your DSO.",
+  "timeline": [
+    {
+      "date": "2025-08-28",
+      "event": "DHS proposes ending duration of status.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-07-17",
+      "event": "DHS publishes the final rule, effective Sept 15, 2026.",
+      "sourceUrl": "https://www.federalregister.gov/d/2026-14439"
+    },
+    {
+      "date": "2026-08-18",
+      "event": "Higher education groups and unions sue (Presidents' Alliance v. DHS, D. Mass., No. 1:26-cv-13799).",
+      "sourceUrl": "https://www.presidentsalliance.org/duration-of-status-litigation/"
+    },
+    {
+      "date": "2026-09-14",
+      "event": "The court postpones the rule's effective date nationwide.",
+      "sourceUrl": "https://www.nafsa.org/legal-defense-DS"
+    },
+    {
+      "date": "2026-11-16",
+      "event": "The court grants summary judgment and vacates the rule.",
+      "sourceUrl": "https://www.nafsa.org/legal-defense-DS"
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "Federal Register: final rule (document 2026-14439)",
+      "url": "https://www.federalregister.gov/d/2026-14439"
+    }
+  ],
+  "trackers": [
+    {
+      "label": "NAFSA: duration of status litigation",
+      "url": "https://www.nafsa.org/legal-defense-DS"
+    },
+    {
+      "label": "Presidents' Alliance: duration of status litigation",
+      "url": "https://www.presidentsalliance.org/duration-of-status-litigation/"
+    }
+  ],
+  "published": false,
+  "needsVerification": false,
+  "verificationNotes": "Federal Register link confirmed 2026-12-21: 91 FR 44976, published July 17, 2026, effective Sept 15, 2026; it says 'DHS is replacing D/S with an admission for a fixed time period for F, J, and I nonimmigrants.' The Nov 16 vacatur is reported by several higher-ed and law-firm sources. Attach quotes from the trackers and find a source for the Aug 28, 2025 proposal date."
+}

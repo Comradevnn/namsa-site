@@ -1,0 +1,35 @@
+{
+  "slug": "entry-restrictions-39-countries",
+  "title": "Entry restrictions on nationals of 39 countries",
+  "status": "in_effect",
+  "summary": "A Dec 16, 2025 presidential proclamation, effective Jan 1, 2026, fully or partially restricts entry for nationals of 39 countries and for people travelling on Palestinian Authority-issued documents, expanding a June 2025 proclamation. The partial restrictions cover F, M and J visas. Malaysia is not on either list.",
+  "whoItAffects": "Nationals of the listed countries. Malaysian citizens aren't affected.",
+  "whatToDo": "No action needed for Malaysian passport holders. Classmates from listed countries should talk to their DSO before any travel.",
+  "timeline": [
+    {
+      "date": "2025-06-04",
+      "event": "First proclamation (19 countries).",
+      "sourceUrl": null
+    },
+    {
+      "date": "2025-12-16",
+      "event": "Expanded proclamation (39 countries), effective Jan 1, 2026.",
+      "sourceUrl": "https://www.federalregister.gov/d/2025-23570"
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "Federal Register: proclamation of Dec 16, 2025 (document 2025-23570)",
+      "url": "https://www.federalregister.gov/d/2025-23570"
+    }
+  ],
+  "trackers": [
+    {
+      "label": "AIP: country-specific bans",
+      "url": "https://www.aip.org/research/visa-immigration/country-specific-bans"
+    }
+  ],
+  "published": false,
+  "needsVerification": true,
+  "verificationNotes": "Confirm the Federal Register document number and proclamation number, quote the F/M/J coverage of partial restrictions, and confirm Malaysia remains absent from both lists."
+}

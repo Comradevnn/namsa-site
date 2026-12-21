@@ -11,3 +11,4 @@ coverage/
 *.log
 # Working notes of the scheduled runs on one computer; not part of the project
 .runs/
+.build-lock/

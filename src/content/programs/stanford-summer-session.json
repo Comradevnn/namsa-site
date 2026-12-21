@@ -1,0 +1,25 @@
+{
+  "slug": "stanford-summer-session",
+  "name": "Stanford Summer Session (visiting college students)",
+  "org": "Stanford University",
+  "pillar": "summer",
+  "kind": "program",
+  "officialUrl": "https://summer.stanford.edu",
+  "summary": "Stanford Summer Session (visiting college students), run by Stanford University.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "summer",
+    "visiting-student"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Visiting-student summer courses. Check the international/F-1 guidance on the site. Credit transfer is the home school's call.",
+    "researchQuote": null,
+    "findHint": "Stanford Summer Session visiting college students international"
+  }
+}

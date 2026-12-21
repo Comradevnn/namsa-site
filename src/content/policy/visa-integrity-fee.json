@@ -1,0 +1,25 @@
+{
+  "slug": "visa-integrity-fee",
+  "title": "$250 Visa Integrity Fee",
+  "status": "enacted_not_collected",
+  "summary": "A law signed July 4, 2025 (Public Law 119-21) created a Visa Integrity Fee of at least $250 on most nonimmigrant visas, charged when the visa is issued, with possible reimbursement later for people who comply with their visa terms. As of Dec 21, 2026 the State Department's visa fee page didn't list it, and DHS had said collection details would come in a future publication. The student visa application fee itself is $185.",
+  "whoItAffects": "Anyone getting a new US visa abroad, including first-time F-1 students from Malaysia and students renewing.",
+  "whatToDo": "Right before you pay, check the State Department fee page and the US Embassy Kuala Lumpur's instructions.",
+  "timeline": [
+    {
+      "date": "2025-07-04",
+      "event": "Public Law 119-21 signed, creating the fee.",
+      "sourceUrl": null
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "State Department: fees for visa services",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html"
+    }
+  ],
+  "trackers": [],
+  "published": false,
+  "needsVerification": true,
+  "verificationNotes": "Quote the statute (P.L. 119-21, visa integrity fee section) for the amount and reimbursement terms, and re-check the State fee page. If collection has started, change the status to in_effect and give the start date."
+}

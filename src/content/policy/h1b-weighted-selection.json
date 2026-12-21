@@ -1,0 +1,40 @@
+{
+  "slug": "h1b-weighted-selection",
+  "title": "H-1B lottery weighted by wage level",
+  "status": "in_effect",
+  "summary": "A DHS final rule published Dec 29, 2025 replaced the random H-1B cap lottery with weighted selection: each registration enters the pool one to four times, depending on the wage level the offered salary meets (Level I gets one entry, Level IV gets four). It took effect Feb 27, 2026 and was first used for the FY 2027 registration in March 2026. Cap-exempt employers such as universities don't use the lottery.",
+  "whoItAffects": "F-1 students on OPT or STEM OPT whose employers register them for the H-1B cap.",
+  "whatToDo": "If an employer plans to register you, ask how they're setting the wage level. Talk to your DSO about keeping OPT and cap-gap timing straight.",
+  "timeline": [
+    {
+      "date": "2025-12-29",
+      "event": "Final rule published.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-02-27",
+      "event": "Rule takes effect.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-03-31",
+      "event": "USCIS completes the FY 2027 selection, the first under the weighted system.",
+      "sourceUrl": null
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "USCIS: H-1B specialty occupations",
+      "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+    }
+  ],
+  "trackers": [
+    {
+      "label": "Higher Ed Immigration Portal: federal policies",
+      "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/"
+    }
+  ],
+  "published": false,
+  "needsVerification": true,
+  "verificationNotes": "Add the Federal Register final rule and USCIS's H-1B registration page as official sources, and quote the entry weighting."
+}

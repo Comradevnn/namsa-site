@@ -1,0 +1,25 @@
+{
+  "slug": "isep-exchange",
+  "name": "ISEP Exchange",
+  "org": "ISEP",
+  "pillar": "exchange",
+  "kind": "program",
+  "officialUrl": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
+  "summary": "ISEP Exchange, run by ISEP.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "exchange",
+    "abroad"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Pay home tuition, housing and meals; choose up to 10 universities; priority rounds March 1 and September 1. Your school must be an ISEP member.",
+    "researchQuote": null,
+    "findHint": "ISEP Exchange deadlines"
+  }
+}

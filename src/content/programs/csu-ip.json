@@ -1,0 +1,27 @@
+{
+  "slug": "csu-ip",
+  "name": "CSU International Programs",
+  "org": "California State University",
+  "pillar": "exchange",
+  "kind": "program_family",
+  "officialUrl": "https://www2.calstate.edu/attend/student-services/international-programs",
+  "summary": "CSU International Programs, run by California State University.",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "exchange",
+    "abroad",
+    "csu"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Regular CSU tuition; GPA 2.75–3.0 depending on the program; California community college transfer students admitted to a CSU can apply to select programs from their community college.",
+    "researchQuote": null,
+    "findHint": "CSU International Programs eligibility community college"
+  }
+}

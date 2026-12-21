@@ -1,0 +1,25 @@
+{
+  "slug": "berkeley-summer-sessions",
+  "name": "UC Berkeley Summer Sessions (visiting students)",
+  "org": "UC Berkeley",
+  "pillar": "summer",
+  "kind": "program",
+  "officialUrl": "https://summer.berkeley.edu",
+  "summary": "UC Berkeley Summer Sessions (visiting students), run by UC Berkeley.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "summer",
+    "visiting-student"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Visiting-student summer courses. Check the international student guidance.",
+    "researchQuote": null,
+    "findHint": "UC Berkeley Summer Sessions visiting students international"
+  }
+}

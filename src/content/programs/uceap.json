@@ -1,0 +1,26 @@
+{
+  "slug": "uceap",
+  "name": "UC Education Abroad Program (UCEAP)",
+  "org": "University of California",
+  "pillar": "exchange",
+  "kind": "program_family",
+  "officialUrl": "https://uceap.universityofcalifornia.edu/",
+  "summary": "UC Education Abroad Program (UCEAP), run by University of California.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "exchange",
+    "abroad",
+    "uc"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "UC students only, including transfers once enrolled; deadlines often 6–12 months before the program; UC aid applies.",
+    "researchQuote": null,
+    "findHint": "UCEAP deadlines eligibility"
+  }
+}

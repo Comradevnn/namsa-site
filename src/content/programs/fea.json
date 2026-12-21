@@ -1,0 +1,26 @@
+{
+  "slug": "fea",
+  "name": "Fund for Education Abroad scholarships",
+  "org": "Fund for Education Abroad",
+  "pillar": "study_abroad",
+  "kind": "scholarship",
+  "officialUrl": "https://fundforeducationabroad.org/apply/",
+  "summary": "Fund for Education Abroad scholarships, run by Fund for Education Abroad.",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "scholarship",
+    "abroad"
+  ],
+  "seedMeta": {
+    "expectedF1": "restricted",
+    "researchNotes": "US citizens, permanent residents or DACA recipients only.",
+    "researchQuote": null,
+    "findHint": "Fund for Education Abroad eligibility citizenship DACA"
+  }
+}

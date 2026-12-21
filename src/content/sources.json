@@ -1,1 +1,180 @@
-[]
+[
+  {
+    "id": "federal-register",
+    "kind": "federal_register_query",
+    "label": "Federal Register: new documents on students, visas and practical training",
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "cadence": "daily",
+    "relatesTo": [
+      "*"
+    ],
+    "params": {
+      "agencies": [
+        "homeland-security-department",
+        "u-s-citizenship-and-immigration-services",
+        "u-s-immigration-and-customs-enforcement",
+        "state-department",
+        "labor-department"
+      ],
+      "terms": [
+        "F-1",
+        "nonimmigrant students",
+        "practical training",
+        "SEVIS",
+        "Student and Exchange Visitor",
+        "exchange visitor",
+        "duration of status",
+        "H-1B",
+        "student visa"
+      ],
+      "since": "2026-12-01",
+      "confirmAgencySlugsAt": "https://www.federalregister.gov/api/v1/agencies"
+    }
+  },
+  {
+    "id": "nafsa-ds",
+    "kind": "policy_page",
+    "label": "NAFSA: duration of status litigation",
+    "url": "https://www.nafsa.org/legal-defense-DS",
+    "cadence": "daily",
+    "relatesTo": [
+      "ds-fixed-admission-rule"
+    ]
+  },
+  {
+    "id": "pa-ds",
+    "kind": "policy_page",
+    "label": "Presidents' Alliance: duration of status litigation",
+    "url": "https://www.presidentsalliance.org/duration-of-status-litigation/",
+    "cadence": "daily",
+    "relatesTo": [
+      "ds-fixed-admission-rule"
+    ]
+  },
+  {
+    "id": "pa-cpt",
+    "kind": "policy_page",
+    "label": "Presidents' Alliance: CPT litigation",
+    "url": "https://www.presidentsalliance.org/cpt-litigation/",
+    "cadence": "daily",
+    "relatesTo": [
+      "cpt-sevp-guidance-2026"
+    ]
+  },
+  {
+    "id": "heip-federal",
+    "kind": "policy_page",
+    "label": "Higher Ed Immigration Portal: federal policies for international students",
+    "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/",
+    "cadence": "daily",
+    "relatesTo": [
+      "*"
+    ]
+  },
+  {
+    "id": "aip-h1b",
+    "kind": "policy_page",
+    "label": "AIP: $100,000 H-1B fee",
+    "url": "https://www.aip.org/research/visa-immigration/h-1b-fee",
+    "cadence": "weekly",
+    "relatesTo": [
+      "h1b-100k-payment",
+      "h1b-cap-petition-fee-proposal"
+    ]
+  },
+  {
+    "id": "aip-bans",
+    "kind": "policy_page",
+    "label": "AIP: country-specific bans",
+    "url": "https://www.aip.org/research/visa-immigration/country-specific-bans",
+    "cadence": "weekly",
+    "relatesTo": [
+      "entry-restrictions-39-countries"
+    ]
+  },
+  {
+    "id": "state-fees",
+    "kind": "policy_page",
+    "label": "State Department: fees for visa services",
+    "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+    "cadence": "daily",
+    "relatesTo": [
+      "visa-integrity-fee"
+    ]
+  },
+  {
+    "id": "state-niv-residence",
+    "kind": "policy_page",
+    "label": "State Department: applying in your country of nationality or residence",
+    "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html",
+    "cadence": "weekly",
+    "relatesTo": [
+      "visa-interview-country-of-residence"
+    ]
+  },
+  {
+    "id": "uscis-h1b",
+    "kind": "policy_page",
+    "label": "USCIS: H-1B specialty occupations",
+    "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+    "cadence": "weekly",
+    "relatesTo": [
+      "h1b-100k-payment",
+      "h1b-weighted-selection",
+      "h1b-cap-petition-fee-proposal"
+    ]
+  },
+  {
+    "id": "sits-maintaining",
+    "kind": "guide_source",
+    "label": "Study in the States: maintaining status",
+    "url": "https://studyinthestates.dhs.gov/students/maintaining-status",
+    "cadence": "weekly",
+    "relatesTo": []
+  },
+  {
+    "id": "sits-transfer",
+    "kind": "guide_source",
+    "label": "Study in the States: transferring to another school",
+    "url": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student",
+    "cadence": "weekly",
+    "relatesTo": []
+  },
+  {
+    "id": "ice-travel",
+    "kind": "guide_source",
+    "label": "ICE SEVP: travel for F and M students",
+    "url": "https://www.ice.gov/sevis/travel",
+    "cadence": "weekly",
+    "relatesTo": []
+  },
+  {
+    "id": "usembassy-kl-visas",
+    "kind": "guide_source",
+    "label": "US Embassy Kuala Lumpur: visas",
+    "url": "https://my.usembassy.gov/visas/",
+    "cadence": "weekly",
+    "relatesTo": [
+      "visa-interview-country-of-residence",
+      "visa-interview-waiver-narrowed"
+    ]
+  },
+  {
+    "id": "uscis-opt",
+    "kind": "guide_source",
+    "label": "USCIS: OPT for F-1 students",
+    "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+    "cadence": "weekly",
+    "relatesTo": [
+      "opt-fees-proposal"
+    ]
+  },
+  {
+    "id": "kln-washington",
+    "kind": "guide_source",
+    "label": "Embassy of Malaysia, Washington DC",
+    "url": "https://www.kln.gov.my/web/usa_washington/home",
+    "cadence": "monthly",
+    "relatesTo": []
+  }
+]

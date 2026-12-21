@@ -1,0 +1,25 @@
+{
+  "slug": "ies-scholarships",
+  "name": "IES Abroad scholarships and aid",
+  "org": "IES Abroad",
+  "pillar": "study_abroad",
+  "kind": "scholarship",
+  "officialUrl": "https://www.iesabroad.org/scholarships-aid",
+  "summary": "IES Abroad scholarships and aid, run by IES Abroad.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "scholarship",
+    "abroad"
+  ],
+  "seedMeta": {
+    "expectedF1": "open",
+    "researchNotes": "Available on IES signature and internship programs; decisions usually within five business days.",
+    "researchQuote": "Non-U.S. citizens attending a college or university in the U.S. are eligible to be considered for IES Abroad scholarships and aid.",
+    "findHint": "IES Abroad scholarships aid non-U.S. citizens"
+  }
+}

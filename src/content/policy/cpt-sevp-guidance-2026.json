@@ -1,0 +1,35 @@
+{
+  "slug": "cpt-sevp-guidance-2026",
+  "title": "SEVP guidance narrowing Curricular Practical Training (CPT)",
+  "status": "paused_by_court",
+  "summary": "In broadcast messages on Aug 12 and Aug 24, 2026 (2608-01 and 2608-02), SEVP told schools to authorize CPT only when the training is required for all students in the degree program, and said elective courses don't qualify. On Nov 17, 2026, a federal court in Massachusetts stayed both messages nationwide while the case continues, so they can't be enforced for now.",
+  "whoItAffects": "F-1 students seeking CPT for internships, co-ops or paid off-campus research.",
+  "whatToDo": "Ask your DSO what your school's CPT policy is right now before you accept an offer that depends on CPT.",
+  "timeline": [
+    {
+      "date": "2026-08-12",
+      "event": "SEVP Broadcast Message 2608-01.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-08-24",
+      "event": "SEVP Broadcast Message 2608-02.",
+      "sourceUrl": null
+    },
+    {
+      "date": "2026-11-17",
+      "event": "The court stays both broadcast messages nationwide and grants a preliminary injunction for the plaintiffs and their members.",
+      "sourceUrl": "https://www.presidentsalliance.org/cpt-litigation/"
+    }
+  ],
+  "officialSources": [],
+  "trackers": [
+    {
+      "label": "Presidents' Alliance: CPT litigation",
+      "url": "https://www.presidentsalliance.org/cpt-litigation/"
+    }
+  ],
+  "published": false,
+  "needsVerification": true,
+  "verificationNotes": "Find official sources: the SEVP broadcast messages (ICE/Study in the States) and the Nov 17, 2026 court order (case name and number). Quote the stay language."
+}

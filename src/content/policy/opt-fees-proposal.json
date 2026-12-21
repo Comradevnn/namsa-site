@@ -1,0 +1,34 @@
+{
+  "slug": "opt-fees-proposal",
+  "title": "Proposed fees for Optional Practical Training (OPT)",
+  "status": "proposed",
+  "summary": "A DHS proposed rule published Oct 8, 2026 would require schools to pay $70,000 the first time they recommend an F-1 student for OPT and $30,000 for each later recommendation, including the 24-month STEM OPT extension. DHS says schools could pass the cost to students or employers. Public comments closed Nov 9, 2026. It isn't in effect: current OPT rules and fees still apply. As proposed, it would cover only DSO recommendations dated on or after a final rule takes effect, and it doesn't cover Curricular Practical Training (CPT).",
+  "whoItAffects": "F-1 students planning to use OPT or STEM OPT, and their schools and employers.",
+  "whatToDo": "No action is needed today. If you're planning OPT, ask your DSO how your school is preparing, and watch this tracker for a final rule.",
+  "timeline": [
+    {
+      "date": "2026-10-08",
+      "event": "Proposed rule published; comments due Nov 9, 2026.",
+      "sourceUrl": "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees"
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "Federal Register: Optional Practical Training Fees (document 2026-20660)",
+      "url": "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees"
+    },
+    {
+      "label": "Regulations.gov: docket ICEB-2026-0100",
+      "url": "https://www.regulations.gov/document/ICEB-2026-0100-0001"
+    }
+  ],
+  "trackers": [
+    {
+      "label": "Higher Ed Immigration Portal: federal policies",
+      "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/"
+    }
+  ],
+  "published": false,
+  "needsVerification": false,
+  "verificationNotes": "Confirm the fee amounts, the prospective-application language and the CPT exclusion by quoting the Federal Register document."
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "cmu-riss",
+  "name": "Robotics Institute Summer Scholars (RISS)",
+  "org": "Carnegie Mellon University",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://riss.ri.cmu.edu",
+  "summary": "Robotics Institute Summer Scholars (RISS), run by Carnegie Mellon University.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "paid",
+    "summer",
+    "robotics",
+    "computing"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Summer robotics research. Check eligibility for students enrolled at US universities on F-1.",
+    "researchQuote": null,
+    "findHint": "Carnegie Mellon Robotics Institute Summer Scholars RISS"
+  }
+}

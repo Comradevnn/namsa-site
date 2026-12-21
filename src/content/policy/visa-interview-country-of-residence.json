@@ -1,0 +1,33 @@
+{
+  "slug": "visa-interview-country-of-residence",
+  "title": "Apply for your visa in your country of nationality or residence",
+  "status": "in_effect",
+  "summary": "Since Sept 6, 2025, the State Department has directed nonimmigrant visa applicants, including F-1 students, to schedule their interview at a US embassy or consulate in their country of nationality or residence. Applying in a third country, such as renewing an F-1 visa during a semester abroad in Europe, is no longer encouraged and may be harder. For Malaysians this generally means the US Embassy in Kuala Lumpur.",
+  "whoItAffects": "Anyone applying for or renewing a US visa abroad, including F-1 students renewing during study abroad, exchange or a trip home.",
+  "whatToDo": "If your F-1 visa will expire before your next re-entry, plan to renew it in Malaysia, check appointment wait times early, and tell your DSO your travel dates.",
+  "timeline": [
+    {
+      "date": "2025-09-06",
+      "event": "State Department announces the change.",
+      "sourceUrl": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html"
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "State Department: applying in your country of nationality or residence",
+      "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html"
+    },
+    {
+      "label": "US Embassy Kuala Lumpur: visas",
+      "url": "https://my.usembassy.gov/visas/"
+    },
+    {
+      "label": "State Department: visa appointment wait times",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html"
+    }
+  ],
+  "trackers": [],
+  "published": false,
+  "needsVerification": false,
+  "verificationNotes": "Confirmed 2026-12-21: the travel.state.gov page (last updated July 15, 2026) says applicants should 'schedule their visa interview appointments at the U.S. Embassy or Consulate in their country of nationality or residence.' Keep 'directs' / 'should' wording rather than 'must'. Confirm the US Embassy KL URL."
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "yale-summer-session",
+  "name": "Yale Summer Session",
+  "org": "Yale University",
+  "pillar": "summer",
+  "kind": "program",
+  "officialUrl": "https://summer.yale.edu",
+  "summary": "Yale Summer Session, run by Yale University.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "summer",
+    "visiting-student"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Visiting-student summer courses. Check the international student guidance.",
+    "researchQuote": null,
+    "findHint": "Yale Summer Session visiting students international"
+  }
+}

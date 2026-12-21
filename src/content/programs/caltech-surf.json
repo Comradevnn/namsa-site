@@ -1,0 +1,26 @@
+{
+  "slug": "caltech-surf",
+  "name": "Summer Undergraduate Research Fellowships (SURF)",
+  "org": "Caltech",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+  "summary": "Summer Undergraduate Research Fellowships (SURF), run by Caltech.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "paid",
+    "summer",
+    "stem"
+  ],
+  "seedMeta": {
+    "expectedF1": "open",
+    "researchNotes": "Research found SURF does not stipulate US citizenship. Applicants from other schools may need a Caltech mentor. Confirm on the page.",
+    "researchQuote": null,
+    "findHint": "Caltech SURF Student-Faculty Programs eligibility"
+  }
+}

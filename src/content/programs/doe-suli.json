@@ -1,0 +1,26 @@
+{
+  "slug": "doe-suli",
+  "name": "Science Undergraduate Laboratory Internships (SULI)",
+  "org": "U.S. Department of Energy, Office of Science",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://science.osti.gov/wdts/suli",
+  "summary": "Science Undergraduate Laboratory Internships (SULI), run by U.S. Department of Energy, Office of Science.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "paid",
+    "summer",
+    "stem"
+  ],
+  "seedMeta": {
+    "expectedF1": "restricted",
+    "researchNotes": "National laboratory internships. Generally limited to US citizens and lawful permanent residents. Confirm on the page.",
+    "researchQuote": null,
+    "findHint": "DOE SULI eligibility"
+  }
+}

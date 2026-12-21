@@ -1,0 +1,26 @@
+{
+  "slug": "nih-sip",
+  "name": "NIH Summer Internship Program (SIP)",
+  "org": "National Institutes of Health",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://www.training.nih.gov/research-training/pb/sip/",
+  "summary": "NIH Summer Internship Program (SIP), run by National Institutes of Health.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "paid",
+    "summer",
+    "biomedical"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Biomedical summer internships. Check citizenship and residency rules, and whether students enrolled at US institutions on F-1 qualify.",
+    "researchQuote": null,
+    "findHint": "NIH Summer Internship Program SIP OITE eligibility"
+  }
+}

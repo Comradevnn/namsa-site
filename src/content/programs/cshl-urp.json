@@ -1,0 +1,26 @@
+{
+  "slug": "cshl-urp",
+  "name": "Undergraduate Research Program (URP)",
+  "org": "Cold Spring Harbor Laboratory",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://www.cshl.edu/education/undergraduate-research-program/",
+  "summary": "Undergraduate Research Program (URP), run by Cold Spring Harbor Laboratory.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "paid",
+    "summer",
+    "biology"
+  ],
+  "seedMeta": {
+    "expectedF1": "open",
+    "researchNotes": "About 20 students; 10-week summer program with stipend and housing; mid-January deadline.",
+    "researchQuote": "undergraduate scientists from around the world",
+    "findHint": "Cold Spring Harbor Laboratory Undergraduate Research Program URP"
+  }
+}

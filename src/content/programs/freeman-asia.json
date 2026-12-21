@@ -1,0 +1,26 @@
+{
+  "slug": "freeman-asia",
+  "name": "Freeman-ASIA",
+  "org": "Institute of International Education (IIE)",
+  "pillar": "study_abroad",
+  "kind": "scholarship",
+  "officialUrl": "https://www.iie.org/programs/freeman-asia/eligibility",
+  "summary": "Freeman-ASIA, run by Institute of International Education (IIE).",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "scholarship",
+    "abroad"
+  ],
+  "seedMeta": {
+    "expectedF1": "restricted",
+    "researchNotes": "Its destination list includes Malaysia, but F-1 applicants are ineligible on citizenship grounds.",
+    "researchQuote": "Must be a U.S. citizen or permanent resident at the time of application.",
+    "findHint": "Freeman-ASIA eligibility"
+  }
+}

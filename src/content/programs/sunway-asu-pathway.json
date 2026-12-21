@@ -1,0 +1,25 @@
+{
+  "slug": "sunway-asu-pathway",
+  "name": "ASU Pathway Programs",
+  "org": "Sunway University",
+  "pillar": "cc_adtp_transfer",
+  "kind": "program",
+  "officialUrl": "https://sunwayuniversity.edu.my/school-of-american-education/courses/asu-pathway-program",
+  "summary": "ASU Pathway Programs, run by Sunway University.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "adtp",
+    "malaysia"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Up to 60 credits transferable (90 for specific programs); partnership since March 2024. No ASU-hosted page naming Sunway was found, so avoid 'guaranteed admission' wording.",
+    "researchQuote": null,
+    "findHint": "Sunway University ASU Pathway Program"
+  }
+}
