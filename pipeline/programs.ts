@@ -2,7 +2,7 @@
 // machine state, and turns changed pages into proposals. Pure apart from the reader it is given.
 import { sourceCheckKey, checkKey } from "../src/lib/display-rule";
 import type { ChecksFile, CheckState, ReviewedSource, RunSummary } from "../src/lib/schemas";
-import { collectEvidence, evidenceHash } from "./evidence";
+import { collectEvidence, evidenceHash, evidenceKey } from "./evidence";
 import { extract } from "./extract";
 import { PATHS, reviewedPath, safeName, toJson, type FileChanges, type Repo } from "./files";
 import { normalise } from "./normalise";
@@ -82,7 +82,7 @@ export async function runPrograms(repo: Repo, reader: Reader, options: { today: 
   for (const source of guides) {
     const key = sourceCheckKey(source);
     const { result, jsShell } = pages.get(key)!;
-    const units = result.outcome === "ok" && !jsShell ? collectEvidence(normalise(result.body ?? "").lines).map((u) => u.text) : undefined;
+    const units = result.outcome === "ok" && !jsShell ? collectEvidence(normalise(result.body ?? "").lines).map(evidenceKey) : undefined;
     const hash = units && evidenceHash(units.map((text) => ({ text })));
     const reviewed = repo.reviewed[key];
     record(key, source.label, source.url, nextState(repo.checks[key], source.url, { result, jsShell, evidenceHash: hash, approvedHash: reviewed?.evidenceHash }, at));

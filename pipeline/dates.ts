@@ -13,10 +13,16 @@ export interface DeadlineResult {
   flags: DateFlag[];
 }
 
-const DEADLINE = /\b(?:deadlines?|due|appl(?:y|ications?)\s+(?:by|before|until|close[sd]?)|submit(?:ted)?\s+(?:by|before)|must be (?:received|submitted|completed)|clos(?:e|es|ing)|accepted (?:until|through)|no later than|priority)\b/i;
+const DEADLINE = /\b(?:deadlines?|due|appl(?:y|ications?)\s+(?:by|before|until|close[sd]?)|submit(?:ted)?\s+(?:by|before)|must be (?:received|submitted|completed)|(?:last|final) (?:day|date) (?:to|for)|clos(?:e|es|ing)|accepted (?:until|through)|no later than|priority)\b/i;
 const NOT_DEADLINE = /\b(?:opens?|opening|begins?|starts?|starting|available|notif\w+|decisions?|announce\w*|orientation|arriv\w+|move-in|runs?|classes|session dates?|program dates?|will be held|webinar|updated|posted)\b/i;
 const ROLLING = /\b(?:appl\w+|admi\w+|review\w*|deadlines?|enroll\w*)\b.*\brolling\b|\brolling\b.*\b(?:appl\w+|admissions?|deadlines?|basis)\b/i;
-const NOT_ROLLING = /\bnot\b.{0,15}\brolling\b|\b(?:offers?|decisions?|notif\w+|results?)\b.{0,60}\brolling\b/i;
+const NOT_ROLLING = /\b(?:not|no|n't)\b.{0,15}\brolling\b|\b(?:offers?|decisions?|notif\w+|results?)\b.{0,60}\brolling\b/i;
+/** Last year's deadline is not this year's: "was due February 1" gives no date unless the year is written. */
+const PAST = /\b(?:was|were|has passed|have passed|last year(?:'s)?|previous(?:ly)?)\b/i;
+/** "Application period: November 1 to February 1": the deadline is where the range ends. */
+const APPLYING_FROM = /\bapplications?\b.{0,40}\b(?:period|window|accepted|open)\b|\bappl(?:y|ications?)\b.{0,15}\b(?:between|from)\b/i;
+/** "Do not submit applications before January 10" is the day applications open. */
+const NOT_BEFORE = /(?:\bnot|n't)\b.{0,60}\b(?:before|until)\s*$|\bno (?:earlier|sooner) than\s*$/i;
 const CYCLE = /\b(spring|summer|fall|autumn|winter)\s+(?:quarter\s+|semester\s+|session\s+|term\s+)?(20\d{2})\b|\b(20\d{2})\s+(spring|summer|fall|autumn|winter)\b/gi;
 const SEASON_START: Record<string, number> = { winter: 1, spring: 1, summer: 6, fall: 9, autumn: 9 };
 
@@ -46,20 +52,29 @@ function toIso(year: number, month: number, day: number): string | undefined {
 
 /** Due dates that aren't about applying: a housing deposit, tuition, a referee's letter. */
 const OTHER_DUE = /\b(?:deposits?|tuition|payments?|fees?|balance|housing|letters?|recommendations?|references?|transcripts?|refunds?|withdraw\w*|immuni[sz]\w*|insurance|reports?)\b/i;
+/** Dates for people who are already in, or for something beside the program. */
+const NOT_THIS = /\b(?:graduation|commencement|surveys?|info(?:rmation)? sessions?|webinars?|orientation|i-20|ds-2019|visas?|posters?|abstracts?|fafsa)\b/i;
+/** "February 15 for U.S. citizens and January 15 for international students": each date with its audience. */
+const AUDIENCE = /^[\s,(]*for\s+((?:all\s+)?(?:u\.?\s?s\.?\s+)?[^,;.()]{0,30}?\b(?:citizens?|residents?|international|domestic|non-?U\.?S\.?|foreign|transfer|first-year)\b(?:\s+(?:students?|applicants?|citizens?|nationals?))?)/i;
 const APPLYING = /\bappl(?:y|ying|ications?|icants?)\b/i;
+/** Words that make a date one for the student to act on: an office can close and a ceremony can be a closing one. */
+const ABOUT_APPLYING = /\bappl(?:y|ying|ications?|icants?)\b|\bdeadlines?\b|\bsubmi(?:t|ssions?|tted)\b|\bnominat\w+|\bregist(?:er by|ration (?:deadline|closes|ends|is due))\b|\bmaterials?\b/i;
 
 /** The deadline's name in the page's own words, or nothing when the date isn't about applying. */
 function labelFrom(sentence: string, before: string, after: string, heading: string | undefined): string | undefined {
   const near = DEADLINE.test(before) ? before : DEADLINE.test(after) ? after : (heading ?? "");
-  const kind = /\b(priority|final|early|regular|transfer|scholarship|reference|recommendation)\b[^.]{0,30}\bdeadline\b/i.exec(near)?.[1];
+  if (NOT_THIS.test(near) || (OTHER_DUE.test(near) && !APPLYING.test(near))) return undefined;
+  if (heading === undefined && !ABOUT_APPLYING.test(sentence)) return undefined;
+  const kind = /\b(priority|final|early|regular|transfer|scholarship)\b[^.]{0,30}\bdeadline\b/i.exec(near)?.[1];
   if (kind) return `${kind[0]!.toUpperCase()}${kind.slice(1).toLowerCase()} deadline`;
   const text = near
-    .replace(/^[\s,;:()–—-]*(?:and|or|the|our)?\s*/i, "")
+    .replace(/^.*[;.]\s+/, "")
+    .replace(/\s*\b(?:has been|is|was)\s+extended\b.*$/i, "")
+    .replace(/^[\s,;:()–—-]*(?:(?:and|or|the|our)\b)?\s*/i, "")
     .replace(/[\s,;:()–—-]*(?:\b(?:is|are|by|on|of|at|before|until|through|no later than)\b[\s,;:()–—-]*)*$/i, "")
     .trim();
   if (/\bdeadline\b/i.test(text) && text.length <= 50) return `${text[0]!.toUpperCase()}${text.slice(1)}`;
   if (APPLYING.test(near)) return "Application deadline";
-  if (OTHER_DUE.test(near)) return undefined;
   return APPLYING.test(sentence) ? "Application deadline" : "Deadline";
 }
 
@@ -75,10 +90,14 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
     const quote = unit.text;
     const heading = underHeading ? unit.previousLine : undefined;
     // The cycle named beside the date counts first; the page's cycles count only when they all give the same year.
-    const own = upcomingCycles(`${heading ?? ""} ${unit.text}`, today);
+    const context = `${heading ?? ""} ${unit.text}`;
+    const own = upcomingCycles(context, today);
+    const lastCycle = own.length === 0 && [...context.matchAll(CYCLE)].length > 0;
+    const yearsNamed = (context.match(/\b20\d\d\b/g) ?? []).map(Number);
     const cycles = own.length > 0 ? own : pageCycles;
     const rolling = ROLLING.test(unit.text) && !NOT_ROLLING.test(unit.text);
     let dated = false;
+    let listing = false; // the date before this one, in the same sentence, was a deadline
 
     const results = chrono.strict
       .parse(unit.text, new Date(`${today}T00:00:00Z`))
@@ -88,8 +107,14 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
       const next = results[i + 1];
       const before = unit.text.slice(previous ? previous.index + previous.text.length : 0, r.index);
       const after = unit.text.slice(r.index + r.text.length, next ? next.index : undefined);
-      const isDeadline = underHeading || DEADLINE.test(before) || (!NOT_DEADLINE.test(before) && next === undefined && DEADLINE.test(after));
-      if (!isDeadline || (NOT_DEADLINE.test(before) && !/\bdeadline|due\b/i.test(before) && !/\bclos/i.test(before))) return;
+      const another = listing && before.length < 60 && !NOT_DEADLINE.test(before + after);
+      listing = false;
+      const range = Boolean(r.end?.isCertain("month") && r.end.isCertain("day")) && APPLYING_FROM.test(before);
+      const untilThis = /^\s*and\s*$/i.test(before) && previous !== undefined && /\bbetween\s*$/i.test(unit.text.slice(0, previous.index)) && APPLYING_FROM.test(unit.text.slice(0, previous.index));
+      const isDeadline = another || range || untilThis || underHeading || DEADLINE.test(before) || (!NOT_DEADLINE.test(before) && next === undefined && DEADLINE.test(after));
+      if (NOT_BEFORE.test(before)) return;
+      if (/\b(?:notif\w+|decisions?|announce\w*|results?)\b(?!.*\b(?:deadline|due)\b)/i.test(before)) return;
+      if (!isDeadline || (!range && NOT_DEADLINE.test(before) && !/\bdeadline|due\b/i.test(before) && !/\bclos/i.test(before))) return;
 
       // "Open October 1 to November 30": the deadline is where the range ends.
       const point = r.end?.isCertain("month") && r.end.isCertain("day") ? r.end : r.start;
@@ -97,6 +122,8 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
       const day = point.get("day")!;
       let date: string | undefined;
       if (point.isCertain("year")) date = toIso(point.get("year")!, month, day);
+      else if (lastCycle || (PAST.test(context) && !/\bextended\b/i.test(context))) return;
+      else if (yearsNamed.length > 0 && yearsNamed.every((y) => (toIso(y, month, day) ?? "") < today)) return;
       else {
         const years = new Set(cycles.map((c) => yearFromCycle(month, day, c)));
         date = years.size === 1 ? [...years][0] : undefined;
@@ -107,8 +134,11 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
         if (ahead < -400 || ahead > 730) return;
       }
       dated = true;
-      const label = labelFrom(unit.text, before, after, heading);
-      if (label === undefined) return;
+      const name = another && !DEADLINE.test(before) ? (found.at(-1)?.label.replace(/ for .*$/, "") ?? "Deadline") : labelFrom(unit.text, before, after, heading);
+      if (name === undefined) return;
+      listing = true;
+      const audience = AUDIENCE.exec(after)?.[1];
+      const label = audience ? `${name} for ${audience.trim()}` : name;
       const rawText = r.text.replace(/\s+at\s+\d.*$/i, "");
       found.push({ label, date: date ?? null, rolling, rawText, quote });
     });

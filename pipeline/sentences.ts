@@ -3,7 +3,10 @@ const segmenter = new Intl.Segmenter("en", { granularity: "sentence" });
 
 // The segmenter breaks after "U.S." before a capital letter ("U.S. Citizens"), which would cut a rule in half.
 const ABBREVIATION =
-  /(?:\b(?:U\.\s?S(?:\.\s?A)?|[ap]\.m|e\.g|i\.e|Ph\.D|No|Dr|Mr|Ms|Mrs|Prof|St|vs|approx|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.)$/i;
+  /(?:\b(?:U|U\.\s?[SK](?:\.\s?A)?|E\.U|D\.C|[ap]\.m|e\.g|i\.e|Ph\.D|No|Dr|Mr|Ms|Mrs|Prof|St|vs|approx|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\.)$/i;
+/** ...unless the abbreviation closes its sentence and these words open the next: "in the U.S. The program lasts". */
+const PLACE_OR_TIME = /\b(?:U\.\s?[SK](?:\.\s?A)?|E\.U|D\.C|[ap]\.m)\.$/i;
+const OPENS_SENTENCE = /^(?:The|This|These|We|You|If|Please|However|There|It|They|International (?:students|applicants) (?:are|may|must|can|cannot|should|who|will))\b/;
 
 export interface Unit {
   text: string;
@@ -20,9 +23,9 @@ export function sentences(line: string): string[] {
   const out: string[] = [];
   let open = false;
   for (const { segment } of segmenter.segment(line)) {
-    if (open) out[out.length - 1] += segment;
+    if (open && !(OPENS_SENTENCE.test(segment) && PLACE_OR_TIME.test(out[out.length - 1]!.trimEnd()))) out[out.length - 1] += segment;
     else out.push(segment);
-    open = ABBREVIATION.test(segment.trimEnd());
+    open = ABBREVIATION.test(out[out.length - 1]!.trimEnd());
   }
   return out.map((s) => s.trim()).filter(Boolean);
 }
