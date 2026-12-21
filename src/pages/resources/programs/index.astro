@@ -3,47 +3,20 @@
 // the month of their next deadline, with a filter island and a detail drawer at `?p=<slug>`.
 // Everything is in the server-rendered HTML; the island only narrows, sorts and opens the drawer.
 // No program is published yet, so the page says so and sends visitors to the six pathways.
-import { getCollection } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PathwayIndex from "../../../components/PathwayIndex.astro";
 import ProgramRow from "../../../components/ProgramRow.astro";
 import ProgramFilters from "../../../components/ProgramFilters.astro";
 import Icon from "../../../components/Icon.astro";
-import { loadChecks } from "../../../lib/state";
-import { isoDay } from "../../../lib/dates";
-import { countLabel, groupByDeadline, selectPublished, toItem } from "../../../lib/program-directory";
+import { loadLive } from "../../../lib/live-data";
+import { countLabel, groupByDeadline, toItem } from "../../../lib/program-directory";
 import type { PublishedProgram } from "../../../lib/program-directory";
 
-const today = isoDay(new Date());
-
-let programs = (await getCollection("programs")).map((e) => e.data);
-let checks = loadChecks();
-
-// Design review only: the dev server can show eight made-up programs (`npm run dev:fixtures`).
-// `import.meta.env.DEV` is false in a build, so this branch and its import are removed from it.
-let fixtureMode = false;
-if (import.meta.env.DEV && process.env.NAMSA_FIXTURES === "1") {
-  const fx = await import("../../../lib/program-fixtures");
-  programs = fx.loadFixturePrograms();
-  checks = fx.loadFixtureChecks();
-  fixtureMode = true;
-}
-
-const published = selectPublished(programs, checks);
+const { today, programs: published, pathways, fixtureMode } = await loadLive();
 const bySlug = new Map<string, PublishedProgram>(published.map((p) => [p.program.slug, p]));
 const groups = groupByDeadline(published.map((p) => toItem(p.program, today)));
 
-const pathwayPages = (await getCollection("pages"))
-  .filter((p) => p.filePath?.includes("/pathways/") && p.data.hook && p.data.order !== undefined && p.data.pillar)
-  .map((p) => ({
-    slug: p.data.slug,
-    title: p.data.title,
-    hook: p.data.hook!,
-    order: p.data.order!,
-    pillar: p.data.pillar!,
-  }))
-  .sort((a, b) => a.order - b.order);
-const pathwayByPillar = new Map(pathwayPages.map((p) => [p.pillar, { slug: p.slug, title: p.title }]));
+const pathwayByPillar = new Map(pathways.map((p) => [p.pillar, { slug: p.slug, title: p.title }]));
 ---
 
 <BaseLayout
@@ -73,11 +46,11 @@ const pathwayByPillar = new Map(pathwayPages.map((p) => [p.pillar, { slug: p.slu
           official page and approved it. Until then, the pathways below explain each route.
         </p>
       </section>
-      <PathwayIndex pathways={pathwayPages} />
+      <PathwayIndex pathways={pathways} />
     ) : (
       <>
         <aside class="filter-col" aria-label="Filter programs">
-          <ProgramFilters pathways={pathwayPages.map((p) => ({ pillar: p.pillar, title: p.title }))} />
+          <ProgramFilters pathways={pathways.map((p) => ({ pillar: p.pillar, title: p.title }))} />
         </aside>
         <div class="results" id="results" data-today={today}>
           <p class="count" id="result-count" aria-live="polite">{countLabel(published.length)}</p>

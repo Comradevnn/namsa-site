@@ -41,7 +41,7 @@ const reportHref = withBase("/resources/about/#report");
 ---
 
 <BaseLayout title={title} description={description} current={current}>
-  <div class="wrap doc">
+  <div class:list={["wrap", "doc", { "no-banner": !Astro.slots.has("banner") }]}>
     <slot name="banner" />
     <div class="doc-grid">
       <Contents items={toc} />
@@ -69,6 +69,10 @@ const reportHref = withBase("/resources/about/#report");
 <style is:global>
   .doc {
     padding-bottom: var(--s-8);
+  }
+  /* The immigration banner brings its own margin; without one, the title needs room under the header. */
+  .doc.no-banner {
+    padding-top: var(--s-6);
   }
   .doc-grid {
     display: grid;
