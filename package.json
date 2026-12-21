@@ -50,6 +50,10 @@
     "placeholders": "tsx scripts/placeholders.ts",
     "check": "astro check && eslint . && vitest run && npm run validate",
     "e2e": "npm run build && playwright test",
-    "validate": "tsx scripts/validate-content.ts"
+    "validate": "tsx scripts/validate-content.ts",
+    "check:programs": "tsx pipeline/cli.ts programs",
+    "watch:policy": "tsx pipeline/cli.ts policy",
+    "eval:rules": "tsx pipeline/eval.ts",
+    "new:program": "tsx scripts/new-program.ts"
   }
 }

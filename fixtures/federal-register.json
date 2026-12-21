@@ -1,0 +1,52 @@
+{
+  "count": 3,
+  "results": [
+    {
+      "document_number": "2099-00001",
+      "title": "Sample rule for nonimmigrant students (made up for tests)",
+      "type": "Proposed Rule",
+      "abstract": "This made-up document stands in for a proposed rule about F-1 students.",
+      "html_url": "https://www.federalregister.gov/documents/2099/01/01/2099-00001/sample",
+      "publication_date": "2026-12-10",
+      "effective_on": null,
+      "docket_ids": [
+        "SAMPLE-2099-0001"
+      ],
+      "agencies": [
+        {
+          "name": "Sample Agency"
+        }
+      ]
+    },
+    {
+      "document_number": "2099-00002",
+      "title": "Agency Information Collection Activities: Sample student form (made up)",
+      "type": "Notice",
+      "abstract": "A routine notice about a form for nonimmigrant students.",
+      "html_url": "https://www.federalregister.gov/documents/2099/01/01/2099-00002/sample",
+      "publication_date": "2026-12-11",
+      "effective_on": null,
+      "docket_ids": [],
+      "agencies": [
+        {
+          "name": "Sample Agency"
+        }
+      ]
+    },
+    {
+      "document_number": "2099-00003",
+      "title": "Sample tariff notice (made up)",
+      "type": "Notice",
+      "abstract": "Nothing here is about the subject the hub follows.",
+      "html_url": "https://www.federalregister.gov/documents/2099/01/01/2099-00003/sample",
+      "publication_date": "2026-12-12",
+      "effective_on": null,
+      "docket_ids": [],
+      "agencies": [
+        {
+          "name": "Sample Agency"
+        }
+      ]
+    }
+  ]
+}

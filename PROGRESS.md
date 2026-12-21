@@ -33,16 +33,16 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M2.5 Live program lists on pathway pages (left out when empty); hub-home "next 60 days" and "what changed" (`loadLive()` in `src/lib/live-data.ts` is the one source of approved data for every page and feed)
 - [x] M2.6 Policy tracker (PolicyCard, StatusChip) and teaser; Updates page and both RSS feeds
 - [x] M2.7 ICS feeds (all, per pillar, per program), "Add to calendar", Subscribe page (§10)
-- [ ] M2.8 **reviewer** pass on M2
+- [x] M2.8 **reviewer** pass on M2 (two must-fix and eight should-fix items, all fixed: dates follow the visitor's own day, deadlines stay until their day is over in Hawaii, "Add to calendar" subscribes instead of importing once, passed dates say so, empty calendars are valid, stricter publishing rules in the schemas, browser tests follow the content)
 
 ### M3: Pipeline (deterministic, local first)
-- [ ] M3.1 Fetch: robots, user agent, timeouts, per-host politeness, concurrency; Playwright browser fetch for flagged sources; blocked and JS handling (§7.2)
-- [ ] M3.2 Normalise, sentences (`Intl.Segmenter`) and evidence with hash (§7.3)
-- [ ] M3.3 Classifier for F-1 labels with negation and conflict handling; chrono dates with year inference; money; status (§7.4)
-- [ ] M3.4 Propose and report: field diffs, draft updates entries, PR body, manual-check and guide-source sections; zod validation before push (§7.5)
-- [ ] M3.5 Federal Register watcher and tracker-page diffs (§7.6)
-- [ ] M3.6 `/fixtures` (about 10 pages) and `npm run eval:rules`, meeting the pass bar (§15)
-- [ ] M3.7 CLI: `check:programs`, `watch:policy`, `--dry-run`, `--fixtures`; digest writer (§10); `new:program`
+- [x] M3.1 Fetch: robots, user agent, timeouts, per-host politeness, concurrency; Playwright browser fetch for flagged sources; blocked and JS handling (§7.2)
+- [x] M3.2 Normalise, sentences (`Intl.Segmenter`) and evidence with hash (§7.3)
+- [x] M3.3 Classifier for F-1 labels with negation and conflict handling; chrono dates with year inference; money; status (§7.4)
+- [x] M3.4 Propose and report: field diffs, draft updates entries, PR body, manual-check and guide-source sections; zod validation before push (§7.5)
+- [x] M3.5 Federal Register watcher and tracker-page diffs (§7.6)
+- [x] M3.6 `/fixtures` (about 10 pages) and `npm run eval:rules`, meeting the pass bar (§15)
+- [x] M3.7 CLI: `check:programs`, `watch:policy`, `--dry-run`, `--fixtures`; digest writer (§10); `new:program`
 - [ ] M3.8 **reviewer** pass on M3
 
 ### M4: Workflows
@@ -116,6 +116,12 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Change-log entries about anything not published are dropped** (`selectUpdates`), so the Updates page and its feed never reveal a draft. A published policy item must have at least one official source (schema).
 - 2026-12-21: **Policy status chips carry no good or bad colour:** filled for "In effect", dotted for "Unclear", outlined for the rest, each with an icon and words.
 - 2026-12-21: **Browser tests can run as two halves side by side** (`E2E_PART=site`, `E2E_PART=fixtures`, each with its own `--output`); `npm run e2e` still runs both.
+
+- 2026-12-21: **"Today" on a static site:** a build counts days in Hawaii, the last US time zone, so a deadline stays listed until its day is over everywhere in the US; in the browser a small script rewrites the "in 12 days" hints and the deadline filter from the visitor's own date. The exact date always stands beside the hint.
+- 2026-12-21: **Approval lives in the content, never in machine state.** The bot rebuilds its pull request from `main` on every run, so anything marked "seen" in `data/state/` would drop out of an open pull request the next day. What a volunteer last approved for a policy or guide source is in `data/reviewed/<source>.json`, which only a merged pull request changes; for a program it is `approvedEvidenceHash`.
+- 2026-12-21: **The bot keeps what a volunteer approved** while its quote is still on the page and the page still says the same; it proposes a replacement only when one of those stops being true.
+- 2026-12-21: **Classifier caution beyond §7.4:** non-discrimination notices never count as "open"; a citizenship limit on funding alone gives "check with program", not "restricted"; "open to all students" and "from around the world" are weak hints that never publish a draft by themselves; a page that says both things shows the limiting sentence. "Unclear" is used whenever a sentence doesn't state the rule.
+- 2026-12-21: **Fixtures are reduced pages:** only the sentences the pipeline reads, with the address and the day they were read, because full page text is never committed (§7.2). Each gives the same label as the full page did.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

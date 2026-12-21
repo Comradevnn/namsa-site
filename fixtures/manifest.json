@@ -1,0 +1,108 @@
+[
+  {
+    "id": "nsf-reu-students",
+    "file": "nsf-reu-students.html",
+    "url": "https://www.nsf.gov/funding/initiatives/reu/students",
+    "kind": "program",
+    "httpStatus": 200,
+    "expected": "restricted",
+    "note": "US citizens, nationals and permanent residents only."
+  },
+  {
+    "id": "cshl-urp",
+    "file": "cshl-urp.html",
+    "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+    "kind": "program",
+    "httpStatus": 200,
+    "expected": "open",
+    "note": "Any nationality, if enrolled at a US college; only the NSF-funded places are limited."
+  },
+  {
+    "id": "caltech-surf-eligibility",
+    "file": "caltech-surf-eligibility.html",
+    "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
+    "kind": "program",
+    "httpStatus": 200,
+    "expected": "check_with_program",
+    "note": "Open on the Caltech campus; JPL placements are for US citizens and permanent residents."
+  },
+  {
+    "id": "gilman-eligibility",
+    "file": "gilman-eligibility.html",
+    "url": "https://www.gilmanscholarship.org/applicants/eligibility/",
+    "kind": "scholarship",
+    "httpStatus": 200,
+    "expected": "restricted",
+    "note": "A list item under 'must be'."
+  },
+  {
+    "id": "freeman-asia-eligibility",
+    "file": "freeman-asia-eligibility.html",
+    "url": "https://www.iie.org/programs/freeman-asia/eligibility/",
+    "kind": "scholarship",
+    "httpStatus": 200,
+    "expected": "restricted"
+  },
+  {
+    "id": "sit-scholarships",
+    "file": "sit-scholarships.html",
+    "url": "https://studyabroad.sit.edu/admissions-aid/financing-your-study-abroad/scholarships-grants/",
+    "kind": "scholarship",
+    "httpStatus": 200,
+    "expected": "unclear",
+    "note": "This page doesn't state a citizenship rule."
+  },
+  {
+    "id": "ies-scholarships",
+    "file": "ies-scholarships.html",
+    "url": "https://www.iesabroad.org/scholarships-aid",
+    "kind": "scholarship",
+    "httpStatus": 200,
+    "expected": "unclear",
+    "note": "This page doesn't state a citizenship rule."
+  },
+  {
+    "id": "doe-suli-eligibility",
+    "file": "doe-suli-eligibility.html",
+    "url": "https://science.osti.gov/wdts/suli/Eligibility",
+    "kind": "program",
+    "httpStatus": 200,
+    "expected": "restricted"
+  },
+  {
+    "id": "deadline-only",
+    "file": "deadline-only.html",
+    "url": "https://www.example.edu/deadlines/",
+    "kind": "deadline_page",
+    "httpStatus": 200,
+    "expected": "unclear",
+    "note": "Made up: dates, and nothing about who may apply."
+  },
+  {
+    "id": "not-found",
+    "file": "not-found.html",
+    "url": "https://www.example.edu/gone/",
+    "kind": "program",
+    "httpStatus": 404,
+    "expected": "unclear",
+    "note": "Made up: a 404 page that still has text."
+  },
+  {
+    "id": "login-wall",
+    "file": "login-wall.html",
+    "url": "https://www.example.edu/portal/",
+    "kind": "program",
+    "httpStatus": 200,
+    "expected": "unclear",
+    "note": "Made up: a sign-in page."
+  },
+  {
+    "id": "js-shell",
+    "file": "js-shell.html",
+    "url": "https://www.example.edu/app/",
+    "kind": "program",
+    "httpStatus": 200,
+    "expected": "unclear",
+    "note": "Made up: a page with no text until JavaScript runs."
+  }
+]
