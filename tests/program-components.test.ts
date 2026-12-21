@@ -184,3 +184,22 @@ describe("ProgramFilters", () => {
     for (const t of ["CC-friendly", "Paid", "In the next 30 days", "Name, A to Z", "Reset filters"]) expect(html).toContain(t);
   });
 });
+
+describe("Add to calendar on rows and facts", () => {
+  const feed = "/resources/calendar/programs/example-summer-session.ics";
+  it("sits in the row's side column, above the official page link", async () => {
+    const html = await row(bySlug("example-summer-session"));
+    const side = html.slice(html.indexOf('class="side"'), html.indexOf('class="more"'));
+    expect(side).toContain(feed);
+    expect(side.indexOf("Add to calendar")).toBeLessThan(side.indexOf('class="official"'));
+  });
+  it("sits beside the Official page button, with no id for the drawer to duplicate", async () => {
+    const html = await facts(bySlug("example-summer-session"));
+    expect(html.slice(html.indexOf('class="go"'))).toContain(feed);
+    expect(html).not.toMatch(/\sid="/);
+  });
+  it("is left out when there is no upcoming date", async () => {
+    expect(await row(bySlug("example-exchange-partner"))).not.toContain("Add to calendar");
+    expect(await facts(bySlug("example-study-abroad-grant"))).not.toContain("Add to calendar");
+  });
+});

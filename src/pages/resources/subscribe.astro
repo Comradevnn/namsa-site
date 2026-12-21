@@ -1,16 +1,13 @@
 ---
 import { getCollection, render } from "astro:content";
 import DocLayout from "../../layouts/DocLayout.astro";
-import { site } from "../../config/site";
+import { withBase } from "../../lib/paths";
+import { absoluteUrl } from "../../lib/site-url";
 
 const pages = await getCollection("pages");
 const entry = pages.find((e) => e.data.slug === "subscribe");
 if (!entry) throw new Error("subscribe.md is missing from the pages collection");
 const { Content, headings } = await render(entry);
-
-// Full, copyable URLs: the site URL (which already carries the base path) plus the route minus the base.
-const full = (route: string) =>
-  new URL(route.replace(/^\/resources\//, "resources/"), site.siteUrl).href;
 
 const order = [
   "cc-adtp-transfer",
@@ -22,16 +19,16 @@ const order = [
 ];
 const titleOf = (slug: string) => pages.find((e) => e.data.slug === slug)?.data.title ?? slug;
 const calendars = [
-  { label: "All deadlines", url: full("/resources/calendar/all.ics") },
-  ...order.map((s) => ({ label: titleOf(s), url: full(`/resources/calendar/${s}.ics`) })),
-];
+  { label: "All deadlines", route: "/resources/calendar/all.ics" },
+  ...order.map((s) => ({ label: titleOf(s), route: `/resources/calendar/${s}.ics` })),
+].map(({ label, route }) => {
+  const url = absoluteUrl(route);
+  return { label, url, webcal: url.replace(/^https?:/, "webcal:"), href: withBase(route) };
+});
 const feeds = [
-  {
-    label: "Updates (everything that changes on the hub)",
-    url: full("/resources/updates/feed.xml"),
-  },
-  { label: "Immigration & Status", url: full("/resources/immigration/feed.xml") },
-];
+  { label: "Updates (everything that changes on the hub)", route: "/resources/updates/feed.xml" },
+  { label: "Immigration & Status", route: "/resources/immigration/feed.xml" },
+].map(({ label, route }) => ({ label, url: absoluteUrl(route), href: withBase(route) }));
 const extraHeadings = [{ slug: "feed-addresses", text: "Feed addresses" }];
 ---
 
@@ -45,10 +42,19 @@ const extraHeadings = [{ slug: "feed-addresses", text: "Feed addresses" }];
   <section slot="after" aria-labelledby="feed-addresses" class="after-section">
     <h2 id="feed-addresses">Feed addresses</h2>
     <h3>Calendar feeds</h3>
-    <ul class="feed-list">
+    <ul class="calendar-list">
       {calendars.map((f) => (
         <li>
-          <span>{f.label}</span> <code class="mono">{f.url}</code>
+          <span class="label">{f.label}</span>
+          <span class="controls">
+            <a class="btn-quiet" href={f.webcal}>
+              Subscribe<span class="visually-hidden">: {f.label}</span>
+            </a>
+            <a class="download" href={f.href} download>
+              Download .ics<span class="visually-hidden">: {f.label}</span>
+            </a>
+          </span>
+          <code class="mono">{f.url}</code>
         </li>
       ))}
     </ul>
@@ -56,7 +62,10 @@ const extraHeadings = [{ slug: "feed-addresses", text: "Feed addresses" }];
     <ul class="feed-list">
       {feeds.map((f) => (
         <li>
-          <span>{f.label}</span> <code class="mono">{f.url}</code>
+          <span class="label">{f.label}</span>
+          <a href={f.href}>
+            <code class="mono">{f.url}</code>
+          </a>
         </li>
       ))}
     </ul>
@@ -64,20 +73,62 @@ const extraHeadings = [{ slug: "feed-addresses", text: "Feed addresses" }];
 </DocLayout>
 
 <style>
+  .calendar-list,
   .feed-list {
     padding-left: 0;
     list-style: none;
   }
+  .calendar-list {
+    border-bottom: 1px solid var(--rule);
+  }
+  .calendar-list li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--s-2) var(--s-4);
+    margin: 0;
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule);
+  }
   .feed-list li {
     margin-bottom: var(--s-3);
+    padding-left: 0;
   }
-  .feed-list span {
+  .label {
     display: block;
     font-weight: 600;
   }
-  .feed-list code {
-    display: block;
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-2) var(--s-4);
+  }
+  .download {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 650;
+  }
+  .calendar-list code {
+    grid-column: 1 / -1;
+  }
+  code {
     overflow-wrap: anywhere;
     font-size: var(--fs-sm);
+  }
+  .calendar-list code,
+  .feed-list code {
+    justify-self: start;
+    user-select: all;
+  }
+  .feed-list a {
+    display: inline-block;
+    min-height: 32px;
+  }
+  @media (max-width: 767px) {
+    .calendar-list li {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 </style>

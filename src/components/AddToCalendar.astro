@@ -1,0 +1,95 @@
+---
+// "Add to calendar" for one program (HANDOFF §10): a native <details>, so it works without
+// JavaScript. It renders nothing when no dated deadline is left. No `id` attributes: the programs
+// drawer clones `.program-facts`, which holds one of these.
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+import { absoluteUrl } from "../lib/site-url";
+import { nextDeadline } from "../lib/program-directory";
+import type { Program } from "../lib/schemas";
+
+interface Props {
+  program: Program;
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+}
+const { program, today } = Astro.props;
+const show = nextDeadline(program.deadlines, today).kind === "date";
+const route = `/resources/calendar/programs/${encodeURIComponent(program.slug)}.ics`;
+const feed = absoluteUrl(route);
+const webcal = feed.replace(/^https?:/, "webcal:");
+---
+
+{show && (
+  <details class="add-cal">
+    <summary>
+      <Icon name="calendar" size={16} />
+      <span class="label">Add to calendar</span>
+      <span class="visually-hidden">: {program.name}</span>
+    </summary>
+    <div class="panel">
+      <a class="action" href={webcal}>
+        Subscribe (keeps up with changes)<span class="visually-hidden">: {program.name}</span>
+      </a>
+      <a class="action" href={withBase(route)} download>
+        Download .ics<span class="visually-hidden">: {program.name}</span>
+      </a>
+      <code class="mono">{feed}</code>
+      <p>In Google Calendar: Other calendars, then From URL, and paste this address.</p>
+      <a class="action" href={withBase("/resources/subscribe/")}>How calendar feeds work</a>
+    </div>
+  </details>
+)}
+
+<style>
+  .add-cal {
+    min-width: 0;
+    max-width: 100%;
+    font-size: var(--fs-sm);
+  }
+  summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 32px;
+    cursor: pointer;
+    color: var(--pen);
+    font-weight: 650;
+  }
+  .label {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  summary:hover .label,
+  .add-cal[open] .label {
+    text-decoration-thickness: 2px;
+  }
+  .panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    gap: var(--s-1);
+    margin-top: var(--s-1);
+    padding: 12px;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    font-weight: 400;
+    overflow-wrap: anywhere;
+  }
+  .action {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    font-weight: 650;
+  }
+  code {
+    display: block;
+    max-width: 100%;
+    font-size: var(--fs-label);
+    user-select: all;
+  }
+  .panel p {
+    margin: 0;
+  }
+</style>

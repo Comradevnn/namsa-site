@@ -6,6 +6,7 @@
 import EligibilityBadge from "./EligibilityBadge.astro";
 import ProgramFacts from "./ProgramFacts.astro";
 import Icon from "./Icon.astro";
+import AddToCalendar from "./AddToCalendar.astro";
 import { withBase } from "../lib/paths";
 import { formatDate, isoDay, relativeDays } from "../lib/dates";
 import { itemToData, toItem, applicationStatusText } from "../lib/program-directory";
@@ -63,7 +64,7 @@ const showStatus = program.applicationStatus !== "unknown";
       </p>
     )}
     {program.ccFriendly && <p class="tag">CC-friendly</p>}
-    {/* M2.7 adds "Add to calendar" here. */}
+    <AddToCalendar program={program} today={today} />
     <a class="official" href={program.officialUrl} rel="noopener">
       Official page <Icon name="external" size={16} />
       <span class="visually-hidden">: {program.name}</span>
@@ -121,6 +122,7 @@ const showStatus = program.applicationStatus !== "unknown";
     display: grid;
     gap: var(--s-1);
     justify-items: start;
+    align-content: start;
     min-width: 0;
   }
   .name {

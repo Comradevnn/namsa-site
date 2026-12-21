@@ -6,6 +6,7 @@ import FactPlate from "./FactPlate.astro";
 import FactRow from "./FactRow.astro";
 import EligibilityBadge from "./EligibilityBadge.astro";
 import Icon from "./Icon.astro";
+import AddToCalendar from "./AddToCalendar.astro";
 import { withBase } from "../lib/paths";
 import { formatDate, isoDay, relativeDays } from "../lib/dates";
 import { applicationStatusText, showCptHint } from "../lib/program-directory";
@@ -95,11 +96,12 @@ const money = [
       <a href={withBase("/resources/immigration/working-on-f1/")}>Paid and off-campus? You'll usually need CPT; ask your DSO</a>
     </p>
   )}
-  <p class="go">
+  <div class="go">
     <a class="btn" href={program.officialUrl} rel="noopener">
       Official page <Icon name="external" size={18} />
     </a>
-  </p>
+    <AddToCalendar program={program} today={today} />
+  </div>
 </div>
 
 <style>
@@ -169,6 +171,14 @@ const money = [
     color: var(--pen);
   }
   .go {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: var(--s-2) var(--s-5);
     margin: 0;
+  }
+  /* Centre the closed control on the 44px button. */
+  .go :global(.add-cal > summary) {
+    min-height: 44px;
   }
 </style>
