@@ -14,7 +14,7 @@ sources:
   - { label: "ISEP Exchange", url: "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange" }
   - { label: "UCEAP", url: "https://uceap.universityofcalifornia.edu/" }
   - { label: "CSU International Programs", url: "https://www2.calstate.edu/attend/student-services/international-programs" }
-  - { label: "National Student Exchange: tuition and fees", url: "https://nse.org/exchange/tuition-fees/" }
+  - { label: "National Student Exchange: tuition and fees", url: "https://nse.org/tuition-fees" }
   - { label: "Cleveland State: reciprocal international exchanges", url: "https://www.csuohio.edu/international/reciprocal-international-exchanges" }
   - { label: "University of Iowa: study abroad administrative fees", url: "https://international.uiowa.edu/study-abroad/finances/administrative-fees" }
   - { label: "Seattle Colleges: study abroad (WCCCSA)", url: "https://intl.seattlecolleges.edu/study-abroad" }

@@ -32,7 +32,12 @@ Plan this with your DSO a full term before you graduate, because OPT has filing 
 - If your employer files a cap petition for you while you're on OPT, a **"cap-gap" extension** can keep your status and work authorization going until the H-1B starts (generally up to April 1).
 
 ## Fees and policy changes
-H-1B costs and rules changed several times in 2025–2026. A presidential proclamation in September 2025 set a $100,000 payment for some new H-1B petitions, and in August 2026 DHS proposed a separate $103,265 fee for cap-subject petitions. As of Dec 21, 2026, that fee is only a proposal, and we couldn't confirm the $100,000 payment's current status at an official source, so check both with your employer before you rely on them. USCIS said in 2025 that the $100,000 payment doesn't apply to people already in the US who change status (such as F-1 to H-1B). The [tracker](/resources/immigration/) keeps the current status of each item.
+H-1B costs and rules changed several times in 2025–2026. As of Dec 21, 2026:
+
+- **The $100,000 payment.** A presidential proclamation in September 2025 set it for some new H-1B petitions. USCIS's [H-1B page](https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations) says a federal court vacated the agency guidance implementing it on June 8, 2026, and an appeals court denied the government's motion to pause that order on July 24, 2026. A [September 2026 proclamation](https://www.federalregister.gov/d/2026-19554) extended the payment, and we couldn't confirm at an official source where it stands now. USCIS says it doesn't apply when someone already in the US is granted a change of status (such as F-1 to H-1B).
+- **The $103,265 fee.** DHS proposed it in August 2026 for cap-subject petitions. It's only a proposal.
+
+Check both with your employer before you rely on them. The [tracker](/resources/immigration/) keeps the current status of each item.
 
 > [!IMPORTANT]
 > Your options depend on your degree, your employer and your dates. Talk to your DSO, and to your employer's immigration attorney once you have an offer.

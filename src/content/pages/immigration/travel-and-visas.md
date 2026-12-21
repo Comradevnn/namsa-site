@@ -26,7 +26,7 @@ verify: []
 Carry:
 - A **passport** valid at least six months beyond your return
 - A **valid F-1 visa** to re-enter (see renewing below)
-- Your **I-20 with a recent travel signature** from your DSO. A signature is generally good for 12 months while you're studying and 6 months while you're on OPT.
+- Your **I-20 with a recent travel signature** from your DSO. A signature is generally valid for one year, or six months during post-completion OPT.
 - Proof that you're enrolled, plus recent financial documents, in case you're asked
 
 Tell your DSO about trips that are longer than a short break, or that fall between schools or during OPT.

@@ -114,6 +114,13 @@ const fresh = freshness(
     margin: 0 0 var(--s-4);
     font-size: clamp(2.25rem, 3.6vw, 3.5rem);
   }
+  /* The page's two dates share a line, so the introduction starts close to the title. */
+  .first :global(.page-meta) {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: var(--s-5);
+    margin-bottom: var(--s-2);
+  }
   .intro {
     font-size: var(--fs-md);
     line-height: 1.5;

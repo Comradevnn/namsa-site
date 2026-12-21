@@ -82,6 +82,10 @@ a:hover {
   background: var(--pen-tint);
   color: var(--ink);
 }
+/* A date never breaks across two lines. */
+time {
+  white-space: nowrap;
+}
 .mono {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;

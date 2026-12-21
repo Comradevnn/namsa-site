@@ -137,3 +137,11 @@ Sites that block bots; exclusion candidates for M4.3:
 - travel.state.gov
 - transferology.com
 - calstate.edu
+
+**M7.1 spot check, 2026-12-21** (ten facts drawn at random, plus every external link):
+- Confirmed: the five-month rule (Study in the States), who files an H-1B petition and the OPT filing window (USCIS), the $350 I-901 fee (ICE), and the OPT and H-1B fee proposals (Federal Register).
+- after-graduation · https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations · changed · USCIS's page now gives the June 8 and July 24, 2026 court orders on the $100,000 payment, so the guide says so and links to it.
+- travel-and-visas · https://studyinthestates.dhs.gov/schools/report/maintaining-accurate-sevis-records · changed · the six-month travel signature is for post-completion OPT; the page gives a "1-year validity period" for "F-1 travel in all circumstances other than post-completion OPT".
+- ds-fixed-admission-rule (draft) · the August 28, 2025 row now links to the proposed rule itself, document 2025-16554.
+- Not reachable by a robot today: the $185 visa fee and the home-country interview rule (travel.state.gov refuses them). `HANDOFF.md` §19 records both as read on that site on 2026-12-21.
+- Links: 129 checked, two dead ones replaced (National Student Exchange's fees page, Caltech WAVE).

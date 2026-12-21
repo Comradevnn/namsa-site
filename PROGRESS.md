@@ -63,7 +63,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [ ] M6.3 First deploy; first `check-programs` and `watch-policy` runs, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a PC, then on a phone
 
 ### M7: Verify and hand back
-- [ ] M7.1 Link check; a source-checker spot-checks 10 random facts against their sources
+- [x] M7.1 Link check (129 links, two dead ones replaced); a source-checker spot-checked 10 random facts against their sources (two guide passages corrected; the log is in `docs/editor-notes.md`)
 - [ ] M7.2 **reviewer** pass against all of §17; fix the findings
 - [ ] M7.3 Update README run and publish instructions; final Handoff log entry (what's live or local, what's waiting on Revnn, known issues)
 - [ ] M7.4 Stretch: local-only `ollama` assist adapter (§7.8)

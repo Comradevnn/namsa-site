@@ -51,6 +51,10 @@
 .prose .table-scroll table {
   min-width: 34rem;
 }
+/* The first column names the row: "On-campus job" shouldn't need three lines. */
+.prose tr > :first-child {
+  min-width: 8.5rem;
+}
 .prose table {
   width: 100%;
   border-collapse: collapse;
