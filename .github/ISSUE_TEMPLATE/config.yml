@@ -1,0 +1,4 @@
+# Blank issues are off so every report starts with the warning about personal details.
+# No contact links yet: a link to the hub's About page needs the site's final address, which
+# isn't settled, and GitHub only accepts a full address here.
+blank_issues_enabled: false

@@ -1,0 +1,31 @@
+name: Report a problem
+description: Something on the hub is wrong, out of date or broken.
+title: "Report: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public. Anyone can read it.**
+
+        Do not include anything about your own immigration status, SEVIS record, passport or visa. Send those questions to your school's international student office (your DSO).
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      description: The address of the hub page with the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Say what the page shows and what you expected. Leave out personal details.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source (optional)
+      description: A link to the official page that shows the correct information.
+    validations:
+      required: false

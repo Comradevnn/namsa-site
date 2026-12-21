@@ -4,8 +4,8 @@ The build never blocks on these. Each row has a stand-in value now and a short n
 
 | id | What it is | Stand-in now | How to swap it later | Needs |
 |---|---|---|---|---|
-| `publish` | Putting the site online | Hosting is Vercel (Revnn, 2026-12-21). `vercel.json` asks search engines not to list the site until launch | At launch, delete the `X-Robots-Tag` header from `vercel.json`; set `publish: true` once the GitHub repo is public and has the report form | Revnn's OK |
-| `github-owner` | Who owns the repo | Revnn's personal GitHub account | Transfer the repo to a NAMSA GitHub organisation, then update `owner` and `siteUrl` | A NAMSA GitHub org |
+| `publish` | Putting the site online | Hosting is Vercel (Revnn, 2026-12-21). `vercel.json` asks search engines not to list the site until launch | At launch, delete the `X-Robots-Tag` header from `vercel.json`. Set `publish: true` once the GitHub repo is public; the About page then links to the report form | Revnn's OK |
+| `github-owner` | Who owns the repo | Revnn's personal GitHub account | Transfer the repo to a NAMSA GitHub organisation and reconnect it in Vercel; the build reads the new owner by itself | A NAMSA GitHub org |
 | `site-url` | Public address | On Vercel: the project's own production domain, at the root (`src/config/site.ts` reads `VERCEL_PROJECT_PRODUCTION_URL`). Anywhere else: `https://<owner>.github.io/namsa-site/` | Set `SITE_URL` and `BASE_PATH`, which win over both | Nothing extra |
 | `custom-domain` | The site's own domain | None yet; `namsa.dev` is the plan (Revnn, 2026-12-21) | Buy it, add it to the Vercel project under Settings → Domains, then redeploy; the site picks up the new address by itself | Revnn buys the domain |
 | `root-home` | The `/` page | A simple "new home being built" page linking to mynamsa.org and the hub | Replace it with NAMSA's real home page when moving off Wix | NAMSA home-page content |
@@ -18,10 +18,10 @@ The build never blocks on these. Each row has a stand-in value now and a short n
 | `reviewers` | Who approves bot PRs | Revnn only | Add a CODEOWNERS file and branch protection with more reviewers | Volunteers' GitHub usernames |
 | `pr-permission` | Actions allowed to open PRs | Set by `gh api` at publish; if that fails, the bot opens an issue with a compare link | Settings → Actions → General → allow Actions to create pull requests | Repo admin |
 | `email-alerts` | Email notifications | Off. Calendar feeds, RSS and the weekly digest cover alerts | Turn on a `Notifier` adapter: a free-tier newsletter service or NAMSA Gmail over SMTP (HANDOFF §20) | An account, a secret and a privacy notice |
-| `report-problem` | How students report errors | GitHub issue form plus an email link | A Google Form owned by NAMSA | NAMSA Google account |
+| `report-problem` | How students report errors | GitHub issue form (`.github/ISSUE_TEMPLATE/report-problem.yml`) plus an email link. The About page shows the form link only when `publish` is true | A Google Form owned by NAMSA | NAMSA Google account |
 | `cms` | Editing without Git | Edit JSON/Markdown on GitHub | An open-source Git-based CMS (Decap or Pages CMS) | OAuth or GitHub App setup |
 | `assist` | LLM help on unclear items | `ASSIST_PROVIDER=none` | A local Ollama model (free), or the Claude API if NAMSA gets credits | A computer, or a key |
-| `crawl-blocked` | Pages that block GitHub's runners | Listed under "Manual checks needed" in the bot PR | Try Apify's free plan (the Cal Hacks code) | An account |
+| `crawl-blocked` | Pages the bot cannot read (blocked, robots.txt, or JavaScript only) | Listed under "Manual checks needed" in the bot's pull request and run summary; a published program then says it could not be checked | Try Apify's free plan (the Cal Hacks code) | An account |
 | `analytics` | Visitor stats | None | A privacy-friendly, self-hosted open-source option, if NAMSA wants one | A decision |
 | `translations` | Malay and Mandarin | English only; UI strings kept in one module | Add a locale | Translators |
 | `essays` | Example transfer essays | Section stays generic | Add a contributor's essay with permission | Revnn's call |

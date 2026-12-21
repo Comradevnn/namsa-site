@@ -53,9 +53,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [ ] M4.5 Permissions audit, actions pinned to SHAs, job summaries and `runs.json` (§7.9, §13)
 
 ### M5: Review tooling and docs
-- [ ] M5.1 `docs/reviewer-guide.md` (§9) and `src/content/programs/_template.json`
-- [ ] M5.2 `.github/ISSUE_TEMPLATE/report-problem.yml` (with a warning not to include personal immigration details)
-- [ ] M5.3 `docs/architecture.md` (diagram, data flow, upgrade paths); bring PLACEHOLDERS.md and `npm run placeholders` into sync
+- [x] M5.1 `docs/reviewer-guide.md` (§9) and `src/content/programs/_template.json`
+- [x] M5.2 `.github/ISSUE_TEMPLATE/report-problem.yml` (with a warning not to include personal immigration details)
+- [x] M5.3 `docs/architecture.md` (diagram, data flow, upgrade paths); bring PLACEHOLDERS.md and `npm run placeholders` into sync
 
 ### M6: Publish (only with Revnn's OK, §18)
 - [ ] M6.1 Run `gh auth status`. If signed in, ask the §18 question. If not, record the `publish` placeholder and skip to M7
