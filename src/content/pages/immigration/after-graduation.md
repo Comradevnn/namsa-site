@@ -9,11 +9,9 @@ sources:
   - { label: "USCIS: Optional Practical Training (OPT) for F-1 students", url: "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" }
   - { label: "USCIS: H-1B specialty occupations", url: "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations" }
   - { label: "AIP: $100,000 H-1B fee tracker", url: "https://www.aip.org/research/visa-immigration/h-1b-fee" }
-verify:
-  - "60-day grace period after program or OPT completion. Confirm against 8 CFR 214.2(f)(5)(iv)."
-  - "Cap-gap extension to April 1 of the fiscal year (H-1B modernization rule, effective Jan 17, 2025). Find USCIS's cap-gap page and add it as a source."
-  - "Cap-exempt employers (universities and affiliated nonprofits, nonprofit or government research organizations). Confirm on USCIS's H-1B pages."
-  - "Confirm the USCIS H-1B page URL resolves."
+  - { label: "Study in the States: maintaining status", url: "https://studyinthestates.dhs.gov/students/maintaining-status" }
+  - { label: "USCIS: cap-gap extension of OPT and F-1 status", url: "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students" }
+verify: []
 ---
 
 # After graduation
@@ -30,7 +28,7 @@ Plan this with your DSO a full term before you graduate, because OPT has filing 
 ## From OPT to H-1B: how it works
 - An **employer** files for H-1B on your behalf; you can't apply for it yourself.
 - Most private employers are **"cap-subject"**: they register you in an annual lottery each March. **Since the March 2026 registration, the lottery is weighted by wage level,** so higher offered wages get more entries.
-- Universities and some related nonprofit and research employers are **"cap-exempt"** and can file at any time of year.
+- Universities and some related nonprofit and research employers are **"cap-exempt"**: the annual H-1B cap doesn't apply to them.
 - If your employer files a cap petition for you while you're on OPT, a **"cap-gap" extension** can keep your status and work authorization going until the H-1B starts (generally up to April 1).
 
 ## Fees and policy changes

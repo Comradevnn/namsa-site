@@ -15,10 +15,9 @@ sources:
   - { label: "SEVIS I-901 fee", url: "https://www.fmjfee.com" }
   - { label: "DS-160 online application", url: "https://ceac.state.gov/genniv/" }
   - { label: "CBP: get your I-94", url: "https://i94.cbp.dhs.gov/" }
-verify:
-  - "Travel signature valid 12 months while enrolled, 6 months on OPT. Confirm on ICE's travel page."
-  - "In-person interviews required for most applicants, including renewals, since Sept 2, 2025. Find the State Department's interview-waiver update and add it as a source."
-  - "Confirm the US Embassy KL visas URL resolves; replace it if it has moved. (The travel.state.gov country-of-residence page was confirmed on 2026-12-21, last updated July 15, 2026.)"
+  - { label: "Study in the States: travel signatures on the Form I-20", url: "https://studyinthestates.dhs.gov/schools/report/maintaining-accurate-sevis-records" }
+  - { label: "State Department: interview waiver update (Sept 18, 2025)", url: "https://travel.state.gov/content/travel/en/News/visas-news/interview-waiver-update-sept-18-2025.html" }
+verify: []
 ---
 
 # Travel & visas

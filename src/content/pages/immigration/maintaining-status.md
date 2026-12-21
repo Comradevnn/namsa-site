@@ -9,8 +9,9 @@ sources:
   - { label: "DHS Study in the States: maintaining status", url: "https://studyinthestates.dhs.gov/students/maintaining-status" }
   - { label: "8 CFR 214.2 (F-1 rules are in paragraph (f))", url: "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2" }
   - { label: "CBP: get your I-94", url: "https://i94.cbp.dhs.gov/" }
-verify:
-  - "Each numbered habit below: confirm against Study in the States 'maintaining status' and 8 CFR 214.2(f) (full course of study 12 credits for undergraduates; one online class or 3 credits per term; address changes within 10 days; 60-day grace period). Log the quotes in docs/editor-notes.md."
+  - { label: "USCIS Policy Manual: F-1 full course of study", url: "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3" }
+  - { label: "Study in the States: reporting changes on OPT", url: "https://studyinthestates.dhs.gov/sevp-portal-help/maintain-information/opt-student-reporting-requirements" }
+verify: []
 ---
 
 # F-1 basics: staying in status

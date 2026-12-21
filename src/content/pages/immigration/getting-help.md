@@ -17,10 +17,8 @@ sources:
   - { label: "Immigration Advocates Network: legal services directory", url: "https://www.immigrationadvocates.org/legaldirectory/" }
   - { label: "US DOJ EOIR: list of pro bono legal service providers", url: "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers" }
   - { label: "988 Suicide & Crisis Lifeline", url: "https://988lifeline.org" }
-verify:
-  - "Education Malaysia Washington DC email (em.washingtondc@mohe.gov.my) and the 24/7 hotline (+1 202 375 4396) are copied from NAMSA's own Resources page. Ask NAMSA to confirm before launch."
-  - "NAMSA general email (namsaofficial@gmail.com) is from mynamsa.org/resources. Ask Revnn whether Welfare & Advocacy has its own address."
-  - "Add the USCIS 'avoid scams' page as a source if it resolves (uscis.gov/scams-fraud-and-misconduct/avoid-scams)."
+  - { label: "USCIS: avoid scams", url: "https://www.uscis.gov/avoidscams" }
+verify: []
 ---
 
 # Getting help
@@ -42,7 +40,7 @@ If you get a notice that your **SEVIS record was terminated** or your **visa was
 
 ## Malaysian government support
 - **Embassy of Malaysia, Washington DC** and the **Consulates General in Los Angeles and New York** help Malaysians with consular matters: lost or expiring passports (including emergency travel documents), emergencies, and arrests. Each covers particular states; see the [Embassy's site](https://www.kln.gov.my/web/usa_washington/home) for which office serves you.
-- **Education Malaysia** (part of the Embassy) supports Malaysian students, including sponsored students. NAMSA lists its contact details as em.washingtondc@mohe.gov.my and a 24/7 hotline at +1 (202) 375 4396.
+- **Education Malaysia** (part of the Embassy) supports Malaysian students, including sponsored students. NAMSA lists its email as em.washingtondc@mohe.gov.my. The Embassy of Malaysia in Washington lists +1 (202) 375 4396 as its line for emergencies only.
 - **Register as a Malaysian abroad** through [e-Konsular](https://ekonsular.kln.gov.my/login) or the MyWorldAlert app so the Embassy can reach you in an emergency.
 
 ## NAMSA

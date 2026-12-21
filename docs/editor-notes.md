@@ -75,6 +75,25 @@ Notes for Revnn and future volunteers. Claude Code adds to the "Verification log
 - 2026-12-21 · links · MACEE · changed · label and note no longer claim EducationUSA advising
 - 2026-12-21 · links · Avoid scams · changed · new URL https://www.uscis.gov/avoidscams (old URL was 404)
 
+- 2026-12-21 · after-graduation#1 · https://studyinthestates.dhs.gov/students/maintaining-status · ok · 60-day grace period confirmed ("F students have 60 days after completion of your program."); the (f)(5)(iv) cite in the old note was wrong and isn't used in the copy; source added.
+- 2026-12-21 · after-graduation#2 · https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students · ok · cap-gap to April 1 confirmed; added as a source.
+- 2026-12-21 · after-graduation#3 · https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations · changed · cap-exempt employers confirmed ("are not subject to this numerical cap"); "can file at any time of year" isn't on the page, so it became "the annual H-1B cap doesn't apply to them".
+- 2026-12-21 · after-graduation#4 · https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations · ok · URL resolves; added as a source.
+- 2026-12-21 · getting-help#1 · https://www.kln.gov.my/web/usa_washington/home · changed · the Embassy page lists +1 (202) 375 4396 "(FOR EMERGENCIES ONLY)" as its own line, not an Education Malaysia 24/7 hotline; copy now says so. The Education Malaysia email stays attributed to NAMSA's list; it needs a person to confirm (placeholder `education-malaysia-contacts`).
+- 2026-12-21 · getting-help#2 · https://www.mynamsa.org/resources · needs a person · the general email stays; whether Welfare & Advocacy has its own address is placeholder `welfare-contact`.
+- 2026-12-21 · getting-help#3 · https://www.uscis.gov/avoidscams · changed · the old avoid-scams URL is 404; the current USCIS page added as a source.
+- 2026-12-21 · maintaining-status#1 · https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3 · ok · 12 credits for undergraduates ("Undergraduate study at a college or university consisting of at least 12 semester or quarter hours") and the one-class/three-credit online limit confirmed; 10-day reporting confirmed at https://studyinthestates.dhs.gov/sevp-portal-help/maintain-information/opt-student-reporting-requirements ("International students must report the following changes to their DSO or via the SEVP Portal within 10 days"); 60-day grace period as above. Sources added.
+- 2026-12-21 · transferring-schools#1 · https://www.ice.gov/sevis/f1-transfers · changed · ICE: "The student must start attending classes within five months of the last day he or she attended classes"; copy now measures from the last day attended.
+- 2026-12-21 · transferring-schools#2 · https://www.ice.gov/sevis/f1-transfers · ok · 15 days after the program start date confirmed; ICE page added as a source.
+- 2026-12-21 · travel-and-visas#1 · https://studyinthestates.dhs.gov/schools/report/maintaining-accurate-sevis-records · ok · one year while studying and six months on post-completion OPT; added as a source.
+- 2026-12-21 · travel-and-visas#2 · https://travel.state.gov/content/travel/en/News/visas-news/interview-waiver-update-sept-18-2025.html · ok (source only) · the copy gives no exact date; the State Department update (Sept 18, 2025, from the search index; travel.state.gov blocks bots) added as a source. The in-person-interview fact matches the 2026-12-21 policy check (HANDOFF §19).
+- 2026-12-21 · travel-and-visas#3 · https://my.usembassy.gov/visas/ · ok (blocks bots) · kept; listed for the link checker's exclusions.
+- 2026-12-21 · working-on-f1#1 · 8 CFR 214.2(f)(9)(i) (eCFR) · ok · "Employment authorized under this paragraph (f)(9)(i) must not exceed 20 hours a week while school is in session".
+- 2026-12-21 · working-on-f1#2 · https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/curricular-practical-training-cpt · ok · full academic year first; "One year of full-time CPT eliminates a student's eligibility for OPT."; source added.
+- 2026-12-21 · working-on-f1#3 · https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt · ok · 12 months per level, 30 days after the DSO recommendation, "It cannot be more than 60 days after the Program End Date."; source added.
+- 2026-12-21 · working-on-f1#4 · https://studyinthestates.dhs.gov/stem-opt-frequently-asked-questions · ok · E-Verify and Form I-983 confirmed; 24 months on the STEM OPT Hub; source added.
+- 2026-12-21 · working-on-f1#5 · USCIS OPT page and STEM OPT Hub · ok · both resolve.
+
 ### Link-checker notes
 Sites that block bots; exclusion candidates for M4.3:
 - ecfr.gov

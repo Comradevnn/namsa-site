@@ -14,7 +14,7 @@ The build never blocks on these. Each row has a stand-in value now and a short n
 | `contact-email` | General contact | namsaofficial@gmail.com (from mynamsa.org) | A NAMSA-domain address later | NAMSA decision |
 | `welfare-contact` | Welfare & Advocacy contact on Getting help | namsaofficial@gmail.com | A dedicated address | Revnn |
 | `pillar-contacts` | Six pathway points of contact | "To be announced" | Set `contact` in each page's frontmatter | Pillar reps' names |
-| `education-malaysia-contacts` | Education Malaysia email and 24/7 hotline | Copied from mynamsa.org/resources | Confirm with NAMSA or the Embassy, then delete this row | One confirmation |
+| `education-malaysia-contacts` | Education Malaysia email and 24/7 hotline | Email copied from mynamsa.org/resources; the phone number is the Embassy's emergencies-only line (kln.gov.my, checked 2026-12-21) | Confirm with NAMSA or the Embassy, then delete this row | One confirmation |
 | `reviewers` | Who approves bot PRs | Revnn only | Add a CODEOWNERS file and branch protection with more reviewers | Volunteers' GitHub usernames |
 | `pr-permission` | Actions allowed to open PRs | Set by `gh api` at publish; if that fails, the bot opens an issue with a compare link | Settings → Actions → General → allow Actions to create pull requests | Repo admin |
 | `email-alerts` | Email notifications | Off. Calendar feeds, RSS and the weekly digest cover alerts | Turn on a `Notifier` adapter: a free-tier newsletter service or NAMSA Gmail over SMTP (HANDOFF §20) | An account, a secret and a privacy notice |

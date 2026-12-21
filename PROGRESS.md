@@ -15,7 +15,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M0.4 `src/config/site.ts` with every placeholder from PLACEHOLDERS.md; `npm run placeholders`; base-path helper and rehype link-prefix plugin (§8, §14) (e6b63c4)
 
 ### M1: Content site
-- [~] claimed: source-checker 2026-12-21 · M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md`
+- [x] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md` (146dff5 and the next commit)
 - [ ] M1.2 Design tokens from `brand.json`; layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11)
 - [ ] M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
 - [ ] M1.4 Six pathway pages

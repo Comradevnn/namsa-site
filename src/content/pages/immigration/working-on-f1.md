@@ -11,12 +11,10 @@ sources:
   - { label: "Study in the States: STEM OPT Hub", url: "https://studyinthestates.dhs.gov/stem-opt-hub" }
   - { label: "Presidents' Alliance: CPT litigation", url: "https://www.presidentsalliance.org/cpt-litigation/" }
   - { label: "Federal Register: proposed OPT fees (Oct 8, 2026)", url: "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees" }
-verify:
-  - "On-campus: up to 20 hours a week while school is in session, full-time during official breaks. Confirm against 8 CFR 214.2(f)(9)(i) or Study in the States."
-  - "CPT: integral part of the curriculum; generally after one full academic year; 12+ months of full-time CPT removes OPT eligibility. Confirm against 8 CFR 214.2(f)(10)(i)."
-  - "OPT: up to 12 months per degree level; filing window up to 90 days before and 60 days after the program end date; file within 30 days of the DSO recommendation; 90-day unemployment limit (150 days with STEM OPT). Confirm against 8 CFR 214.2(f)(10)–(11) and the USCIS OPT page."
-  - "STEM OPT: 24 months; E-Verify employer; Form I-983. Confirm on the STEM OPT Hub."
-  - "Confirm the USCIS OPT page URL and the STEM OPT Hub URL resolve."
+  - { label: "Study in the States: CPT", url: "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/curricular-practical-training-cpt" }
+  - { label: "Study in the States: F-1 OPT", url: "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt" }
+  - { label: "Study in the States: STEM OPT FAQ", url: "https://studyinthestates.dhs.gov/stem-opt-frequently-asked-questions" }
+verify: []
 ---
 
 # Working on F-1
