@@ -9,7 +9,7 @@ import Icon from "./Icon.astro";
 import AddToCalendar from "./AddToCalendar.astro";
 import { withBase } from "../lib/paths";
 import { formatDate, isoDay, relativeDays } from "../lib/dates";
-import { itemToData, toItem, applicationStatusText } from "../lib/program-directory";
+import { itemToData, nextDeadline, toItem, applicationStatusText } from "../lib/program-directory";
 import type { Program } from "../lib/schemas";
 import type { CheckView } from "../lib/display-rule";
 
@@ -23,6 +23,7 @@ interface Props {
 }
 const { program, check, pathway, today } = Astro.props;
 const item = toItem(program, today);
+const next = nextDeadline(program.deadlines, today);
 const slug = encodeURIComponent(program.slug);
 const href = withBase(`/resources/programs/?p=${slug}#p-${slug}`);
 const money = [
@@ -37,10 +38,15 @@ const showStatus = program.applicationStatus !== "unknown";
     {item.kind === "date" ? (
       <>
         <time class="mono date" datetime={isoDay(item.nextDate)}>{formatDate(item.nextDate)}</time>
-        <span class="rel">{relativeDays(item.nextDate, today)}</span>
+        <span class="rel" data-rel={isoDay(item.nextDate)}>{relativeDays(item.nextDate, today)}</span>
       </>
     ) : item.kind === "rolling" ? (
       <span class="date-text">Rolling</span>
+    ) : next.kind === "none" && next.passed ? (
+      <>
+        <span class="date-text">Last date passed</span>
+        <time class="mono rel" datetime={next.passed}>{formatDate(next.passed)}</time>
+      </>
     ) : (
       <span class="date-text">No date listed</span>
     )}

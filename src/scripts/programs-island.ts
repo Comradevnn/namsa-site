@@ -2,6 +2,8 @@
 // facts in a drawer. The page works without it (every row is in the HTML and every fact is in a
 // <details>); the filters stay hidden until this script reveals them. Row data comes from the
 // `data-*` attributes the page wrote, and the rules come from lib/program-directory.ts.
+import "./relative-dates";
+import { localDay } from "../lib/dates";
 import {
   DEFAULT_FILTERS,
   countLabel,
@@ -30,7 +32,8 @@ function setupFilters(results: HTMLElement) {
   const flat = document.getElementById("flat-list");
   if (!wrapper || !form || !count || !noMatch || !groups || !flat) return;
 
-  const today = results.dataset.today ?? "";
+  // The visitor's own day, so "within 30 days" is right however old the build is.
+  const today = localDay();
   const rows: Row[] = [...results.querySelectorAll<HTMLElement>("article.program-row")].flatMap((article) => {
     const li = article.closest("li");
     return li ? [{ item: itemFromData(article.dataset), li }] : [];

@@ -1,5 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { publishedPrograms } from "./content";
 
 const URL = "/namsa-site/resources/programs/";
 
@@ -9,8 +10,9 @@ async function clean(page: Page) {
   expect(results.violations.filter((v) => v.impact === "serious" || v.impact === "critical")).toEqual([]);
 }
 
-// No program is published yet, so the real page is the honest empty state.
+// Until the first program is approved, the real page is the honest empty state.
 test("programs directory: empty state with the six pathways", async ({ page }) => {
+  test.skip(publishedPrograms.length > 0, "programs are published");
   await page.goto(URL);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Programs");
   await expect(page.getByText("Programs appear here once a NAMSA volunteer has checked each one")).toBeVisible();
@@ -22,6 +24,14 @@ test("programs directory: empty state with the six pathways", async ({ page }) =
   await expect(page.locator("#result-count")).toHaveCount(0);
   await expect(page.getByRole("search", { name: "Filter programs" })).toBeHidden();
   await expect(page.getByText("Sample programs for design review")).toHaveCount(0);
+  await clean(page);
+});
+
+test("programs directory: every published program is listed", async ({ page }) => {
+  test.skip(publishedPrograms.length === 0, "nothing is published yet");
+  await page.goto(URL);
+  await expect(page.locator("article.program-row")).toHaveCount(publishedPrograms.length);
+  await expect(page.locator("article.program-row .elig-badge.compact .elig-check")).toHaveCount(publishedPrograms.length);
   await clean(page);
 });
 

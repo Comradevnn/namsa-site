@@ -57,10 +57,10 @@ const directory = withBase("/resources/programs/");
     </p>
   )}
   <p class="feeds">
-    <a href={withBase("/resources/calendar/all.ics")}>
+    {/* The Subscribe page, not the file: importing a file once would miss every later change of date. */}
+    <a href={withBase("/resources/subscribe/#feed-addresses")}>
       <Icon name="calendar" size={18} /> Add all deadlines to your calendar
     </a>
-    <a href={withBase("/resources/subscribe/")}>How calendar feeds work</a>
   </p>
 </section>
 

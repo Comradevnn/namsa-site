@@ -1,6 +1,6 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
-import fs from "node:fs";
+import { policies, updates } from "./content";
 
 const BASE = "/namsa-site/resources/";
 const sizes = [
@@ -14,20 +14,14 @@ async function serious(page: Page) {
 }
 
 // Whatever is really unpublished must never show, as volunteers publish items one by one.
-const read = <T>(dir: string): T[] =>
-  fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith(".json"))
-    .map((f) => JSON.parse(fs.readFileSync(`${dir}/${f}`, "utf8")) as T);
-const drafts = read<{ title: string; published: boolean }>("src/content/policy").filter((p) => !p.published);
-const logged = read("src/content/updates").length;
+const drafts = policies.filter((p) => !p.published);
 
 for (const size of sizes) {
   test(`updates page at ${size.width}x${size.height}`, async ({ page }) => {
     await page.setViewportSize(size);
     await page.goto(BASE + "updates/");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Updates");
-    if (logged === 0) {
+    if (updates.length === 0) {
       await expect(
         page.getByText("Nothing has changed yet. Approved changes will be listed here with their date and source."),
       ).toBeVisible();

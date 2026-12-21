@@ -41,11 +41,12 @@ export function selectPublished(programs: Program[], checks: ChecksFile): Publis
 export type NextDeadline =
   | { kind: "date"; date: string; label: string }
   | { kind: "rolling" }
-  | { kind: "none" };
+  /** `passed` is the latest dated deadline that is over, when there is one. */
+  | { kind: "none"; passed?: string };
 
 /**
  * The earliest dated deadline on or after `today`. With none, "rolling" when a deadline is rolling,
- * otherwise "none". Past dates are skipped.
+ * otherwise "none" with the date that passed last. A deadline counts until its own day is over.
  */
 export function nextDeadline(deadlines: Program["deadlines"], today: string | Date): NextDeadline {
   const todayIso = isoDay(today);
@@ -55,7 +56,9 @@ export function nextDeadline(deadlines: Program["deadlines"], today: string | Da
     if (best === undefined || d.date < best.date) best = { date: d.date, label: d.label };
   }
   if (best) return { kind: "date", ...best };
-  return deadlines.some((d) => d.rolling) ? { kind: "rolling" } : { kind: "none" };
+  if (deadlines.some((d) => d.rolling)) return { kind: "rolling" };
+  const passed = deadlines.flatMap((d) => d.date ?? []).sort().at(-1);
+  return passed === undefined ? { kind: "none" } : { kind: "none", passed };
 }
 
 /** What the filters and sorts need to know about one program. */

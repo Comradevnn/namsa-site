@@ -3,6 +3,7 @@
 // state) and the two next steps, "Add to calendar" and "Official page". Used by the hub home's deadline
 // panel and by "Programs in this pathway". Pass only programs that passed the display rule.
 import EligibilityBadge from "./EligibilityBadge.astro";
+import AddToCalendar from "./AddToCalendar.astro";
 import Icon from "./Icon.astro";
 import { withBase } from "../lib/paths";
 import { formatDate, isoDay, relativeDays } from "../lib/dates";
@@ -27,7 +28,12 @@ const { program, check, deadline, today } = Astro.props;
     {deadline.kind === "date" ? (
       <>
         <time class="mono date" datetime={isoDay(deadline.date)}>{formatDate(deadline.date)}</time>
-        <span class="rel">{relativeDays(deadline.date, today)}</span>
+        <span class="rel" data-rel={isoDay(deadline.date)}>{relativeDays(deadline.date, today)}</span>
+      </>
+    ) : deadline.kind === "none" && deadline.passed ? (
+      <>
+        <span class="no-date">Last date passed</span>
+        <time class="mono rel" datetime={deadline.passed}>{formatDate(deadline.passed)}</time>
       </>
     ) : (
       <span class="no-date">{deadline.kind === "rolling" ? "Rolling" : "No date listed"}</span>
@@ -37,18 +43,13 @@ const { program, check, deadline, today } = Astro.props;
     <a class="prog" href={withBase(programRoute(program.slug))}>{program.name}</a>
     <span class="sub">{deadline.kind === "date" ? `${deadline.label} · ${program.org}` : program.org}</span>
     <EligibilityBadge f1={program.f1} officialUrl={program.officialUrl} check={check} showQuote={false} compact={true} />
-    <p class="steps">
-      {deadline.kind === "date" && (
-        <a href={withBase(`/resources/calendar/programs/${encodeURIComponent(program.slug)}.ics`)}>
-          <Icon name="calendar" size={16} />
-          <span>Add to calendar<span class="visually-hidden">: {program.name}</span></span>
-        </a>
-      )}
-      <a href={program.officialUrl} rel="noopener">
+    <div class="steps">
+      <AddToCalendar program={program} today={today} />
+      <a class="official" href={program.officialUrl} rel="noopener">
         <span>Official page<span class="visually-hidden">: {program.name}</span></span>
         <Icon name="external" size={14} />
       </a>
-    </p>
+    </div>
   </div>
 </li>
 
@@ -100,12 +101,12 @@ const { program, check, deadline, today } = Astro.props;
   .steps {
     display: flex;
     flex-wrap: wrap;
+    align-items: flex-start;
     gap: 0 var(--s-4);
-    margin: 0;
     font-size: var(--fs-sm);
     font-weight: 650;
   }
-  .steps a {
+  .official {
     display: inline-flex;
     align-items: center;
     gap: 6px;

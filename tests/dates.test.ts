@@ -1,5 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { addDays, daysBetween, formatDate, isoDay, relativeDays } from "../src/lib/dates";
+import { addDays, daysBetween, formatDate, isoDay, lastUsDay, localDay, relativeDays } from "../src/lib/dates";
+
+describe("today", () => {
+  it("is still the deadline day on its last evening anywhere in the US", () => {
+    expect(lastUsDay(new Date("2027-02-02T00:10:00Z"))).toBe("2027-02-01"); // 7:10 pm in New York on 1 Feb
+    expect(lastUsDay(new Date("2027-02-02T09:59:00Z"))).toBe("2027-02-01"); // 11:59 pm in Honolulu
+    expect(lastUsDay(new Date("2027-02-02T10:00:00Z"))).toBe("2027-02-02");
+  });
+  it("is the visitor's own calendar day in the browser", () => {
+    expect(localDay(new Date(2027, 0, 5, 23, 59))).toBe("2027-01-05");
+  });
+});
 
 describe("formatDate", () => {
   it("formats a YYYY-MM-DD string without a leading zero", () => {

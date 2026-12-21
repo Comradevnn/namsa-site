@@ -47,7 +47,7 @@ const money = [
                 {d.date !== null ? (
                   <span class="dl-when">
                     <time class="mono" datetime={isoDay(d.date)}>{formatDate(d.date)}</time>
-                    <span class="rel">{relativeDays(d.date, today)}</span>
+                    <span class="rel" data-rel={isoDay(d.date)}>{relativeDays(d.date, today)}</span>
                   </span>
                 ) : (
                   <span class="dl-when">{d.rolling ? "Rolling" : "No date given"}</span>

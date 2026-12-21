@@ -102,8 +102,8 @@ describe("policySchema", () => {
   it("rejects summary over 700, bad status, and published without verifiedAt", () => {
     expect(policySchema.safeParse({ ...policy, summary: "x".repeat(701) }).success).toBe(false);
     expect(policySchema.safeParse({ ...policy, status: "maybe" }).success).toBe(false);
-    expect(policySchema.safeParse({ ...policy, published: true }).success).toBe(false);
-    expect(policySchema.safeParse({ ...policy, published: true, verifiedAt: "2026-12-01" }).success).toBe(true);
+    expect(policySchema.safeParse({ ...policy, needsVerification: false, published: true }).success).toBe(false);
+    expect(policySchema.safeParse({ ...policy, needsVerification: false, published: true, verifiedAt: "2026-12-01" }).success).toBe(true);
   });
   it("rejects a bad timeline date and unknown keys", () => {
     expect(policySchema.safeParse({ ...policy, timeline: [{ date: "Aug 2025", event: "x", sourceUrl: null }] }).success).toBe(false);
@@ -145,5 +145,21 @@ describe("machine state", () => {
     expect(runsFileSchema.safeParse(Array(20).fill(run)).success).toBe(true);
     expect(runsFileSchema.safeParse(Array(21).fill(run)).success).toBe(false);
     expect(runsFileSchema.safeParse([{ ...run, stream: "x" }]).success).toBe(false);
+  });
+});
+
+describe("what may be published", () => {
+  const ready = { ...policy, published: true, needsVerification: false, verifiedAt: "2026-12-01" };
+  it("takes a checked policy item with an official source", () => {
+    expect(policySchema.safeParse(ready).success).toBe(true);
+  });
+  it("refuses one that still needs verification or has no official source", () => {
+    expect(policySchema.safeParse({ ...ready, needsVerification: true }).success).toBe(false);
+    expect(policySchema.safeParse({ ...ready, officialSources: [] }).success).toBe(false);
+  });
+  it("refuses links that aren't web addresses", () => {
+    for (const officialUrl of ["javascript:alert(1)", "data:text/html,x", "file:///etc/passwd"]) {
+      expect(programSchema.safeParse({ ...program, officialUrl }).success).toBe(false);
+    }
   });
 });

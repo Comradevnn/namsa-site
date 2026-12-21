@@ -40,7 +40,8 @@ const yamlDate = z.union([
   isoDateString.transform((s) => new Date(`${s}T00:00:00Z`)),
 ]);
 
-const url = z.url();
+/** These become links, so only web addresses pass (never `javascript:` or `data:`). */
+const url = z.url({ protocol: /^https?$/ });
 const labelledLink = z.strictObject({ label: z.string().min(1), url });
 
 export const pageSchema = z.strictObject({
@@ -145,6 +146,7 @@ export const policySchema = z
     if (p.published && !p.verifiedAt) ctx.addIssue({ code: "custom", path: ["verifiedAt"], message: "verifiedAt is required when published is true" });
     // HANDOFF §6: "whatToDo" always routes to the DSO. Enforced for anything published.
     if (p.published && !/\bDSO\b/.test(p.whatToDo)) ctx.addIssue({ code: "custom", path: ["whatToDo"], message: "whatToDo must send students to their DSO when published is true" });
+    if (p.published && p.needsVerification) ctx.addIssue({ code: "custom", path: ["needsVerification"], message: "needsVerification must be false when published is true" });
     // HANDOFF §2.2: every policy item shows its source link.
     if (p.published && p.officialSources.length === 0) ctx.addIssue({ code: "custom", path: ["officialSources"], message: "an official source is required when published is true" });
   });

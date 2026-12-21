@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { publishedPolicies } from "./content";
 
 const BASE = "/namsa-site/resources/immigration/";
 const pages = [
@@ -82,7 +83,7 @@ test("landing puts the tracker and the links directory under their own headings"
   await expect(
     changing.getByRole("heading", { name: "Policy tracker", exact: true }),
   ).toBeVisible();
-  await expect(
+  if (publishedPolicies.length === 0) await expect(
     changing.getByText(
       "No policy items are published yet. Each one appears here after a NAMSA volunteer has checked it against its official sources.",
     ),

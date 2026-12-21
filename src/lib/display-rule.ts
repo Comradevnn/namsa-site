@@ -60,8 +60,8 @@ export function programCheck(program: ProgramFields, state: CheckState | undefin
         ? view("unreachable", "Couldn't check automatically. Use the official page.", undefined, "", true)
         : view("unreachable", "Couldn't check automatically since ", since, ". Use the official page.", true);
     }
-    if (seen !== undefined) {
-      return view("checked", "Checked ", state.lastOkAt ?? state.lastFetchedAt, "", false);
+    if (seen !== undefined && state.lastOkAt !== undefined) {
+      return view("checked", "Checked ", state.lastOkAt, "", false);
     }
   }
 

@@ -3,8 +3,9 @@
 // characters before it reaches a line of the calendar.
 //
 // A static build has no memory of the last feed, so SEQUENCE is the number of whole days from
-// 2026-01-01 to the program's `verifiedAt` (never below 0): it rises each time a volunteer approves
-// a change. DTSTAMP is `verifiedAt` at 00:00:00Z, so the same data always gives the same bytes.
+// 2026-01-01 to the program's `verifiedAt` (never below 0): it rises when a volunteer approves a change
+// on a later day. DTSTAMP is the build time, so a second change on one day, or a new checked line, still
+// reads as the newer copy.
 import { addDays, daysBetween, isoDay } from "./dates";
 import { F1_TEXT } from "./f1-text";
 import type { PublishedProgram } from "./program-directory";
@@ -12,6 +13,8 @@ import type { PublishedProgram } from "./program-directory";
 const UID_DOMAIN = "namsa-resource-hub";
 const SEQUENCE_EPOCH = "2026-01-01";
 const LINE_OCTETS = 75;
+/** RFC 5545 §3.6 wants at least one component, so a calendar with no event yet carries a time zone. */
+const UTC_ZONE = ["BEGIN:VTIMEZONE", "TZID:Etc/UTC", "BEGIN:STANDARD", "DTSTART:19700101T000000", "TZOFFSETFROM:+0000", "TZOFFSETTO:+0000", "TZNAME:UTC", "END:STANDARD", "END:VTIMEZONE"];
 
 /** A TEXT value (RFC 5545 §3.3.11): control characters removed, then \ ; , and newline escaped. */
 export function escapeText(value: string): string {
@@ -80,7 +83,7 @@ export function deadlineUids(slug: string, deadlines: { label: string }[]): stri
 
 const compact = (isoDate: string) => isoDate.replaceAll("-", "");
 
-function events({ program, check }: PublishedProgram): { sort: string; lines: string[] }[] {
+function events({ program, check }: PublishedProgram, stamp: string): { sort: string; lines: string[] }[] {
   const uids = deadlineUids(program.slug, program.deadlines);
   const verified = program.verifiedAt ?? SEQUENCE_EPOCH;
   return program.deadlines.flatMap((deadline, i) => {
@@ -103,7 +106,7 @@ function events({ program, check }: PublishedProgram): { sort: string; lines: st
         lines: [
           "BEGIN:VEVENT",
           `UID:${uid}`,
-          `DTSTAMP:${compact(isoDay(verified))}T000000Z`,
+          `DTSTAMP:${stamp}`,
           `SEQUENCE:${Math.max(0, daysBetween(SEQUENCE_EPOCH, verified))}`,
           `DTSTART;VALUE=DATE:${compact(date)}`,
           `DTEND;VALUE=DATE:${compact(addDays(date, 1))}`,
@@ -122,7 +125,9 @@ function events({ program, check }: PublishedProgram): { sort: string; lines: st
  * A whole calendar. `name` is what the feed is called, e.g. "Summer Programs". Pass only published
  * programs (`loadLive().programs`). Every dated deadline becomes an all-day event, past ones too.
  */
-export function buildCalendar(name: string, programs: PublishedProgram[]): string {
+export function buildCalendar(name: string, programs: PublishedProgram[], now: Date = new Date()): string {
+  const stamp = now.toISOString().replace(/[-:]|\.\d+/g, "");
+  const blocks = programs.flatMap((p) => events(p, stamp)).sort((a, b) => (a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : 0));
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
@@ -132,10 +137,7 @@ export function buildCalendar(name: string, programs: PublishedProgram[]): strin
     `X-WR-CALNAME:${escapeText(`NAMSA deadlines: ${name}`)}`,
     "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
     "X-PUBLISHED-TTL:PT12H",
-    ...programs
-      .flatMap(events)
-      .sort((a, b) => (a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : 0))
-      .flatMap((e) => e.lines),
+    ...(blocks.length > 0 ? blocks.flatMap((e) => e.lines) : UTC_ZONE),
     "END:VCALENDAR",
   ];
   return lines.map(foldLine).join("\r\n") + "\r\n";

@@ -43,8 +43,8 @@ describe("nextDeadline", () => {
     const r = nextDeadline([d("2027-01-01"), d("2027-03-01"), d("2027-01-20"), d("2027-02-01")], TODAY);
     expect(r).toEqual({ kind: "date", date: "2027-01-20", label: "L" });
   });
-  it("skips every past date", () => {
-    expect(nextDeadline([d("2026-12-01")], TODAY)).toEqual({ kind: "none" });
+  it("skips every past date and says which one passed last", () => {
+    expect(nextDeadline([d("2026-12-01"), d("2026-11-01")], TODAY)).toEqual({ kind: "none", passed: "2026-12-01" });
   });
   it("falls back to rolling, and ignores null dates", () => {
     expect(nextDeadline([d(null, true), d("2026-01-01")], TODAY)).toEqual({ kind: "rolling" });

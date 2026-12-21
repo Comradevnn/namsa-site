@@ -2,7 +2,7 @@
 // This is the only place pages and feeds get them from: each list has already been through the display
 // rule (HANDOFF §6), so nothing a volunteer hasn't approved can reach a page, a feed or a calendar.
 import { getCollection } from "astro:content";
-import { isoDay } from "./dates";
+import { lastUsDay } from "./dates";
 import { selectPolicies, type PublishedPolicy } from "./policy";
 import { selectPublished, type PublishedProgram } from "./program-directory";
 import type { PILLARS } from "./schemas";
@@ -20,7 +20,7 @@ export interface Pathway {
 }
 
 export interface LiveData {
-  /** The build day, "YYYY-MM-DD". */
+  /** The day the site was built, in the last US time zone ("YYYY-MM-DD"). */
   today: string;
   programs: PublishedProgram[];
   policies: PublishedPolicy[];
@@ -32,7 +32,7 @@ export interface LiveData {
 }
 
 export async function loadLive(): Promise<LiveData> {
-  const today = isoDay(new Date());
+  const today = lastUsDay();
   let programs = (await getCollection("programs")).map((e) => e.data);
   let policies = (await getCollection("policy")).map((e) => e.data);
   let updates = (await getCollection("updates")).map((e) => e.data);

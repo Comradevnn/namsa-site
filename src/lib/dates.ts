@@ -22,6 +22,19 @@ export function isoDay(value: string | Date): string {
   return toUtcDay(value).toISOString().slice(0, 10);
 }
 
+/**
+ * The day it is in Hawaii, the last US time zone to reach midnight. A build uses it as "today", so a
+ * deadline stays listed until its day is over everywhere in the US.
+ */
+export function lastUsDay(now: Date = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Pacific/Honolulu", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+}
+
+/** The day on the visitor's own calendar. */
+export function localDay(now: Date = new Date()): string {
+  return [now.getFullYear(), String(now.getMonth() + 1).padStart(2, "0"), String(now.getDate()).padStart(2, "0")].join("-");
+}
+
 /** Whole days from `from` to `to` (negative when `to` is earlier). */
 export function daysBetween(from: string | Date, to: string | Date): number {
   return Math.round((toUtcDay(to).getTime() - toUtcDay(from).getTime()) / DAY_MS);

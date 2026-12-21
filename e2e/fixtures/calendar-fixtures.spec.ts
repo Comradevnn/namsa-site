@@ -31,3 +31,10 @@ for (const size of [
     expect(results.violations.filter((v) => v.impact === "serious" || v.impact === "critical")).toEqual([]);
   });
 }
+
+test("the drawer's own copy of \"Add to calendar\" works", async ({ page }) => {
+  await page.goto(`${URL}?p=example-summer-session`);
+  const control = page.getByRole("dialog").locator(".add-cal");
+  await control.locator("summary").click();
+  await expect(control.getByRole("link", { name: /^Subscribe \(keeps up with changes\)/ })).toBeVisible();
+});

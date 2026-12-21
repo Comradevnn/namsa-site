@@ -84,11 +84,11 @@ describe("buildCalendar", () => {
     expect(after.map((e) => value(e, "uid")).sort()).toEqual([...before].sort());
   });
 
-  it("derives SEQUENCE and DTSTAMP from verifiedAt, so the same data gives the same bytes", () => {
-    const at = (verifiedAt: string) => buildCalendar("x", [withProgram({ verifiedAt })]);
+  it("takes SEQUENCE from verifiedAt and DTSTAMP from the build, so any later copy reads as newer", () => {
+    const at = (verifiedAt: string, now = "2026-12-21T07:30:00.123Z") => buildCalendar("x", [withProgram({ verifiedAt })], new Date(now));
     expect(at("2026-12-01")).toBe(at("2026-12-01"));
     expect(at("2026-12-01")).toContain("\r\nSEQUENCE:334\r\n");
-    expect(at("2026-12-01")).toContain("\r\nDTSTAMP:20261201T000000Z\r\n");
+    expect(at("2026-12-01")).toContain("\r\nDTSTAMP:20261221T073000Z\r\n");
     expect(at("2026-12-02")).toContain("\r\nSEQUENCE:335\r\n");
     expect(at("2025-06-01")).toContain("\r\nSEQUENCE:0\r\n");
   });
@@ -127,6 +127,8 @@ describe("buildCalendar", () => {
     expect(ics.startsWith("BEGIN:VCALENDAR\r\n")).toBe(true);
     expect(ics.endsWith("END:VCALENDAR\r\n")).toBe(true);
     expect(eventsOf(ics)).toHaveLength(0);
+    // RFC 5545 §3.6: at least one component, and it must parse.
+    expect(new ICAL.Component(ICAL.parse(ics)).getAllSubcomponents().map((c) => c.name)).toEqual(["vtimezone"]);
   });
 
   it("never holds a draft or archived program", () => {

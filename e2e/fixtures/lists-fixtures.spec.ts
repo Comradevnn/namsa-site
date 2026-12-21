@@ -23,6 +23,15 @@ for (const [name, path, anchor] of [
   }
 }
 
+test("hints follow the visitor's own day, not the build's", async ({ page }) => {
+  await page.goto("/namsa-site/resources/");
+  const hint = page.locator(".program-line [data-rel]").first();
+  const date = (await hint.getAttribute("data-rel"))!;
+  await page.clock.setFixedTime(new Date(`${date}T12:00:00`));
+  await page.reload();
+  await expect(hint).toHaveText("today");
+});
+
 test("the pathway list is in the page's contents", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/namsa-site/resources/pathways/undergraduate-research/");

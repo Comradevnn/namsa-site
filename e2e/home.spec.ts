@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { publishedPolicies, publishedPrograms, updates } from "./content";
 
 const sizes = [
   { width: 1440, height: 900 },
@@ -26,15 +27,14 @@ for (const size of sizes) {
     );
 
     await expect(page.getByRole("heading", { name: "Deadlines in the next 60 days" })).toBeVisible();
-    await expect(page.getByText("No deadlines to show yet.")).toBeVisible();
+    if (publishedPrograms.length === 0) await expect(page.getByText("No deadlines to show yet.")).toBeVisible();
     await expect(
       page.getByRole("link", { name: "Add all deadlines to your calendar" }),
     ).toBeVisible();
-    await expect(page.getByRole("link", { name: "How calendar feeds work" })).toBeVisible();
-    await expect(page.getByText("Nothing has changed yet.")).toBeVisible();
-    await expect(
-      page.getByText("Policy items appear here once a NAMSA volunteer has reviewed them."),
-    ).toBeVisible();
+    if (updates.length === 0) await expect(page.getByText("Nothing has changed yet.")).toBeVisible();
+    if (publishedPolicies.length === 0) {
+      await expect(page.getByText("Policy items appear here once a NAMSA volunteer has reviewed them.")).toBeVisible();
+    }
     await expect(
       page.getByRole("heading", { name: "Get deadlines in your calendar" }),
     ).toBeVisible();

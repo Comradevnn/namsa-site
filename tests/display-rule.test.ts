@@ -25,6 +25,12 @@ describe("programCheck: never rendered unless published", () => {
 });
 
 describe("programCheck: the display rule", () => {
+  it("a matching hash with no successful check on record never reads as checked", () => {
+    const { lastOkAt: _never, ...failed } = state({ consecutiveFailures: 1, httpStatus: 503 });
+    expect(programCheck(published, failed)!.text).toBe("Reviewed 2 Nov 2026. Not checked automatically yet.");
+    void _never;
+  });
+
   it("evidence matches the approved hash → Checked <lastOkAt>", () => {
     const v = programCheck(published, state())!;
     expect(v.kind).toBe("checked");

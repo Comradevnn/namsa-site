@@ -116,7 +116,7 @@ describe("DeadlineList", () => {
   it("says so plainly when nothing is approved yet and keeps the calendar links", async () => {
     const html = await list([make("d", { status: "draft" })]);
     expect(html).toContain("No deadlines to show yet. Deadlines appear here once NAMSA volunteers approve the first program checks.");
-    expect(html).toContain("/resources/calendar/all.ics");
+    expect(html).toContain("Add all deadlines to your calendar");
     expect(html).toContain("/resources/subscribe/");
   });
 });
