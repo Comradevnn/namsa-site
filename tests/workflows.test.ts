@@ -60,3 +60,16 @@ it("gives each job only the write access it uses", () => {
     "links.yml/report": ["issues"],
   });
 });
+
+it("runs on the timetable in HANDOFF §7.1, and by hand", () => {
+  const crons = Object.fromEntries(workflows.map(({ name, text }) => [name, [...text.matchAll(/^ {4}- cron: "([^"]+)"/gm)].map((m) => m[1])]).filter(([, c]) => c!.length > 0));
+  expect(crons).toEqual({ "check-programs.yml": ["0 15 * * 1"], "links.yml": ["0 9 * * 4"], "watch-policy.yml": ["0 14 * * *"] });
+  for (const name of Object.keys(crons)) expect(workflows.find((w) => w.name === name)!.text, name).toMatch(/^ {2}workflow_dispatch:$/m);
+});
+
+it("keeps every scheduled workflow switched on", () => {
+  const scheduled = workflows.filter((w) => /^ {2}schedule:$/m.test(w.text)).map((w) => w.name);
+  const keepalive = workflows.find((w) => w.name === "watch-policy.yml")!.text;
+  expect(scheduled.length).toBeGreaterThan(0);
+  for (const name of scheduled) expect(keepalive).toMatch(new RegExp(`for w in [^;]*\\b${name.replace(".", "\\.")}`));
+});

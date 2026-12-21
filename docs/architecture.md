@@ -68,7 +68,7 @@ Each run has two jobs. The first reads the pages and runs all the code, with a t
 
 - Vercel builds and publishes every push to `main`.
 - Vercel does not build the bot's branches, so a proposal nobody has approved never gets a web address.
-- GitHub Actions runs the scheduled checks: programs weekly, policy daily, links weekly. A broken link opens the issue "Broken links".
+- GitHub Actions runs the scheduled checks: policy daily, programs on Mondays, links on Thursdays. Each can also be started by hand. A broken link opens the issue "Broken links".
 - The daily state commit also triggers a build, which refreshes hints such as "in 12 days".
 
 ## Why it costs nothing

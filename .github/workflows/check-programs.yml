@@ -2,6 +2,8 @@
 name: Check programs
 
 on:
+  schedule:
+    - cron: "0 15 * * 1" # Mondays, 15:00 UTC
   workflow_dispatch:
 
 permissions: {}

@@ -46,8 +46,8 @@ Add `--fixtures` to the two pipeline commands to use the saved pages instead of 
 
 1. **Host:** import the repository in Vercel. `vercel.json` holds the settings, and every push to `main` goes live. Any host for static files works too: build with `SITE_URL` and `BASE_PATH` set to the address.
 2. **Let the bot open pull requests:** Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests". Without it, the bot opens an issue with a link instead.
-3. **Tell the bot the site's address:** Settings → Secrets and variables → Actions → Variables, add `SITE_URL`.
-4. **Run the checks once:** Actions → Check programs, then Watch policy → Run workflow. Review and merge the two pull requests; until then the lists are empty.
+3. **Tell the bot the site's address,** once it has a domain of its own: Settings → Secrets and variables → Actions → Variables, add `SITE_URL`. Until then it uses the Vercel address.
+4. **Approve the first results:** the checks run on a schedule (policy daily, programs on Mondays, links on Thursdays). To start one now: Actions → Check programs or Watch policy → Run workflow. Review and merge the two pull requests; until then the lists are empty.
 5. **Launch:** remove the `X-Robots-Tag` header from `vercel.json` so search engines can list the site, and set `publish` to `true` in `src/config/site.ts`.
 
 [PLACEHOLDERS.md](PLACEHOLDERS.md) lists every contact, account and decision that has a stand-in for now, and how to replace each one.

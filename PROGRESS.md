@@ -59,17 +59,17 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 ### M6: Publish (only with Revnn's OK, §18)
 - [x] M6.1 Revnn said yes on 2026-12-21: a public repo, hosted on Vercel
-- [ ] M6.2 The repo is public and pushed. **Waiting on Revnn:** connect it in Vercel (Pages isn't used); Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"
-- [ ] M6.3 **Waiting on Revnn** (steps in README, "Publish it"): first deploy; first `check-programs` and `watch-policy` runs, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a PC, then on a phone
+- [ ] M6.2 The repo is public and pushed, and Vercel publishes every push to `main` (Pages isn't used). **Waiting on Revnn:** Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"
+- [ ] M6.3 First deploy: done. **Waiting on Revnn** (steps in README, "Publish it"): review the first `check-programs` and `watch-policy` runs, which start on schedule or by hand, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a PC, then on a phone
 
 ### M7: Verify and hand back
 - [x] M7.1 Link check (129 links, two dead ones replaced); a source-checker spot-checked 10 random facts against their sources (two guide passages corrected; the log is in `docs/editor-notes.md`)
-- [~] claimed: Claude Code 2026-12-21 · M7.2 **reviewer** pass against all of §17; fix the findings
+- [x] M7.2 **reviewer** pass against all of §17, then a second one on the extraction rules; every finding fixed or logged (f8ebd76, 9cefa26, 7ff32e2, 143e639, 299b4db)
 - [ ] M7.3 Update README run and publish instructions (done, 85823da); final Handoff log entry (what's live or local, what's waiting on Revnn, known issues)
 - [x] M7.4 Stretch: local-only `ollama` assist adapter (§7.8), off by default, tested against a stand-in (no model was run)
 
 ## Needs Revnn (none of it blocks the build)
-- [ ] Say yes or no to publishing (HANDOFF §18), when asked
+- [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
 - [ ] Review and merge the first `bot/programs` and `bot/policy` PRs. Until then, the trackers show empty states
 - [ ] Everything else is in PLACEHOLDERS.md
 
@@ -127,7 +127,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **The bot leaves a pull request alone once a person has edited it,** until it is merged or closed. It also makes no proposal when the content on `main` changed during the run.
 - 2026-12-21: **Bot branches get no Vercel preview** (`git.deploymentEnabled` in `vercel.json`): a preview would show unapproved facts at a public address.
 - 2026-12-21: **Links:** 403 and 429 count as "no robots", not as broken; sites known to block or hang are listed in `lychee.toml`. lychee doesn't read robots.txt, so it makes one request per address a week, one at a time per site. `npm run links` needs lychee installed, because it isn't an npm package.
-- 2026-12-21: **Schedules are not on yet.** The workflows start by hand until the final review (M7.2) is done and its findings fixed.
+- 2026-12-21: **The schedules are on** (HANDOFF §7.1), since the final review (M7.2) is done and its findings fixed: policy daily at 14:00 UTC, programs on Mondays at 15:00, links on Thursdays at 09:00. Until then the workflows only started by hand. All three can still be run by hand.
 
 - 2026-12-21: **Firm F-1 labels got stricter after the review.** A negation, exclusion, condition, question or past tense anywhere in the sentence, or a list that also names international students, means no firm label. A sentence that turns students away stops a firm "open" from anywhere else on the page. Merging publishes a draft only when the label also agrees with NAMSA's research, where there is any.
 - 2026-12-21: **A deadline's year** comes from the cycle named in the same sentence; the page's other cycles count only when they all give the same year. Deposits, tuition and referees' letters are not listed as deadlines.
