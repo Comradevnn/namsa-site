@@ -1,0 +1,105 @@
+{
+  "asOf": "2026-12-21",
+  "note": "Official-links directory for /immigration/ and the pathway tools. official=true marks government, school or program-owner sources; trackers run by associations are official=false. verify=true means a source-checker must confirm the URL in M1.1 before it's published; the daily link checker keeps them all current.",
+  "categories": [
+    {
+      "id": "status",
+      "title": "Your status and records",
+      "links": [
+        { "label": "Study in the States: maintaining status", "url": "https://studyinthestates.dhs.gov/students/maintaining-status", "org": "DHS", "official": true, "note": "The official plain-language guide to F-1 rules.", "verify": false },
+        { "label": "SEVIS and SEVP", "url": "https://www.ice.gov/sevis", "org": "ICE", "official": true, "note": "The program that runs SEVIS.", "verify": false },
+        { "label": "F-1 regulations (8 CFR 214.2, paragraph f)", "url": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2", "org": "eCFR", "official": true, "note": "The rules themselves.", "verify": true },
+        { "label": "Get your I-94", "url": "https://i94.cbp.dhs.gov/", "org": "CBP", "official": true, "note": "Check after every entry.", "verify": false }
+      ]
+    },
+    {
+      "id": "transfer",
+      "title": "Changing schools",
+      "links": [
+        { "label": "Transferring to another school as an F-1 student", "url": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student", "org": "DHS", "official": true, "note": "Transfer release dates and new I-20s.", "verify": false },
+        { "label": "F-1 transfers (guidance for schools)", "url": "https://www.ice.gov/sevis/f1-transfers", "org": "ICE", "official": true, "note": "The rules your DSO follows.", "verify": false }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Working on F-1",
+      "links": [
+        { "label": "Optional Practical Training (OPT) for F-1 students", "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students", "org": "USCIS", "official": true, "note": "Applying for OPT with Form I-765.", "verify": true },
+        { "label": "STEM OPT Hub", "url": "https://studyinthestates.dhs.gov/stem-opt-hub", "org": "DHS", "official": true, "note": "The 24-month STEM extension.", "verify": true },
+        { "label": "SEVP Portal help", "url": "https://studyinthestates.dhs.gov/sevp-portal-help", "org": "DHS", "official": true, "note": "Reporting your employer on OPT.", "verify": true }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel and visas",
+      "links": [
+        { "label": "Travel for F and M students", "url": "https://www.ice.gov/sevis/travel", "org": "ICE", "official": true, "note": "What to carry when you leave and come back.", "verify": false },
+        { "label": "Student visas", "url": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html", "org": "US State Department", "official": true, "note": "How the F-1 visa process works.", "verify": false },
+        { "label": "Applying in your country of nationality or residence", "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html", "org": "US State Department", "official": true, "note": "Why Malaysians renew in Kuala Lumpur.", "verify": false },
+        { "label": "Visa appointment wait times", "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html", "org": "US State Department", "official": true, "note": "Check Kuala Lumpur before you book a trip home.", "verify": false },
+        { "label": "Fees for visa services", "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html", "org": "US State Department", "official": true, "note": "Current visa fees.", "verify": false },
+        { "label": "US Embassy Kuala Lumpur: visas", "url": "https://my.usembassy.gov/visas/", "org": "US Embassy Kuala Lumpur", "official": true, "note": "Appointments and instructions in Malaysia.", "verify": true },
+        { "label": "Visa reciprocity: Malaysia", "url": "https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/Malaysia.html", "org": "US State Department", "official": true, "note": "Visa validity and fees for Malaysian nationals.", "verify": true },
+        { "label": "DS-160 online application", "url": "https://ceac.state.gov/genniv/", "org": "US State Department", "official": true, "note": "The visa application form.", "verify": false },
+        { "label": "I-901 SEVIS fee", "url": "https://www.fmjfee.com", "org": "DHS", "official": true, "note": "Pay before your first visa interview.", "verify": false },
+        { "label": "EducationUSA Malaysia (MACEE)", "url": "https://www.macee.org.my", "org": "MACEE", "official": true, "note": "Free advising in Malaysia on US study and student visas.", "verify": true }
+      ]
+    },
+    {
+      "id": "trackers",
+      "title": "Policy trackers",
+      "links": [
+        { "label": "Federal Register", "url": "https://www.federalregister.gov", "org": "US Government", "official": true, "note": "Where proposed and final rules are published.", "verify": false },
+        { "label": "Duration of status litigation", "url": "https://www.nafsa.org/legal-defense-DS", "org": "NAFSA", "official": false, "note": "Court tracker from the association of international educators.", "verify": false },
+        { "label": "Duration of status litigation", "url": "https://www.presidentsalliance.org/duration-of-status-litigation/", "org": "Presidents' Alliance", "official": false, "note": "Plaintiffs' case page.", "verify": true },
+        { "label": "CPT litigation", "url": "https://www.presidentsalliance.org/cpt-litigation/", "org": "Presidents' Alliance", "official": false, "note": "Plaintiffs' case page.", "verify": false },
+        { "label": "Federal policies: international students and scholars", "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/", "org": "Higher Ed Immigration Portal", "official": false, "note": "A running list of federal actions.", "verify": false },
+        { "label": "$100,000 H-1B fee", "url": "https://www.aip.org/research/visa-immigration/h-1b-fee", "org": "American Institute of Physics", "official": false, "note": "H-1B fee timeline.", "verify": false }
+      ]
+    },
+    {
+      "id": "malaysia",
+      "title": "Malaysian government and NAMSA",
+      "links": [
+        { "label": "Embassy of Malaysia, Washington DC", "url": "https://www.kln.gov.my/web/usa_washington/home", "org": "Ministry of Foreign Affairs, Malaysia", "official": true, "note": "Consular help, passports and emergencies.", "verify": false },
+        { "label": "Consulate General of Malaysia, Los Angeles", "url": "https://www.kln.gov.my/web/usa_los-angeles", "org": "Ministry of Foreign Affairs, Malaysia", "official": true, "note": "Serves the western states.", "verify": true },
+        { "label": "Consulate General of Malaysia, New York", "url": "https://www.kln.gov.my/web/usa_new-york", "org": "Ministry of Foreign Affairs, Malaysia", "official": true, "note": "Serves the northeastern states.", "verify": true },
+        { "label": "e-Konsular: register as a Malaysian abroad", "url": "https://ekonsular.kln.gov.my/login", "org": "Ministry of Foreign Affairs, Malaysia", "official": true, "note": "Also works through the MyWorldAlert app.", "verify": false },
+        { "label": "NAMSA Resources and emergency contacts", "url": "https://www.mynamsa.org/resources", "org": "NAMSA", "official": true, "note": "Education Malaysia contacts and NAMSA FAQs.", "verify": false }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal help",
+      "links": [
+        { "label": "Find an immigration lawyer", "url": "https://www.ailalawyer.com", "org": "American Immigration Lawyers Association", "official": false, "note": "Directory of private immigration attorneys.", "verify": false },
+        { "label": "National immigration legal services directory", "url": "https://www.immigrationadvocates.org/legaldirectory/", "org": "Immigration Advocates Network", "official": false, "note": "Nonprofit legal services by location.", "verify": false },
+        { "label": "List of pro bono legal service providers", "url": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers", "org": "US Department of Justice (EOIR)", "official": true, "note": "Free legal service providers by state.", "verify": false },
+        { "label": "Avoid scams", "url": "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams", "org": "USCIS", "official": true, "note": "Common immigration scams and how to report them.", "verify": true }
+      ]
+    },
+    {
+      "id": "wellbeing",
+      "title": "Wellbeing",
+      "links": [
+        { "label": "988 Suicide & Crisis Lifeline", "url": "https://988lifeline.org", "org": "988 Lifeline", "official": true, "note": "Call or text 988 in the US, any time.", "verify": false }
+      ]
+    },
+    {
+      "id": "pathway-tools",
+      "title": "Pathway tools",
+      "links": [
+        { "label": "ASSIST", "url": "https://assist.org", "org": "California public colleges", "official": true, "note": "California course articulation.", "verify": false },
+        { "label": "California Virtual Campus", "url": "https://cvc.edu", "org": "California Community Colleges", "official": true, "note": "Online cross-enrollment between California community colleges.", "verify": false },
+        { "label": "Transferology", "url": "https://transferology.com", "org": "CollegeSource", "official": false, "note": "Nationwide credit lookup (exploratory).", "verify": false },
+        { "label": "Common App", "url": "https://www.commonapp.org", "org": "Common App", "official": true, "note": "Includes the transfer application.", "verify": false },
+        { "label": "Pathways to Science", "url": "https://www.pathwaystoscience.org", "org": "Institute for Broadening Participation", "official": false, "note": "Database of funded STEM programs.", "verify": false },
+        { "label": "NSF REU: information for students", "url": "https://www.nsf.gov/funding/initiatives/reu/students", "org": "NSF", "official": true, "note": "REU eligibility and site search.", "verify": false },
+        { "label": "CCURI", "url": "https://www.ccuri.org", "org": "Community College Undergraduate Research Initiative", "official": false, "note": "Research at community colleges.", "verify": false },
+        { "label": "WES", "url": "https://www.wes.org", "org": "World Education Services", "official": false, "note": "Credential evaluations for ADTP transcripts.", "verify": false },
+        { "label": "ECE", "url": "https://www.ece.org", "org": "Educational Credential Evaluators", "official": false, "note": "Credential evaluations for ADTP transcripts.", "verify": false },
+        { "label": "Resources for students seeking to study abroad", "url": "https://www.nafsa.org/about/about-international-education/resources-us-students-seeking-study-abroad", "org": "NAFSA", "official": false, "note": "Study abroad planning.", "verify": false }
+      ]
+    }
+  ]
+}

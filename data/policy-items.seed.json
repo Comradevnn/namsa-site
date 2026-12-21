@@ -1,0 +1,218 @@
+{
+  "asOf": "2026-12-21",
+  "note": "Policy tracker seeds, checked on 2026-12-21. All import with published=false and go through the review queue. Items with needsVerification=true need an official source and quotes from a source-checker (HANDOFF M2.2) before a volunteer approves them. Copy rules: neutral and factual; say what it does, its status, dates and who it affects; whatToDo always routes to the DSO. Status values follow HANDOFF §6.",
+  "items": [
+    {
+      "slug": "ds-fixed-admission-rule",
+      "title": "Fixed admission periods instead of \"duration of status\" (D/S)",
+      "status": "vacated",
+      "summary": "A DHS final rule published July 17, 2026 would have replaced duration of status for F, J and I visa holders with fixed admission periods, generally capped at four years. A federal court in Massachusetts postponed the rule on Sept 14, 2026, a day before it was due to take effect, and vacated it on Nov 16, 2026. Duration of status still applies. The government can still appeal.",
+      "whoItAffects": "F-1 students, J-1 exchange visitors and I (foreign media) visa holders.",
+      "whatToDo": "Nothing changes for you right now. Before you travel or make plans that depend on your I-20 end date, check this tracker and talk to your DSO.",
+      "timeline": [
+        { "date": "2025-08-28", "event": "DHS proposes ending duration of status.", "sourceUrl": null },
+        { "date": "2026-07-17", "event": "DHS publishes the final rule, effective Sept 15, 2026.", "sourceUrl": "https://www.federalregister.gov/d/2026-14439" },
+        { "date": "2026-08-18", "event": "Higher education groups and unions sue (Presidents' Alliance v. DHS, D. Mass., No. 1:26-cv-13799).", "sourceUrl": "https://www.presidentsalliance.org/duration-of-status-litigation/" },
+        { "date": "2026-09-14", "event": "The court postpones the rule's effective date nationwide.", "sourceUrl": "https://www.nafsa.org/legal-defense-DS" },
+        { "date": "2026-11-16", "event": "The court grants summary judgment and vacates the rule.", "sourceUrl": "https://www.nafsa.org/legal-defense-DS" }
+      ],
+      "officialSources": [
+        { "label": "Federal Register: final rule (document 2026-14439)", "url": "https://www.federalregister.gov/d/2026-14439" }
+      ],
+      "trackers": [
+        { "label": "NAFSA: duration of status litigation", "url": "https://www.nafsa.org/legal-defense-DS" },
+        { "label": "Presidents' Alliance: duration of status litigation", "url": "https://www.presidentsalliance.org/duration-of-status-litigation/" }
+      ],
+      "needsVerification": false,
+      "verificationNotes": "Federal Register link confirmed 2026-12-21: 91 FR 44976, published July 17, 2026, effective Sept 15, 2026; it says 'DHS is replacing D/S with an admission for a fixed time period for F, J, and I nonimmigrants.' The Nov 16 vacatur is reported by several higher-ed and law-firm sources. Attach quotes from the trackers and find a source for the Aug 28, 2025 proposal date."
+    },
+    {
+      "slug": "opt-fees-proposal",
+      "title": "Proposed fees for Optional Practical Training (OPT)",
+      "status": "proposed",
+      "summary": "A DHS proposed rule published Oct 8, 2026 would require schools to pay $70,000 the first time they recommend an F-1 student for OPT and $30,000 for each later recommendation, including the 24-month STEM OPT extension. DHS says schools could pass the cost to students or employers. Public comments closed Nov 9, 2026. It isn't in effect: current OPT rules and fees still apply. As proposed, it would cover only DSO recommendations dated on or after a final rule takes effect, and it doesn't cover Curricular Practical Training (CPT).",
+      "whoItAffects": "F-1 students planning to use OPT or STEM OPT, and their schools and employers.",
+      "whatToDo": "No action is needed today. If you're planning OPT, ask your DSO how your school is preparing, and watch this tracker for a final rule.",
+      "timeline": [
+        { "date": "2026-10-08", "event": "Proposed rule published; comments due Nov 9, 2026.", "sourceUrl": "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees" }
+      ],
+      "officialSources": [
+        { "label": "Federal Register: Optional Practical Training Fees (document 2026-20660)", "url": "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees" },
+        { "label": "Regulations.gov: docket ICEB-2026-0100", "url": "https://www.regulations.gov/document/ICEB-2026-0100-0001" }
+      ],
+      "trackers": [
+        { "label": "Higher Ed Immigration Portal: federal policies", "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/" }
+      ],
+      "needsVerification": false,
+      "verificationNotes": "Confirm the fee amounts, the prospective-application language and the CPT exclusion by quoting the Federal Register document."
+    },
+    {
+      "slug": "cpt-sevp-guidance-2026",
+      "title": "SEVP guidance narrowing Curricular Practical Training (CPT)",
+      "status": "paused_by_court",
+      "summary": "In broadcast messages on Aug 12 and Aug 24, 2026 (2608-01 and 2608-02), SEVP told schools to authorize CPT only when the training is required for all students in the degree program, and said elective courses don't qualify. On Nov 17, 2026, a federal court in Massachusetts stayed both messages nationwide while the case continues, so they can't be enforced for now.",
+      "whoItAffects": "F-1 students seeking CPT for internships, co-ops or paid off-campus research.",
+      "whatToDo": "Ask your DSO what your school's CPT policy is right now before you accept an offer that depends on CPT.",
+      "timeline": [
+        { "date": "2026-08-12", "event": "SEVP Broadcast Message 2608-01.", "sourceUrl": null },
+        { "date": "2026-08-24", "event": "SEVP Broadcast Message 2608-02.", "sourceUrl": null },
+        { "date": "2026-11-17", "event": "The court stays both broadcast messages nationwide and grants a preliminary injunction for the plaintiffs and their members.", "sourceUrl": "https://www.presidentsalliance.org/cpt-litigation/" }
+      ],
+      "officialSources": [],
+      "trackers": [
+        { "label": "Presidents' Alliance: CPT litigation", "url": "https://www.presidentsalliance.org/cpt-litigation/" }
+      ],
+      "needsVerification": true,
+      "verificationNotes": "Find official sources: the SEVP broadcast messages (ICE/Study in the States) and the Nov 17, 2026 court order (case name and number). Quote the stay language."
+    },
+    {
+      "slug": "h1b-100k-payment",
+      "title": "$100,000 payment for certain new H-1B petitions",
+      "status": "not_being_enforced",
+      "summary": "A Sept 19, 2025 presidential proclamation required a $100,000 payment with certain new H-1B petitions. USCIS said in October 2025 that it applies to new petitions for workers outside the US, not to people already in the US who change status (for example, from F-1 to H-1B). A federal court in Massachusetts vacated the payment requirement on June 8, 2026, and an appeals court declined to pause that ruling on July 24, 2026. A September 2026 proclamation extended the requirement, and another court blocked it on Sept 30, 2026. As of late November 2026, trackers reported that the payment was not being collected.",
+      "whoItAffects": "Future H-1B workers and their employers, mainly when the worker is outside the US.",
+      "whatToDo": "If you're planning to move from OPT to H-1B, ask your employer's immigration attorney and your DSO how this affects your case.",
+      "timeline": [
+        { "date": "2025-09-19", "event": "Proclamation requires a $100,000 payment with certain new H-1B petitions.", "sourceUrl": null },
+        { "date": "2025-10-20", "event": "USCIS guidance: applies to new petitions for workers outside the US; change of status inside the US is not covered.", "sourceUrl": null },
+        { "date": "2026-06-08", "event": "Federal court in Massachusetts vacates the payment requirement (State of California v. Mullin).", "sourceUrl": null },
+        { "date": "2026-07-24", "event": "First Circuit declines to stay the June 8 ruling.", "sourceUrl": null },
+        { "date": "2026-09-18", "event": "A new proclamation extends the requirement for another year.", "sourceUrl": "https://www.aip.org/research/visa-immigration/h-1b-fee" },
+        { "date": "2026-09-30", "event": "A federal court issues a preliminary injunction against the fee (Global Nurse Force case).", "sourceUrl": "https://www.aip.org/research/visa-immigration/h-1b-fee" }
+      ],
+      "officialSources": [
+        { "label": "USCIS: H-1B specialty occupations", "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations" }
+      ],
+      "trackers": [
+        { "label": "AIP: $100,000 H-1B fee", "url": "https://www.aip.org/research/visa-immigration/h-1b-fee" }
+      ],
+      "needsVerification": true,
+      "verificationNotes": "The Sept 18, 2026 proclamation and the Sept 30, 2026 injunction come from one tracker (AIP, updated Nov 23, 2026). Confirm them against the proclamation text and court orders, confirm USCIS's current collection status, and add official sources for each timeline row."
+    },
+    {
+      "slug": "h1b-cap-petition-fee-proposal",
+      "title": "Proposed $103,265 fee on cap-subject H-1B petitions",
+      "status": "proposed",
+      "summary": "An Aug 25, 2026 DHS proposal would charge $103,265 for each cap-subject H-1B petition filed after lottery selection. It is a proposal only and isn't in effect. Universities and other cap-exempt employers don't file cap-subject petitions, so it wouldn't apply to their H-1B hires.",
+      "whoItAffects": "Future H-1B workers selected in the lottery, and their employers.",
+      "whatToDo": "Nothing to do now. If you're job-hunting for after OPT, ask employers' immigration counsel how they're planning for it.",
+      "timeline": [
+        { "date": "2026-08-25", "event": "DHS proposes the fee.", "sourceUrl": null }
+      ],
+      "officialSources": [],
+      "trackers": [
+        { "label": "AIP: $100,000 H-1B fee", "url": "https://www.aip.org/research/visa-immigration/h-1b-fee" },
+        { "label": "Higher Ed Immigration Portal: federal policies", "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/" }
+      ],
+      "needsVerification": true,
+      "verificationNotes": "Find the Federal Register proposed rule (Aug 2026), confirm the amount, scope and comment period, and quote it."
+    },
+    {
+      "slug": "h1b-weighted-selection",
+      "title": "H-1B lottery weighted by wage level",
+      "status": "in_effect",
+      "summary": "A DHS final rule published Dec 29, 2025 replaced the random H-1B cap lottery with weighted selection: each registration enters the pool one to four times, depending on the wage level the offered salary meets (Level I gets one entry, Level IV gets four). It took effect Feb 27, 2026 and was first used for the FY 2027 registration in March 2026. Cap-exempt employers such as universities don't use the lottery.",
+      "whoItAffects": "F-1 students on OPT or STEM OPT whose employers register them for the H-1B cap.",
+      "whatToDo": "If an employer plans to register you, ask how they're setting the wage level. Talk to your DSO about keeping OPT and cap-gap timing straight.",
+      "timeline": [
+        { "date": "2025-12-29", "event": "Final rule published.", "sourceUrl": null },
+        { "date": "2026-02-27", "event": "Rule takes effect.", "sourceUrl": null },
+        { "date": "2026-03-31", "event": "USCIS completes the FY 2027 selection, the first under the weighted system.", "sourceUrl": null }
+      ],
+      "officialSources": [
+        { "label": "USCIS: H-1B specialty occupations", "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations" }
+      ],
+      "trackers": [
+        { "label": "Higher Ed Immigration Portal: federal policies", "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/" }
+      ],
+      "needsVerification": true,
+      "verificationNotes": "Add the Federal Register final rule and USCIS's H-1B registration page as official sources, and quote the entry weighting."
+    },
+    {
+      "slug": "visa-interview-country-of-residence",
+      "title": "Apply for your visa in your country of nationality or residence",
+      "status": "in_effect",
+      "summary": "Since Sept 6, 2025, the State Department has directed nonimmigrant visa applicants, including F-1 students, to schedule their interview at a US embassy or consulate in their country of nationality or residence. Applying in a third country, such as renewing an F-1 visa during a semester abroad in Europe, is no longer encouraged and may be harder. For Malaysians this generally means the US Embassy in Kuala Lumpur.",
+      "whoItAffects": "Anyone applying for or renewing a US visa abroad, including F-1 students renewing during study abroad, exchange or a trip home.",
+      "whatToDo": "If your F-1 visa will expire before your next re-entry, plan to renew it in Malaysia, check appointment wait times early, and tell your DSO your travel dates.",
+      "timeline": [
+        { "date": "2025-09-06", "event": "State Department announces the change.", "sourceUrl": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html" }
+      ],
+      "officialSources": [
+        { "label": "State Department: applying in your country of nationality or residence", "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html" },
+        { "label": "US Embassy Kuala Lumpur: visas", "url": "https://my.usembassy.gov/visas/" },
+        { "label": "State Department: visa appointment wait times", "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html" }
+      ],
+      "trackers": [],
+      "needsVerification": false,
+      "verificationNotes": "Confirmed 2026-12-21: the travel.state.gov page (last updated July 15, 2026) says applicants should 'schedule their visa interview appointments at the U.S. Embassy or Consulate in their country of nationality or residence.' Keep 'directs' / 'should' wording rather than 'must'. Confirm the US Embassy KL URL."
+    },
+    {
+      "slug": "visa-interview-waiver-narrowed",
+      "title": "In-person interviews for most visa applicants, including renewals",
+      "status": "in_effect",
+      "summary": "Since Sept 2, 2025, nearly all nonimmigrant visa applicants, including people renewing an F-1 visa, need an in-person interview with a consular officer. Interview waivers are limited to narrow categories.",
+      "whoItAffects": "F-1 students renewing a visa, and first-time applicants such as ADTP students.",
+      "whatToDo": "Plan for an in-person interview at the US Embassy in Kuala Lumpur, and book as early as you can.",
+      "timeline": [
+        { "date": "2025-09-02", "event": "Interview waiver eligibility narrowed for most applicants.", "sourceUrl": null }
+      ],
+      "officialSources": [],
+      "trackers": [],
+      "needsVerification": true,
+      "verificationNotes": "Find the State Department's interview waiver update (summer 2025) and the US Embassy KL instructions; quote both. Remove this item if the policy has changed."
+    },
+    {
+      "slug": "online-presence-review",
+      "title": "Online presence review for student visa applicants",
+      "status": "in_effect",
+      "summary": "The State Department reviews the online presence of F, M and J visa applicants as part of visa screening, and applicants list their social media identifiers on the DS-160 application form.",
+      "whoItAffects": "First-time F-1 applicants and anyone renewing an F-1 visa.",
+      "whatToDo": "Fill in the DS-160's social media section completely and accurately. For questions about the process, contact EducationUSA Malaysia (MACEE) or the US Embassy in Kuala Lumpur.",
+      "timeline": [
+        { "date": "2025-06-18", "event": "State Department announces expanded screening and vetting for F, M and J applicants.", "sourceUrl": null }
+      ],
+      "officialSources": [],
+      "trackers": [],
+      "needsVerification": true,
+      "verificationNotes": "Find the State Department's June 2025 announcement on expanded screening and vetting for F, M and J applicants, confirm the date, and quote it. Match the summary wording to the official text, and don't add details the announcement doesn't state."
+    },
+    {
+      "slug": "visa-integrity-fee",
+      "title": "$250 Visa Integrity Fee",
+      "status": "enacted_not_collected",
+      "summary": "A law signed July 4, 2025 (Public Law 119-21) created a Visa Integrity Fee of at least $250 on most nonimmigrant visas, charged when the visa is issued, with possible reimbursement later for people who comply with their visa terms. As of Dec 21, 2026 the State Department's visa fee page didn't list it, and DHS had said collection details would come in a future publication. The student visa application fee itself is $185.",
+      "whoItAffects": "Anyone getting a new US visa abroad, including first-time F-1 students from Malaysia and students renewing.",
+      "whatToDo": "Right before you pay, check the State Department fee page and the US Embassy Kuala Lumpur's instructions.",
+      "timeline": [
+        { "date": "2025-07-04", "event": "Public Law 119-21 signed, creating the fee.", "sourceUrl": null }
+      ],
+      "officialSources": [
+        { "label": "State Department: fees for visa services", "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html" }
+      ],
+      "trackers": [],
+      "needsVerification": true,
+      "verificationNotes": "Quote the statute (P.L. 119-21, visa integrity fee section) for the amount and reimbursement terms, and re-check the State fee page. If collection has started, change the status to in_effect and give the start date."
+    },
+    {
+      "slug": "entry-restrictions-39-countries",
+      "title": "Entry restrictions on nationals of 39 countries",
+      "status": "in_effect",
+      "summary": "A Dec 16, 2025 presidential proclamation, effective Jan 1, 2026, fully or partially restricts entry for nationals of 39 countries and for people travelling on Palestinian Authority-issued documents, expanding a June 2025 proclamation. The partial restrictions cover F, M and J visas. Malaysia is not on either list.",
+      "whoItAffects": "Nationals of the listed countries. Malaysian citizens aren't affected.",
+      "whatToDo": "No action needed for Malaysian passport holders. Classmates from listed countries should talk to their DSO before any travel.",
+      "timeline": [
+        { "date": "2025-06-04", "event": "First proclamation (19 countries).", "sourceUrl": null },
+        { "date": "2025-12-16", "event": "Expanded proclamation (39 countries), effective Jan 1, 2026.", "sourceUrl": "https://www.federalregister.gov/d/2025-23570" }
+      ],
+      "officialSources": [
+        { "label": "Federal Register: proclamation of Dec 16, 2025 (document 2025-23570)", "url": "https://www.federalregister.gov/d/2025-23570" }
+      ],
+      "trackers": [
+        { "label": "AIP: country-specific bans", "url": "https://www.aip.org/research/visa-immigration/country-specific-bans" }
+      ],
+      "needsVerification": true,
+      "verificationNotes": "Confirm the Federal Register document number and proclamation number, quote the F/M/J coverage of partial restrictions, and confirm Malaysia remains absent from both lists."
+    }
+  ]
+}

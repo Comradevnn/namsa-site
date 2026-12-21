@@ -1,0 +1,27 @@
+# PLACEHOLDERS: everything that waits on a person, an account or a decision
+
+The build never blocks on these. Each row has a stand-in value now and a short note on how to swap it later. In code, every placeholder is marked `// PLACEHOLDER: <id>` (mostly in `src/config/site.ts`), and `npm run placeholders` lists the ones still open. Claude Code keeps this file in sync with the code (HANDOFF §17.15).
+
+| id | What it is | Stand-in now | How to swap it later | Needs |
+|---|---|---|---|---|
+| `publish` | Putting the repo and site on GitHub | Not published until Revnn says yes (HANDOFF §18); runs locally | Run the four `gh` steps in HANDOFF §14 | Revnn's OK and a signed-in `gh` |
+| `github-owner` | Who owns the repo | Revnn's personal GitHub account | Transfer the repo to a NAMSA GitHub organisation, then update `owner` and `siteUrl` | A NAMSA GitHub org |
+| `site-url` | Public address | `https://<owner>.github.io/namsa-site/` | Set the custom domain (next row) | Nothing extra |
+| `custom-domain` | NAMSA's own domain | None | After the Wix move: add `public/CNAME`, set `basePath` to `/`, add a DNS record. `/resources/…` paths match today's Wix URL | DNS access for mynamsa.org |
+| `root-home` | The `/` page | A simple "new home being built" page linking to mynamsa.org and the hub | Replace it with NAMSA's real home page when moving off Wix | NAMSA home-page content |
+| `main-site-nav` | About, Team, Events, Newsletter | Header links out to mynamsa.org | Port those pages as Astro content collections | Content from Wix |
+| `wix-link` | A link to the hub from mynamsa.org | None | Add it on the Wix Resources page, or skip it if Wix is retired first | Wix admin |
+| `contact-email` | General contact | namsaofficial@gmail.com (from mynamsa.org) | A NAMSA-domain address later | NAMSA decision |
+| `welfare-contact` | Welfare & Advocacy contact on Getting help | namsaofficial@gmail.com | A dedicated address | Revnn |
+| `pillar-contacts` | Six pathway points of contact | "To be announced" | Set `contact` in each page's frontmatter | Pillar reps' names |
+| `education-malaysia-contacts` | Education Malaysia email and 24/7 hotline | Copied from mynamsa.org/resources | Confirm with NAMSA or the Embassy, then delete this row | One confirmation |
+| `reviewers` | Who approves bot PRs | Revnn only | Add a CODEOWNERS file and branch protection with more reviewers | Volunteers' GitHub usernames |
+| `pr-permission` | Actions allowed to open PRs | Set by `gh api` at publish; if that fails, the bot opens an issue with a compare link | Settings → Actions → General → allow Actions to create pull requests | Repo admin |
+| `email-alerts` | Email notifications | Off. Calendar feeds, RSS and the weekly digest cover alerts | Turn on a `Notifier` adapter: a free-tier newsletter service or NAMSA Gmail over SMTP (HANDOFF §20) | An account, a secret and a privacy notice |
+| `report-problem` | How students report errors | GitHub issue form plus an email link | A Google Form owned by NAMSA | NAMSA Google account |
+| `cms` | Editing without Git | Edit JSON/Markdown on GitHub | An open-source Git-based CMS (Decap or Pages CMS) | OAuth or GitHub App setup |
+| `assist` | LLM help on unclear items | `ASSIST_PROVIDER=none` | A local Ollama model (free), or the Claude API if NAMSA gets credits | A computer, or a key |
+| `crawl-blocked` | Pages that block GitHub's runners | Listed under "Manual checks needed" in the bot PR | Try Apify's free plan (the Cal Hacks code) | An account |
+| `analytics` | Visitor stats | None | A privacy-friendly, self-hosted open-source option, if NAMSA wants one | A decision |
+| `translations` | Malay and Mandarin | English only; UI strings kept in one module | Add a locale | Translators |
+| `essays` | Example transfer essays | Section stays generic | Add a contributor's essay with permission | Revnn's call |

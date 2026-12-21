@@ -1,0 +1,156 @@
+{
+  "asOf": "2026-12-21",
+  "note": "Watched immigration sources. Program pages become sources automatically from programs.seed.json. verify=true means a source-checker confirms the URL resolves (and finds the replacement if it moved) before the first crawl. relatesTo lists policy item slugs; '*' means check against all items. guide_source changes are listed in the weekly bot PR under 'Guide sources changed' so a volunteer can re-check the immigration guides that cite the page (HANDOFF §7.5). Federal Register queries need no API key.",
+  "sources": [
+    {
+      "id": "federal-register",
+      "kind": "federal_register_query",
+      "label": "Federal Register: new documents on students, visas and practical training",
+      "url": "https://www.federalregister.gov/api/v1/documents.json",
+      "cadence": "daily",
+      "relatesTo": ["*"],
+      "verify": false,
+      "params": {
+        "agencies": ["homeland-security-department", "u-s-citizenship-and-immigration-services", "u-s-immigration-and-customs-enforcement", "state-department", "labor-department"],
+        "terms": ["F-1", "nonimmigrant students", "practical training", "SEVIS", "Student and Exchange Visitor", "exchange visitor", "duration of status", "H-1B", "student visa"],
+        "since": "2026-12-01",
+        "confirmAgencySlugsAt": "https://www.federalregister.gov/api/v1/agencies"
+      }
+    },
+    {
+      "id": "nafsa-ds",
+      "kind": "policy_page",
+      "label": "NAFSA: duration of status litigation",
+      "url": "https://www.nafsa.org/legal-defense-DS",
+      "cadence": "daily",
+      "relatesTo": ["ds-fixed-admission-rule"],
+      "verify": false
+    },
+    {
+      "id": "pa-ds",
+      "kind": "policy_page",
+      "label": "Presidents' Alliance: duration of status litigation",
+      "url": "https://www.presidentsalliance.org/duration-of-status-litigation/",
+      "cadence": "daily",
+      "relatesTo": ["ds-fixed-admission-rule"],
+      "verify": true
+    },
+    {
+      "id": "pa-cpt",
+      "kind": "policy_page",
+      "label": "Presidents' Alliance: CPT litigation",
+      "url": "https://www.presidentsalliance.org/cpt-litigation/",
+      "cadence": "daily",
+      "relatesTo": ["cpt-sevp-guidance-2026"],
+      "verify": false
+    },
+    {
+      "id": "heip-federal",
+      "kind": "policy_page",
+      "label": "Higher Ed Immigration Portal: federal policies for international students",
+      "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/",
+      "cadence": "daily",
+      "relatesTo": ["*"],
+      "verify": false
+    },
+    {
+      "id": "aip-h1b",
+      "kind": "policy_page",
+      "label": "AIP: $100,000 H-1B fee",
+      "url": "https://www.aip.org/research/visa-immigration/h-1b-fee",
+      "cadence": "weekly",
+      "relatesTo": ["h1b-100k-payment", "h1b-cap-petition-fee-proposal"],
+      "verify": false
+    },
+    {
+      "id": "aip-bans",
+      "kind": "policy_page",
+      "label": "AIP: country-specific bans",
+      "url": "https://www.aip.org/research/visa-immigration/country-specific-bans",
+      "cadence": "weekly",
+      "relatesTo": ["entry-restrictions-39-countries"],
+      "verify": false
+    },
+    {
+      "id": "state-fees",
+      "kind": "policy_page",
+      "label": "State Department: fees for visa services",
+      "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+      "cadence": "daily",
+      "relatesTo": ["visa-integrity-fee"],
+      "verify": false
+    },
+    {
+      "id": "state-niv-residence",
+      "kind": "policy_page",
+      "label": "State Department: applying in your country of nationality or residence",
+      "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html",
+      "cadence": "weekly",
+      "relatesTo": ["visa-interview-country-of-residence"],
+      "verify": false
+    },
+    {
+      "id": "uscis-h1b",
+      "kind": "policy_page",
+      "label": "USCIS: H-1B specialty occupations",
+      "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+      "cadence": "weekly",
+      "relatesTo": ["h1b-100k-payment", "h1b-weighted-selection", "h1b-cap-petition-fee-proposal"],
+      "verify": true
+    },
+    {
+      "id": "sits-maintaining",
+      "kind": "guide_source",
+      "label": "Study in the States: maintaining status",
+      "url": "https://studyinthestates.dhs.gov/students/maintaining-status",
+      "cadence": "weekly",
+      "relatesTo": [],
+      "verify": false
+    },
+    {
+      "id": "sits-transfer",
+      "kind": "guide_source",
+      "label": "Study in the States: transferring to another school",
+      "url": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student",
+      "cadence": "weekly",
+      "relatesTo": [],
+      "verify": false
+    },
+    {
+      "id": "ice-travel",
+      "kind": "guide_source",
+      "label": "ICE SEVP: travel for F and M students",
+      "url": "https://www.ice.gov/sevis/travel",
+      "cadence": "weekly",
+      "relatesTo": [],
+      "verify": false
+    },
+    {
+      "id": "usembassy-kl-visas",
+      "kind": "guide_source",
+      "label": "US Embassy Kuala Lumpur: visas",
+      "url": "https://my.usembassy.gov/visas/",
+      "cadence": "weekly",
+      "relatesTo": ["visa-interview-country-of-residence", "visa-interview-waiver-narrowed"],
+      "verify": true
+    },
+    {
+      "id": "uscis-opt",
+      "kind": "guide_source",
+      "label": "USCIS: OPT for F-1 students",
+      "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+      "cadence": "weekly",
+      "relatesTo": ["opt-fees-proposal"],
+      "verify": true
+    },
+    {
+      "id": "kln-washington",
+      "kind": "guide_source",
+      "label": "Embassy of Malaysia, Washington DC",
+      "url": "https://www.kln.gov.my/web/usa_washington/home",
+      "cadence": "monthly",
+      "relatesTo": [],
+      "verify": false
+    }
+  ]
+}

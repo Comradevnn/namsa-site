@@ -1,0 +1,85 @@
+# PROGRESS: NAMSA Resource Hub (v2, free-first)
+
+Shared task board, decisions and handoff log for every Claude Code (or Cursor) session on this repo.
+Legend: `[ ]` todo · `[~] claimed: <agent> <date>` · `[x] done (<commit>)` · `[!] blocked: <reason>`. Section signs (§) point to HANDOFF.md. Nothing here should ever be blocked on a person: use PLACEHOLDERS.md.
+
+## Pending question for Revnn
+_(none; the only planned question is HANDOFF §18, at M6)_
+
+## Milestones
+
+### M0: Scaffold and guardrails
+- [ ] M0.1 Init Astro (TypeScript strict), ESLint, Prettier, Vitest, Playwright and axe; `npm run check` / `e2e`; `ci.yml` for human PRs (§13: least-privilege permissions, pinned actions)
+- [ ] M0.2 Move the inputs: `content/site/**` → `src/content/pages/**`, `content/editor-notes.md` → `docs/editor-notes.md`, `data/*.json` → `data/seed/` (§12)
+- [ ] M0.3 Content collections with zod schemas for pages, programs, policy, updates, links and sources (§6); the prod-build guard on inline `TODO(verify` (§12)
+- [ ] M0.4 `src/config/site.ts` with every placeholder from PLACEHOLDERS.md; `npm run placeholders`; base-path helper and rehype link-prefix plugin (§8, §14)
+
+### M1: Content site
+- [ ] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md`
+- [ ] M1.2 Design tokens from `brand.json`; layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11)
+- [ ] M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
+- [ ] M1.4 Six pathway pages
+- [ ] M1.5 Immigration landing (banner, guide cards, links directory) and six guides
+- [ ] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG
+- [ ] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1
+
+### M2: Data and live UI
+- [ ] M2.1 `npm run seed` (drafts only; §12)
+- [ ] M2.2 source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files
+- [ ] M2.3 Display rule and EligibilityBadge, reading `data/state/checks.json` (§6)
+- [ ] M2.4 Programs directory: rendered list, filter island, sort, `?p=` drawer, CPT hint (§8)
+- [ ] M2.5 Live program lists on pathway pages (left out when empty); hub-home "next 60 days" and "what changed"
+- [ ] M2.6 Policy tracker (PolicyCard, StatusChip) and teaser; Updates page and both RSS feeds
+- [ ] M2.7 ICS feeds (all, per pillar, per program), "Add to calendar", Subscribe page (§10)
+- [ ] M2.8 **reviewer** pass on M2
+
+### M3: Pipeline (deterministic, local first)
+- [ ] M3.1 Fetch: robots, user agent, timeouts, per-host politeness, concurrency; Playwright browser fetch for flagged sources; blocked and JS handling (§7.2)
+- [ ] M3.2 Normalise, sentences (`Intl.Segmenter`) and evidence with hash (§7.3)
+- [ ] M3.3 Classifier for F-1 labels with negation and conflict handling; chrono dates with year inference; money; status (§7.4)
+- [ ] M3.4 Propose and report: field diffs, draft updates entries, PR body, manual-check and guide-source sections; zod validation before push (§7.5)
+- [ ] M3.5 Federal Register watcher and tracker-page diffs (§7.6)
+- [ ] M3.6 `/fixtures` (about 10 pages) and `npm run eval:rules`, meeting the pass bar (§15)
+- [ ] M3.7 CLI: `check:programs`, `watch:policy`, `--dry-run`, `--fixtures`; digest writer (§10); `new:program`
+- [ ] M3.8 **reviewer** pass on M3
+
+### M4: Workflows
+- [ ] M4.1 `check-programs.yml`: state-only commit and deploy dispatch, or a rolling PR via `peter-evans/create-pull-request` on `bot/programs`, with an issue fallback (§4, §7.5)
+- [ ] M4.2 `watch-policy.yml`: Federal Register and trackers, rolling PR `bot/policy`, monthly keepalive (§7.6)
+- [ ] M4.3 `links.yml`: lychee, then open or update a "Broken links" issue (§7.7)
+- [ ] M4.4 `deploy.yml`: Pages deploy on push, dispatch and daily (§14)
+- [ ] M4.5 Permissions audit, actions pinned to SHAs, job summaries and `runs.json` (§7.9, §13)
+
+### M5: Review tooling and docs
+- [ ] M5.1 `docs/reviewer-guide.md` (§9) and `src/content/programs/_template.json`
+- [ ] M5.2 `.github/ISSUE_TEMPLATE/report-problem.yml` (with a warning not to include personal immigration details)
+- [ ] M5.3 `docs/architecture.md` (diagram, data flow, upgrade paths); bring PLACEHOLDERS.md and `npm run placeholders` into sync
+
+### M6: Publish (only with Revnn's OK, §18)
+- [ ] M6.1 Run `gh auth status`. If signed in, ask the §18 question. If not, record the `publish` placeholder and skip to M7
+- [ ] M6.2 Create the repo, enable Pages, set the Actions PR permission (§14)
+- [ ] M6.3 First deploy; first `check-programs` and `watch-policy` runs, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a phone
+
+### M7: Verify and hand back
+- [ ] M7.1 Link check; a source-checker spot-checks 10 random facts against their sources
+- [ ] M7.2 **reviewer** pass against all of §17; fix the findings
+- [ ] M7.3 Update README run and publish instructions; final Handoff log entry (what's live or local, what's waiting on Revnn, known issues)
+- [ ] M7.4 Stretch: local-only `ollama` assist adapter (§7.8)
+
+## Needs Revnn (none of it blocks the build)
+- [ ] Say yes or no to publishing (HANDOFF §18), when asked
+- [ ] Review and merge the first `bot/programs` and `bot/policy` PRs. Until then, the trackers show empty states
+- [ ] Everything else is in PLACEHOLDERS.md
+
+## Decisions log
+- 2026-12-21: **v2, free-first and Wix-independent.** Astro static site on GitHub Pages; GitHub Actions for schedules; JSON files as the database; pull requests as the review queue; deterministic extraction (no paid APIs); the keyless Federal Register API; lychee; ICS and RSS instead of email. Replaces v1 (Convex, Claude API, Azure SWA, Resend), which moves to the optional upgrades in HANDOFF §20.
+- 2026-12-21: **The hub lives at `/resources/`,** matching today's Wix Resources URL and leaving room for NAMSA's main site in the same repo. Repo name `namsa-site` (placeholder).
+- 2026-12-21: **Honest freshness:** "Checked <date>" only shows while the page evidence matches what a volunteer approved; otherwise the site says an update is pending or the page couldn't be checked (HANDOFF §6).
+- 2026-12-21: **F-1 labels:** open / restricted / check_with_program / unclear, each with a verbatim quote and a source link.
+- 2026-12-21: **Seeds import as drafts.** On the first run, the bot proposes publishing only high-confidence items; merging is the approval.
+- 2026-12-21: **Freshness cadence:** immigration pages every 90 days, pillar pages every 180; programs weekly, policy sources daily.
+- 2026-12-21: **Contacts** stay "To be announced"; **essays** stay generic; **immigration** is guides, links and a tracker with no Q&A, ever.
+
+## Handoff log
+- 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).
+- 2026-12-21: Claude rewrote it as **v2**: no manual setup, no paid APIs, no Wix dependency, and a placeholders registry. Inputs are unchanged: `content/site` (home, six pillars, immigration landing and six guides, about, subscribe) and `data/` (48 programs, 11 policy items, 16 watched sources, official links, brand tokens). **Next:** M0.1.

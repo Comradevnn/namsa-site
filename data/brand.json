@@ -1,0 +1,53 @@
+{
+  "source": "Extracted from the live theme of https://www.mynamsa.org (Wix) on 2026-12-21",
+  "name": "NAMSA",
+  "fullName": "National Assembly of Malaysian Students in America",
+  "siteHeading": "National Assembly of Malaysian Students in the United States of America",
+  "tagline": "Malaysians in Motion",
+  "hubName": "NAMSA Resource Hub",
+  "colors": {
+    "teal900": "#0B4D44",
+    "teal700": "#487A73",
+    "teal400": "#85A6A2",
+    "teal200": "#C2D3D0",
+    "lime500": "#8DDF4D",
+    "lime200": "#C8F598",
+    "paper": "#F4F6F3",
+    "ink": "#000000",
+    "white": "#FFFFFF",
+    "raspberry": "#AA003B",
+    "sun": "#FFCB05"
+  },
+  "colorRoles": {
+    "primary": "teal900",
+    "primaryHover": "teal700",
+    "muted": "teal400",
+    "border": "teal200",
+    "background": "paper",
+    "surface": "white",
+    "accent": "lime500",
+    "accentSoft": "lime200",
+    "danger": "raspberry",
+    "warning": "sun"
+  },
+  "usageRules": [
+    "Lime (#8DDF4D) is for fills and accents with dark text on top. Never use it as text on white; it fails contrast.",
+    "Sun (#FFCB05) is only for backgrounds behind dark text.",
+    "Every status or eligibility colour comes with an icon and words, never colour alone."
+  ],
+  "fonts": {
+    "observedOnSite": ["Roboto (bold, thin)", "Avenir LT 85 Heavy", "Helvetica Neue 45 Light"],
+    "useInHub": "Roboto via next/font/google (self-hosted), weights 400/500/700"
+  },
+  "logo": {
+    "horizontalPng": "https://static.wixstatic.com/media/c9aa6c_5b41f2e8cdde4a86bbf3b246d8d5f4f7~mv2.png",
+    "alt": "NAMSA",
+    "note": "Download once into /public/brand/namsa-horizontal.png; don't hotlink. If the original URL fails, use the version the homepage serves (same file id with /v1/fill/... transforms)."
+  },
+  "mainSite": {
+    "url": "https://www.mynamsa.org",
+    "platform": "Wix",
+    "resourcesPage": "https://www.mynamsa.org/resources",
+    "generalEmail": "namsaofficial@gmail.com"
+  }
+}
