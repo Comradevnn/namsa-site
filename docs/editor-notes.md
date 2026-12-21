@@ -108,6 +108,9 @@ The 18 seed programs without an official URL were looked up from their `findHint
 - Left out (5): janelia-usp (Janelia says the program was not run in Summer 2023), leadership-alliance-sreip (no SR-EIP page with eligibility found), berkeley-tte (on indefinite hiatus), cornell-cu-research-transfer (no page found; the likely successor's site did not resolve), aifs-forum-ccas (only a press release found).
 - Worth knowing for review: UC's Fall 2027 transfer filing period is October 1 to November 30; NYU's CCTOP scholarship is for US citizens and permanent residents; UCLA CCCP excludes students on an F-1 or other US visa.
 
+### Watched sources (M2.2 slice 3, 2026-12-21)
+All 16 sources in `data/seed/sources.seed.json` were loaded once. 13 load and are the right page for their label; the Federal Register API answers the documented query without a key. 3 are on hosts that refuse automated requests (travel.state.gov twice, my.usembassy.gov), so the watcher lists them for a manual check. Each result is in the source's `urlCheck`.
+
 ### Link-checker notes
 Sites that block bots; exclusion candidates for M4.3:
 - ecfr.gov

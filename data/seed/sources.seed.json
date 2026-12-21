@@ -15,6 +15,11 @@
         "terms": ["F-1", "nonimmigrant students", "practical training", "SEVIS", "Student and Exchange Visitor", "exchange visitor", "duration of status", "H-1B", "student visa"],
         "since": "2026-12-01",
         "confirmAgencySlugsAt": "https://www.federalregister.gov/api/v1/agencies"
+      },
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
       }
     },
     {
@@ -24,7 +29,12 @@
       "url": "https://www.nafsa.org/legal-defense-DS",
       "cadence": "daily",
       "relatesTo": ["ds-fixed-admission-rule"],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "pa-ds",
@@ -33,7 +43,12 @@
       "url": "https://www.presidentsalliance.org/duration-of-status-litigation/",
       "cadence": "daily",
       "relatesTo": ["ds-fixed-admission-rule"],
-      "verify": true
+      "verify": true,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "pa-cpt",
@@ -42,7 +57,12 @@
       "url": "https://www.presidentsalliance.org/cpt-litigation/",
       "cadence": "daily",
       "relatesTo": ["cpt-sevp-guidance-2026"],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "heip-federal",
@@ -51,7 +71,12 @@
       "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/",
       "cadence": "daily",
       "relatesTo": ["*"],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "aip-h1b",
@@ -60,7 +85,12 @@
       "url": "https://www.aip.org/research/visa-immigration/h-1b-fee",
       "cadence": "weekly",
       "relatesTo": ["h1b-100k-payment", "h1b-cap-petition-fee-proposal"],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "aip-bans",
@@ -69,7 +99,12 @@
       "url": "https://www.aip.org/research/visa-immigration/country-specific-bans",
       "cadence": "weekly",
       "relatesTo": ["entry-restrictions-39-countries"],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "state-fees",
@@ -78,7 +113,12 @@
       "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
       "cadence": "daily",
       "relatesTo": ["visa-integrity-fee"],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "blocked",
+        "note": "The host refuses automated requests (robots.txt answers 403), so the watcher lists it for a manual check."
+      }
     },
     {
       "id": "state-niv-residence",
@@ -87,7 +127,12 @@
       "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html",
       "cadence": "weekly",
       "relatesTo": ["visa-interview-country-of-residence"],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "blocked",
+        "note": "The host refuses automated requests (robots.txt answers 403), so the watcher lists it for a manual check."
+      }
     },
     {
       "id": "uscis-h1b",
@@ -96,7 +141,12 @@
       "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
       "cadence": "weekly",
       "relatesTo": ["h1b-100k-payment", "h1b-weighted-selection", "h1b-cap-petition-fee-proposal"],
-      "verify": true
+      "verify": true,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "sits-maintaining",
@@ -105,7 +155,12 @@
       "url": "https://studyinthestates.dhs.gov/students/maintaining-status",
       "cadence": "weekly",
       "relatesTo": [],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "sits-transfer",
@@ -114,7 +169,12 @@
       "url": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student",
       "cadence": "weekly",
       "relatesTo": [],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "ice-travel",
@@ -123,7 +183,12 @@
       "url": "https://www.ice.gov/sevis/travel",
       "cadence": "weekly",
       "relatesTo": [],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "usembassy-kl-visas",
@@ -132,7 +197,12 @@
       "url": "https://my.usembassy.gov/visas/",
       "cadence": "weekly",
       "relatesTo": ["visa-interview-country-of-residence", "visa-interview-waiver-narrowed"],
-      "verify": true
+      "verify": true,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "blocked",
+        "note": "The host refuses automated requests (robots.txt answers 403), so the watcher lists it for a manual check."
+      }
     },
     {
       "id": "uscis-opt",
@@ -141,7 +211,12 @@
       "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
       "cadence": "weekly",
       "relatesTo": ["opt-fees-proposal"],
-      "verify": true
+      "verify": true,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     },
     {
       "id": "kln-washington",
@@ -150,7 +225,12 @@
       "url": "https://www.kln.gov.my/web/usa_washington/home",
       "cadence": "monthly",
       "relatesTo": [],
-      "verify": false
+      "verify": false,
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "result": "ok",
+        "note": "Loads and is the right page for its label."
+      }
     }
   ]
 }
