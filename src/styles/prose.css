@@ -112,7 +112,7 @@
   border: 1.5px solid var(--rule-strong);
   border-radius: var(--radius);
   background: var(--paper-sunk);
-  font-size: 1.0625rem;
+  font-size: var(--fs-base);
   line-height: 1.55;
 }
 .prose blockquote {

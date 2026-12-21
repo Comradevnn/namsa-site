@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T09:00:00Z",
+  "title": "Design System: NAMSA Resource Hub",
+  "extensions": {
+    "colorMeta": {
+      "cover": { "role": "primary", "displayName": "Exercise-Book Cover Green", "canonical": "#0b4d44", "tonalRamp": ["#062a25", "#0b4d44", "#0f6357", "#2f7d70", "#5f9e93", "#9cc5bd", "#cfe3de", "#e3efec"] },
+      "pen": { "role": "secondary", "displayName": "Ballpoint Blue", "canonical": "#1d3fa8", "tonalRamp": ["#0f2160", "#1d3fa8", "#3456c0", "#5a77d0", "#8a9fe0", "#b6c4ee", "#d3dcf5", "#e4eaf8"] },
+      "margin-red": { "role": "tertiary", "displayName": "Margin Red", "canonical": "#e8a2ae", "tonalRamp": ["#7a2a38", "#a8465a", "#c86c7e", "#e8a2ae", "#efbdc6", "#f5d6dc", "#f9e6ea", "#fcf2f4"] },
+      "ink": { "role": "neutral", "displayName": "School Ink", "canonical": "#14213d", "tonalRamp": ["#0a1222", "#14213d", "#2c3a57", "#46556e", "#6b7890", "#97a2b5", "#c5ccd8", "#e6e9ef"] },
+      "paper": { "role": "neutral", "displayName": "Exercise Paper", "canonical": "#fbfcfd", "tonalRamp": ["#a9bcd3", "#c0cfe0", "#d3deeb", "#e2e9f2", "#eaeff6", "#f2f5f9", "#f7f9fb", "#fbfcfd"] },
+      "rule": { "role": "neutral", "displayName": "Ruled Blue Hairline", "canonical": "#d3deeb", "tonalRamp": ["#5d7594", "#7f97b4", "#a9bcd3", "#bfcee0", "#d3deeb", "#e0e8f1", "#ecf1f7", "#f6f9fb"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page h1s on the hub home and root page." },
+      "headline": { "displayName": "Headline", "purpose": "Section heads in guides and on the hub home." },
+      "title": { "displayName": "Title", "purpose": "h3 and h4; program and category names." },
+      "body": { "displayName": "Body", "purpose": "Prose at 70ch or less." },
+      "label": { "displayName": "Label", "purpose": "Eligibility marks, relative dates and meta lines." },
+      "data": { "displayName": "Data (mono)", "purpose": "Dates, feed addresses and check stamps only." }
+    },
+    "shadows": [],
+    "motion": [],
+    "breakpoints": [
+      { "name": "phone", "value": "480px" },
+      { "name": "tablet", "value": "768px" },
+      { "name": "doc-two-column", "value": "960px" },
+      { "name": "laptop", "value": "1024px" },
+      { "name": "doc-three-column", "value": "1200px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Cover-green action: Find a program, Subscribe.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Find a program <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 24px; border-radius: 8px; background: #0b4d44; color: #fff; border: 1.5px solid #0b4d44; font: 600 1.125rem/1.2 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif; text-decoration: none; } .ds-btn:hover { background: #0f6357; border-color: #0f6357; } .ds-btn:focus-visible { outline: 3px solid #1d3fa8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action on paper, in ballpoint blue.",
+      "html": "<a class=\"ds-btn-quiet\" href=\"#\">How calendar feeds work</a>",
+      "css": ".ds-btn-quiet { display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 8px; background: #fbfcfd; color: #1d3fa8; border: 1.5px solid #1d3fa8; font: 600 1.125rem/1.2 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif; text-decoration: none; } .ds-btn-quiet:hover { background: #e4eaf8; } .ds-btn-quiet:focus-visible { outline: 3px solid #1d3fa8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Eligibility mark",
+      "kind": "chip",
+      "refersTo": "eligibility-open",
+      "description": "Icon plus words in a fixed colour pair; never colour alone.",
+      "html": "<span class=\"ds-elig ds-elig-open\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"/></svg>Open to F-1 students</span> <span class=\"ds-elig ds-elig-restricted\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\"/></svg>US citizens / PRs only</span> <span class=\"ds-elig ds-elig-unclear\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01\"/></svg>Not stated: ask the program</span>",
+      "css": ".ds-elig { display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px 2px 8px; border: 1.5px solid currentColor; border-radius: 999px; font: 650 0.875rem/1.3 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif; } .ds-elig-open { color: #0b6b3a; background: #ddf3e4; } .ds-elig-restricted { color: #a1122f; background: #fbe7eb; } .ds-elig-unclear { color: #4a4a4a; background: #efefef; border-style: dotted; }"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Header search: paper field with a cover-green square button.",
+      "html": "<form class=\"ds-search\" role=\"search\"><label class=\"ds-vh\" for=\"ds-q\">Search the hub</label><input id=\"ds-q\" type=\"search\" placeholder=\"Search programs and guides\"><button type=\"submit\" aria-label=\"Search\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-4-4\"/></svg></button></form>",
+      "css": ".ds-search { display: flex; gap: 8px; } .ds-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .ds-search input { min-height: 44px; padding: 0 12px; border: 1.5px solid #a9bcd3; border-radius: 8px; background: #fbfcfd; color: #14213d; font: 400 1rem 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif; } .ds-search input:focus-visible { outline: 3px solid #1d3fa8; outline-offset: 2px; } .ds-search button { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 8px; background: #0b4d44; color: #fff; } .ds-search button:hover { background: #0f6357; }"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Plain links; the current page carries a ballpoint-blue underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#\">Pathways</a><a href=\"#\">Programs</a><a href=\"#\" aria-current=\"page\">Immigration</a><a href=\"#\">Updates</a><a href=\"#\">About</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 24px; font: 600 1.125rem/40px 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif; } .ds-nav a { color: #14213d; text-decoration: none; border-bottom: 3px solid transparent; } .ds-nav a:hover { color: #1d3fa8; } .ds-nav a[aria-current=page] { border-bottom-color: #1d3fa8; } .ds-nav a:focus-visible { outline: 3px solid #1d3fa8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Deadlines panel",
+      "kind": "card",
+      "refersTo": "panel-cover",
+      "description": "Cover-green framed panel with mono dates right-aligned against the plate's margin.",
+      "html": "<section class=\"ds-panel\"><h2>Deadlines in the next 60 days</h2><div class=\"ds-row\"><p class=\"ds-when\"><time>1 Feb 2027</time><span>in 42 days</span></p><p class=\"ds-what\"><a href=\"#\">Example program</a><span>Application deadline</span></p></div></section>",
+      "css": ".ds-panel { border: 1.5px solid #0b4d44; border-radius: 12px; padding: 24px; background: #fbfcfd; font-family: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif; color: #14213d; } .ds-panel h2 { margin: 0 0 16px; font-size: 1.75rem; font-weight: 750; } .ds-row { display: grid; grid-template-columns: 9.5rem 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid #d3deeb; } .ds-when { margin: 0; display: flex; flex-direction: column; align-items: flex-end; } .ds-when time { font-family: 'Atkinson Hyperlegible Mono Variable', ui-monospace, monospace; font-weight: 650; color: #1d3fa8; } .ds-when span, .ds-what span { font-size: 0.8125rem; color: #46556e; } .ds-what { margin: 0; display: flex; flex-direction: column; } .ds-what a { color: #1d3fa8; font-weight: 650; }"
+    },
+    {
+      "name": "Nameplate (FactPlate)",
+      "kind": "custom",
+      "refersTo": "fact-plate",
+      "description": "The exercise-book cover label: a framed plate of fact rows for a program's key facts.",
+      "html": "<dl class=\"ds-plate\"><div><dt>Who may apply</dt><dd>Open to F-1 students</dd></div><div><dt>Deadline</dt><dd>1 Feb 2027</dd></div><div><dt>Official page</dt><dd><a href=\"#\">example.edu</a></dd></div></dl>",
+      "css": ".ds-plate { margin: 0; border: 1.5px solid #a9bcd3; border-radius: 10px; background: #fbfcfd; font-family: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif; } .ds-plate div { display: grid; grid-template-columns: 10rem 1fr; gap: 16px; padding: 10px 16px; border-top: 1px solid #d3deeb; } .ds-plate div:first-child { border-top: 0; } .ds-plate dt { color: #46556e; font-size: 0.875rem; font-weight: 600; } .ds-plate dd { margin: 0; color: #1d3fa8; font-weight: 650; } .ds-plate a { color: #1d3fa8; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Exercise Book Kept for You",
+    "overview": "The hub reads like a Malaysian exercise book (buku latihan) that someone has kept carefully on the student's behalf. The page is cool paper with pale ruled-blue hairlines; facts are written in ballpoint blue; the NAMSA logo's deep green is the cover, which owns the footer, the primary actions and the calm call-out panels. A guide has a soft red margin line down its left edge, and its checked date sits in the margin beside the title, the way a teacher's tick and date would. It is a working tool more than a brochure: rows, ruled lists and plates rather than a grid of same-size cards, with honest, specific empty states and no image but the logo.",
+    "keyCharacteristics": [
+      "Paper, ruled hairlines, ballpoint-blue values, cover-green actions.",
+      "One typeface family, Atkinson Hyperlegible, chosen for readers with English as a second language; its mono cut only for dates and data in columns.",
+      "Every state is an icon plus words; colour is never the only signal.",
+      "Flat: hairline seams and tinted panels, no decorative shadow.",
+      "PC first (1440 and 1280), adapted down to 375 with nothing lost."
+    ],
+    "rules": [
+      { "name": "The Two Inks Rule", "body": "Text is School Ink; anything a student acts on or reads as a value (a link, a date, a deadline) is Ballpoint Blue. No third text colour.", "section": "colors" },
+      { "name": "The Cover Is Rare Rule", "body": "Cover Green fills only buttons and the footer. Everywhere else it is a 1.5px border or an icon on Cover Wash.", "section": "colors" },
+      { "name": "The Weight Not Family Rule", "body": "Never add a second sans or a serif; create emphasis with weight (400, 600, 650, 750) and size.", "section": "typography" },
+      { "name": "The Mono Means Data Rule", "body": "Mono appears only on machine-like values: dates, URLs to copy, check stamps. Never on headings or prose.", "section": "typography" },
+      { "name": "The Seams Not Shadows Rule", "body": "Divide with a 1px Ruled Blue Hairline or a 1.5px border; if something needs to stand out, give it Cover Wash or Blotting Blue, not a shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do pair every state with an icon and words: check, lock, info, question; a due re-check uses the alert triangle.",
+      "Do put dates in Atkinson Hyperlegible Mono, formatted \"1 Feb 2027\", with a relative hint (\"in 12 days\") in Label size.",
+      "Do design at 1440 and 1280 first, using the width for side-by-side structure, then check 1024, 768 and 375 with nothing lost.",
+      "Do keep prose at 70ch or less and body text at 1.125rem.",
+      "Do write empty states that say what will appear and what it waits for."
+    ],
+    "donts": [
+      "Don't use shadows, gradients, glass effects or photography; the logo is the only image.",
+      "Don't use Margin Red for text, states or warnings.",
+      "Don't use colour alone for eligibility, status or freshness.",
+      "Don't build a grid of equal cards for pathways or programs; use the ruled index and the nameplate.",
+      "Don't add a second typeface family."
+    ]
+  }
+}
