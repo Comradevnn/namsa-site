@@ -1,73 +1,60 @@
 ---
-// M2.5: before this list renders any program, show each F-1 label through EligibilityBadge (compact,
-// showQuote false) with its source link and its checked state from the display rule (HANDOFF §2.2, §6).
-// Until then no published program exists, so the list stays empty.
+// The hub home's deadline panel (HANDOFF §8): the next 60 days, soonest first. It leads with programs an
+// F-1 student may be able to apply to; ones only for US citizens or permanent residents are counted in a
+// line of their own that links to them, so the limit is said plainly and nothing is hidden (HANDOFF §2.7).
 import Icon from "./Icon.astro";
-import EligibilityMark from "./EligibilityMark.astro";
-import type { F1Label } from "./EligibilityMark.astro";
+import ProgramLine from "./ProgramLine.astro";
 import { withBase } from "../lib/paths";
-import { formatDate, isoDay, relativeDays } from "../lib/dates";
+import { splitByAccess, upcomingDeadlines, type PublishedProgram } from "../lib/program-directory";
 
-export interface DeadlineItem {
-  date: string;
-  programName: string;
-  programSlug: string;
-  deadlineLabel: string;
-  f1Label: F1Label;
-}
 interface Props {
-  items: DeadlineItem[];
+  /** Programs that passed the display rule. */
+  programs: PublishedProgram[];
   today: string;
   headingLevel?: 2 | 3;
+  /** Rows shown before "See all". */
+  max?: number;
 }
-const { items, today, headingLevel = 2 } = Astro.props;
+const { programs, today, headingLevel = 2, max = 6 } = Astro.props;
 const Heading = `h${headingLevel}` as "h2" | "h3";
-const rows = [...items].sort((a, b) => a.date.localeCompare(b.date));
+const { possible, restricted } = splitByAccess(upcomingDeadlines(programs, today, 60));
+const rows = possible.slice(0, max);
+const more = possible.length - rows.length;
+const directory = withBase("/resources/programs/");
 ---
 
 <section class="deadlines" aria-labelledby="deadlines-title">
   <Heading id="deadlines-title" class="deadlines-title">
     Deadlines in the next 60 days
   </Heading>
-  {rows.length === 0 ? (
+  {programs.length === 0 ? (
     <p class="empty">
       No deadlines to show yet. Deadlines appear here once NAMSA volunteers approve the first
       program checks.
     </p>
+  ) : rows.length === 0 ? (
+    <p class="empty">
+      No program that international students may apply to has a deadline in the next 60 days.
+      <a href={directory}>See every program and its next date</a>
+    </p>
   ) : (
     <ul class="rows">
       {rows.map((d) => (
-        <li class="row">
-          <p class="when">
-            <time class="mono date" datetime={isoDay(d.date)}>
-              {formatDate(d.date)}
-            </time>
-            <span class="rel">{relativeDays(d.date, today)}</span>
-          </p>
-          <div class="what">
-            <a
-              class="prog"
-              href={withBase(
-                `/resources/programs/?p=${encodeURIComponent(d.programSlug)}#p-${encodeURIComponent(d.programSlug)}`,
-              )}
-            >
-              {d.programName}
-            </a>
-            <span class="label">{d.deadlineLabel}</span>
-          </div>
-          <div class="mark">
-            {/* M2.5: show the label with its source link and checked state (display rule, HANDOFF §6). */}
-            <EligibilityMark label={d.f1Label} compact />
-          </div>
-          <a class="cal" href={withBase(`/resources/calendar/programs/${d.programSlug}.ics`)}>
-            <Icon name="calendar" size={16} />
-            <span>
-              Add to calendar<span class="visually-hidden">: {d.programName}</span>
-            </span>
-          </a>
-        </li>
+        <ProgramLine program={d.program} check={d.check} deadline={{ kind: "date", date: d.date, label: d.label }} today={today} />
       ))}
     </ul>
+  )}
+  {(more > 0 || restricted.length > 0) && (
+    <p class="rest">
+      {more > 0 && <>{more} more in the next 60 days. </>}
+      {restricted.length > 0 && (
+        <>
+          {restricted.length} other {restricted.length === 1 ? "deadline is" : "deadlines are"} for US citizens or
+          permanent residents only.{" "}
+        </>
+      )}
+      <a href={directory}>See all programs</a>
+    </p>
   )}
   <p class="feeds">
     <a href={withBase("/resources/calendar/all.ics")}>
@@ -99,57 +86,10 @@ const rows = [...items].sort((a, b) => a.date.localeCompare(b.date));
     margin: 0 0 var(--s-4);
     padding: 0;
   }
-  .row {
-    display: grid;
-    grid-template-columns: 9.5rem 1fr;
-    grid-template-areas:
-      "when what"
-      "when mark"
-      "when cal";
-    column-gap: var(--s-4);
-    row-gap: var(--s-1);
-    padding: var(--s-3) 0;
-    border-top: 1px solid var(--rule);
-  }
-  .when {
-    grid-area: when;
-    margin: 0;
-    text-align: right;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-  }
-  .date {
-    font-weight: 650;
-    color: var(--pen);
-    white-space: nowrap;
-  }
-  .rel {
-    font-size: var(--fs-label);
-    color: var(--ink-2);
-  }
-  .what {
-    grid-area: what;
-    display: flex;
-    flex-direction: column;
-  }
-  .prog {
-    font-weight: 650;
-  }
-  .label {
+  .rest {
+    margin: 0 0 var(--s-4);
     font-size: var(--fs-sm);
     color: var(--ink-2);
-  }
-  .mark {
-    grid-area: mark;
-  }
-  .cal {
-    grid-area: cal;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: var(--fs-sm);
-    min-height: 32px;
   }
   .feeds {
     display: flex;
@@ -169,21 +109,6 @@ const rows = [...items].sort((a, b) => a.date.localeCompare(b.date));
   @media (max-width: 479px) {
     .deadlines {
       padding-inline: var(--s-4);
-    }
-    .row {
-      grid-template-columns: 1fr;
-      grid-template-areas:
-        "when"
-        "what"
-        "mark"
-        "cal";
-    }
-    .when {
-      flex-direction: row;
-      justify-content: flex-start;
-      align-items: baseline;
-      gap: var(--s-3);
-      text-align: left;
     }
   }
 </style>

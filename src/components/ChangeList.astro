@@ -1,28 +1,36 @@
 ---
+// The newest change-log entries for the hub home, each with its date and its source.
+import Icon from "./Icon.astro";
 import { withBase } from "../lib/paths";
 import { formatDate, isoDay } from "../lib/dates";
+import type { VisibleUpdate } from "../lib/updates";
 
-export interface ChangeItem {
-  date: string;
-  summary: string;
-  href: string;
-}
 interface Props {
-  items: ChangeItem[];
+  /** Already filtered and sorted by `loadLive()`. */
+  updates: VisibleUpdate[];
+  max?: number;
 }
-const { items } = Astro.props;
+const { updates, max = 5 } = Astro.props;
+const hostOf = (url: string) => new URL(url).hostname.replace(/^www\./, "");
 ---
 
-{items.length === 0 ? (
+{updates.length === 0 ? (
   <p class="empty">Nothing has changed yet. Approved changes are listed here with their date.</p>
 ) : (
   <ul class="changes">
-    {items.map((c) => (
+    {updates.slice(0, max).map(({ entry, route }) => (
       <li>
-        <time class="mono date" datetime={isoDay(c.date)}>
-          {formatDate(c.date)}
+        <time class="mono date" datetime={isoDay(entry.date)}>
+          {formatDate(entry.date)}
         </time>
-        <a href={withBase(c.href)}>{c.summary}</a>
+        <div>
+          <a href={withBase(route)}>{entry.summary}</a>
+          <p class="source">
+            <a href={entry.sourceUrl} rel="noopener">
+              Source: {hostOf(entry.sourceUrl)} <Icon name="external" size={14} />
+            </a>
+          </p>
+        </div>
       </li>
     ))}
   </ul>
@@ -54,6 +62,24 @@ const { items } = Astro.props;
     color: var(--pen);
     font-weight: 650;
     white-space: nowrap;
+  }
+  .source {
+    margin: 0;
+    font-size: var(--fs-label);
+  }
+  .source a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 24px;
+  }
+  @media (max-width: 479px) {
+    .changes li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .date {
+      text-align: left;
+    }
   }
   .more {
     margin: 0;

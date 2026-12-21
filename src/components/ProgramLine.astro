@@ -1,0 +1,126 @@
+---
+// One program as a short ruled row: a date, the name, who may apply (with its source and checked
+// state) and the two next steps, "Add to calendar" and "Official page". Used by the hub home's deadline
+// panel and by "Programs in this pathway". Pass only programs that passed the display rule.
+import EligibilityBadge from "./EligibilityBadge.astro";
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+import { formatDate, isoDay, relativeDays } from "../lib/dates";
+import { programRoute } from "../lib/updates";
+import type { NextDeadline } from "../lib/program-directory";
+import type { Program } from "../lib/schemas";
+import type { CheckView } from "../lib/display-rule";
+
+interface Props {
+  program: Program;
+  check: CheckView;
+  /** The deadline this row is about. */
+  deadline: NextDeadline;
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+}
+const { program, check, deadline, today } = Astro.props;
+---
+
+<li class="program-line">
+  <p class="when">
+    {deadline.kind === "date" ? (
+      <>
+        <time class="mono date" datetime={isoDay(deadline.date)}>{formatDate(deadline.date)}</time>
+        <span class="rel">{relativeDays(deadline.date, today)}</span>
+      </>
+    ) : (
+      <span class="no-date">{deadline.kind === "rolling" ? "Rolling" : "No date listed"}</span>
+    )}
+  </p>
+  <div class="what">
+    <a class="prog" href={withBase(programRoute(program.slug))}>{program.name}</a>
+    <span class="sub">{deadline.kind === "date" ? `${deadline.label} · ${program.org}` : program.org}</span>
+    <EligibilityBadge f1={program.f1} officialUrl={program.officialUrl} check={check} showQuote={false} compact={true} />
+    <p class="steps">
+      {deadline.kind === "date" && (
+        <a href={withBase(`/resources/calendar/programs/${encodeURIComponent(program.slug)}.ics`)}>
+          <Icon name="calendar" size={16} />
+          <span>Add to calendar<span class="visually-hidden">: {program.name}</span></span>
+        </a>
+      )}
+      <a href={program.officialUrl} rel="noopener">
+        <span>Official page<span class="visually-hidden">: {program.name}</span></span>
+        <Icon name="external" size={14} />
+      </a>
+    </p>
+  </div>
+</li>
+
+<style>
+  .program-line {
+    display: grid;
+    grid-template-columns: 8rem minmax(0, 1fr);
+    column-gap: var(--s-4);
+    margin: 0;
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .when {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin: 0;
+    padding-top: 1px;
+    text-align: right;
+  }
+  .date {
+    font-weight: 650;
+    color: var(--pen);
+    white-space: nowrap;
+  }
+  .rel {
+    font-size: var(--fs-label);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .no-date {
+    font-size: var(--fs-sm);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .what {
+    display: grid;
+    gap: var(--s-1);
+    justify-items: start;
+    min-width: 0;
+  }
+  .prog {
+    font-weight: 750;
+  }
+  .sub {
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+  }
+  .steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--s-4);
+    margin: 0;
+    font-size: var(--fs-sm);
+    font-weight: 650;
+  }
+  .steps a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+  }
+  @media (max-width: 479px) {
+    .program-line {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: var(--s-1);
+    }
+    .when {
+      flex-direction: row;
+      align-items: baseline;
+      gap: var(--s-3);
+      text-align: left;
+    }
+  }
+</style>

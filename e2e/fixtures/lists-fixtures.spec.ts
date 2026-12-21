@@ -1,0 +1,33 @@
+// Runs against the dev server with made-up programs: the filled hub home and a filled pathway page.
+import { test, expect } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+
+for (const [name, path, anchor] of [
+  ["hub home", "/namsa-site/resources/", ".deadlines .program-line"],
+  ["pathway page", "/namsa-site/resources/pathways/undergraduate-research/", "#programs-in-this-pathway"],
+] as const) {
+  for (const width of [1440, 375]) {
+    test(`filled ${name} at ${width}`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(path);
+      await expect(page.locator(anchor).first()).toBeVisible();
+      const line = page.locator(".program-line").first();
+      // Every label keeps its source link and checked state (HANDOFF §2.2), and both next steps are there.
+      await expect(line.locator(".elig-source")).toBeVisible();
+      await expect(line.locator(".elig-check")).toBeVisible();
+      await expect(line.getByRole("link", { name: /^Official page ?: / })).toBeVisible();
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+      const bad = (await new AxeBuilder({ page }).analyze()).violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+      expect(bad).toEqual([]);
+    });
+  }
+}
+
+test("the pathway list is in the page's contents", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/namsa-site/resources/pathways/undergraduate-research/");
+  await expect(page.getByRole("link", { name: "Programs in this pathway" }).first()).toHaveAttribute(
+    "href",
+    "#programs-in-this-pathway",
+  );
+});

@@ -1,0 +1,58 @@
+---
+// "Programs in this pathway" (HANDOFF §8). Programs an F-1 student may be able to apply to come first,
+// by next deadline; ones only for US citizens or permanent residents follow under their own heading.
+// The page leaves the whole section out while no program in the pathway is published.
+import ProgramLine from "./ProgramLine.astro";
+import FixtureNote from "./FixtureNote.astro";
+import { withBase } from "../lib/paths";
+import { nextDeadline, splitByAccess, type PublishedProgram } from "../lib/program-directory";
+
+interface Props {
+  /** The heading's id, which "On this page" links to. */
+  id: string;
+  /** Published programs of this pathway, already sorted by next deadline. */
+  programs: PublishedProgram[];
+  today: string;
+  fixtureMode?: boolean;
+}
+const { id, programs, today, fixtureMode = false } = Astro.props;
+const { possible, restricted } = splitByAccess(programs);
+---
+
+<section class="after-section" aria-labelledby={id}>
+  <h2 id={id}>Programs in this pathway</h2>
+  {fixtureMode && <FixtureNote />}
+  <p>
+    Each program's next deadline and whether it's open to F-1 students. Open a program to read the rule, quoted from
+    its own page.
+  </p>
+  {possible.length > 0 && (
+    <ul class="lines">
+      {possible.map(({ program, check }) => (
+        <ProgramLine program={program} check={check} deadline={nextDeadline(program.deadlines, today)} today={today} />
+      ))}
+    </ul>
+  )}
+  {restricted.length > 0 && (
+    <>
+      <h3>For US citizens and permanent residents only</h3>
+      <ul class="lines">
+        {restricted.map(({ program, check }) => (
+          <ProgramLine program={program} check={check} deadline={nextDeadline(program.deadlines, today)} today={today} />
+        ))}
+      </ul>
+    </>
+  )}
+  <p>
+    <a href={withBase("/resources/programs/")}>Search and filter all programs</a>
+  </p>
+</section>
+
+<style>
+  .lines {
+    margin: var(--s-4) 0;
+    padding: 0;
+    border-bottom: 1px solid var(--rule);
+    list-style: none;
+  }
+</style>

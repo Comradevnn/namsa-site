@@ -7,7 +7,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import PathwayIndex from "../../../components/PathwayIndex.astro";
 import ProgramRow from "../../../components/ProgramRow.astro";
 import ProgramFilters from "../../../components/ProgramFilters.astro";
-import Icon from "../../../components/Icon.astro";
+import FixtureNote from "../../../components/FixtureNote.astro";
 import { loadLive } from "../../../lib/live-data";
 import { countLabel, groupByDeadline, toItem } from "../../../lib/program-directory";
 import type { PublishedProgram } from "../../../lib/program-directory";
@@ -31,11 +31,7 @@ const pathwayByPillar = new Map(pathways.map((p) => [p.pillar, { slug: p.slug, t
         Programs and scholarships for Malaysian students in the US, listed by their next deadline, each with who may
         apply, the source for it and when it was last checked.
       </p>
-      {fixtureMode && (
-        <p class="fixture-note" role="note">
-          <Icon name="info" size={18} /> Sample programs for design review. Not real programs.
-        </p>
-      )}
+      {fixtureMode && <FixtureNote />}
     </header>
 
     {published.length === 0 ? (
@@ -127,18 +123,6 @@ const pathwayByPillar = new Map(pathways.map((p) => [p.pillar, { slug: p.slug, t
     margin: 0 0 var(--s-4);
     font-size: var(--fs-md);
     line-height: 1.5;
-  }
-  .fixture-note {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--s-2);
-    margin: 0 0 var(--s-4);
-    padding: var(--s-2) var(--s-3);
-    border: 1.5px dotted var(--depends-fg);
-    border-radius: 8px;
-    background: var(--depends-bg);
-    color: var(--depends-fg);
-    font-weight: 650;
   }
   .empty-state {
     max-width: 70ch;

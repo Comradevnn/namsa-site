@@ -240,3 +240,44 @@ export function applicationStatusText(status: Program["applicationStatus"]): str
 export function showCptHint(p: Pick<Program, "paid" | "offCampus" | "f1">): boolean {
   return p.paid === true && p.offCampus === true && p.f1.label === "open";
 }
+
+export interface UpcomingDeadline extends PublishedProgram {
+  date: string;
+  label: string;
+}
+
+/**
+ * Every dated deadline from `today` to `days` days ahead, soonest first (ties by program name). A
+ * program with two deadlines in the window gives two entries.
+ */
+export function upcomingDeadlines(published: PublishedProgram[], today: string | Date, days: number): UpcomingDeadline[] {
+  return published
+    .flatMap(({ program, check }) =>
+      program.deadlines.flatMap(({ date, label }) => {
+        if (date === null) return [];
+        const ahead = daysBetween(today, date);
+        return ahead >= 0 && ahead <= days ? [{ program, check, date, label }] : [];
+      }),
+    )
+    .sort((a, b) => a.date.localeCompare(b.date) || a.program.name.localeCompare(b.program.name, "en"));
+}
+
+/**
+ * Splits a list into what an F-1 student may be able to apply to and what is only for US citizens or
+ * permanent residents, so a short list can lead with the first and still name the second (HANDOFF §2.7).
+ */
+export function splitByAccess<T extends { program: Pick<Program, "f1"> }>(items: T[]): { possible: T[]; restricted: T[] } {
+  return {
+    possible: items.filter((i) => i.program.f1.label !== "restricted"),
+    restricted: items.filter((i) => i.program.f1.label === "restricted"),
+  };
+}
+
+/** The published programs of one pathway, by next deadline. */
+export function pathwayPrograms(published: PublishedProgram[], pillar: string, today: string | Date): PublishedProgram[] {
+  const bySlug = new Map(published.map((p) => [p.program.slug, p]));
+  return sortItems(
+    published.filter((p) => p.program.pillar === pillar).map((p) => toItem(p.program, today)),
+    "deadline",
+  ).map((item) => bySlug.get(item.slug)!);
+}

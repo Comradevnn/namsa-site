@@ -1,9 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import EligibilityMark from "../src/components/EligibilityMark.astro";
-import DeadlineList from "../src/components/DeadlineList.astro";
 import PathwayIndex from "../src/components/PathwayIndex.astro";
-import ChangeList from "../src/components/ChangeList.astro";
 import FactPlate from "../src/components/FactPlate.astro";
 import FactRow from "../src/components/FactRow.astro";
 import Header from "../src/components/Header.astro";
@@ -41,52 +39,6 @@ describe("EligibilityMark", () => {
   });
 });
 
-describe("DeadlineList", () => {
-  const items = [
-    {
-      date: "2027-03-01",
-      programName: "Later Program",
-      programSlug: "later",
-      deadlineLabel: "Final",
-      f1Label: "unclear",
-    },
-    {
-      date: "2027-02-01",
-      programName: "Sooner <b>Program</b>",
-      programSlug: "sooner",
-      deadlineLabel: "Priority",
-      f1Label: "open",
-    },
-  ];
-  it("renders rows sorted by date with the date in its own cell", async () => {
-    const html = await render(DeadlineList, { items, today: "2027-01-20" });
-    expect(html).toContain("1 Feb 2027");
-    expect(html).toContain("in 12 days");
-    expect(html.indexOf("Sooner")).toBeLessThan(html.indexOf("Later Program"));
-    expect(html).toMatch(/<time[^>]*datetime="2027-02-01"/);
-    expect(html).toContain("/resources/programs/?p=sooner");
-    expect(html).toContain("/resources/calendar/programs/sooner.ics");
-    expect(html).toContain("Open to F-1 students");
-    expect(html).toContain("Not stated: ask the program");
-    expect(html).not.toContain("No deadlines to show yet");
-  });
-  it("escapes program names", async () => {
-    const html = await render(DeadlineList, { items, today: "2027-01-20" });
-    expect(html).not.toContain("<b>Program</b>");
-    expect(html).toContain("&lt;b&gt;");
-  });
-  it("says so plainly when empty and keeps the calendar links", async () => {
-    const html = await render(DeadlineList, { items: [], today: "2027-01-20" });
-    expect(html).toContain(
-      "No deadlines to show yet. Deadlines appear here once NAMSA volunteers approve the first program checks.",
-    );
-    expect(html).toContain("/resources/calendar/all.ics");
-    expect(html).toContain("Add all deadlines to your calendar");
-    expect(html).toContain("/resources/subscribe/");
-    expect(html).toContain("How calendar feeds work");
-  });
-});
-
 describe("PathwayIndex", () => {
   it("lists pathways by order with their hooks and links", async () => {
     const html = await render(PathwayIndex, {
@@ -99,24 +51,6 @@ describe("PathwayIndex", () => {
     expect(html.indexOf("First")).toBeLessThan(html.indexOf("Second"));
     expect(html).toContain("/resources/pathways/a/");
     expect(html).toContain("Hook one.");
-  });
-});
-
-describe("ChangeList", () => {
-  it("shows the empty state and the updates link", async () => {
-    const html = await render(ChangeList, { items: [] });
-    expect(html).toContain(
-      "Nothing has changed yet. Approved changes are listed here with their date.",
-    );
-    expect(html).toContain("See the updates page");
-    expect(html).toContain("/resources/updates/");
-  });
-  it("lists items with a formatted date", async () => {
-    const html = await render(ChangeList, {
-      items: [{ date: "2027-02-01", summary: "A change", href: "/resources/updates/#x" }],
-    });
-    expect(html).toContain("1 Feb 2027");
-    expect(html).toContain("A change");
   });
 });
 

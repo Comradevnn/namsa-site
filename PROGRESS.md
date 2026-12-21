@@ -30,9 +30,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M2.2 source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files (official URLs a635b9a, DSO wording 74cf0e1, sources 5a23194, policy items 6424960; 4 statuses confirmed at the Federal Register, 6 set to `unclear` and listed for a manual check, 1 confirmed earlier)
 - [x] M2.3 Display rule and EligibilityBadge, reading `data/state/checks.json` (§6) (`src/lib/display-rule.ts`, `src/lib/state.ts`, `EligibilityBadge.astro`; 24 rule tests, 4 render tests; 4df30de)
 - [x] M2.4 Programs directory: rendered list, filter island, sort, `?p=` drawer, CPT hint (§8) (month-grouped list, filter column, `<dialog>` drawer with anchor fallback, `npm run dev:fixtures` for the filled layout; 44 new unit and render tests, 10 new e2e tests; 21e5ca6)
-- [ ] M2.5 Live program lists on pathway pages (left out when empty); hub-home "next 60 days" and "what changed"
-- [ ] M2.6 Policy tracker (PolicyCard, StatusChip) and teaser; Updates page and both RSS feeds
-- [ ] M2.7 ICS feeds (all, per pillar, per program), "Add to calendar", Subscribe page (§10)
+- [x] M2.5 Live program lists on pathway pages (left out when empty); hub-home "next 60 days" and "what changed" (`loadLive()` in `src/lib/live-data.ts` is the one source of approved data for every page and feed)
+- [x] M2.6 Policy tracker (PolicyCard, StatusChip) and teaser; Updates page and both RSS feeds
+- [x] M2.7 ICS feeds (all, per pillar, per program), "Add to calendar", Subscribe page (§10)
 - [ ] M2.8 **reviewer** pass on M2
 
 ### M3: Pipeline (deterministic, local first)
@@ -110,6 +110,12 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Programs directory layout** (Impeccable's surface round, chosen in the session as nobody was there to answer; the roll ran offline): programs are grouped under the month of their next deadline, each row's date in a mono column on the left, with the filters in a 280px column beside the results at PC width and in a "Filters" disclosure under 768px. The dealt lead (four columns by F-1 label) was set aside because it breaks the single next-deadline order §8 asks for. A name sort gives a flat A–Z list.
 - 2026-12-21: **The `?p=<slug>` drawer degrades to an anchor.** Each row is `#p-<slug>` and carries its full facts in a native "All facts and quotes" disclosure; program links are `?p=<slug>#p-<slug>`, so without JavaScript the link lands on the row, and with it the facts open in a `<dialog>` drawer. The filter form is hidden until the script runs, so nobody sees dead controls.
 - 2026-12-21: **Fixture mode for the filled directory:** `npm run dev:fixtures` (dev server only) shows eight fake programs on `example.edu`/`example.org` with a visible "Sample programs" note, so the filled layout can be seen and browser-tested while every real program is still a draft. A production build never reads the fixtures.
+
+- 2026-12-21: **Short lists lead with what F-1 students may apply to.** The hub home's deadline panel leaves out programs only for US citizens or permanent residents but counts them in a line of its own ("2 other deadlines are for US citizens or permanent residents only"); pathway pages list them under their own heading, after the rest. The directory keeps everything in one deadline order.
+- 2026-12-21: **Calendar SEQUENCE without a database:** the days from 2026-01-01 to a program's `verifiedAt`, so it rises whenever a volunteer approves a change. A title says "(US citizens / PRs only)" when that is the label, because a calendar shows little else.
+- 2026-12-21: **Change-log entries about anything not published are dropped** (`selectUpdates`), so the Updates page and its feed never reveal a draft. A published policy item must have at least one official source (schema).
+- 2026-12-21: **Policy status chips carry no good or bad colour:** filled for "In effect", dotted for "Unclear", outlined for the rest, each with an icon and words.
+- 2026-12-21: **Browser tests can run as two halves side by side** (`E2E_PART=site`, `E2E_PART=fixtures`, each with its own `--output`); `npm run e2e` still runs both.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

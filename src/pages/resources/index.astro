@@ -1,14 +1,16 @@
 ---
-import { getCollection, getEntry } from "astro:content";
+import { getEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageMeta from "../../components/PageMeta.astro";
 import { freshness } from "../../lib/freshness";
 import Icon from "../../components/Icon.astro";
 import PathwayIndex from "../../components/PathwayIndex.astro";
+import PolicyTeaser from "../../components/PolicyTeaser.astro";
 import DeadlineList from "../../components/DeadlineList.astro";
 import ChangeList from "../../components/ChangeList.astro";
+import FixtureNote from "../../components/FixtureNote.astro";
 import { withBase } from "../../lib/paths";
-import { isoDay } from "../../lib/dates";
+import { loadLive } from "../../lib/live-data";
 import { renderMarkdown, splitSections } from "../../lib/markdown-sections";
 
 const home = await getEntry("pages", "home");
@@ -23,19 +25,10 @@ const section = async (heading: string) => {
 const current = await section("Kept current, checked by people");
 const visa = await section("Your visa status comes first");
 
-const pathways = (await getCollection("pages"))
-  .filter((p) => p.filePath?.includes("/pathways/") && p.data.hook && p.data.order !== undefined)
-  .map((p) => ({
-    slug: p.data.slug,
-    title: p.data.title,
-    hook: p.data.hook!,
-    order: p.data.order!,
-  }));
-
+const { today, programs, policies, updates, pathways, fixtureMode } = await loadLive();
 if (pathways.length === 0)
   throw new Error("No pathway pages found: check src/content/pages/pathways/");
 
-const today = isoDay(new Date());
 const fresh = freshness(
   { lastVerified: home.data.lastVerified, updated: home.data.updated, reviewEveryDays: home.data.reviewEveryDays },
   today,
@@ -57,7 +50,8 @@ const fresh = freshness(
         <PathwayIndex pathways={pathways} />
       </div>
       <aside class="side" aria-label="Upcoming deadlines">
-        <DeadlineList items={[]} today={today} />
+        <DeadlineList programs={programs} today={today} />
+        {fixtureMode && <FixtureNote what="programs, policy items and updates" />}
       </aside>
     </div>
 
@@ -65,7 +59,7 @@ const fresh = freshness(
       <div class="col">
         <section aria-labelledby="changes-h">
           <h2 id="changes-h">What changed recently</h2>
-          <ChangeList items={[]} />
+          <ChangeList updates={updates} />
         </section>
         <section aria-labelledby={current.id}>
           <h2 id={current.id}>{current.heading}</h2>
@@ -76,8 +70,15 @@ const fresh = freshness(
         <section aria-labelledby={visa.id}>
           <h2 id={visa.id}>{visa.heading}</h2>
           <div class="prose" set:html={visa.html} />
-          <div class="tracker">
-            <p>Policy items appear here once a NAMSA volunteer has reviewed them.</p>
+          <div class:list={["tracker", { filled: policies.length > 0 }]}>
+            {policies.length > 0 ? (
+              <>
+                <h3>Latest in the policy tracker</h3>
+                <PolicyTeaser policies={policies} />
+              </>
+            ) : (
+              <p>Policy items appear here once a NAMSA volunteer has reviewed them.</p>
+            )}
             <p class="go">
               <a href={withBase("/resources/immigration/")}>Open Immigration &amp; Status</a>
             </p>
@@ -145,6 +146,14 @@ const fresh = freshness(
     padding: var(--s-4) var(--s-5);
     border: 1.5px dotted var(--rule-strong);
     border-radius: 12px;
+  }
+  /* Dotted means "nothing here yet" (DESIGN.md); with items, a plain hairline. */
+  .tracker.filled {
+    border: 1px solid var(--rule-strong);
+  }
+  .tracker h3 {
+    margin: 0 0 var(--s-2);
+    font-size: 1.25rem;
   }
   .tracker p {
     margin: 0 0 var(--s-2);
