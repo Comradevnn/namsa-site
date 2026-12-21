@@ -1,5 +1,6 @@
 ---
 import Icon from "./Icon.astro";
+import Keep from "./Keep.astro";
 import { withBase } from "../lib/paths";
 
 export interface PathwayItem {
@@ -22,7 +23,7 @@ const items = [...pathways].sort((a, b) => a.order - b.order);
       <li>
         <a class="pathway" href={withBase(`/resources/pathways/${p.slug}/`)}>
           <span class="p-title">{p.title}</span>
-          <span class="p-hook">{p.hook}</span>
+          <span class="p-hook"><Keep text={p.hook} /></span>
           <span class="p-go">
             <Icon name="arrow-right" size={20} />
           </span>

@@ -5,6 +5,8 @@ import rehypeBaseLinks from "./src/lib/rehype-base-links";
 import rehypeCallouts from "./src/lib/rehype-callouts";
 import rehypeStripComments from "./src/lib/rehype-strip-comments";
 import rehypeHeadingIds from "./src/lib/rehype-heading-ids";
+import rehypeKeepCodes from "./src/lib/keep-codes";
+import rehypeTables from "./src/lib/rehype-tables";
 import sitemap from "@astrojs/sitemap";
 import verifyGuard from "./src/integrations/verify-guard";
 
@@ -23,7 +25,7 @@ export default defineConfig({
   // Content files use canonical /resources/… links; this prefixes the base path at build time (HANDOFF §8).
   markdown: {
     processor: unified({
-      rehypePlugins: [[rehypeBaseLinks, { base }], rehypeCallouts, rehypeHeadingIds, rehypeStripComments],
+      rehypePlugins: [[rehypeBaseLinks, { base }], rehypeTables, rehypeCallouts, rehypeHeadingIds, rehypeStripComments, rehypeKeepCodes],
     }),
   },
 });

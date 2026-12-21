@@ -2,6 +2,7 @@
 // The six immigration guides, in order: title (link) and description.
 import { getCollection } from "astro:content";
 import Icon from "./Icon.astro";
+import Keep from "./Keep.astro";
 import { withBase } from "../lib/paths";
 
 interface Props {
@@ -19,10 +20,10 @@ const guides = (await getCollection("pages"))
     guides.map((g) => (
       <li>
         <a class="title" href={withBase(`/resources/immigration/${g.data.slug}/`)}>
-          {g.data.title}
+          <span><Keep text={g.data.title} /></span>
           <Icon name="arrow-right" size={18} />
         </a>
-        <p>{g.data.description}</p>
+        <p><Keep text={g.data.description} /></p>
       </li>
     ))
   }

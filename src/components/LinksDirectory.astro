@@ -2,6 +2,7 @@
 // The official-links directory, grouped by category, from the `links` collection.
 import { getCollection } from "astro:content";
 import Icon from "./Icon.astro";
+import Keep from "./Keep.astro";
 
 const categories = (await getCollection("links")).map((e) => e.data).filter((c) => c.links.length > 0);
 ---
@@ -18,12 +19,12 @@ const categories = (await getCollection("links")).map((e) => e.data).filter((c) 
             <li>
               <div class="main">
                 <a href={l.url} rel="noopener noreferrer">
-                  <span class="label">{l.label}</span>
+                  <span class="label"><Keep text={l.label} /></span>
                   <Icon name="external" size={16} />
                 </a>
                 <p class="org">
                   <span>{l.org}</span>
-                  {l.note && <span class="note">{l.note}</span>}
+                  {l.note && <span class="note"><Keep text={l.note} /></span>}
                 </p>
               </div>
               {l.official ? (
@@ -34,7 +35,7 @@ const categories = (await getCollection("links")).map((e) => e.data).filter((c) 
               ) : (
                 <span class="tag independent">
                   <Icon name="info" size={16} />
-                  Independent tracker
+                  {c.id === "trackers" ? "Independent tracker" : "Independent site"}
                 </span>
               )}
             </li>

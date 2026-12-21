@@ -80,7 +80,7 @@ const isCurrent = (href: string) => {
       <label for="hub-search" class="visually-hidden">
         Search the hub
       </label>
-      <input id="hub-search" type="search" name="q" placeholder="Search guides and pages" />
+      <input id="hub-search" type="search" name="q" placeholder="Search the hub" />
       <button type="submit" class="search-btn">
         <Icon name="search" />
         <span class="visually-hidden">Search</span>
@@ -199,18 +199,32 @@ const isCurrent = (href: string) => {
   }
   @media (max-width: 767px) {
     .header-inner {
+      grid-template-columns: auto 1fr;
+      grid-template-areas:
+        "brand brand"
+        "menu search";
+      column-gap: var(--s-3);
+      padding-block: var(--s-3);
+    }
+    /* Open, the menu takes the width and the search box moves under it; the Menu button stays where it was. */
+    .header-inner:has(.menu[open]) {
       grid-template-columns: 1fr;
       grid-template-areas:
         "brand"
         "menu"
         "search";
-      padding-block: var(--s-3);
     }
     .nav-wide {
       display: none;
     }
     .menu {
       display: block;
+    }
+    .menu summary :global(svg) {
+      flex: none;
+    }
+    .search {
+      min-width: 0;
     }
     .menu summary {
       display: inline-flex;

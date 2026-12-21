@@ -1,0 +1,10 @@
+---
+// Plain text whose short codes ("F-1", "H-1B") never break at the hyphen. Markdown pages get the same from rehypeKeepCodes.
+import { splitCodes } from "../lib/keep-codes";
+
+interface Props {
+  text: string;
+}
+---
+
+{splitCodes(Astro.props.text).map((p) => (p.keep ? <span class="keep">{p.text}</span> : p.text))}

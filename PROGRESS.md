@@ -64,7 +64,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 ### M7: Verify and hand back
 - [x] M7.1 Link check (129 links, two dead ones replaced); a source-checker spot-checked 10 random facts against their sources (two guide passages corrected; the log is in `docs/editor-notes.md`)
-- [ ] M7.2 **reviewer** pass against all of §17; fix the findings
+- [~] claimed: Claude Code 2026-12-21 · M7.2 **reviewer** pass against all of §17; fix the findings
 - [ ] M7.3 Update README run and publish instructions (done, 85823da); final Handoff log entry (what's live or local, what's waiting on Revnn, known issues)
 - [ ] M7.4 Stretch: local-only `ollama` assist adapter (§7.8)
 
@@ -131,6 +131,10 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 - 2026-12-21: **Firm F-1 labels got stricter after the review.** A negation, exclusion, condition, question or past tense anywhere in the sentence, or a list that also names international students, means no firm label. A sentence that turns students away stops a firm "open" from anywhere else on the page. Merging publishes a draft only when the label also agrees with NAMSA's research, where there is any.
 - 2026-12-21: **A deadline's year** comes from the cycle named in the same sentence; the page's other cycles count only when they all give the same year. Deposits, tuition and referees' letters are not listed as deadlines.
+
+- 2026-12-21: **On a phone, tables stack instead of scrolling.** Under 600px a table with three or more columns, or two with a long text, becomes one block per row with the column names beside the values (`src/lib/rehype-tables.ts`, table roles kept for screen readers). Codes with a hyphen (F-1, I-983, E-Verify) never break across lines (`src/lib/keep-codes.ts`; the text itself is unchanged). The Menu button and the search box share a row.
+- 2026-12-21: **Links that aren't government or school sites** say "Independent site"; "Independent tracker" is only for the policy trackers.
+- 2026-12-21: **Builds render the content afresh** (`astro build --force`): Astro's content cache doesn't notice a change in one of our own Markdown plugins and would publish the old output.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

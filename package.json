@@ -41,7 +41,7 @@
     "seed": "tsx scripts/seed.ts",
     "dev": "astro dev",
     "dev:fixtures": "node scripts/dev-fixtures.mjs",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build --force && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",
     "lint": "eslint .",

@@ -90,6 +90,10 @@ time {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
 }
+/* Short codes such as F-1 and I-983 (src/lib/keep-codes.ts). */
+.keep {
+  white-space: nowrap;
+}
 .visually-hidden {
   position: absolute;
   width: 1px;
