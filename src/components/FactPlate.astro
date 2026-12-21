@@ -1,0 +1,31 @@
+---
+interface Props {
+  title?: string;
+  headingLevel?: 2 | 3 | 4;
+}
+const { title, headingLevel = 3 } = Astro.props;
+const Heading = `h${headingLevel}` as "h2" | "h3" | "h4";
+---
+
+<section class="fact-plate">
+  {title && <Heading class="fact-plate-title">{title}</Heading>}
+  <dl class="fact-plate-list">
+    <slot />
+  </dl>
+</section>
+
+<style>
+  .fact-plate {
+    border: 1.5px solid var(--cover);
+    border-radius: 12px;
+    padding: 20px 24px;
+    background: var(--paper);
+  }
+  .fact-plate-title {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-md);
+  }
+  .fact-plate-list {
+    margin: 0;
+  }
+</style>

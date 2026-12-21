@@ -1,0 +1,121 @@
+---
+import fs from "node:fs";
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+import { site } from "../config/site";
+import { runsFileSchema } from "../lib/schemas";
+import { lastCheckLabel } from "../lib/last-check";
+
+function readRuns() {
+  try {
+    return runsFileSchema.parse(JSON.parse(fs.readFileSync("data/state/runs.json", "utf8")));
+  } catch {
+    return [];
+  }
+}
+const runs = readRuns();
+const lastCheck = lastCheckLabel(runs);
+---
+
+<footer class="site-footer on-cover">
+  <div class="wrap">
+    <p class="statement">
+      NAMSA Resource Hub is run by volunteers of the National Assembly of Malaysian Students in America. Information
+      here is general, changes often, and isn't legal advice. Always confirm with the official source and your school.
+    </p>
+    <div class="cols">
+      <div class="col">
+        <h2>The hub</h2>
+        <ul>
+          <li><a href={withBase("/resources/#pathways")}>Pathways</a></li>
+          <li><a href={withBase("/resources/programs/")}>Programs</a></li>
+          <li><a href={withBase("/resources/immigration/")}>Immigration</a></li>
+          <li><a href={withBase("/resources/updates/")}>Updates</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h2>Keep up</h2>
+        <ul>
+          <li><a href={withBase("/resources/subscribe/")}>Subscribe: calendar and RSS</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h2>NAMSA</h2>
+        <ul>
+          <li><a href={withBase("/resources/about/")}>About this hub</a></li>
+          <li><a href={withBase("/resources/about/#report")}>Report a problem</a></li>
+          <li><a href={site.mainSiteUrl}>mynamsa.org <Icon name="external" size={16} /></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="last-check mono">{lastCheck}</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--cover);
+    color: var(--on-cover);
+    margin-top: var(--s-9);
+    padding-block: var(--s-8) var(--s-6);
+  }
+  .site-footer a {
+    color: var(--on-cover);
+    text-decoration: underline;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .statement {
+    font-size: var(--fs-md);
+    max-width: 70ch;
+    margin: 0 0 var(--s-7);
+  }
+  .cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .col {
+    padding-inline: var(--s-5);
+  }
+  .col:first-child {
+    padding-left: 0;
+  }
+  .col + .col {
+    border-left: 1px solid rgba(255, 255, 255, 0.22);
+  }
+  .col h2 {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-sm);
+    font-weight: 700;
+    letter-spacing: 0;
+    color: var(--on-cover-2);
+  }
+  .col ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--s-2);
+  }
+  .last-check {
+    margin: var(--s-7) 0 0;
+    padding-top: var(--s-4);
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+    font-size: var(--fs-sm);
+    color: var(--on-cover-2);
+  }
+  @media (max-width: 767px) {
+    .cols {
+      grid-template-columns: 1fr;
+    }
+    .col,
+    .col:first-child {
+      padding: var(--s-4) 0;
+    }
+    .col + .col {
+      border-left: 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+    }
+  }
+</style>

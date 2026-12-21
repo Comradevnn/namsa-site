@@ -1,0 +1,44 @@
+---
+interface Props {
+  label: string;
+  mono?: boolean;
+}
+const { label, mono = false } = Astro.props;
+---
+
+<div class="fact-row">
+  <dt>{label}</dt>
+  <dd class:list={["fact-value", { mono, "fact-mono": mono }]}><slot /></dd>
+</div>
+
+<style>
+  .fact-row {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    column-gap: var(--s-4);
+    align-items: baseline;
+    padding: var(--s-2) 0;
+  }
+  dt {
+    text-transform: uppercase;
+    font-size: var(--fs-label);
+    font-weight: 650;
+    letter-spacing: 0.06em;
+    color: var(--ink-2);
+  }
+  dd {
+    margin: 0;
+    color: var(--pen);
+    font-weight: 600;
+    border-bottom: 1.5px dotted var(--rule-strong);
+    padding-bottom: 2px;
+  }
+  .fact-mono {
+    text-align: right;
+  }
+  @media (max-width: 479px) {
+    .fact-row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

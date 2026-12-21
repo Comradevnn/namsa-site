@@ -1,0 +1,221 @@
+---
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+import { site } from "../config/site";
+
+interface Props {
+  current?: string;
+}
+const { current } = Astro.props;
+const links = [
+  { label: "Pathways", href: "/resources/#pathways" },
+  { label: "Programs", href: "/resources/programs/" },
+  { label: "Immigration", href: "/resources/immigration/" },
+  { label: "Updates", href: "/resources/updates/" },
+  { label: "Subscribe", href: "/resources/subscribe/" },
+  { label: "About", href: "/resources/about/" },
+];
+const norm = (p: string) => (p.endsWith("/") ? p : p + "/");
+const isCurrent = (href: string) => {
+  if (!current || href.includes("#")) return false;
+  return norm(current) === norm(href);
+};
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <a href={withBase("/resources/")} class="logo-link">
+        <img
+          src={withBase("/brand/namsa-logo-96.png")}
+          width="374"
+          height="96"
+          alt="NAMSA, National Assembly of Malaysian Students in America"
+        />
+      </a>
+      <span class="hub-name">Resource Hub</span>
+    </div>
+
+    <details class="menu">
+      <summary><Icon name="menu" /> <span>Menu</span></summary>
+      <nav aria-label="Main">
+        <ul>
+          {
+            links.map((l) => (
+              <li>
+                <a href={withBase(l.href)} aria-current={isCurrent(l.href) ? "page" : undefined}>
+                  {l.label}
+                </a>
+              </li>
+            ))
+          }
+          <li>
+            <a href={site.mainSiteUrl} class="ext">mynamsa.org <Icon name="external" size={16} /></a>
+          </li>
+        </ul>
+      </nav>
+    </details>
+
+    <form class="search" role="search" action={withBase("/resources/search/")} method="get">
+      <label for="hub-search" class="visually-hidden">Search the hub</label>
+      <input id="hub-search" type="search" name="q" placeholder="Search programs and guides" />
+      <button type="submit" class="search-btn">
+        <Icon name="search" />
+        <span class="visually-hidden">Search</span>
+      </button>
+    </form>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+  }
+  .header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "brand search"
+      "menu menu";
+    align-items: center;
+    column-gap: var(--s-5);
+    row-gap: var(--s-2);
+    padding-block: var(--s-3);
+  }
+  .brand {
+    grid-area: brand;
+    display: flex;
+    align-items: center;
+    gap: var(--s-4);
+  }
+  .logo-link {
+    display: block;
+    line-height: 0;
+  }
+  .logo-link img {
+    height: 40px;
+    width: auto;
+  }
+  .hub-name {
+    font-weight: 750;
+    font-size: var(--fs-md);
+    padding-left: var(--s-4);
+    border-left: 1px solid var(--rule);
+    line-height: 40px;
+  }
+  .menu {
+    grid-area: menu;
+    display: contents;
+  }
+  .menu summary {
+    display: none;
+  }
+  .menu::details-content {
+    display: contents;
+  }
+  nav {
+    grid-area: menu;
+  }
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-1) var(--s-5);
+  }
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+  }
+  nav a:hover {
+    border-bottom-color: var(--rule-strong);
+  }
+  nav a[aria-current="page"] {
+    border-bottom-color: var(--pen);
+  }
+  .search {
+    grid-area: search;
+    display: flex;
+    gap: var(--s-2);
+  }
+  .search input {
+    width: 240px;
+    min-height: 44px;
+    padding: 0 var(--s-3);
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    font-size: var(--fs-sm);
+  }
+  .search-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    border: 1.5px solid var(--cover);
+    border-radius: 8px;
+    background: var(--cover);
+    color: var(--on-cover);
+    cursor: pointer;
+  }
+  .search-btn:hover {
+    background: var(--cover-hover);
+  }
+  @media (min-width: 768px) {
+    .header-inner {
+      padding-block: var(--s-3) 0;
+    }
+  }
+  @media (max-width: 767px) {
+    .header-inner {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "brand"
+        "menu"
+        "search";
+      padding-block: var(--s-3);
+    }
+    .menu {
+      display: block;
+    }
+    .menu::details-content {
+      display: block;
+    }
+    .menu summary {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--s-2);
+      min-height: 44px;
+      padding: 0 var(--s-4);
+      border: 1.5px solid var(--pen);
+      border-radius: 8px;
+      color: var(--pen);
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+    }
+    .menu summary::-webkit-details-marker {
+      display: none;
+    }
+    nav ul {
+      flex-direction: column;
+      padding-top: var(--s-2);
+    }
+    .search input {
+      flex: 1;
+      width: auto;
+      min-width: 0;
+    }
+  }
+</style>

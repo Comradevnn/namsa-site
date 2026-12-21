@@ -16,8 +16,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 ### M1: Content site
 - [x] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md` (146dff5, 03e151f)
-- [ ] M1.1b One look at 6 to 8 popular resource sites (student, funding and clear-information sites), ideas only, notes kept outside the repo in `.runs/INSPIRATION.md`
-- [ ] M1.2 Design system built around the NAMSA logo (only the logo is fixed; `PRODUCT.md`, HANDOFF §11); layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11)
+- [x] M1.1b One look at 6 to 8 popular resource sites (student, funding and clear-information sites), ideas only, notes kept outside the repo in `.runs/INSPIRATION.md`
+- [x] M1.2 Design system built around the NAMSA logo (only the logo is fixed; `PRODUCT.md`, HANDOFF §11); layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11) (this commit; search page and Pagefind wiring in M1.7)
 - [ ] M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
 - [ ] M1.4 Six pathway pages
 - [ ] M1.4b Summer Programs and Undergraduate Research read as options for students at any US school: what anyone can apply to comes first, what is for community college students only is labelled so. Every program named is confirmed at its official page; nothing is added that is not.
@@ -94,6 +94,10 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21 (Revnn): **Success is a program and its deadline.** A visit should most often end with a program the student can apply to and its deadline in their calendar.
 - 2026-12-21 (Revnn): **Only the logo stays** from today's brand. Colours, type and layout are new; `data/seed/brand.json` is kept for reference.
 - 2026-12-21 (Revnn): **Impeccable is set up** for design work, with `PRODUCT.md` as the product truth and `DESIGN.md` (written when M1 closes) for the visual decisions.
+- 2026-12-21: **Design direction: the exercise book.** The hub reads like a Malaysian exercise book (buku latihan) kept for the student: paper ground, ruled-blue hairlines, ballpoint-blue values and dates, the logo's green as the cover colour (footer, primary actions), and the signature "nameplate" fact plate (`FactPlate`) for a program's key facts. Chosen with Impeccable's new-work flow; the direction contract is in `.impeccable/surfaces/`. Plain CSS custom properties (`src/styles/tokens.css`), no Tailwind.
+- 2026-12-21: **Type: Atkinson Hyperlegible Next and Mono** (OFL, self-hosted through `@fontsource-variable/*`, the same Fontsource mechanism §11 names), chosen for legibility for readers with English as a second language. Mono is used only for dates and data in columns.
+- 2026-12-21: **Header has two tiers at every width from 768 up** (logo, hub name and search; then the nav), so seven links never squeeze; under 768 the nav sits in a no-JS `<details>` menu. Search is a plain GET form to `/resources/search/`; M1.7 adds that page with Pagefind.
+- 2026-12-21: **Ideas from other sites** (looked at once, nothing copied): one fact strip (eligibility, deadline, who it is for, official link) on every program card and the drawer; quick pillar chips and a result count above the programs filters; guides with contents beside the text and plain-heading sections; "last checked" plus "report a wrong detail" at the end of guides, the drawer and policy items; a dated "what changed" strip on the hub home.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).
