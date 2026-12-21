@@ -35,7 +35,7 @@ We don't collect personal information. There are no sign-ups, no tracking cookie
 ## Our crawler {#bot}
 Our checker identifies itself as `NAMSA-ResourceHub-Bot`, follows robots.txt, makes at most one request per second to any site, and visits each program page about once a week. If you run a site we check and want us to stop or slow down, email namsaofficial@gmail.com.
 
-## Report a problem
+## Report a problem {#report}
 Spotted something wrong or out of date? Email namsaofficial@gmail.com, or open an issue on our GitHub repository if you have an account. **Please don't include personal immigration details.**
 
 <!-- Report-a-problem links render here from src/config/site.ts (PLACEHOLDER: report-problem). -->

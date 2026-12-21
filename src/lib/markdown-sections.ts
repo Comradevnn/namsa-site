@@ -1,6 +1,7 @@
 import { createMarkdownProcessor } from "@astrojs/markdown-remark";
 import rehypeBaseLinks from "./rehype-base-links";
 import rehypeCallouts from "./rehype-callouts";
+import rehypeHeadingIds from "./rehype-heading-ids";
 
 export interface MarkdownSection {
   heading: string;
@@ -57,7 +58,7 @@ export async function renderMarkdown(
   base: string = import.meta.env.BASE_URL ?? "/",
 ): Promise<string> {
   const processor = await createMarkdownProcessor({
-    rehypePlugins: [[rehypeBaseLinks, { base }], rehypeCallouts],
+    rehypePlugins: [[rehypeBaseLinks, { base }], rehypeCallouts, rehypeHeadingIds],
   });
   const { code } = await processor.render(markdown);
   return code;

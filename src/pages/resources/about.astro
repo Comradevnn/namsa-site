@@ -1,0 +1,40 @@
+---
+import { getCollection, render } from "astro:content";
+import DocLayout from "../../layouts/DocLayout.astro";
+import { site } from "../../config/site";
+
+const pages = await getCollection("pages");
+const entry = pages.find((e) => e.data.slug === "about");
+if (!entry) throw new Error("about.md is missing from the pages collection");
+const { Content, headings } = await render(entry);
+// "Our crawler {#bot}" -> text "Our crawler", slug "bot" (in case the suffix reaches the headings list).
+const fixed = headings.map((h) => {
+  const m = /^(.*?)\s+\{#([a-z0-9-]+)\}\s*$/.exec(h.text);
+  return m ? { ...h, text: m[1]!, slug: m[2]! } : h;
+});
+const issueFormUrl = site.reportProblem.issueFormUrl;
+---
+
+<DocLayout {...entry.data} headings={fixed} current="/resources/about/">
+  <Content />
+  <div slot="after" class="report-block">
+    <p>
+      <a class="report-link" href={issueFormUrl} rel="noopener">
+        Open a report on GitHub
+      </a>
+    </p>
+    <p class="report-warning">
+      Don't include personal immigration details, such as your SEVIS ID, visa or I-20 details.
+    </p>
+  </div>
+</DocLayout>
+
+<style>
+  .report-block {
+    margin-top: var(--s-4);
+  }
+  .report-warning {
+    font-size: 1rem;
+    color: var(--ink-2);
+  }
+</style>

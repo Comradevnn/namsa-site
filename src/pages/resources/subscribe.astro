@@ -1,0 +1,83 @@
+---
+import { getCollection, render } from "astro:content";
+import DocLayout from "../../layouts/DocLayout.astro";
+import { site } from "../../config/site";
+
+const pages = await getCollection("pages");
+const entry = pages.find((e) => e.data.slug === "subscribe");
+if (!entry) throw new Error("subscribe.md is missing from the pages collection");
+const { Content, headings } = await render(entry);
+
+// Full, copyable URLs: the site URL (which already carries the base path) plus the route minus the base.
+const full = (route: string) =>
+  new URL(route.replace(/^\/resources\//, "resources/"), site.siteUrl).href;
+
+const order = [
+  "cc-adtp-transfer",
+  "university-transfer",
+  "summer-programs",
+  "study-abroad",
+  "exchange-programs",
+  "undergraduate-research",
+];
+const titleOf = (slug: string) => pages.find((e) => e.data.slug === slug)?.data.title ?? slug;
+const calendars = [
+  { label: "All deadlines", url: full("/resources/calendar/all.ics") },
+  ...order.map((s) => ({ label: titleOf(s), url: full(`/resources/calendar/${s}.ics`) })),
+];
+const feeds = [
+  {
+    label: "Updates (everything that changes on the hub)",
+    url: full("/resources/updates/feed.xml"),
+  },
+  { label: "Immigration & Status", url: full("/resources/immigration/feed.xml") },
+];
+const extraHeadings = [{ slug: "feed-addresses", text: "Feed addresses" }];
+---
+
+<DocLayout
+  {...entry.data}
+  headings={headings}
+  extraHeadings={extraHeadings}
+  current="/resources/subscribe/"
+>
+  <Content />
+  <section slot="after" aria-labelledby="feed-addresses" class="after-section">
+    <h2 id="feed-addresses">Feed addresses</h2>
+    <h3>Calendar feeds</h3>
+    <ul class="feed-list">
+      {calendars.map((f) => (
+        <li>
+          <span>{f.label}</span> <code class="mono">{f.url}</code>
+        </li>
+      ))}
+    </ul>
+    <h3>RSS feeds</h3>
+    <ul class="feed-list">
+      {feeds.map((f) => (
+        <li>
+          <span>{f.label}</span> <code class="mono">{f.url}</code>
+        </li>
+      ))}
+    </ul>
+  </section>
+</DocLayout>
+
+<style>
+  .feed-list {
+    padding-left: 0;
+    list-style: none;
+  }
+  .feed-list li {
+    margin-bottom: var(--s-3);
+  }
+  .feed-list span {
+    display: block;
+    font-weight: 600;
+  }
+  .feed-list code {
+    display: block;
+    overflow-wrap: anywhere;
+    font-size: 0.9rem;
+  }
+</style>

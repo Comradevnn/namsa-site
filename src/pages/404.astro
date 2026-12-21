@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { withBase } from "../lib/paths";
+---
+
+<BaseLayout title="Page not found" description="This page doesn't exist on the NAMSA Resource Hub.">
+  <div class="wrap" style="padding-block: var(--s-7)">
+    <h1>Page not found</h1>
+    <p>That page doesn't exist, or it has moved. Try one of these instead.</p>
+    <ul>
+      <li>
+        <a href={withBase("/resources/")}>Hub home</a>
+      </li>
+      <li>
+        <a href={withBase("/resources/programs/")}>Programs</a>
+      </li>
+      <li>
+        <a href={withBase("/resources/immigration/")}>Immigration &amp; Status</a>
+      </li>
+    </ul>
+  </div>
+</BaseLayout>

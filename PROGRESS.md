@@ -19,10 +19,10 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M1.1b One look at 6 to 8 popular resource sites (student, funding and clear-information sites), ideas only, notes kept outside the repo in `.runs/INSPIRATION.md`
 - [x] M1.2 Design system built around the NAMSA logo (only the logo is fixed; `PRODUCT.md`, HANDOFF §11); layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11) (b5e11aa; search page and Pagefind wiring in M1.7)
 - [x] M1.3 Root placeholder `/` and hub home `/resources/` (static parts) (4b9f914; shared date helpers, Markdown section helpers, header nav fallback, component render tests)
-- [x] M1.4 Six pathway pages (this commit; "Programs in this pathway" comes with M2.5)
+- [x] M1.4 Six pathway pages (0b89499; "Programs in this pathway" comes with M2.5)
 - [ ] M1.4b Summer Programs and Undergraduate Research read as options for students at any US school: what anyone can apply to comes first, what is for community college students only is labelled so. Every program named is confirmed at its official page; nothing is added that is not.
 - [x] M1.5 Immigration landing (banner, guide cards, links directory) and six guides (c2fc769; shared reading layout `DocLayout` with contents, checked state and sources; callouts)
-- [ ] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG
+- [x] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG (this commit; `{#id}` heading ids)
 - [ ] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1
 
 ### M2: Data and live UI
@@ -99,6 +99,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Header has two tiers at every width from 768 up** (logo, hub name and search; then the nav), so seven links never squeeze; under 768 the nav sits in a no-JS `<details>` menu. Search is a plain GET form to `/resources/search/`; M1.7 adds that page with Pagefind.
 - 2026-12-21: **Ideas from other sites** (looked at once, nothing copied): one fact strip (eligibility, deadline, who it is for, official link) on every program card and the drawer; quick pillar chips and a result count above the programs filters; guides with contents beside the text and plain-heading sections; "last checked" plus "report a wrong detail" at the end of guides, the drawer and policy items; a dated "what changed" strip on the hub home.
 - 2026-12-21: **Seeds import with nothing taken on trust.** `npm run seed` writes every program as a draft with `f1: unclear` and no quote, deadline, cost or stipend: the seed has no verbatim quotes with source links, so the first bot run proposes them from the official pages. Research text and the expected label stay in `seedMeta` (never rendered). The schema needs a summary, so drafts carry "<name>, run by <org>." until a reviewer writes one. 18 programs with no official URL are left out until M2.2 resolves them from `findHint`. Files a volunteer approved are never overwritten.
+- 2026-12-21: **Heading ids in content:** a heading may end with ` {#id}` (as in About's `#bot` and `#report`); a small rehype plugin turns it into the heading's id. The sitemap comes from `@astrojs/sitemap` (already a dependency) and leaves out the 404 page.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).
