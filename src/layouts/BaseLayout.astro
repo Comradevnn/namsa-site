@@ -10,8 +10,9 @@ interface Props {
   title: string;
   description: string;
   current?: string;
+  indexed?: boolean;
 }
-const { title, description, current } = Astro.props;
+const { title, description, current, indexed = true } = Astro.props;
 const hub = "NAMSA Resource Hub";
 const fullTitle = title === hub ? hub : `${title} · ${hub}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -45,7 +46,7 @@ const csp =
       Skip to main content
     </a>
     <Header current={current} />
-    <main id="main" tabindex="-1">
+    <main id="main" tabindex="-1" data-pagefind-body={indexed ? "" : undefined}>
       <slot />
     </main>
     <Footer />

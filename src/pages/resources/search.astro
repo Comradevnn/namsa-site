@@ -1,0 +1,53 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { withBase } from "../../lib/paths";
+---
+
+<BaseLayout
+  indexed={false}
+  title="Search the hub"
+  description="Search the NAMSA Resource Hub's guides and pages."
+  current="/resources/search/"
+>
+  <link rel="stylesheet" href={withBase("/pagefind/pagefind-ui.css")} />
+  <div class="wrap search-page">
+    <h1>Search the hub</h1>
+    <p>
+      Search covers the hub's guides and pages. It doesn't answer questions; for your own
+      immigration status, talk to your DSO.
+    </p>
+    <div id="search" data-base={withBase("/")}></div>
+    <noscript>
+      <p>
+        Search needs JavaScript. Browse the guides from the{" "}
+        <a href={withBase("/resources/")}>hub home</a> instead.
+      </p>
+    </noscript>
+  </div>
+  <script is:inline src={withBase("/pagefind/pagefind-ui.js")} defer></script>
+  <script is:inline src={withBase("/search.js")} defer></script>
+</BaseLayout>
+
+<style is:global>
+  .search-page {
+    padding-block: var(--s-7);
+  }
+  .search-page #search {
+    max-width: 70ch;
+    margin-top: var(--s-5);
+    --pagefind-ui-primary: var(--pen);
+    --pagefind-ui-text: var(--ink);
+    --pagefind-ui-background: var(--paper);
+    --pagefind-ui-border: var(--rule-strong);
+    --pagefind-ui-tag: var(--pen-tint);
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 4px;
+    --pagefind-ui-font: inherit;
+  }
+  .search-page #search a:focus-visible,
+  .search-page #search input:focus-visible,
+  .search-page #search button:focus-visible {
+    outline: 3px solid var(--pen);
+    outline-offset: 2px;
+  }
+</style>

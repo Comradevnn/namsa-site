@@ -40,7 +40,7 @@
   "scripts": {
     "seed": "tsx scripts/seed.ts",
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",
     "lint": "eslint .",
@@ -48,7 +48,7 @@
     "test": "vitest run",
     "placeholders": "tsx scripts/placeholders.ts",
     "check": "astro check && eslint . && vitest run && npm run validate",
-    "e2e": "astro build && playwright test",
+    "e2e": "npm run build && playwright test",
     "validate": "tsx scripts/validate-content.ts"
   }
 }
