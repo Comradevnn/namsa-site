@@ -53,14 +53,13 @@ const host = (u: string) => {
     line-height: 1.4;
   }
   a {
-    display: inline-flex;
-    align-items: baseline;
-    gap: 6px;
     min-width: 0;
   }
+  /* In the line of text, so on a wrapped link the icon follows the last word. */
   a :global(svg) {
-    flex: none;
-    align-self: center;
+    display: inline;
+    margin-left: 6px;
+    vertical-align: -0.12em;
   }
   .label {
     overflow-wrap: anywhere;

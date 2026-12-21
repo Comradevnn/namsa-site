@@ -100,6 +100,11 @@ const directory = withBase("/resources/programs/");
     border-top: 1px solid var(--rule);
     font-weight: 600;
   }
+  /* The empty note already ends in a line of its own. */
+  .empty + .feeds {
+    padding-top: 0;
+    border-top: 0;
+  }
   .feeds a {
     display: inline-flex;
     align-items: center;
