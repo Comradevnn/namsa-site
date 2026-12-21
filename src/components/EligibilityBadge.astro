@@ -1,0 +1,108 @@
+---
+// A program's F-1 eligibility as the hub may show it (HANDOFF §2.2, §6): the label, the verbatim
+// sentence it rests on, the source link one tap away, and the checked state from the display rule.
+// Pass only published programs; `programCheck` returns null for anything else, and callers skip those.
+import EligibilityMark from "./EligibilityMark.astro";
+import Icon from "./Icon.astro";
+import type { Program } from "../lib/schemas";
+import type { CheckView } from "../lib/display-rule";
+
+interface Props {
+  f1: Program["f1"];
+  officialUrl: string;
+  check: CheckView;
+  /** Lists show the label, link and checked state; the drawer and detail views also show the quote. */
+  showQuote?: boolean;
+  compact?: boolean;
+}
+const { f1, officialUrl, check, showQuote = true, compact = false } = Astro.props;
+
+const source = f1.sourceUrl ?? officialUrl;
+let host = source;
+try {
+  host = new URL(source).hostname.replace(/^www\./, "");
+} catch {
+  // Schema-validated URLs always parse; keep the raw URL as the label if one ever doesn't.
+}
+// With no stated rule there is no source sentence, only the program's own page to ask.
+const sourceLabel = f1.label === "unclear" ? "Official page" : "Source";
+---
+
+<div class:list={["elig-badge", { compact }]} data-check={check.kind}>
+  <EligibilityMark label={f1.label} compact={compact} />
+  {
+    showQuote && f1.quote && (
+      <blockquote class="elig-quote" cite={source}>
+        <p>{f1.quote}</p>
+      </blockquote>
+    )
+  }
+  {showQuote && f1.note && <p class="elig-note">{f1.note}</p>}
+  <p class="elig-meta">
+    <a class="elig-source" href={source} rel="noopener">
+      {sourceLabel}: {host}
+      <Icon name="external" size={14} />
+    </a>
+    <span class:list={["elig-check", { warn: check.useOfficialPage }]}>
+      {check.useOfficialPage && <Icon name="alert" size={14} />}
+      <span>{check.before}{check.dateText && <time class="mono" datetime={check.dateIso}>{check.dateText}</time>}{check.after}</span>
+    </span>
+  </p>
+</div>
+
+<style>
+  .elig-badge {
+    display: grid;
+    gap: var(--s-2);
+    justify-items: start;
+  }
+  .elig-badge.compact {
+    gap: var(--s-1);
+  }
+  .elig-quote {
+    margin: 0;
+    padding: 0 0 0 var(--s-3);
+    border-left: 3px solid var(--pen);
+    color: var(--ink);
+    font-size: var(--fs-sm);
+    max-width: 60ch;
+  }
+  .elig-quote p {
+    margin: 0;
+  }
+  .elig-note {
+    margin: 0;
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+  }
+  .elig-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--s-1) var(--s-3);
+    margin: 0;
+    font-size: var(--fs-label);
+    color: var(--ink-2);
+  }
+  .elig-source {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 24px;
+    color: var(--pen);
+    font-weight: 650;
+  }
+  .elig-check {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+  }
+  .elig-check.warn {
+    color: var(--depends-fg);
+    font-weight: 650;
+  }
+  .elig-check :global(svg) {
+    align-self: center;
+    flex: none;
+  }
+</style>

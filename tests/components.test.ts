@@ -7,6 +7,8 @@ import ChangeList from "../src/components/ChangeList.astro";
 import FactPlate from "../src/components/FactPlate.astro";
 import FactRow from "../src/components/FactRow.astro";
 import Header from "../src/components/Header.astro";
+import EligibilityBadge from "../src/components/EligibilityBadge.astro";
+import { programCheck } from "../src/lib/display-rule";
 
 async function render(
   component: Parameters<AstroContainer["renderToString"]>[0],
@@ -144,5 +146,51 @@ describe("Header", () => {
     expect(html).toContain('aria-current="page"');
     expect(html).toContain("/resources/#pathways");
     expect(html).toContain("mynamsa.org");
+  });
+});
+
+describe("EligibilityBadge", () => {
+  const program = { status: "published" as const, approvedEvidenceHash: "sha256:aaa", verifiedAt: "2026-11-02" };
+  const ok = { url: "https://example.org/", fetcher: "fetch" as const, lastFetchedAt: "2026-12-20T06:00:00Z", lastOkAt: "2026-12-20T06:00:00Z", latestEvidenceHash: "sha256:aaa", consecutiveFailures: 0 };
+  const official = "https://www.example.edu/surf/";
+
+  it("shows the label, the verbatim quote, the source link and Checked <date>", async () => {
+    const quote = "International students are eligible to apply.";
+    const html = await render(EligibilityBadge, {
+      f1: { label: "open", quote, sourceUrl: "https://www.example.edu/surf/eligibility" },
+      officialUrl: official,
+      check: programCheck(program, ok),
+    });
+    expect(html).toContain("Open to F-1 students");
+    expect(html).toContain(quote);
+    expect(html).toContain("href=\"https://www.example.edu/surf/eligibility\"");
+    expect(html).toContain("Source: example.edu");
+    expect(html).toMatch(/Checked <time[^>]*datetime="2026-12-20"[^>]*>20 Dec 2026<\/time>/);
+    expect(html).toContain("data-check=\"checked\"");
+  });
+
+  it("unclear: no quote, links the official page", async () => {
+    const html = await render(EligibilityBadge, { f1: { label: "unclear" }, officialUrl: official, check: programCheck(program, ok) });
+    expect(html).toContain("Not stated: ask the program");
+    expect(html).toContain("Official page: example.edu");
+    expect(html).not.toContain("<blockquote");
+  });
+
+  it("a changed page warns in words, not colour alone", async () => {
+    const check = programCheck(program, { ...ok, latestEvidenceHash: "sha256:bbb", pendingSince: "2026-12-14" });
+    const html = await render(EligibilityBadge, { f1: { label: "unclear" }, officialUrl: official, check });
+    expect(html).toContain("This page changed on");
+    expect(html).toContain("Update pending review; check the official page.");
+    expect(html).toMatch(/class="elig-check warn[^"]*"/);
+  });
+
+  it("escapes crawled text", async () => {
+    const html = await render(EligibilityBadge, {
+      f1: { label: "open", quote: "<script>alert(1)</script>Open to all.", sourceUrl: official },
+      officialUrl: official,
+      check: programCheck(program, ok),
+    });
+    expect(html).not.toContain("<script>alert(1)</script>");
+    expect(html).toContain("&lt;script&gt;");
   });
 });

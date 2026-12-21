@@ -27,8 +27,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 ### M2: Data and live UI
 - [x] M2.1 `npm run seed` (drafts only; §12) (c8c621c)
-- [x] M2.2 source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files (official URLs 7437826, DSO wording 16a3d33, sources 3570431, policy items: see the commit "Apply the policy-item check to the policy seed"; 4 statuses confirmed at the Federal Register, 6 set to `unclear` and listed for a manual check, 1 confirmed earlier)
-- [ ] M2.3 Display rule and EligibilityBadge, reading `data/state/checks.json` (§6)
+- [x] M2.2 source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files (official URLs 7437826, DSO wording 16a3d33, sources 3570431, policy items 82efe6b; 4 statuses confirmed at the Federal Register, 6 set to `unclear` and listed for a manual check, 1 confirmed earlier)
+- [x] M2.3 Display rule and EligibilityBadge, reading `data/state/checks.json` (§6) (`src/lib/display-rule.ts`, `src/lib/state.ts`, `EligibilityBadge.astro`; 24 rule tests, 4 render tests; commit "Add the display rule and EligibilityBadge")
 - [ ] M2.4 Programs directory: rendered list, filter island, sort, `?p=` drawer, CPT hint (§8)
 - [ ] M2.5 Live program lists on pathway pages (left out when empty); hub-home "next 60 days" and "what changed"
 - [ ] M2.6 Policy tracker (PolicyCard, StatusChip) and teaser; Updates page and both RSS feeds
@@ -104,6 +104,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Policy statements in the guides carry a date** ("As of Dec 21, 2026"), and a court action or status not confirmed at an official source is taken out rather than attributed to a tracker; the policy tracker carries the detail once an item is confirmed and approved.
 - 2026-12-21: **Editor comments never ship.** Notes and `PLACEHOLDER` markers in Markdown are HTML comments; a rehype plugin (`src/lib/rehype-strip-comments.ts`, last in the chain) removes them from built pages.
 - 2026-12-21: **Favicon:** a small SVG exercise-book cover (cover green, a paper nameplate with two pen-blue lines) in `public/favicon.svg`, drawn for the hub; the logo stays the brand mark everywhere else.
+- 2026-12-21: **Display rule precedence** (HANDOFF §6 leaves it open): a changed page ("This page changed on …") outranks a failing fetch ("Couldn't check automatically since …"), which outranks "Checked …", so a stale match never reads as checked. A published program with no automatic check yet shows only "Reviewed <verifiedAt>. Not checked automatically yet." A failing page that never fetched OK is dated by its volunteer review.
+- 2026-12-21: **Watched sources in machine state:** guide sources are keyed `guide:<source id>`, the others `policy:<source id>` (`sourceCheckKey` in `src/lib/display-rule.ts`; the pipeline uses the same helper). A policy item is flagged "A source changed on <date>" when its own key or any source naming it (or `*`) has `pendingSince`; the earliest date shows.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).
