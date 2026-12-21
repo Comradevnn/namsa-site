@@ -9,14 +9,14 @@ lastVerified: 2026-08-22
 updated: 2026-12-21
 reviewEveryDays: 180
 contact: "To be announced"
-sources: []
-verify:
-  - "Stanford–Foothill: five Foothill students a year, a free credit-bearing Stanford Summer Session class, fifth year running. Find Foothill's official page."
-  - "UCLA CCCP: 11 programs from single days to six weeks. Find the official UCLA CCCP page; update the program count if it has changed."
-  - "UC Berkeley Transfer-to-Excellence: nine-week paid residential research internship for California community college students. Find the official page."
-  - "Cal State Fullerton URE: eight-week summer research program exclusively for community college students. Find the official page."
-  - "Cornell CU Research Transfer: pre-matriculation summer research plus two years of mentored research. Find the official page."
-  - "Pre-college financial aid restricted to US citizens, permanent residents or DACA recipients (Harvard, Columbia). Find each program's aid page and quote it."
+sources:
+  - { label: "Foothill: Stanford Summer Session", url: "https://foothill.edu/foothill-connect/stanford-summer-session.html" }
+  - { label: "UCLA CCCP", url: "https://cccp.ucla.edu/?p=141" }
+  - { label: "UC Berkeley Engineering: Transfer-to-Excellence", url: "https://engineering.berkeley.edu/tte" }
+  - { label: "CSUF Project RAISE: URE", url: "https://www.fullerton.edu/projectraise/community-college-students/ure/" }
+  - { label: "Harvard Summer School: pre-college cost and financial aid", url: "https://summer.harvard.edu/high-school-programs/pre-college-program/cost-and-financial-aid/" }
+  - { label: "Columbia pre-college: FAQ", url: "https://precollege.sps.columbia.edu/frequently-asked-questions" }
+verify: []
 ---
 
 # Summer Programs
@@ -31,15 +31,14 @@ The right summer program can do two things at once: build a real academic record
 
 ## Programs worth knowing: the university–community college pipeline
 This is a real, established pattern:
-- **Stanford–Foothill College:** five Foothill students a year get a free, credit-bearing Stanford Summer Session class, plus campus programming, now in its fifth year.
-- **UCLA Center for Community College Partnerships (CCCP):** 11 programs, from single days to six weeks, serving hundreds of community college students each summer.
-- **UC Berkeley Transfer-to-Excellence (TTE):** a nine-week paid residential research internship in Berkeley science and engineering labs for California community college students.
-- **Cal State Fullerton Undergraduate Research Experience (URE):** an eight-week summer research program exclusively for community college students.
-- **Cornell CU Research Transfer:** summer research exposure before you start, plus two years of mentored research, for community college transfer students in biology.
+- **Stanford–Foothill College:** five Foothill students are chosen each year for a free Stanford Summer Session class; the program is in its fifth year. Foothill says the class isn't guaranteed to transfer or count toward a degree.
+- **UCLA Center for Community College Partnerships (CCCP):** summer experiences range from a one-day visit to UCLA to a six-week commuter program.
+- **UC Berkeley Transfer-to-Excellence (TTE):** the College of Engineering says the program is on indefinite hiatus.
+- **Cal State Fullerton Undergraduate Research Experience (URE):** a summer research program for community college students. International students aren't eligible.
 
 The live list below shows each program's current deadlines and whether it's open to F-1 students, quoted from its own page.
 
 ## Good to know
-- Most pre-college financial aid (Harvard, Columbia and others) is restricted to US citizens, permanent residents or DACA recipients. Check each program's aid policy before you assume funding is available, and put the paid research-pipeline programs above near the top of your list.
+- Pre-college financial aid is often limited by citizenship: Harvard's is for US citizens, permanent residents and DACA recipients, and Columbia's for US citizens and permanent residents. Check each program's aid policy before you assume funding is available.
 - **On F-1 at a US school?** Check with your DSO before you enroll in another school's summer session. It's usually straightforward, but the details depend on your school.
 - **Paid program away from your own campus?** You'll usually need Curricular Practical Training (CPT) first. See [Working on F-1](/resources/immigration/working-on-f1/).

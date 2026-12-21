@@ -13,14 +13,14 @@ sources:
   - { label: "Pathways to Science", url: "https://www.pathwaystoscience.org" }
   - { label: "Community College Undergraduate Research Initiative (CCURI)", url: "https://www.ccuri.org" }
   - { label: "NSF REU: information for students", url: "https://www.nsf.gov/funding/initiatives/reu/students" }
+  - { label: "NSF REU solicitation 23-601", url: "https://www.nsf.gov/funding/opportunities/research-experiences-undergraduates-reu/nsf23-601/solicitation" }
+  - { label: "NSF ETAP", url: "https://etap.nsf.gov/" }
+  - { label: "CRA-WP: DREU", url: "https://cra.org/cra-wp/dreu/" }
+  - { label: "CU Boulder: RECCS", url: "https://ceee.colorado.edu/programs/reccs" }
+  - { label: "Cold Spring Harbor Laboratory: undergraduate research program", url: "https://www.cshl.edu/education/undergraduate-research-program/" }
+  - { label: "Caltech SURF: eligibility", url: "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements" }
   - { label: "Presidents' Alliance: CPT litigation", url: "https://www.presidentsalliance.org/cpt-litigation/" }
-verify:
-  - "NSF REU stipend of about $700/week, 8–10 weeks, often with housing. Quote the NSF solicitation or students page."
-  - "NSF ETAP portal URL and what it covers. Find the official page."
-  - "NSF DREU: 10 weeks, welcomes community college students, no prior research needed; confirm its eligibility rule (citizenship). Find the official CRA-WP page."
-  - "RECCS: paid summer internship for Colorado community college students. Find the official page."
-  - "Cold Spring Harbor Laboratory URP: open to undergraduates worldwide, 10 weeks, stipend and housing. Quote the official page."
-  - "Caltech SURF: no US citizenship requirement. Quote the official page."
+verify: []
 ---
 
 # Undergraduate Research
@@ -35,14 +35,14 @@ At community colleges, course-based research (CUREs) is the most common way in, 
 
 ## Key tools & resources
 - **[Pathways to Science](https://www.pathwaystoscience.org):** a searchable database of 1,000+ funded STEM research and internship programs.
-- **NSF's ETAP portal and REU site listings:** the main hub for NSF-funded Research Experiences for Undergraduates.
+- **[NSF's ETAP portal](https://etap.nsf.gov/) and REU site listings:** NSF's Education & Training Application (ETAP) is a system some REU sites use to manage applications; otherwise follow each site's own instructions.
 
 ## Programs worth knowing
-- **NSF REU:** the flagship: 8–10 week paid summer research programs, with a stipend of roughly $700 a week and often housing.
-- **NSF DREU:** a 10-week summer program that explicitly welcomes community college students and requires no prior research experience.
-- **RECCS:** a paid summer research internship open to all Colorado community college students.
-- **Cold Spring Harbor Laboratory URP:** a 10-week program open to undergraduates worldwide (not limited by citizenship), with a stipend and housing.
-- **Caltech SURF:** doesn't require US citizenship.
+- **NSF REU:** the flagship: paid summer research programs at many sites, with student stipends expected to be approximately $700 per student per week, according to NSF's solicitation.
+- **DREU:** a 10-week summer research program that welcomes community college students and needs no prior research experience. Open only to US citizens, permanent residents and nationals.
+- **RECCS (CU Boulder):** a paid summer research internship for community college students in Colorado, Nebraska, Kansas, Wyoming and New Mexico. Open only to US citizens and permanent residents.
+- **Cold Spring Harbor Laboratory URP:** open to students of any nationality, with a stipend and on-campus housing. Non-US students must be enrolled full-time at a US college.
+- **Caltech SURF:** international students can take part on the Caltech campus; SURF placements at JPL are limited to US citizens and permanent residents.
 
 The live list below shows each program's current deadlines and whether it's open to F-1 students, quoted from its own page.
 
@@ -50,6 +50,6 @@ The live list below shows each program's current deadlines and whether it's open
 Applications for the following summer typically open in the fall and close between December and late February. Build backward from a target early-February deadline.
 
 ## Good to know
-- **NSF-funded REU programs require US citizenship or permanent residency,** which rules out most F-1 students. The Cold Spring Harbor and Caltech programs above are good citizenship-open alternatives to start with.
+- **NSF-funded REU programs require US citizenship or permanent residency,** which rules out most F-1 students. The Cold Spring Harbor and Caltech (on campus) programs above are open to international students, so start there.
 - **On-campus, for-credit research** typically needs no extra work authorization.
 - **Paid research off campus** (for example, a summer program at another university) usually needs Curricular Practical Training (CPT), which generally requires at least one full academic year in F-1 status first. CPT policy has been in flux in 2026 and schools apply it differently, so check the live tracker on [Immigration & Status](/resources/immigration/) and confirm with your international office before you accept anything paid off campus. See [Working on F-1](/resources/immigration/working-on-f1/).

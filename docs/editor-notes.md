@@ -24,4 +24,61 @@ Notes for Revnn and future volunteers. Claude Code adds to the "Verification log
 - Should the hub get Malay or Mandarin versions later? The UI strings are kept in one place to make that easier.
 
 ## Verification log
-_(Claude Code: add one line per resolved `verify` item, with date, source URL, the outcome, and the copy change made.)_
+- 2026-12-21 · cc-adtp-transfer#1 · https://admission.universityofcalifornia.edu/admission-requirements/transfer-requirements/uc-transfer-programs/transfer-admission-guarantee-tag.html · changed · dropped the CS/engineering example, added San Diego to non-participants
+- 2026-12-21 · cc-adtp-transfer#2 · https://tap.ucla.edu/about-tap-transfer-and-admission · changed · two-year minimum kept, "six honors courses" now "honors coursework"
+- 2026-12-21 · cc-adtp-transfer#3 · https://admission.universityofcalifornia.edu/counselors/preparing-transfer-students/transfer-credit-practice.html · ok · no change
+- 2026-12-21 · cc-adtp-transfer#4 · https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/ · changed · UC application window now Oct 1–Nov 30; Jan 31 TAU ok
+- 2026-12-21 · cc-adtp-transfer#5 · https://admission.universityofcalifornia.edu/ · ok · no change
+- 2026-12-21 · cc-adtp-transfer#6 · Columbia CDS (PDF unreadable) · not confirmed · removed the ~30% / 52% figures, kept a general sentence
+- 2026-12-21 · cc-adtp-transfer#7 · https://www.sps.nyu.edu/join/undergraduate-admissions/tuition-and-financial-aid/daus-scholarships.html · ok · no change
+- 2026-12-21 · cc-adtp-transfer#8 · https://as.cornell.edu/admissions/admissions-requirements-and-process · changed · Cornell Transfer Option reworded as not an offer of admission; Yale/Harvard five years, Brown six or more; dropped Cornell volume claim
+- 2026-12-21 · cc-adtp-transfer#9 · https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program · ok · added "check the page for current terms"
+- 2026-12-21 · cc-adtp-transfer#10 · https://poweredby.asu.edu/sunway-university-powered-by-asu · changed · kept "partnership", noted ASU admission requirements, removed "since March 2024"
+- 2026-12-21 · cc-adtp-transfer#11 · https://university.taylors.edu.my/en/study/undergraduate/liberal-arts-and-sciences/adp.html · changed · removed "Running since" column and unconfirmed provider years and fees; Taylor's fee range attributed
+- 2026-12-21 · cc-adtp-transfer#TODO · https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program · ok · inline TODO already replaced by the Iowa State link (not touched)
+- 2026-12-21 · university-transfer#1 · https://transferology.com · not confirmed · dropped "400+", "free" and "run by CollegeSource"; neutral description kept
+- 2026-12-21 · university-transfer#2 · https://www.commonapp.org/transfer · ok · added as a source
+- 2026-12-21 · university-transfer#3 · https://coalitionforcollegeaccess.org/transfer-students · ok · added as a source
+- 2026-12-21 · university-transfer#4 · https://admission.universityofcalifornia.edu/ · changed · UC statement only; dropped the CSU claim
+- 2026-12-21 · summer-programs#1 · https://foothill.edu/foothill-connect/stanford-summer-session.html · ok · reworded; added that the class isn't guaranteed to transfer
+- 2026-12-21 · summer-programs#2 · https://cccp.ucla.edu/?p=141 · changed · dropped "11 programs" and "hundreds"
+- 2026-12-21 · summer-programs#3 · https://engineering.berkeley.edu/tte · changed · TTE now described as on indefinite hiatus
+- 2026-12-21 · summer-programs#4 · https://www.fullerton.edu/projectraise/community-college-students/ure/ · ok · added "International students aren't eligible"; dropped "eight-week"
+- 2026-12-21 · summer-programs#5 · Cornell CU Research Transfer (site unreachable) · not confirmed · removed the bullet
+- 2026-12-21 · summer-programs#6 · https://summer.harvard.edu/high-school-programs/pre-college-program/cost-and-financial-aid/ · changed · Harvard and Columbia aid limits stated separately
+- 2026-12-21 · study-abroad#1 · https://ciee.org/go-abroad/college-study-abroad/blog/how-much-does-it-cost-study-abroad-2026 · changed · dropped "2026"; attributed to CIEE's cost guide as estimates
+- 2026-12-21 · study-abroad#2 · https://www.iesabroad.org/scholarships-aid · changed · removed "last year"; removed the "explicitly open to non-US citizens" claim
+- 2026-12-21 · study-abroad#3 · https://www.aifsabroad.com/newsroom/first-cohort-of-community-college-access-scholarship-ccas-recipients-announced-by-aifs-forum-on-education-abroad · changed · dropped the May 2027 end date; first awarded for Spring and Summer 2027
+- 2026-12-21 · study-abroad#4 · https://as.sbcc.edu/studyabroad/about.php · ok · no change (source added)
+- 2026-12-21 · study-abroad#5 · AIFS regional consortia · not confirmed · removed the four consortia, kept a general line
+- 2026-12-21 · study-abroad#6 · provider list · changed · removed Arcadia and ISA; CEA CAPA kept (needs JavaScript, link checker covers it); IFSA named in full
+- 2026-12-21 · exchange-programs#1 · https://www.isepstudyabroad.org/ · changed · "member universities in more than 50 countries"; dropped "300+" and "up to 10"
+- 2026-12-21 · exchange-programs#2 · https://uceap.universityofcalifornia.edu/ · changed · "programs in 40+ countries"; dropped 115 and 42
+- 2026-12-21 · exchange-programs#3 · https://catalog.csun.edu/about/the-california-state-university-international-programs/ · changed · "70+ universities in 18 countries"; dropped $6,838
+- 2026-12-21 · exchange-programs#4 · https://nse.org/ · not confirmed · removed the 1968 and 125,000+ sentence
+- 2026-12-21 · exchange-programs#5 · https://www.csuohio.edu/international/reciprocal-international-exchanges · changed · Cleveland State $150 a term and Iowa $400 per program kept; UT Austin example and source removed
+- 2026-12-21 · undergraduate-research#1 · https://www.nsf.gov/funding/opportunities/research-experiences-undergraduates-reu/nsf23-601/solicitation · changed · kept ~$700/week attributed to NSF; dropped 8–10 weeks and housing
+- 2026-12-21 · undergraduate-research#2 · https://etap.nsf.gov/ · changed · ETAP described as a system some REU sites use
+- 2026-12-21 · undergraduate-research#3 · https://cra.org/cra-wp/dreu/ · changed · DREU restricted to US citizens, permanent residents and nationals, stated plainly
+- 2026-12-21 · undergraduate-research#4 · https://ceee.colorado.edu/programs/reccs · changed · RECCS five-state scope; US citizens and permanent residents only
+- 2026-12-21 · undergraduate-research#5 · https://www.cshl.edu/education/undergraduate-research-program/ · ok · any nationality; non-US students need full-time US enrollment; dropped "10-week"
+- 2026-12-21 · undergraduate-research#6 · https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements · changed · open on campus; JPL limited to US citizens and permanent residents
+- 2026-12-21 · links · F-1 regulations (8 CFR 214.2) https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2 · ok · URL kept; bots are blocked
+- 2026-12-21 · links · OPT for F-1 students (USCIS) · ok · no change
+- 2026-12-21 · links · STEM OPT Hub · ok · no change
+- 2026-12-21 · links · SEVP Portal help · ok · no change
+- 2026-12-21 · links · US Embassy Kuala Lumpur: visas https://my.usembassy.gov/visas/ · ok · kept; 403 to bots
+- 2026-12-21 · links · Visa reciprocity: Malaysia (travel.state.gov) · ok · kept; 403 to bots
+- 2026-12-21 · links · Duration of status litigation (Presidents' Alliance) · ok · no change
+- 2026-12-21 · links · Consulate General of Malaysia, Los Angeles · changed · new URL https://www.kln.gov.my/web/usa_los-angeles/travel_advisory; note now covers consular services and the states covered
+- 2026-12-21 · links · Consulate General of Malaysia, New York · changed · new URL https://www.kln.gov.my/web/usa_new-york/home; dropped the "northeastern states" claim
+- 2026-12-21 · links · MACEE · changed · label and note no longer claim EducationUSA advising
+- 2026-12-21 · links · Avoid scams · changed · new URL https://www.uscis.gov/avoidscams (old URL was 404)
+
+### Link-checker notes
+Sites that block bots; exclusion candidates for M4.3:
+- ecfr.gov
+- my.usembassy.gov
+- travel.state.gov
+- transferology.com
+- calstate.edu

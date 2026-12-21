@@ -15,19 +15,16 @@ sources:
   - { label: "NAFSA: resources for students seeking to study abroad", url: "https://www.nafsa.org/about/about-international-education/resources-us-students-seeking-study-abroad" }
   - { label: "SIT Study Abroad: scholarships and grants", url: "https://studyabroad.sit.edu/admissions-aid/financing-your-study-abroad/scholarships-grants/" }
   - { label: "IES Abroad: scholarships and aid", url: "https://www.iesabroad.org/scholarships-aid" }
+  - { label: "CIEE: how much does study abroad cost", url: "https://ciee.org/go-abroad/college-study-abroad/blog/how-much-does-it-cost-study-abroad-2026" }
+  - { label: "AIFS Abroad: Community College Access Scholarship", url: "https://www.aifsabroad.com/newsroom/first-cohort-of-community-college-access-scholarship-ccas-recipients-announced-by-aifs-forum-on-education-abroad" }
+  - { label: "Santa Barbara City College: study abroad", url: "https://as.sbcc.edu/studyabroad/about.php" }
   - { label: "California Colleges for International Education", url: "https://ccieworld.org/" }
   - { label: "Gilman Scholarship: eligibility", url: "https://www.gilmanscholarship.org/applicants/eligibility/" }
   - { label: "Freeman-ASIA: eligibility", url: "https://www.iie.org/programs/freeman-asia/eligibility" }
   - { label: "Fund for Education Abroad: apply", url: "https://fundforeducationabroad.org/apply/" }
   - { label: "CBP: your I-94", url: "https://i94.cbp.dhs.gov/" }
   - { label: "US State Department: applying in your country of nationality or residence", url: "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html" }
-verify:
-  - "CIEE 2026 average semester cost $19,850 ($17,950 Latin America, $20,950 Europe). Find CIEE's cost guide and add it as a source."
-  - "IES Abroad awarded $7.9 million in aid last year. Confirm on IES's page or drop the figure."
-  - "AIFS / Forum Community College Access Scholarship: $2,000–$5,000, 6+ credits, degree-seeking, programs through May 31, 2027. Find the official page."
-  - "Santa Barbara City College study abroad: since 1973, open to non-SBCC students. Find the official page."
-  - "AIFS regional community college consortia (Southern California/Foothill, Northern California, Central Coast, San Diego & Imperial). Find the official pages."
-  - "Provider site URLs in the provider list: confirm each still resolves."
+verify: []
 ---
 
 # Study Abroad
@@ -43,7 +40,7 @@ F-1 students can study abroad in a third country (a semester in Barcelona, Seoul
 - **Your DSO (international student office):** confirms that your plan keeps your F-1 status active. You need both offices.
 - **[DHS Study in the States: maintaining status](https://studyinthestates.dhs.gov/students/maintaining-status):** the official government source on F-1 travel and enrollment rules.
 - **[NAFSA: resources for students seeking to study abroad](https://www.nafsa.org/about/about-international-education/resources-us-students-seeking-study-abroad):** program search and planning guidance.
-- **Major providers:** [CIEE](https://www.ciee.org/) · [IES Abroad](https://www.iesabroad.org/) · [API](https://apiabroad.com/) · [Arcadia](https://www.arcadia.edu/abroad/) · [CEA CAPA](https://www.ceacapa.org/) · [ISA](https://studiesabroad.com/) · [USAC](https://usac.edu/) · [AIFS](https://www.aifsabroad.com/) · [SIT](https://studyabroad.sit.edu/) · [IFSA](https://www.ifsa-butler.org/)
+- **Major providers:** [CIEE](https://www.ciee.org/) · [IES Abroad](https://www.iesabroad.org/) · [API](https://apiabroad.com/) · [CEA CAPA](https://www.ceacapa.org/) · [USAC](https://usac.edu/) · [AIFS Abroad](https://www.aifsabroad.com/) · [SIT](https://studyabroad.sit.edu/) · [IFSA (Institute for Study Abroad)](https://www.ifsa-butler.org/)
 
 ## How it works
 
@@ -62,7 +59,7 @@ F-1 students can study abroad in a third country (a semester in Barcelona, Seoul
 > [!IMPORTANT]
 > **If your F-1 visa will expire while you're away, plan to renew it in Malaysia.** Since September 2025 the State Department has directed visa applicants to interview in their country of nationality or residence, and most applicants, including people renewing, now need an in-person interview. Renewing in your host country is generally not an option, so build an appointment at the US Embassy in Kuala Lumpur into your plan, or choose dates that fit inside your current visa. See [Travel & visas](/resources/immigration/travel-and-visas/).
 
-**What it costs:** a provider semester typically runs $15,000–$22,000 (CIEE's 2026 average is $19,850: about $17,950 in Latin America and $20,950 in Europe), and short-term programs $3,500–$6,000. Budget $15,000–$30,000 all-in for a semester once you add flights, meals, insurance and visas. The number that matters most is the *extra* cost over what a normal semester at home would cost you.
+**What it costs:** a provider semester typically runs $15,000–$22,000 (CIEE's own cost guide gives an average of $19,850 a semester, about $17,950 in Latin America and $20,950 in Europe, and calls them estimates), and short-term programs $3,500–$6,000. Budget $15,000–$30,000 all-in for a semester once you add flights, meals, insurance and visas. The number that matters most is the *extra* cost over what a normal semester at home would cost you.
 
 ## Timeline
 
@@ -81,15 +78,15 @@ F-1 students can study abroad in a third country (a semester in Barcelona, Seoul
 
 **Scholarships open to F-1 students:**
 - **[SIT Study Abroad](https://studyabroad.sit.edu/admissions-aid/financing-your-study-abroad/scholarships-grants/):** need-based awards open to all accepted students regardless of citizenship, typically $500–$5,000 per semester.
-- **[IES Abroad](https://www.iesabroad.org/scholarships-aid):** explicitly open to non-US citizens enrolled at US colleges. IES awarded $7.9 million in aid last year.
-- **Provider merit and need awards** from CIEE, CEA CAPA, API, Arcadia, IFSA, AIFS and USAC, which are generally based on GPA and need rather than citizenship.
+- **[IES Abroad](https://www.iesabroad.org/scholarships-aid):** IES Abroad says it has awarded $7.9 million in scholarships and aid directly to students. The scholarships page doesn't say whether non-US citizens qualify; ask IES Abroad before you apply.
+- **Provider merit and need awards** from CIEE, CEA CAPA, API, IFSA, AIFS and USAC, which are generally based on GPA and need rather than citizenship.
 - **Your own university's aid:** some schools let institutional scholarships travel with you to an approved program. Ask your financial aid office.
 
 **For community college students:**
 - **[California Colleges for International Education (CCIE)](https://ccieworld.org/):** a statewide consortium with a program directory and small scholarships.
-- **AIFS regional consortia:** the Southern California/Foothill, Northern California, Central Coast, and San Diego & Imperial Counties consortia pool students across colleges into programs with UC/CSU-transferable units.
+- **Shared programs:** some community college districts run shared study abroad programs; ask your study abroad office.
 - **Santa Barbara City College:** a national leader, running semester and short programs since 1973. You don't need to be an SBCC student to apply.
-- **AIFS / Forum Community College Access Scholarship:** new in 2026: $2,000–$5,000 for community college students (6+ credits, degree-seeking) for programs through May 2027.
+- **AIFS / Forum Community College Access Scholarship:** $2,000–$5,000 for community college students (6+ credits, degree-seeking), first awarded for Spring and Summer 2027 programs.
 
 ## Good to know
 - **The big national scholarships (Gilman, Freeman-ASIA and the Fund for Education Abroad) are limited to US citizens or permanent residents.** F-1 students should focus on the provider and university awards above. F-1 students also can't use US federal financial aid.

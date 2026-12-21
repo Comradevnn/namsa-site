@@ -17,15 +17,9 @@ sources:
   - { label: "National Student Exchange: tuition and fees", url: "https://nse.org/exchange/tuition-fees/" }
   - { label: "Cleveland State: reciprocal international exchanges", url: "https://www.csuohio.edu/international/reciprocal-international-exchanges" }
   - { label: "University of Iowa: study abroad administrative fees", url: "https://international.uiowa.edu/study-abroad/finances/administrative-fees" }
-  - { label: "UT Austin: additional fees", url: "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/additional-fees/" }
   - { label: "Seattle Colleges: study abroad (WCCCSA)", url: "https://intl.seattlecolleges.edu/study-abroad" }
   - { label: "US State Department: applying in your country of nationality or residence", url: "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html" }
-verify:
-  - "ISEP: 300+ member universities in 50+ countries (ISEP's pages give different figures; use the current Member Institutions page)."
-  - "UCEAP: 115 partner universities in 42 countries. Confirm the current figures."
-  - "CSU IP: 70+ universities in 16 countries; systemwide tuition $6,838/yr for 2026–27; California community college transfer students can apply to select programs from their community college. Confirm on CSU pages."
-  - "NSE: founded 1968, 125,000+ exchanges. Confirm on nse.org."
-  - "Admin fee examples: Cleveland State $150/term, Iowa $400/term, UT Austin $500/semester. Confirm on the linked pages."
+verify: []
 ---
 
 # Exchange Programs
@@ -38,16 +32,16 @@ An exchange sends you to a partner university for a term or a year while you sta
 
 ## Key tools & resources
 - **Your school's study-abroad or education-abroad office:** runs nominations and keeps the list of your school's partner universities.
-- **[ISEP](https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange):** a consortium of 300+ member universities in 50+ countries. ISEP Exchange lets you pay home tuition, housing and meals, and choose up to 10 universities.
-- **[UCEAP](https://uceap.universityofcalifornia.edu/):** the University of California's system: 115 partner universities in 42 countries. You pay UCEAP tuition (equal to UC fees) and your UC aid package applies.
-- **[CSU International Programs](https://www2.calstate.edu/attend/student-services/international-programs):** 70+ universities in 16 countries, at regular CSU tuition ($6,838 a year in 2026–27).
-- **[National Student Exchange (NSE)](https://nse.org/):** a domestic exchange across US universities (plus Canada and US territories), paying home tuition or the host's in-state rate. Founded in 1968, with 125,000+ exchanges to date.
+- **[ISEP](https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange):** a consortium with member universities in more than 50 countries. ISEP Exchange lets you pay home tuition, housing and meals.
+- **[UCEAP](https://uceap.universityofcalifornia.edu/):** the University of California's system, with programs in 40+ countries. You pay UCEAP tuition (equal to UC fees) and your UC aid package applies.
+- **[CSU International Programs](https://www2.calstate.edu/attend/student-services/international-programs):** 70+ universities in 18 countries.
+- **[National Student Exchange (NSE)](https://nse.org/):** a domestic exchange across US universities (plus Canada and US territories), paying home tuition or the host's in-state rate.
 
 ## How it works
 1. **Check eligibility.** Most programs want full-time status, good standing, and one or two completed terms. GPA minimums typically run 2.5–3.0, depending on the program and partner.
 2. **Apply through your home school.** Your study-abroad office reviews applications and nominates students to partner universities. Places are competitive.
 3. **Partner acceptance.** Once you're nominated, you complete the partner university's application and it confirms your place.
-4. **Pay home tuition.** You pay your normal tuition plus a modest exchange fee (for example, $150 a term at Cleveland State, $400 a term at Iowa, $500 a semester at UT Austin), then cover travel, housing and living costs.
+4. **Pay home tuition.** You pay your normal tuition plus a modest exchange fee (for example, $150 a term at Cleveland State and $400 per program at Iowa), then cover travel, housing and living costs.
 
 ## Timeline
 
