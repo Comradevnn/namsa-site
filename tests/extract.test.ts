@@ -167,7 +167,8 @@ describe("application status", () => {
   });
   it("doesn't read 'open to' as open now, or guess between two answers", () => {
     expect(status("Applications are open to all majors.").status).toBe("unknown");
-    expect(status("Applications are now open.", "Applications for housing are closed.")).toEqual({ status: "unknown", flags: ["conflicting_status"] });
+    expect(status("Applications are now open.", "Applications for the program are closed.")).toEqual({ status: "unknown", flags: ["conflicting_status"] });
+    expect(status("Applications are now open.", "Applications for housing are closed.").status).toBe("open");
   });
 });
 

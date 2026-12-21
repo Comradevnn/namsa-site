@@ -4,7 +4,7 @@
 import * as chrono from "chrono-node";
 import { addDays, daysBetween, isoDay } from "../src/lib/dates";
 import type { Program } from "../src/lib/schemas";
-import { isDateUnderDeadlineHeading, type EvidenceUnit } from "./evidence";
+import { DATE_LIKE, isDateUnderDeadlineHeading, type EvidenceUnit } from "./evidence";
 
 export type DateFlag = "year_inferred" | "year_missing";
 export type Deadline = Program["deadlines"][number];
@@ -53,25 +53,40 @@ function toIso(year: number, month: number, day: number): string | undefined {
 /** Due dates that aren't about applying: a housing deposit, tuition, a referee's letter. */
 const OTHER_DUE = /\b(?:deposits?|tuition|payments?|fees?|balance|housing|letters?|recommendations?|references?|transcripts?|refunds?|withdraw\w*|immuni[sz]\w*|insurance|reports?)\b/i;
 /** Dates for people who are already in, or for something beside the program. */
-const NOT_THIS = /\b(?:graduation|commencement|surveys?|info(?:rmation)? sessions?|webinars?|orientation|i-20|ds-2019|visas?|posters?|abstracts?|fafsa)\b/i;
+const NOT_THIS = /\b(?:graduation|commencement|surveys?|info(?:rmation)? sessions?|webinars?|orientation|i-20|ds-2019|visas?|posters?|abstracts?|fafsa|presentations?|papers?|drop|accommodations?|timesheets?|waivers?|mentors?|repl(?:y|ies)|confirm\w*)\b|\baccept(?:ing|ance)?\b.{0,25}\b(?:offers?|awards?|places?)\b|\b(?:selected|accepted|admitted|successful)\s+(?:students?|applicants?|participants?|candidates?|interns?)\b|\b(?:be|been|are)\s+(?:at least\s+)?(?:\d\d|enrolled|graduated)\b.{0,20}$|\bgraduated\s+(?:no later than|by|before)\s*$/i;
 /** "February 15 for U.S. citizens and January 15 for international students": each date with its audience. */
 const AUDIENCE = /^[\s,(]*for\s+((?:all\s+)?(?:u\.?\s?s\.?\s+)?[^,;.()]{0,30}?\b(?:citizens?|residents?|international|domestic|non-?U\.?S\.?|foreign|transfer|first-year)\b(?:\s+(?:students?|applicants?|citizens?|nationals?))?)/i;
+/** The same audience before the date: "International students must apply by January 15". */
+const AUDIENCE_BEFORE = /\b((?:u\.?\s?s\.?\s+citizens?(?:\s+and\s+(?:lawful\s+)?permanent residents?)?|(?:international|domestic|transfer|first-year|non-?u\.?s\.?)\s+(?:students?|applicants?|citizens?)))\b/i;
+const RELATIVE = /\b(?:weeks?|days?|months?|ago|before|after)\b/i;
+/** What joins two dates of one deadline: "February 1 and October 1", "January 15 (fall); May 1". */
+const JOINS = /(?:^\s*|[,;/&)\u2013-]\s*|\b(?:and|or)\s+)(?:for\s+(?:international|domestic|transfer|first-year|u\.?\s?s\.?)\s+\w+,?\s+(?:(?:it|the deadline)\s+)?(?:is\s+)?)?(?:(?:by|on)\s+)?$/i;
+/** "The deadline of January 15 has been extended to January 29": the second date takes the place of the first. */
+const MOVED_TO = /\b(?:extended|moved|changed|postponed|pushed(?: back)?)\b[^.;]{0,25}\b(?:to|until|through)\s+$/i;
+/** "...before the June 1 start date", "not January 15", "for the June 1 session". */
+const NOT_THIS_DATE = /\b(?:weeks?|days?|months?)\s+(?:before|prior to|after|from)\s+(?:the\s+)?$|\b(?:not|instead of|rather than|formerly|previously|originally)\s+$|\bfor\s+(?:the|our)\s+(?:[\w-]+\s+){0,3}\(?$/i;
+/** Longer than any sentence: only its start is read, because the date reader slows down on endless lines. */
+const LONGEST = 2000;
 const APPLYING = /\bappl(?:y|ying|ications?|icants?)\b/i;
 /** Words that make a date one for the student to act on: an office can close and a ceremony can be a closing one. */
 const ABOUT_APPLYING = /\bappl(?:y|ying|ications?|icants?)\b|\bdeadlines?\b|\bsubmi(?:t|ssions?|tted)\b|\bnominat\w+|\bregist(?:er by|ration (?:deadline|closes|ends|is due))\b|\bmaterials?\b/i;
 
+/** Everything up to the clause a date stands in. The full stop in "U.S. citizens" ends no clause. */
+const CLAUSE = /^.*(?:;|(?<!\b[A-Z])\.)\s+/;
+
 /** The deadline's name in the page's own words, or nothing when the date isn't about applying. */
 function labelFrom(sentence: string, before: string, after: string, heading: string | undefined): string | undefined {
-  const near = DEADLINE.test(before) ? before : DEADLINE.test(after) ? after : (heading ?? "");
-  if (NOT_THIS.test(near) || (OTHER_DUE.test(near) && !APPLYING.test(near))) return undefined;
+  const near = (DEADLINE.test(before) ? before : DEADLINE.test(after) ? after : (heading ?? "")).replace(CLAUSE, "");
+  if (NOT_THIS.test(near) || NOT_THIS.test(before.replace(CLAUSE, "")) || (OTHER_DUE.test(near) && !APPLYING.test(near))) return undefined;
   if (heading === undefined && !ABOUT_APPLYING.test(sentence)) return undefined;
   const kind = /\b(priority|final|early|regular|transfer|scholarship)\b[^.]{0,30}\bdeadline\b/i.exec(near)?.[1];
   if (kind) return `${kind[0]!.toUpperCase()}${kind.slice(1).toLowerCase()} deadline`;
   const text = near
-    .replace(/^.*[;.]\s+/, "")
+    .replace(/\s*\([^()]*\)?/g, "")
+    .replace(/^\W*(?:and\s+)?for\s+[^,]+,\s*/i, "")
     .replace(/\s*\b(?:has been|is|was)\s+extended\b.*$/i, "")
     .replace(/^[\s,;:()–—-]*(?:(?:and|or|the|our)\b)?\s*/i, "")
-    .replace(/[\s,;:()–—-]*(?:\b(?:is|are|by|on|of|at|before|until|through|no later than)\b[\s,;:()–—-]*)*$/i, "")
+    .replace(/[\s,;:()–—-]*(?:\b(?:is|are|by|on|of|at|before|until|through|no later than)\b[\s,;:()–—-]*)*[.!]?$/i, "")
     .trim();
   if (/\bdeadline\b/i.test(text) && text.length <= 50) return `${text[0]!.toUpperCase()}${text.slice(1)}`;
   if (APPLYING.test(near)) return "Application deadline";
@@ -88,6 +103,7 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
     if (!unit.topics.includes("deadline") && !unit.topics.includes("status")) continue;
     const underHeading = isDateUnderDeadlineHeading(unit);
     const quote = unit.text;
+    const read = unit.text.slice(0, LONGEST);
     const heading = underHeading ? unit.previousLine : undefined;
     // The cycle named beside the date counts first; the page's cycles count only when they all give the same year.
     const context = `${heading ?? ""} ${unit.text}`;
@@ -100,19 +116,21 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
     let listing = false; // the date before this one, in the same sentence, was a deadline
 
     const results = chrono.strict
-      .parse(unit.text, new Date(`${today}T00:00:00Z`))
-      .filter((r) => r.start.isCertain("month") && r.start.isCertain("day"));
+      .parse(read, new Date(`${today}T00:00:00Z`))
+      // "Two weeks before" is not a date: the month has to be written.
+      .filter((r) => r.start.isCertain("month") && r.start.isCertain("day") && DATE_LIKE.test(r.text) && !RELATIVE.test(r.text));
     results.forEach((r, i) => {
       const previous = results[i - 1];
       const next = results[i + 1];
       const before = unit.text.slice(previous ? previous.index + previous.text.length : 0, r.index);
       const after = unit.text.slice(r.index + r.text.length, next ? next.index : undefined);
-      const another = listing && before.length < 60 && !NOT_DEADLINE.test(before + after);
+      const moved = listing && MOVED_TO.test(before);
+      const another = listing && !moved && before.length < 60 && JOINS.test(before) && !NOT_DEADLINE.test(before + after);
       listing = false;
       const range = Boolean(r.end?.isCertain("month") && r.end.isCertain("day")) && APPLYING_FROM.test(before);
       const untilThis = /^\s*and\s*$/i.test(before) && previous !== undefined && /\bbetween\s*$/i.test(unit.text.slice(0, previous.index)) && APPLYING_FROM.test(unit.text.slice(0, previous.index));
-      const isDeadline = another || range || untilThis || underHeading || DEADLINE.test(before) || (!NOT_DEADLINE.test(before) && next === undefined && DEADLINE.test(after));
-      if (NOT_BEFORE.test(before)) return;
+      const isDeadline = another || moved || range || untilThis || underHeading || DEADLINE.test(before) || (!NOT_DEADLINE.test(before) && next === undefined && DEADLINE.test(after));
+      if (NOT_BEFORE.test(before) || NOT_THIS_DATE.test(before)) return;
       if (/\b(?:notif\w+|decisions?|announce\w*|results?)\b(?!.*\b(?:deadline|due)\b)/i.test(before)) return;
       if (!isDeadline || (!range && NOT_DEADLINE.test(before) && !/\bdeadline|due\b/i.test(before) && !/\bclos/i.test(before))) return;
 
@@ -134,11 +152,12 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
         if (ahead < -400 || ahead > 730) return;
       }
       dated = true;
-      const name = another && !DEADLINE.test(before) ? (found.at(-1)?.label.replace(/ for .*$/, "") ?? "Deadline") : labelFrom(unit.text, before, after, heading);
+      const from = moved ? found.pop() : undefined;
+      const name = from ? from.label.replace(/^(?:the\s+)?(?:original|initial|first|previous)\s+deadline$/i, "Application deadline") : another && !DEADLINE.test(before) ? (found.at(-1)?.label.replace(/ for .*$/i, "") ?? "Deadline") : labelFrom(unit.text, before, after, heading);
       if (name === undefined) return;
       listing = true;
-      const audience = AUDIENCE.exec(after)?.[1];
-      const label = audience ? `${name} for ${audience.trim()}` : name;
+      const audience = AUDIENCE.exec(after)?.[1] ?? AUDIENCE_BEFORE.exec(before.replace(CLAUSE, ""))?.[1];
+      const label = audience && !name.toLowerCase().includes(audience.trim().toLowerCase().replace(/s$/, "")) ? `${name} for ${audience.trim().replace(/^[A-Z](?=[a-z])/, (c) => c.toLowerCase())}` : name;
       const rawText = r.text.replace(/\s+at\s+\d.*$/i, "");
       found.push({ label, date: date ?? null, rolling, rawText, quote });
     });

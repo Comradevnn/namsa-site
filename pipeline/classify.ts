@@ -33,16 +33,18 @@ export interface F1Result {
 const US = String.raw`(?:u\.?\s?s\.?(?:\s?a\.?)?|united states|american)`;
 const STATUS_WORDS = String.raw`(?:citizens?|nationals?|(?:lawful\s+)?permanent residents?)`;
 /** "U.S. citizens" or "citizens or permanent residents of the United States". */
-const US_CITIZEN = String.raw`(?:\b${US}[\s-]+(?:citizens?(?:hip)?|nationals?)\b|\b(?:citizens?|nationals?)\b(?:(?:\s*(?:,|\bor\b|\band\b|/))+\s*(?:an?\s+)?${STATUS_WORDS})*\s+of\s+the\s+${US})`;
+const US_CITIZEN = String.raw`(?:(?<!\bnon[\s-]?)\b${US}[\s-]+(?:citizens?(?:hip)?|nationals?)\b|\b(?:citizens?|nationals?)\b(?:(?:\s*(?:,|\bor\b|\band\b|/))+\s*(?:an?\s+)?${STATUS_WORDS})*\s+of\s+the\s+${US})`;
 const PEOPLE = String.raw`(?:students?|citizens?|nationals?|applicants?|undergraduates?|scholars?|participants?|candidates?|visitors?)`;
 const FOREIGN = String.raw`\b(?:international|non[\s-]?${US}|foreign)`;
 /** International students, however the page names them. */
-const INTL = String.raw`(?:${FOREIGN}(?:\s+(?:and|or|as well as)\s+domestic)?(?:[\s-]+(?:college|university|undergraduate|degree|transfer|exchange|citizen))?\s+${PEOPLE}|\bnon-?citizens?\b|\b(?:students?|applicants?|those|individuals)\s+(?:on|with|in|holding)\s+(?:an?\s+|valid\s+)*(?:f-?1|student)\b(?:\s+(?:visas?|status))?|\bf-?1\s+(?:visa\s+)?(?:students?|holders?|visas?|status)\b)`;
+const INTL = String.raw`(?:${FOREIGN}(?:\s+(?:and|or|as well as)\s+domestic)?(?:[\s-]+(?:college|university|undergraduate|degree|transfer|exchange|citizen))?\s+${PEOPLE}|\bnon-?citizens?\b|\b(?:students?|applicants?|those|individuals)\s+(?:on|with|in|holding)\s+(?:an?\s+|valid\s+)*(?:f-?1|student)\b(?:\s+(?:visas?|status))?|\bf-?1(?:\s*(?:,|/|&|\band\b|\bor\b)\s*[jm]-?1)?\s+(?:visa\s+)?(?:students?|holders?|visas?|status)\b)`;
 const NOT = String.raw`(?:\bnot\b|n't\b|\bcannot\b|\bnever\b|\bno longer\b)`;
 
 const re = (source: string) => new RegExp(source, "i");
 const has = (r: RegExp, s: string) => r.test(s);
 
+/** "...welcome to join the mailing list", "...considered out-of-state". */
+const BESIDE_THE_PROGRAM = /^\s*(?:(?:to\s+)?(?:join|attend|visit|contact|email|call|use|request|read|see|ask)\b(?!\s+(?:this|the|our)\s+(?:[\w-]+\s+){0,3}(?:program|internship|fellowship|reu|cohort))|(?:as\s+)?(?:out-of-state|non-?residents?|separately|differently)\b)/i;
 const FUNDING = /\b(?:scholarships?|financial aid|student aid|federal aid|fafsa|pell|loans?|grants?|tuition|funding|funded|funds|stipends?|fellowships?|waivers?|work[- ]study|in-state|resident rates?|reimburse\w*|support(?:ed)?\s+(?:by|with|from|through))\b/i;
 /** Non-discrimination notices list citizenship beside race and religion; they say nothing about who may apply. */
 const NOTICE = /\b(?:discriminat\w*|equal opportunity|affirmative action|race|religion|creed|disabilit\w+|veterans?|sexual orientation|harassment)\b/i;
@@ -79,12 +81,15 @@ const CITIZEN_ONLY = [
   re(String.raw`\brequires?\b.{0,20}?\b${US}\s+citizenship\b`),
   re(String.raw`\brequires?\s+(?:that\s+)?.{0,50}?\b(?:be|are)\s+(?:an?\s+)?${US_CITIZEN}`),
   re(String.raw`\bcitizenship\b(?:\s+(?:status|requirements?))?\s*:?\s+${US_CITIZEN}`),
+  re(String.raw`^(?:this|the|our)\s+(?:[\w-]+\s+){0,4}(?:program(?:me)?|internship|fellowship|scholarship|reu)\s+(?:is|serves)\s+(?:(?:intended|designed)\s+)?(?:for\s+)?${US_CITIZEN}(?:\s+and\s+(?:lawful\s+)?permanent residents?)?\s*[.]?$`),
 ];
 /** "Domestic students only": a limit, but not one that says who counts as domestic. */
 const DOMESTIC = String.raw`\b(?:domestic|american|${US})\s+(?:(?:undergraduate|college|university|high school)\s+)?${PEOPLE}`;
 const DOMESTIC_ONLY = [re(String.raw`(?<!not\s)\b(?:only|limited to|restricted to|exclusively)\b.{0,30}?${DOMESTIC}`), re(String.raw`${DOMESTIC}\s+only\b`)];
 /** A list item that is nothing but the status itself, such as "A citizen or national of the United States;". */
 const CITIZEN_ITEM = re(String.raw`^(?:be\s+)?(?:an?\s+)?${US_CITIZEN}(?:(?:\s*(?:,|\bor\b|\band\b|/))+\s*(?:an?\s+)?(?:${US}\s+)?${STATUS_WORDS})*(?:\s+of\s+the\s+${US})?\s*[.;,]?(?:\s*(?:and|or))?$`);
+/** The next item of such a list, when it is a US status too. */
+const BARE_RESIDENT = re(String.raw`^(?:be\s+)?(?:an?\s+)?(?:${US}\s+)?(?:(?:legal|lawful)\s+)?(?:${STATUS_WORDS}|nationals?|green card holders?|refugees?|asylees?)\b`);
 const LIST_OF_RULES = /\b(?:must|requir\w+|eligib\w+|applicants? (?:are|need|should)|qualif\w+|criteria)\b/i;
 const CITIZEN_PAIR = re(String.raw`${US_CITIZEN}.{0,40}?(?:\bor\b|\band\b|,|/).{0,30}?\b(?:permanent residents?|${US}\s+nationals?|nationals?|green card|resident aliens?)\b`);
 const PAIR_CUE = /\b(?:only|must be|limited to|restricted to|open to|available to|(?:need|needs|has|have|required) to be)\b|\bwho are\b.{0,120}\b(?:(?:are|is) eligible|(?:may|can) apply)\b/i;
@@ -114,8 +119,8 @@ const UNSURE_LIMIT = re(String.raw`${NOT}|\b(?:no|nor|neither|unless|except|if|i
 const REFUSES = re(String.raw`(?:${NOT}|\bunable\b).{0,25}?\b(?:accept\w*|consider\w*|eligible|admit\w*|appl(?:y|ying)|participat\w+|enroll\w*|host\w*)\b`);
 /** An F-1 student may work only with CPT or OPT, so this one is always a question for the program. */
 const WORK_AUTHORIZED = re(String.raw`\b(?:authori[sz]ed|authori[sz]ation|eligible|permitted)\s+to\s+work\s+in\s+the\s+${US}`);
-/** What may follow "international students are not eligible" for it to be about this program. */
-const FROM_THIS = /^\s*(?:$|[.,;:)!]|(?:at this time|currently|this year|because|due to|to (?:apply|participate|enroll|join|attend|be considered))\b|(?:for|in|to)\s+(?:this|the|our|these|any)\b)/i;
+/** "Students who have not completed one year", "at foreign universities": some international students, not all. */
+const SOME_OF_THEM = /\b(?:who|whose|that|with|without|below|under|outside|inside|from|at|enrolled|studying|attending|not|high school|graduate|first-year)\b/i;
 const NEGATED_LIST = re(String.raw`${NOT}|\b(?:ineligible|exclud\w+|except)\b`);
 const INTL_EXCLUDED = [
   re(String.raw`${INTL}.{0,30}?\b(?:(?:are|is)\s+(?:currently\s+|unfortunately\s+|generally\s+)?(?:not\s+(?:currently\s+)?(?:eligible|able|permitted|allowed|accepted|considered)|ineligible)|aren't\s+eligible|(?:(?:will|are|is)\s+(?:not|no longer)|won't|aren't|isn't)\s+(?:currently\s+)?(?:be(?:ing)?\s+)?(?:accepted|considered|admitted|eligible|hosted)|(?:cannot|can\s?not|can't|may\s+not)\s+(?:be\s+(?:considered|accepted|hosted|supported|appointed)|apply|participate|enroll))\b`),
@@ -131,6 +136,26 @@ const ELIGIBILITY_WORDS = re(String.raw`eligib|citizen|${INTL}|\bvisas?\b`);
 const NO_SPONSOR = /\b(?:not|n't|cannot|unable to)\s+(?:able to\s+)?(?:sponsor|provide|support|issue)\b.{0,30}\b(?:visas?|j-?1|i-20)\b/i;
 const CONDITION = /\b(?:unless|only if|provided that|as long as|with (?:valid|approved)|if they|except)\b/i;
 
+const RESIDENCY = /\bgreen cards?\b|\bpermanent residen\w+|\bresident aliens?\b/i;
+
+// A firm "restricted" needs the same care: the people named are the applicants, and the list of who may apply ends with US statuses.
+const STATUS_ITEM = String.raw`(?:(?:be|is|are|have|hold|either)\s+)*(?:an?\s+|the\s+)?(?:${US_CITIZEN}|(?:${US}[\s-]+)?(?:(?:legal|lawful)\s+)?permanent\s+residen(?:ts?|cy)(?:\s+(?:aliens?|status|cards?(?:\s+holders?)?))?|(?:${US}[\s-]+)?(?:citizens?(?:hip)?|nationals?)|green[\s-]card(?:\s+holders?)?|(?:legal\s+|permanent\s+)?resident\s+aliens?|(?:political\s+)?(?:refugees?|asylees?|asylum|daca)(?:\s+(?:status|recipients?|holders?))?|(?:its|${US})\s+(?:possessions?|territor(?:y|ies)))(?:\s+of\s+the\s+${US})?(?:\s*\([^()]*\))?`;
+const STATUS_LIST = re(String.raw`${US_CITIZEN}(?:\s+of\s+the\s+${US})?(?:\s*\([^()]*\))?(?:(?:\s*(?:,|/|&|\bor\b|\band\b))+\s*${STATUS_ITEM})*`);
+/** "...or full-time students", "...and everyone else", "...of other countries": the list goes on to people the rules don't know. */
+const LIST_GOES_ON = /^\s*(?:(?:,\s*)?(?:or|and\/or)\b(?!\s+(?:older|above|higher|more|equivalent)\b)|\/|,\s*others?\b|of\s+(?!the\s+u)|(?:,\s*(?:and\s+)?|and\s+|as well as\s+)(?:all|any|other|others|everyone|anyone|those|people|persons|students?|international|foreign|nationals)\b)/i;
+/** "The faculty mentor must be", "At least one team member must be": not a rule for every applicant. */
+const NOT_APPLICANTS = /\b(?:mentors?|advis[eo]rs?|faculty|investigators?|pis?|hosts?|sponsors?|parents?|guardians?|references?|referees?|recommenders?|nominators?|supervisors?|staff|leaders?|members?|co-?signers?|teachers?|spouses?|at least|most|half|majority|some|many|percent|\d+%)\b/i;
+/** "...to enter Cuba", "...only: attach a passport", "whether they are": about a form or something else, not about applying. */
+const NOT_ON_JOINING = /\bother than\b|\bwhether\b|\bindicate\b|\bstate if\b|\bsocial security\b|\bw-?9\b|\bfafsa\b|\bonly\)?\s*:\s*\S|^\(.*\)\s+\w/i;
+function limitIsPlain(s: string): boolean {
+  const list = STATUS_LIST.exec(s);
+  if (!list) return true;
+  const before = s.slice(0, list.index);
+  const after = s.slice(list.index + list[0].length);
+  const elsewhere = /^\s*to\s+(?!apply|participate|qualify|enroll|join|be (?:eligible|considered|admitted|accepted|selected))/i;
+  return !LIST_GOES_ON.test(after) && !elsewhere.test(after) && !NOT_APPLICANTS.test(before) && !NOT_ON_JOINING.test(s);
+}
+
 // A firm "open" is a whole sentence of one of these plain shapes and nothing more: present tense, about this program, no
 // second clause. Listing what may turn a sentence around never ends; listing the ways to say yes does.
 const LINK = String.raw`\s*(?:,\s*(?:and|or)?|and|or|&|/)\s+`;
@@ -140,13 +165,15 @@ const HERE = String.raw`(?:\s+(?:on|with|in|holding)\s+(?:an?\s+|valid\s+)*f-?1\
 const INTL_WHO = String.raw`(?:(?:both|all|qualified|eligible|current)\s+)*(?:${OTHERS}${LINK}(?:both\s+)?){0,4}${INTL}(?:${LINK}${OTHERS}){0,3}${HERE}`;
 const ANYONE = String.raw`(?:(?:all|any|qualified|eligible|interested|undergraduate|college)\s+)*(?:students?|applicants?|undergraduates?|individuals|candidates|scholars)`;
 const THIS_PROGRAM = String.raw`(?:this|the|our)\s+(?:(?:summer|research|undergraduate|internship|exchange|fellowship|scholarship|transfer|visiting|student|reu|paid|funded|annual|20\d\d)\s+){0,4}(?:program(?:me)?|internship|fellowship|scholarship|award|reu|session|course|competition|opportunity)`;
-const TO_JOIN = String.raw`to\s+(?:apply|participate|enroll|join|attend|take part|be considered)`;
+const TO_JOIN = String.raw`to\s+(?:apply|participate|enroll|join|take part|be considered)`;
 const TO_THIS = String.raw`(?:\s+(?:to|for|in)\s+${THIS_PROGRAM})?`;
 const MAY_JOIN = String.raw`(?:(?:are|is)\s+(?:also\s+|fully\s+|equally\s+|always\s+)?(?:(?:eligible|accepted|considered)(?:\s+${TO_JOIN})?|(?:welcomed?|encouraged|invited|able|allowed|permitted)\s+${TO_JOIN})|(?:may|can)\s+(?:also\s+)?(?:apply|participate|enroll|join|be considered))${TO_THIS}`;
 const NATION = String.raw`(?:their\s+)?(?:citizenship|nationality|(?:immigration|visa) status|country of (?:origin|citizenship))`;
 const WHATEVER_NATION = String.raw`,?\s+(?:regardless|irrespective)\s+of\s+${NATION}(?:\s+status)?(?:\s*(?:,|or|and)+\s*(?:${NATION}|residency|national origin))*`;
 const NOT_CITIZENS = String.raw`(?:an?\s+)?${US_CITIZEN}(?:(?:\s*(?:,|\bor\b|\band\b))+\s*(?:an?\s+)?(?:${US}\s+)?${STATUS_WORDS})*`;
 const ANY_COUNTRY = String.raw`${ANYONE}\s+(?:of|from)\s+(?:any|all)\s+(?:nationalit(?:y|ies)|countr(?:y|ies))`;
+/** What may follow "international students are not eligible" for it to be about this program, whole and now. */
+const FROM_THIS = re(String.raw`^(?:\s+${TO_JOIN})?(?:\s+(?:to|for|in|at|by)\s+(?:${THIS_PROGRAM}|(?:this|these|our|any(?:\s+of\s+(?:our|these))?)\s+(?:[\w-]+\s+){0,2}(?:program(?:me)?s?|internships?|opportunit(?:y|ies)|positions?|sites?|laborator(?:y|ies)|reus?)))?\s*,?\s*(?:(?:at this time|currently|this year|(?:for|in)\s+20\d\d|(?:because|due to|under|as|per)\b[^;]*))?\s*[.!;,)]*\s*$`);
 const PLAIN_OPEN = [
   String.raw`${INTL_WHO}\s+${MAY_JOIN}`,
   String.raw`(?:${THIS_PROGRAM}\s+is\s+(?:also\s+)?)?open\s+to\s+${INTL_WHO}`,
@@ -161,10 +188,18 @@ const PLAIN_OPEN = [
   String.raw`(?:you|applicants|students|participants|interns)\s+(?:do(?:\s+not|n't)\s+(?:need|have)\s+to|need\s+not|needn't)\s+be\s+${NOT_CITIZENS}(?:\s+${TO_JOIN})?${TO_THIS}`,
   String.raw`${THIS_PROGRAM}\s+does(?:\s+not|n't)\s+require\s+(?:${US}\s+)?citizenship`,
 ].map((shape) => re(String.raw`^(?:yes\s*[,.!:-]\s*)?${shape}\s*[.!]?$`));
-const isPlainOpen = (s: string) => PLAIN_OPEN.some((r) => r.test(s.trim()));
+/** Scholars and visitors on their own are academics, not students. */
+const ACADEMICS = /\b(?:scholars?|visitors?)\b(?!.*\b(?:students?|applicants?|undergraduates?)\b)(?<!\b(?:students?|applicants?|undergraduates?)\b.*)/i;
+/** Eligible for the money isn't the same as eligible for the program. */
+const AWARD = /\b(?:scholarships?|awards?)\b/i;
+const isPlainOpen = (s: string, kind: string) => PLAIN_OPEN.some((r) => r.test(s.trim())) && !ACADEMICS.test(s) && (kind === "scholarship" || !AWARD.test(s));
 
 /** Straight quotes and plain hyphens for matching only; the quote keeps the page's own characters. */
 const fold = (s: string) => s.replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"').replace(/[\u2010-\u2015]/g, "-").replace(/\s+/g, " ");
+
+/** The words between "international students" and "are not eligible", without a visa named in passing. */
+const betweenIntlAndVerb = (matched: string) =>
+  (re(String.raw`${INTL}(.*?)\b(?:are|is|will|cannot|can|may|aren't|isn't|won't|can't)\b`).exec(matched)?.[1] ?? "").replace(/\([^)]*\)|\b(?:on|with|in)\s+(?:an?\s+|valid\s+)*[fjm]-?1\b[^,]*/gi, " ");
 
 /** International students named without being turned away, in a sentence that also names US citizens. */
 function namesIntlAsWelcome(s: string): boolean {
@@ -185,8 +220,8 @@ export function classifyUnit(text: string, kind = "program", intro = ""): F1Matc
   const hint = () => match("open", false, "weak_signal");
 
   if (has(NOTICE, s) || has(NOT_A_RULE, s)) return null;
-  if (isPlainOpen(s)) return match("open", true);
-  if (NOT_REQUIRED.some((r) => has(r, s))) return has(TURNS_AWAY, s) ? doubt() : hint();
+  if (isPlainOpen(s, kind)) return match("open", true);
+  if (NOT_REQUIRED.some((r) => has(r, s))) return has(TURNS_AWAY, s) || has(RESIDENCY, s) ? doubt() : hint();
   if (CHECK.some((r) => has(r, s))) return match("check", true);
   if (has(DEPENDS, s) && has(DEPENDS_ON, s) && has(ELIGIBILITY_WORDS, s)) return match("check", true);
 
@@ -197,7 +232,7 @@ export function classifyUnit(text: string, kind = "program", intro = ""): F1Matc
     // "International students may not apply for on-campus jobs" is about the job, not the program.
     const rest = s.slice(excluded.index + excluded[0].length, excluded.index + excluded[0].length + 60);
     if (has(re(String.raw`^.{0,12}\bfor\b.{0,40}${OTHER_BENEFIT}`), rest)) return null;
-    return FROM_THIS.test(s.slice(excluded.index + excluded[0].length)) ? match("restricted", true) : doubt();
+    return FROM_THIS.test(s.slice(excluded.index + excluded[0].length)) && !SOME_OF_THEM.test(betweenIntlAndVerb(excluded[0])) ? match("restricted", true) : doubt();
   }
 
   if (CITIZENS_ASIDE.some((r) => has(r, s))) return null;
@@ -209,10 +244,10 @@ export function classifyUnit(text: string, kind = "program", intro = ""): F1Matc
     const mixed = namesIntlAsWelcome(s);
     if (only && mixed) return match("check", true, "conflicting_statements");
     if (has(OR_ALLOWED, s)) return match("check", true);
-    if (only) return aboutMoney ? match("check", false, "funding_limited") : has(UNSURE_LIMIT, s) ? doubt() : match("restricted", true);
+    if (only) return aboutMoney ? match("check", false, "funding_limited") : has(UNSURE_LIMIT, s) || !limitIsPlain(s) ? doubt() : match("restricted", true);
     if (!mixed) {
       if (aboutMoney) return match("check", false, "funding_limited");
-      if (has(PAIR_CUE, s) && has(UNSURE_LIMIT, s)) return doubt();
+      if (has(PAIR_CUE, s) && (has(UNSURE_LIMIT, s) || !limitIsPlain(s))) return doubt();
       return match("restricted", has(PAIR_CUE, s), ...(has(PAIR_CUE, s) ? [] : (["weak_signal"] as const)));
     }
   }
@@ -231,6 +266,7 @@ export function classifyUnit(text: string, kind = "program", intro = ""): F1Matc
     if (!m) continue;
     const tail = s.slice(m.index + m[0].length, m.index + m[0].length + 60);
     if (has(re(NOT), s.slice(Math.max(0, m.index - 20), m.index + m[0].length))) continue;
+    if (BESIDE_THE_PROGRAM.test(tail)) continue;
     if (has(re(String.raw`^.{0,12}\b(?:for|to (?:receive|obtain|seek|request)|in)\b.{0,40}${OTHER_BENEFIT}`), tail)) continue;
     // Eligible for the money isn't the same as eligible for the program.
     if (aboutMoney && has(FUNDING, m[0] + tail)) return match("open", false, "funding_limited");
@@ -248,11 +284,56 @@ export function classifyUnit(text: string, kind = "program", intro = ""): F1Matc
 
 const uniq = <T>(items: T[]): T[] => [...new Set(items)];
 
+/** Words about who a person is: the sentence may decide who can apply. */
+const NAMES_STATUS = re(String.raw`citizen|\bnationals?\b|nationalit|\bpermanent residen|\bgreen card|\bresident aliens?\b|\bresidency\b|\bpassports?\b|${INTL}|\binternational\b|\bforeign\b|\boverseas\b|\bvisas?\b|\b[fj]-?1\b|\bimmigration status\b|\bdomestic\b|\bamericans?\b|\b${US}\s+persons?\b|\boutside\s+(?:of\s+)?the\s+${US}|\bsponsorship\b|\bsecurity clearance\b|\bfederal (?:financial |student )?aid\b|\bpell\b|\b(?:from|residents? of) the ${US}|\bwork authori[sz]ation\b|\bauthori[sz]ed to work\b`);
+/** Words that may set a limit. */
+const MAY_LIMIT = re(String.raw`${NOT}|\b(?:no|nor|neither|must|only|solely|exclusively|required?|requires?|requirements?|needs?|needed|ha(?:s|ve) to|closed|limit\w*|restrict\w*|reserved|ineligible|exclud\w+|except|unless|until|without|prohibit\w*|barred|turned away|priority|preference|instead)\b|^\s*(?:eligib\w+|(?:${US}\s+)?citizenship|open to|who (?:can|may) apply)\b[^:]{0,30}:`);
+/** Paperwork asked of students who may apply: test scores, transcripts, insurance, a form. */
+const PAPERWORK = /\b(?:submit|provide|send|upload|include|complete|contact|pay|purchase|take|bring|show|have|demonstrate|meet)\b.{0,60}\b(?:toefl|ielts|duolingo|english|transcripts?|test scores?|(?:health )?insurance|credentials?|translat\w+|international (?:student )?(?:office|services|center)|dso|adviser|advisor|fees?)\b/i;
+/** A line with no verb that names a status: "U.S. citizen or permanent resident". */
+const BARE_STATUS = re(String.raw`^(?:an?\s+)?${US_CITIZEN}(?:(?:\s*(?:,|\bor\b|\band\b|/))+\s*(?:an?\s+)?(?:${US}\s+)?${STATUS_WORDS})*\s*[.;,]?$`);
+/** A heading that opens a list of other things, or of what a program is not. */
+const LIST_OF_OTHERS = re(String.raw`${NOT}|\b(?:ineligible|exclud\w+|except|other|related|similar)\b`);
+const ONE_OF = /\b(?:one|any|either)\s+of\b|\beither\b/i;
+
+/** "Foreign students are eligible only if they are enrolled at a U.S. college": this site's readers are, so it takes nothing back. */
+const IF_ENROLLED_HERE = re(String.raw`${INTL}\s+${MAY_JOIN}\s+(?:only\s+)?(?:if|when|as long as|provided)\s+(?:that\s+)?they\s+(?:are|attend)\s+(?:currently\s+)?(?:(?:enrolled|studying)(?:\s+full[- ]time)?\s+(?:at|in)\s+)?an?\s+(?:accredited\s+)?${US}\s+(?:college|university|institution|school)(?!.*\b(?:green cards?|permanent residen\w+|citizens?(?:hip)?|not)\b)`);
+
+/** A sentence about citizenship, visas or international students that the rules could not settle, and that may set a limit. */
+function unsettled(text: string, match: F1Match | null): boolean {
+  if (has(IF_ENROLLED_HERE, fold(text))) return false;
+  if (match) return match.verdict === "restricted" || match.doubt === true || (match.verdict === "check" && !match.flags.includes("funding_limited") && !match.flags.includes("visa_sponsorship"));
+  const s = fold(text);
+  if (has(NOTICE, s) || has(NOT_A_RULE, s) || CITIZENS_ASIDE.some((r) => has(r, s)) || !has(NAMES_STATUS, s)) return false;
+  if (has(BARE_STATUS, s) || (has(RESIDENCY, s) && !has(re(INTL), s))) return true;
+  return has(MAY_LIMIT, s) && !(has(PAPERWORK, s) && !has(re(`${NOT}|\\bonly\\b`), s));
+}
+
+export interface F1Unit {
+  text: string;
+  intro?: string;
+  /** For a short "Yes" or "No": the question or label it answers. */
+  answers?: string;
+}
+
 /** The page's label from all of its eligibility sentences. */
-export function classifyF1(units: { text: string; intro?: string }[], kind = "program"): F1Result {
+export function classifyF1(units: F1Unit[], kind = "program"): F1Result {
   // In a list of who may apply, "U.S. citizens" limits nothing when the next item is international students.
   const welcoming = new Set(units.filter((u) => u.intro && has(re(INTL), fold(u.text)) && namesIntlAsWelcome(fold(u.text))).map((u) => u.intro));
-  const matches = units.flatMap((u) => (u.intro && welcoming.has(u.intro) && has(CITIZEN_ITEM, fold(u.text)) ? [] : (classifyUnit(u.text, kind, u.intro) ?? [])));
+  // "Open to international students" with "No" beside it says the opposite of its own words.
+  const denied = new Set(units.filter((u) => u.answers && /^no\b/i.test(u.text)).map((u) => u.answers!));
+  const seen = units.map((u, i) => {
+    if ((u.intro && welcoming.has(u.intro) && has(CITIZEN_ITEM, fold(u.text))) || denied.has(u.text)) return { u, match: null, skip: true };
+    const match = classifyUnit(u.text, kind, u.intro);
+    if (match?.verdict === "open" && u.intro && has(LIST_OF_OTHERS, fold(u.intro))) return { u, match: null, skip: true };
+    if (match?.verdict === "restricted" && match.strong && u.intro && has(CITIZEN_ITEM, fold(u.text))) {
+      const another = units.slice(i + 1).some((v) => v.intro === u.intro && has(BARE_RESIDENT, fold(v.text)));
+      const goesOn = /\bor\s*$/i.test(fold(u.text)) && !another;
+      if (has(ONE_OF, u.intro) || goesOn || (kind !== "scholarship" && has(FUNDING, u.intro))) return { u, match: { ...match, verdict: "check" as const, strong: false, flags: ["conditional" as const], doubt: true }, skip: false };
+    }
+    return { u, match, skip: false };
+  });
+  const matches = seen.flatMap((x) => x.match ?? []);
   const pick = (verdict: Verdict, strong: boolean) =>
     matches.filter((m) => m.verdict === verdict && m.strong === strong).sort((a, b) => a.flags.length - b.flags.length)[0];
   const restricted = pick("restricted", true);
@@ -270,8 +351,11 @@ export function classifyF1(units: { text: string; intro?: string }[], kind = "pr
   // A page that shuts international students out in one sentence and funds them in another contradicts itself.
   // The limit is the sentence to show: it is what a student could otherwise miss.
   if (restricted && (open || check || intlFunding)) return result("check_with_program", restricted, true, "conflicting_statements");
-  const doubt = matches.find((m) => m.doubt);
-  if (open && doubt) return result("check_with_program", doubt, false, "conflicting_statements");
+  const weakOpen = matches.find((m) => m.verdict === "open" && !m.strong && !m.flags.includes("funding_limited"));
+  // An "open" stands only when nothing else on the page about citizenship or visas may take it back.
+  const limit = seen.find((x) => !x.skip && x.match !== check && unsettled(x.u.text, x.match));
+  if ((open || weakOpen) && denied.size > 0) return { label: "unclear", strong: false, flags: ["conflicting_statements"], matches };
+  if (open && limit) return result("check_with_program", limit.match ?? { verdict: "check", strong: false, quote: limit.u.text, flags: [] }, false, "conflicting_statements");
   if (open && check) return result("check_with_program", check, true, "conflicting_statements");
   if (restricted) return result("restricted", restricted, true);
   if (open) return result("open", open, true);
@@ -279,8 +363,8 @@ export function classifyF1(units: { text: string; intro?: string }[], kind = "pr
 
   // Only hints from here on. A hint is shown to the reviewer, never used as a firm "restricted".
   const weakCheck = pick("check", false);
-  const weakOpen = matches.find((m) => m.verdict === "open" && !m.strong && !m.flags.includes("funding_limited"));
   const weakRestricted = pick("restricted", false);
+  if (weakOpen && limit && !weakRestricted && !weakCheck) return result("check_with_program", { verdict: "check", strong: false, quote: limit.u.text, flags: [] }, false, "conflicting_statements", "conditional");
   if (weakOpen && !weakRestricted && !weakCheck) return result("open", weakOpen, false);
   if (weakCheck && !weakRestricted) return result("check_with_program", weakCheck, false);
   return { label: "unclear", strong: false, flags: uniq(matches.flatMap((m) => m.flags)), matches };

@@ -28,6 +28,6 @@ export function extract(html: string, options: { today: string; kind?: Program["
     f1: classifyF1(on("eligibility"), options.kind),
     dates: extractDeadlines(evidence, { today: options.today, pageText: `${page.title}\n${page.text}` }),
     money: extractMoney(on("money")),
-    status: extractStatus(on("status")),
+    status: extractStatus(on("status"), options.today),
   };
 }
