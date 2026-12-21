@@ -27,7 +27,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 ### M2: Data and live UI
 - [x] M2.1 `npm run seed` (drafts only; §12) (c8c621c)
-- [~] claimed: Claude Code 2026-12-21 · M2.2 (slice 1, official URLs for 18 programs: this commit; next: policy `needsVerification`, `sources.seed.json`, `whatToDo` wording) source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files
+- [~] claimed: Claude Code 2026-12-21 · M2.2 (slice 1, official URLs for 18 programs: 7437826; `whatToDo` sends students to the DSO: this commit; next: policy `needsVerification`, `sources.seed.json`) source-checker in parallel slices: resolve every `officialUrl: null` from `findHint`; verify policy items with `needsVerification`; verify `sources.seed.json` URLs; record evidence in the seed files
 - [ ] M2.3 Display rule and EligibilityBadge, reading `data/state/checks.json` (§6)
 - [ ] M2.4 Programs directory: rendered list, filter island, sort, `?p=` drawer, CPT hint (§8)
 - [ ] M2.5 Live program lists on pathway pages (left out when empty); hub-home "next 60 days" and "what changed"
