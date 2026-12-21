@@ -12,6 +12,8 @@ Read `HANDOFF.md` (the spec), `PROGRESS.md` (the task board) and `PLACEHOLDERS.m
 - Policy copy is neutral and factual. No commentary, no predictions.
 - Lead with what's available, but state citizenship restrictions early and plainly.
 - Crawl politely: identify the bot, obey robots.txt, ≤ 1 request per second per host, program pages weekly.
+- **PC first.** Design every page for a laptop or desktop screen (1440 and 1280 wide), then adapt it down to 375 with nothing lost.
+- **Design with Impeccable.** `PRODUCT.md` holds the product truth and `DESIGN.md` the visual decisions once the first pages are built; read both before changing anything a visitor sees.
 - Hub routes live under `/resources/` (the same path as today's Wix page). Route every link through the base-path helper.
 
 ## Workflow

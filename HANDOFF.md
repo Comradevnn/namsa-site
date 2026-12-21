@@ -24,7 +24,7 @@ Read this whole file before writing code, then `PROGRESS.md` and `PLACEHOLDERS.m
 
 NAMSA (National Assembly of Malaysian Students in America) needs the current, F-1-aware source that Malaysian students in the US trust. It is **not** another transfer one-stop shop. NAMSA's edge is trust and distribution inside one community.
 
-**Audience:** Malaysian students in the US on F-1, especially community college students and freshmen, plus students in Malaysia's ADTP/ADP programmes heading to US universities. They mostly read on phones.
+**Audience:** Malaysian students already in the US on F-1 come first, at any school and in any year. Transfer, summer and research options are for all of them, not only for community college students. Students in Malaysia's ADTP/ADP programmes heading to US universities come next. They mostly read on a computer (Revnn, 2026-12-21), so pages are designed for a laptop or desktop screen first, and still work well on a phone.
 
 **Revnn's constraints (Dec 2026):**
 1. **NAMSA may leave Wix in 2027.** This repo is the start of NAMSA's own website. The hub lives at `/resources/`, the same path as today's Wix Resources page, so links keep working after a migration. Other NAMSA pages can be added later.
@@ -86,7 +86,7 @@ Volunteer merges PR ─► push to main ─► deploy ─► GitHub Pages
 
 | Layer | Choice | Why |
 |---|---|---|
-| Site | Astro (latest stable), TypeScript, content collections with zod schemas, one small client island for the program filters, Pagefind static search | Open source, static, fast on phones; JSON and Markdown validated at build |
+| Site | Astro (latest stable), TypeScript, content collections with zod schemas, one small client island for the program filters, Pagefind static search | Open source, static, fast; JSON and Markdown validated at build |
 | Hosting | GitHub Pages | Free for public repos; a custom domain can be added whenever NAMSA's DNS is ready |
 | Schedules & pipeline | GitHub Actions on standard runners; Node 22 + `tsx` scripts in `/pipeline` | Free and unlimited on public repos; the same scripts run locally |
 | "Database" | JSON files in the repo | Free, reviewable diffs, full history, portable anywhere |
@@ -316,12 +316,14 @@ Slugs: `cc-adtp-transfer`, `university-transfer`, `summer-programs`, `study-abro
 
 ## 11. Design (NAMSA brand)
 
-The tokens are in `data/seed/brand.json`, extracted from mynamsa.org on 2026-12-21.
+**Only the logo has to stay** (Revnn, 2026-12-21). Colours, type and layout are open: `PRODUCT.md` and `DESIGN.md` decide them, and the values below are today's mynamsa.org look, for reference. What still holds whatever the palette: every badge pairs an icon with text, text meets WCAG 2.2 AA contrast, fonts are open source and self-hosted, and body lines stay at or under 75ch.
+
+Today's tokens are in `data/seed/brand.json`, extracted from mynamsa.org on 2026-12-21.
 - **Colours:** primary `#0B4D44`, hover `#487A73`, muted `#85A6A2`, border `#C2D3D0`, page `#F4F6F3`, accent `#8DDF4D` (fills only, with dark text), accent-soft `#C8F598`, danger `#AA003B`, warning `#FFCB05` (dark text only).
 - **Badges:** open = `#C8F598` background, `#0B4D44` text, check icon; restricted = `#AA003B` text on `#F9E6EC`, lock icon; check_with_program = `#C2D3D0` background, info icon; unclear = `#EEEEEE` background, `#444` text, dotted border, question icon. Always pair an icon with text.
 - **Type:** Roboto, self-hosted (e.g. `@fontsource/roboto`, which is open source) at 400, 500 and 700; body 17px; line length ≤ 75ch.
 - **Logo:** download it into `/public/brand/namsa-horizontal.png` now, so leaving Wix doesn't break it.
-- **Feel:** students helping students. Warm, direct and uncluttered; mobile-first; WCAG 2.2 AA. Tailwind or plain CSS custom properties are both fine; log the choice.
+- **Feel:** students helping students. Warm, direct and uncluttered; PC-first (design at 1440 and 1280 wide, then adapt down to 375 with nothing lost); WCAG 2.2 AA. Tailwind or plain CSS custom properties are both fine; log the choice.
 
 ---
 
@@ -376,7 +378,7 @@ The tokens are in `data/seed/brand.json`, extracted from mynamsa.org on 2026-12-
   - all three display-rule states render from fixture state
   - ICS and RSS endpoints exist
   - the 404 page works
-- axe shows zero serious or critical violations; lychee is clean or has documented exceptions; Lighthouse mobile scores ≥ 90 for performance and accessibility.
+- axe shows zero serious or critical violations; lychee is clean or has documented exceptions; Lighthouse desktop and mobile scores ≥ 90 for performance and accessibility.
 
 ---
 

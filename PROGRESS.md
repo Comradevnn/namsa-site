@@ -15,10 +15,12 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M0.4 `src/config/site.ts` with every placeholder from PLACEHOLDERS.md; `npm run placeholders`; base-path helper and rehype link-prefix plugin (§8, §14) (e6b63c4)
 
 ### M1: Content site
-- [x] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md` (146dff5 and the next commit)
-- [ ] M1.2 Design tokens from `brand.json`; layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11)
+- [x] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md` (146dff5, 03e151f)
+- [ ] M1.1b One look at 6 to 8 popular resource sites (student, funding and clear-information sites), ideas only, notes kept outside the repo in `.runs/INSPIRATION.md`
+- [ ] M1.2 Design system built around the NAMSA logo (only the logo is fixed; `PRODUCT.md`, HANDOFF §11); layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11)
 - [ ] M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
 - [ ] M1.4 Six pathway pages
+- [ ] M1.4b Summer Programs and Undergraduate Research read as options for students at any US school: what anyone can apply to comes first, what is for community college students only is labelled so. Every program named is confirmed at its official page; nothing is added that is not.
 - [ ] M1.5 Immigration landing (banner, guide cards, links directory) and six guides
 - [ ] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG
 - [ ] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1
@@ -58,7 +60,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 ### M6: Publish (only with Revnn's OK, §18)
 - [ ] M6.1 Run `gh auth status`. If signed in, ask the §18 question. If not, record the `publish` placeholder and skip to M7
 - [ ] M6.2 Create the repo, enable Pages, set the Actions PR permission (§14)
-- [ ] M6.3 First deploy; first `check-programs` and `watch-policy` runs, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a phone
+- [ ] M6.3 First deploy; first `check-programs` and `watch-policy` runs, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a PC, then on a phone
 
 ### M7: Verify and hand back
 - [ ] M7.1 Link check; a source-checker spot-checks 10 random facts against their sources
@@ -87,6 +89,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Markdown runs on Astro's `unified` processor.** Astro 7 renders Markdown with Sätteri by default and only accepts rehype plugins through `@astrojs/markdown-remark` (Astro's own optional peer package), so it was added for the base-path rehype plugin (HANDOFF §8).
 - 2026-12-21: **Placeholders** live in `src/config/site.ts`, one `// PLACEHOLDER: <id>` per PLACEHOLDERS.md row; a unit test fails if the code and the table drift apart.
 - 2026-12-21: **Published policy items must send students to their DSO:** the policy schema rejects `published: true` when `whatToDo` doesn't mention the DSO. Four seed items need their `whatToDo` reworded before they can be published (M2.2).
+- 2026-12-21 (Revnn): **PC first.** Pages are designed at 1440 and 1280 wide, then adapted down to 375 with nothing lost.
+- 2026-12-21 (Revnn): **Students already in the US come first,** at any school and in any year. Transfer, summer and research options are for all of them; a program for community college students only says so.
+- 2026-12-21 (Revnn): **Success is a program and its deadline.** A visit should most often end with a program the student can apply to and its deadline in their calendar.
+- 2026-12-21 (Revnn): **Only the logo stays** from today's brand. Colours, type and layout are new; `data/seed/brand.json` is kept for reference.
+- 2026-12-21 (Revnn): **Impeccable is set up** for design work, with `PRODUCT.md` as the product truth and `DESIGN.md` (written when M1 closes) for the visual decisions.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).
