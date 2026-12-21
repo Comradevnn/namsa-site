@@ -9,13 +9,13 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 ## Milestones
 
 ### M0: Scaffold and guardrails
-- [ ] M0.1 Init Astro (TypeScript strict), ESLint, Prettier, Vitest, Playwright and axe; `npm run check` / `e2e`; `ci.yml` for human PRs (§13: least-privilege permissions, pinned actions)
+- [x] M0.1 Init Astro (TypeScript strict), ESLint, Prettier, Vitest, Playwright and axe; `npm run check` / `e2e`; `ci.yml` for human PRs (§13: least-privilege permissions, pinned actions)
 - [x] M0.2 Move the inputs: `content/site/**` → `src/content/pages/**`, `content/editor-notes.md` → `docs/editor-notes.md`, `data/*.json` → `data/seed/` (§12)
 - [ ] M0.3 Content collections with zod schemas for pages, programs, policy, updates, links and sources (§6); the prod-build guard on inline `TODO(verify` (§12)
 - [ ] M0.4 `src/config/site.ts` with every placeholder from PLACEHOLDERS.md; `npm run placeholders`; base-path helper and rehype link-prefix plugin (§8, §14)
 
 ### M1: Content site
-- [ ] M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md`
+- [~] claimed: source-checker 2026-12-21 · M1.1 source-checker pass in parallel slices over every `verify:` item and inline `TODO(verify` in the pages, plus every `"verify": true` link in `data/seed/links.seed.json`. Apply fixes and log outcomes in `docs/editor-notes.md`
 - [ ] M1.2 Design tokens from `brand.json`; layouts; header (logo downloaded to `/public/brand/`, Pagefind search, nav with mynamsa.org links); footer (§8, §11)
 - [ ] M1.3 Root placeholder `/` and hub home `/resources/` (static parts)
 - [ ] M1.4 Six pathway pages
@@ -79,6 +79,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Seeds import as drafts.** On the first run, the bot proposes publishing only high-confidence items; merging is the approval.
 - 2026-12-21: **Freshness cadence:** immigration pages every 90 days, pillar pages every 180; programs weekly, policy sources daily.
 - 2026-12-21: **Contacts** stay "To be announced"; **essays** stay generic; **immigration** is guides, links and a tracker with no Q&A, ever.
+- 2026-12-21: **No account name in tracked files.** The repo owner and site URL default to the placeholder `OWNER` (`https://OWNER.github.io/namsa-site/`). Builds on GitHub Actions take the real owner and repo from `GITHUB_REPOSITORY` (or `SITE_URL` / `BASE_PATH` when set), so publishing needs no code change. `// PLACEHOLDER: github-owner`, `site-url`.
+- 2026-12-21: **Logo** downloaded once from the mynamsa.org theme into `public/brand/namsa-horizontal.png` (1444×371 PNG); a smaller derived copy is generated for the header.
+- 2026-12-21: **Tool versions** are newer than the spec was written against: Astro 7.5, zod 4.6 (the same instance Astro uses, so `src/lib/schemas.ts` imports plain `zod`), Vitest 5, ESLint 10 flat config, TypeScript 6 (`@astrojs/check` doesn't accept 7 yet).
+- 2026-12-21: **Added `@eslint/js`** (ESLint's own recommended-rules package, the official companion of `eslint`) so the lint config can use `js.configs.recommended`. Playwright's Chromium comes from `npx playwright install chromium`; CI installs it the same way.
+- 2026-12-21: **Ports:** Playwright serves the built site on `127.0.0.1:4331`; dev servers use 4330–4339.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).
