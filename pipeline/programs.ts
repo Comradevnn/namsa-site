@@ -43,6 +43,7 @@ export async function runPrograms(repo: Repo, reader: Reader, options: { today: 
   const manual: ManualCheck[] = [];
   const rejected: ProgramReport["rejected"] = [];
   const guideChanges: GuideChange[] = [];
+  const missed: string[] = [];
   let unchanged = 0;
   let failures = 0;
 
@@ -58,7 +59,10 @@ export async function runPrograms(repo: Repo, reader: Reader, options: { today: 
     const readable = result.outcome === "ok" && !jsShell;
     const x = readable ? extract(result.body ?? "", { today, kind: program.kind }) : undefined;
     record(key, program.name, program.officialUrl, nextState(repo.checks[key], program.officialUrl, { result, jsShell, evidenceHash: x?.evidenceHash, approvedHash: program.approvedEvidenceHash }, at));
-    if (!x) continue;
+    if (!x) {
+      if (repo.checks[key]?.pendingSince !== undefined) missed.push(program.name);
+      continue;
+    }
     if (x.evidenceHash === program.approvedEvidenceHash) {
       unchanged++;
       continue;
@@ -94,7 +98,7 @@ export async function runPrograms(repo: Repo, reader: Reader, options: { today: 
     }
   }
 
-  const report: ProgramReport = { checked: pages.size, unchanged, proposals, manual, guides: guideChanges, rejected };
+  const report: ProgramReport = { checked: pages.size, unchanged, proposals, manual, guides: guideChanges, rejected, missed };
   return {
     checks,
     files,

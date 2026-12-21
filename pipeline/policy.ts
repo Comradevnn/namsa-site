@@ -25,9 +25,12 @@ export interface PolicyReader extends Reader {
 
 /** How long before a source is due again; a little under the interval, because cron runs drift. */
 const DUE_AFTER_DAYS: Record<string, number> = { daily: 0, weekly: 6, monthly: 27 };
-export function isDue(source: WatchedSource, checks: ChecksFile, today: string): boolean {
-  const last = checks[sourceCheckKey(source)]?.lastFetchedAt;
-  return last === undefined || daysBetween(last, today) >= (DUE_AFTER_DAYS[source.cadence] ?? 0);
+/** `reviewed`: a volunteer has approved this source once. A change waiting for review is read again every run, because the pull request is rebuilt from what this run finds. */
+export function isDue(source: WatchedSource, checks: ChecksFile, today: string, reviewed = true): boolean {
+  const state = checks[sourceCheckKey(source)];
+  const last = state?.lastFetchedAt;
+  const waiting = state?.pendingSince !== undefined || (!reviewed && state?.latestEvidenceHash !== undefined);
+  return last === undefined || waiting || daysBetween(last, today) >= (DUE_AFTER_DAYS[source.cadence] ?? 0);
 }
 
 interface TrackerChange {
@@ -62,7 +65,7 @@ export async function runPolicy(repo: Repo, reader: PolicyReader, options: { tod
     const found = await fetchDocuments((url) => reader.json(url), params, since, reviewed?.units ?? []);
     routine += found.routine.length;
     if (found.invalid > 0) problems.push(`${found.invalid} Federal Register records couldn't be read.`);
-    if (found.incomplete) problems.push("The Federal Register returned more pages than one run reads; the next run carries on.");
+    if (found.incomplete) problems.push("The Federal Register returned more documents than one run reads, so older ones may be missing here. Search there for the rest.");
     if (found.failures.length > 0) problems.push(`${found.failures.length} Federal Register searches failed and will be tried again next run.`);
 
     for (const doc of found.relevant) {
@@ -110,7 +113,7 @@ export async function runPolicy(repo: Repo, reader: PolicyReader, options: { tod
   }
 
   // 2. Tracker and official pages.
-  const due = repo.sources.filter((s) => s.kind === "policy_page" && isDue(s, repo.checks, today));
+  const due = repo.sources.filter((s) => s.kind === "policy_page" && isDue(s, repo.checks, today, repo.reviewed[sourceCheckKey(s)] !== undefined));
   const pages = await readPages(
     due.map((s) => ({ key: sourceCheckKey(s), url: s.url, prefer: repo.checks[sourceCheckKey(s)]?.fetcher ?? "fetch" })),
     reader,

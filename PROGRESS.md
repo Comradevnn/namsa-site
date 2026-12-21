@@ -43,7 +43,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M3.5 Federal Register watcher and tracker-page diffs (§7.6)
 - [x] M3.6 `/fixtures` (about 10 pages) and `npm run eval:rules`, meeting the pass bar (§15)
 - [x] M3.7 CLI: `check:programs`, `watch:policy`, `--dry-run`, `--fixtures`; digest writer (§10); `new:program`
-- [ ] M3.8 **reviewer** pass on M3
+- [x] M3.8 **reviewer** pass on M3 and M4 (seven must-fix and five should-fix items, all fixed: firm labels need a sentence with nothing in it that could turn it around, a policy change stays in the pull request until it is merged, "Checked" follows the program's address, deadlines are only about applying)
 
 ### M4: Workflows
 - [x] M4.1 `check-programs.yml`: state-only commit and deploy dispatch, or a rolling PR via `peter-evans/create-pull-request` on `bot/programs`, with an issue fallback (§4, §7.5)
@@ -58,9 +58,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M5.3 `docs/architecture.md` (diagram, data flow, upgrade paths); bring PLACEHOLDERS.md and `npm run placeholders` into sync
 
 ### M6: Publish (only with Revnn's OK, §18)
-- [ ] M6.1 Run `gh auth status`. If signed in, ask the §18 question. If not, record the `publish` placeholder and skip to M7
-- [ ] M6.2 Create the repo, enable Pages, set the Actions PR permission (§14)
-- [ ] M6.3 First deploy; first `check-programs` and `watch-policy` runs, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a PC, then on a phone
+- [x] M6.1 Revnn said yes on 2026-12-21: a public repo, hosted on Vercel
+- [ ] M6.2 The repo is public and pushed. **Waiting on Revnn:** connect it in Vercel (Pages isn't used); Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"
+- [ ] M6.3 **Waiting on Revnn** (steps in README, "Publish it"): first deploy; first `check-programs` and `watch-policy` runs, giving the first `bot/programs` and `bot/policy` PRs; smoke-test on a PC, then on a phone
 
 ### M7: Verify and hand back
 - [x] M7.1 Link check (129 links, two dead ones replaced); a source-checker spot-checked 10 random facts against their sources (two guide passages corrected; the log is in `docs/editor-notes.md`)
@@ -128,6 +128,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Bot branches get no Vercel preview** (`git.deploymentEnabled` in `vercel.json`): a preview would show unapproved facts at a public address.
 - 2026-12-21: **Links:** 403 and 429 count as "no robots", not as broken; sites known to block or hang are listed in `lychee.toml`. lychee doesn't read robots.txt, so it makes one request per address a week, one at a time per site. `npm run links` needs lychee installed, because it isn't an npm package.
 - 2026-12-21: **Schedules are not on yet.** The workflows start by hand until the final review (M7.2) is done and its findings fixed.
+
+- 2026-12-21: **Firm F-1 labels got stricter after the review.** A negation, exclusion, condition, question or past tense anywhere in the sentence, or a list that also names international students, means no firm label. A sentence that turns students away stops a firm "open" from anywhere else on the page. Merging publishes a draft only when the label also agrees with NAMSA's research, where there is any.
+- 2026-12-21: **A deadline's year** comes from the cycle named in the same sentence; the page's other cycles count only when they all give the same year. Deposits, tuition and referees' letters are not listed as deadlines.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

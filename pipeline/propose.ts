@@ -45,11 +45,13 @@ function stillOnPage(quote: string, pageText: string): boolean {
 
 /**
  * A draft may be proposed for publishing only when the page states the rule outright, or the label agrees
- * with NAMSA's own research (HANDOFF §7.5, first run). Everything else stays a draft for a person to decide.
+ * with NAMSA's own research (HANDOFF §7.5, first run). Stricter than the spec: a label that research
+ * disagrees with, or that hangs on a condition, stays a draft for a person to decide.
  */
 export function mayPublish(program: Pick<Program, "seedMeta">, f1: Extraction["f1"]): boolean {
-  if (f1.label === "unclear") return false;
-  return f1.strong || f1.label === program.seedMeta?.expectedF1;
+  if (f1.label === "unclear" || f1.flags.includes("conditional")) return false;
+  const expected = program.seedMeta?.expectedF1;
+  return expected ? f1.label === expected : f1.strong;
 }
 
 export function propose(program: Program, x: Extraction, page: { url: string; text: string; today: string }): Proposal | null {
@@ -83,14 +85,18 @@ export function propose(program: Program, x: Extraction, page: { url: string; te
   const cost = money("cost");
   const stipend = money("stipend");
 
+  const keepStatus =
+    program.applicationStatusQuote !== undefined &&
+    stillOnPage(program.applicationStatusQuote, pageText) &&
+    (x.status.status === program.applicationStatus || x.status.status === "unknown");
   const publishes = program.status === "draft" && mayPublish(program, x.f1);
   const after = programSchema.parse({
     ...program,
     cost,
     stipend,
     deadlines,
-    applicationStatus: x.status.status,
-    applicationStatusQuote: x.status.quote,
+    applicationStatus: keepStatus ? program.applicationStatus : x.status.status,
+    applicationStatusQuote: keepStatus ? program.applicationStatusQuote : x.status.quote,
     f1,
     status: publishes ? "published" : program.status,
     verifiedAt: today,

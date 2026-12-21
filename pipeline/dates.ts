@@ -20,13 +20,13 @@ const NOT_ROLLING = /\bnot\b.{0,15}\brolling\b|\b(?:offers?|decisions?|notif\w+|
 const CYCLE = /\b(spring|summer|fall|autumn|winter)\s+(?:quarter\s+|semester\s+|session\s+|term\s+)?(20\d{2})\b|\b(20\d{2})\s+(spring|summer|fall|autumn|winter)\b/gi;
 const SEASON_START: Record<string, number> = { winter: 1, spring: 1, summer: 6, fall: 9, autumn: 9 };
 
-/** The soonest cycle the page names that hasn't started yet, as the first day of its first month. */
-export function upcomingCycle(text: string, today: string): string | undefined {
+/** The cycles a text names that haven't started yet, soonest first, each as the first day of its first month. */
+export function upcomingCycles(text: string, today: string): string[] {
   const starts = [...text.matchAll(CYCLE)].map((m) => {
     const season = (m[1] ?? m[4])!.toLowerCase();
     return `${m[2] ?? m[3]}-${String(SEASON_START[season]).padStart(2, "0")}-01`;
   });
-  return starts.filter((s) => s >= isoDay(today)).sort()[0];
+  return [...new Set(starts.filter((s) => s >= isoDay(today)))].sort();
 }
 
 /** The date with this month and day in the twelve months that end one month after the cycle starts. */
@@ -44,7 +44,12 @@ function toIso(year: number, month: number, day: number): string | undefined {
   return d.getUTCMonth() === month - 1 && d.getUTCDate() === day ? d.toISOString().slice(0, 10) : undefined;
 }
 
-function labelFrom(before: string, after: string, heading: string | undefined): string {
+/** Due dates that aren't about applying: a housing deposit, tuition, a referee's letter. */
+const OTHER_DUE = /\b(?:deposits?|tuition|payments?|fees?|balance|housing|letters?|recommendations?|references?|transcripts?|refunds?|withdraw\w*|immuni[sz]\w*|insurance|reports?)\b/i;
+const APPLYING = /\bappl(?:y|ying|ications?|icants?)\b/i;
+
+/** The deadline's name in the page's own words, or nothing when the date isn't about applying. */
+function labelFrom(sentence: string, before: string, after: string, heading: string | undefined): string | undefined {
   const near = DEADLINE.test(before) ? before : DEADLINE.test(after) ? after : (heading ?? "");
   const kind = /\b(priority|final|early|regular|transfer|scholarship|reference|recommendation)\b[^.]{0,30}\bdeadline\b/i.exec(near)?.[1];
   if (kind) return `${kind[0]!.toUpperCase()}${kind.slice(1).toLowerCase()} deadline`;
@@ -52,20 +57,26 @@ function labelFrom(before: string, after: string, heading: string | undefined): 
     .replace(/^[\s,;:()–—-]*(?:and|or|the|our)?\s*/i, "")
     .replace(/[\s,;:()–—-]*(?:\b(?:is|are|by|on|of|at|before|until|through|no later than)\b[\s,;:()–—-]*)*$/i, "")
     .trim();
-  return /\bdeadline\b/i.test(text) && text.length <= 50 ? `${text[0]!.toUpperCase()}${text.slice(1)}` : "Application deadline";
+  if (/\bdeadline\b/i.test(text) && text.length <= 50) return `${text[0]!.toUpperCase()}${text.slice(1)}`;
+  if (APPLYING.test(near)) return "Application deadline";
+  if (OTHER_DUE.test(near)) return undefined;
+  return APPLYING.test(sentence) ? "Application deadline" : "Deadline";
 }
 
 export function extractDeadlines(units: EvidenceUnit[], options: { today: string; pageText: string }): DeadlineResult {
   const today = isoDay(options.today);
-  const cycle = upcomingCycle(options.pageText, today);
+  const pageCycles = upcomingCycles(options.pageText, today);
   const flags = new Set<DateFlag>();
   const found: Deadline[] = [];
 
   for (const unit of units) {
     if (!unit.topics.includes("deadline") && !unit.topics.includes("status")) continue;
     const underHeading = isDateUnderDeadlineHeading(unit);
-    const quote = underHeading ? `${unit.previousLine}\n${unit.text}` : unit.text;
+    const quote = unit.text;
     const heading = underHeading ? unit.previousLine : undefined;
+    // The cycle named beside the date counts first; the page's cycles count only when they all give the same year.
+    const own = upcomingCycles(`${heading ?? ""} ${unit.text}`, today);
+    const cycles = own.length > 0 ? own : pageCycles;
     const rolling = ROLLING.test(unit.text) && !NOT_ROLLING.test(unit.text);
     let dated = false;
 
@@ -87,7 +98,8 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
       let date: string | undefined;
       if (point.isCertain("year")) date = toIso(point.get("year")!, month, day);
       else {
-        date = cycle === undefined ? undefined : yearFromCycle(month, day, cycle);
+        const years = new Set(cycles.map((c) => yearFromCycle(month, day, c)));
+        date = years.size === 1 ? [...years][0] : undefined;
         flags.add(date === undefined ? "year_missing" : "year_inferred");
       }
       if (date !== undefined) {
@@ -95,8 +107,10 @@ export function extractDeadlines(units: EvidenceUnit[], options: { today: string
         if (ahead < -400 || ahead > 730) return;
       }
       dated = true;
+      const label = labelFrom(unit.text, before, after, heading);
+      if (label === undefined) return;
       const rawText = r.text.replace(/\s+at\s+\d.*$/i, "");
-      found.push({ label: labelFrom(before, after, heading), date: date ?? null, rolling, rawText, quote });
+      found.push({ label, date: date ?? null, rolling, rawText, quote });
     });
     if (rolling && !dated) found.push({ label: "Rolling deadline", date: null, rolling: true, rawText: /\S*\s?\brolling\b\s?\S*/i.exec(unit.text)![0], quote });
   }

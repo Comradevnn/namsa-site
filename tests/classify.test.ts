@@ -150,8 +150,52 @@ describe("the quote", () => {
   });
   it("flags a condition so the reviewer reads it", () => {
     expect(classifyF1([{ text: "International students may apply only if they attend a U.S. college." }])).toMatchObject({
-      label: "open",
+      label: "check_with_program",
+      strong: false,
       flags: ["conditional"],
     });
+  });
+});
+
+// Found by review: each of these once gave a firm label that the sentence doesn't support.
+describe("sentences that turn around", () => {
+  it.each([
+    "No international students are eligible for this program.",
+    "Neither international students nor DACA recipients are eligible.",
+    "International students are considered ineligible.",
+    "Open to all undergraduates, excluding international students.",
+    "This program is open to U.S. citizens; international students should look elsewhere.",
+    "International applicants may only apply if they hold a green card.",
+    "Our campus welcomes international students from 90 countries.",
+    "All students regardless of citizenship must complete a background check.",
+    "Few international students are accepted.",
+    "International students who are permanent residents may apply.",
+    "Is the program open to international students?",
+    "We used to accept international students.",
+    "International students are eligible except in STEM fields.",
+  ])("not a firm open: %s", (text) => {
+    const r = classifyF1([{ text }]);
+    expect(r.label === "open" && r.strong).toBe(false);
+  });
+  it.each([
+    "U.S. citizens and permanent residents are not eligible for this exchange program.",
+    "If you are not a U.S. citizen or permanent resident, you must submit a copy of your visa.",
+    "Applicants must be U.S. citizens or eligible to study in the United States.",
+    "The program is not only for U.S. citizens.",
+    "Do I need to be a U.S. citizen?",
+    "Applicants must indicate whether they are U.S. citizens or permanent residents.",
+    "Students who are U.S. citizens or permanent residents do not need a visa.",
+  ])("not restricted: %s", (text) => {
+    expect(classifyF1([{ text }]).label).not.toBe("restricted");
+  });
+  it("reads a list as a whole", () => {
+    const list = (intro: string, ...items: string[]) => classifyF1(items.map((text) => ({ text, intro }))).label;
+    expect(list("Eligible applicants include:", "U.S. citizens", "U.S. permanent residents", "International students")).not.toBe("restricted");
+    expect(list("The following applicants are not eligible:", "U.S. citizens")).not.toBe("restricted");
+    expect(list("Applicants must be:", "U.S. citizens", "Enrolled full-time")).toBe("restricted");
+  });
+  it("never lets a firm open stand beside a sentence that turns students away", () => {
+    const r = classifyF1([{ text: "International students are eligible to apply." }, { text: "No international students are eligible for the summer session." }]);
+    expect(r).toMatchObject({ label: "check_with_program", strong: false });
   });
 });

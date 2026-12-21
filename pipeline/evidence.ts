@@ -16,8 +16,11 @@ const TOPICS: Record<Topic, RegExp[]> = {
 };
 
 // Lines that change by themselves and say nothing about the program.
-const VOLATILE =
-  /^(?:(?:page |site )?(?:last )?(?:updated|modified|reviewed|published|posted)\b.{0,60}|©.*|copyright\b.*)$|\b\d+\s+(?:days?|hours?|minutes?|seconds?)\s+(?:left|remaining|ago|to go)\b/i;
+const STAMP = /^(?:(?:page |site )?(?:last )?(?:updated|modified|reviewed|published|posted)\b.{0,60}|©.*|copyright\b.*)$/i;
+/** "Updated deadline: January 10" is a deadline, not a page stamp. */
+const NOT_A_STAMP = /\bdeadlines?\b|\bdue\b|\bappl(?:y|ications?|icants?)\b|\beligib|\bcitizen/i;
+const COUNTDOWN =
+  /\b\d+\s+(?:days?|hours?|minutes?|seconds?)\s+(?:left|remaining|ago|to go)\b/i;
 const BARE_DATE = new RegExp(`^(?:\\w+day,?\\s+)?(?:${MONTH}\\.?\\s+\\d{1,2}(?:st|nd|rd|th)?,?(?:\\s+\\d{4})?|\\d{1,2}\\s+${MONTH}(?:\\s+\\d{4})?|\\d{1,2}/\\d{1,2}/\\d{2,4})\\.?$`, "i");
 
 export interface EvidenceUnit extends Unit {
@@ -30,7 +33,7 @@ export function isDateUnderDeadlineHeading(unit: Unit): boolean {
 }
 
 export function topicsOf(unit: Unit): Topic[] {
-  if (VOLATILE.test(unit.text)) return [];
+  if (COUNTDOWN.test(unit.text) || (STAMP.test(unit.text) && !NOT_A_STAMP.test(unit.text))) return [];
   if (BARE_DATE.test(unit.text)) return isDateUnderDeadlineHeading(unit) ? ["deadline"] : [];
   return (Object.keys(TOPICS) as Topic[]).filter((t) => TOPICS[t].some((re) => re.test(unit.text)));
 }

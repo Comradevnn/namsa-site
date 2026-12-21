@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { extractDeadlines, upcomingCycle } from "../pipeline/dates";
+import { extractDeadlines, upcomingCycles } from "../pipeline/dates";
 import { collectEvidence, evidenceHash } from "../pipeline/evidence";
 import { extract } from "../pipeline/extract";
 import { extractMoney } from "../pipeline/money";
@@ -91,7 +91,8 @@ describe("deadlines", () => {
   });
   it("reads a bare date under a deadline heading, and no other bare date", () => {
     const { deadlines } = run(["Application Deadline", "February 1, 2027", "News", "February 3, 2027"]);
-    expect(deadlines.map((d) => [d.date, d.quote])).toEqual([["2027-02-01", "Application Deadline\nFebruary 1, 2027"]]);
+    expect(deadlines.map((d) => [d.date, d.quote])).toEqual([["2027-02-01", "February 1, 2027"]]);
+    expect(deadlines[0]!.label).toBe("Application Deadline");
   });
   it("infers a missing year only from the page's own upcoming cycle, and says so", () => {
     const inferred = run(["Applications are due February 1."], "Summer 2026 is over. Apply for Summer 2027.");
@@ -116,9 +117,28 @@ describe("deadlines", () => {
     expect(brief(["The application period closes: October 1, 2026 - November 30, 2026"])).toEqual(["Application deadline | 2026-11-30"]);
     expect(run(["Applications must be submitted by January 15.", "The deadline is January 15 at 11:59 pm."]).deadlines).toHaveLength(1);
   });
-  it("finds the next cycle a page names", () => {
-    expect(upcomingCycle("Fall 2026, Summer 2027 and Spring 2028", TODAY)).toBe("2027-06-01");
-    expect(upcomingCycle("Summer 2025", TODAY)).toBeUndefined();
+  it("reads the year from the cycle named beside the date, and never picks between two", () => {
+    const both = "Spring 2027 applications are closed. Summer 2027 is next.";
+    expect(run(["Summer 2027 application deadline: February 1"], both).deadlines[0]!.date).toBe("2027-02-01");
+    expect(run(["Applications are due February 1."], both)).toMatchObject({ deadlines: [{ date: null }], flags: ["year_missing"] });
+  });
+  it("leaves out due dates that aren't about applying", () => {
+    expect(run(["Housing deposit due May 1, 2027", "Tuition is due August 15, 2027.", "Letters of recommendation are due February 8, 2027."]).deadlines).toEqual([]);
+    expect(run(["Applications and letters of recommendation are due February 8, 2027."]).deadlines[0]!.label).toBe("Application deadline");
+    expect(run(["Submit by February 8, 2027."]).deadlines[0]!.label).toBe("Deadline");
+  });
+  it("sees a deadline that starts with 'Updated', but not a page's own date stamp", () => {
+    const hash = (...lines: string[]) => evidenceHash(collectEvidence(lines));
+    expect(hash("Eligibility: any student", "Updated deadline: January 10, 2027")).not.toBe(hash("Eligibility: any student"));
+    expect(hash("Eligibility: any student", "Updated January 10, 2027")).toBe(hash("Eligibility: any student"));
+  });
+  it("joins a sentence that a <br> broke, and keeps other lines apart", () => {
+    const { lines } = normalise("<main><p>The program is not<br>open to international students.<br>Applicants must be a<br>U.S. citizen.</p></main>");
+    expect(lines).toEqual(["The program is not open to international students.", "Applicants must be a U.S. citizen."]);
+  });
+  it("finds the next cycles a page names", () => {
+    expect(upcomingCycles("Fall 2026, Summer 2027 and Spring 2028", TODAY)).toEqual(["2027-06-01", "2028-01-01"]);
+    expect(upcomingCycles("Summer 2025", TODAY)).toEqual([]);
   });
 });
 

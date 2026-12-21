@@ -56,7 +56,7 @@ const state: FileChanges = {
   [PATHS.checks]: toJson(checksFileSchema.parse(Object.fromEntries(Object.entries(result.checks).sort(([a], [b]) => a.localeCompare(b))))),
   [PATHS.runs]: toJson(runsFileSchema.parse([...repo.runs, run].slice(-20))),
 };
-const digest = stream === "programs" ? weeklyDigest(repo, today) : undefined;
+const digest = stream === "programs" ? weeklyDigest(repo, today, result.checks) : undefined;
 if (digest) state[`${PATHS.digests}/${isoWeek(today)}.md`] = digest;
 
 const out = join(PATHS.proposals, stream);

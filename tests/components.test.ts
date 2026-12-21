@@ -84,7 +84,7 @@ describe("Header", () => {
 });
 
 describe("EligibilityBadge", () => {
-  const program = { status: "published" as const, approvedEvidenceHash: "sha256:aaa", verifiedAt: "2026-11-02" };
+  const program = { officialUrl: "https://example.org/", status: "published" as const, approvedEvidenceHash: "sha256:aaa", verifiedAt: "2026-11-02" };
   const ok = { url: "https://example.org/", fetcher: "fetch" as const, lastFetchedAt: "2026-12-20T06:00:00Z", lastOkAt: "2026-12-20T06:00:00Z", latestEvidenceHash: "sha256:aaa", consecutiveFailures: 0 };
   const official = "https://www.example.edu/surf/";
 

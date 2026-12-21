@@ -39,15 +39,17 @@ export function sourceCheckKey(source: Pick<WatchedSource, "id" | "kind">): stri
   return checkKey(source.kind === "guide_source" ? "guide" : "policy", source.id);
 }
 
-type ProgramFields = Pick<Program, "status" | "approvedEvidenceHash" | "verifiedAt">;
+type ProgramFields = Pick<Program, "status" | "approvedEvidenceHash" | "verifiedAt" | "officialUrl">;
 
 /**
  * The checked state for a program, or `null` when the program must not be rendered.
  * Order matters: a changed page is the strongest warning, then a page that can't be fetched,
  * and only then "Checked". With no matching automatic check yet, it says only what a volunteer did.
  */
-export function programCheck(program: ProgramFields, state: CheckState | undefined): CheckView | null {
+export function programCheck(program: ProgramFields, lastState: CheckState | undefined): CheckView | null {
   if (program.status !== "published") return null;
+  // What the bot saw at another address says nothing about this one.
+  const state = lastState?.url === program.officialUrl ? lastState : undefined;
 
   if (state) {
     const seen = state.latestEvidenceHash;

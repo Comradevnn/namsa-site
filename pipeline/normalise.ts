@@ -6,12 +6,18 @@ import type { AnyNode, Element } from "domhandler";
 const DROP = "script, style, noscript, template, nav, header, footer, aside, form, iframe, svg, [role=navigation], [role=banner], [role=contentinfo]";
 const NOISE = /cookie|consent|newsletter|gdpr|onetrust/i;
 const BLOCK = new Set(
-  "address article blockquote br caption dd details div dl dt fieldset figcaption figure h1 h2 h3 h4 h5 h6 hr li main ol p pre section summary table tbody tfoot thead tr ul".split(" "),
+  "address article blockquote caption dd details div dl dt fieldset figcaption figure h1 h2 h3 h4 h5 h6 hr li main ol p pre section summary table tbody tfoot thead tr ul".split(" "),
 );
 const CELL = new Set(["td", "th"]);
 
 /** A page with less text than this is treated as a JavaScript shell (HANDOFF §7.2). */
 export const MIN_TEXT = 400;
+
+// A <br> may break a line in the middle of a sentence. It joins when the next line carries on in lower case or
+// the line before can't end there; otherwise it is a line break like any other.
+const BR = "\ue000";
+const BR_BEFORE_LOWER = /\s*\ue000\s*(?=\p{Ll})/gu;
+const BR_AFTER_OPEN_WORD = /(?<=(?:,|\b(?:not|no|an?|the|of|to|for|from|and|or|nor|be|by|in|on|with|are|is|only|except|excluding))\s*)\ue000/gi;
 
 export function cleanLine(s: string): string {
   return s.normalize("NFKC").replace(/[\u200b-\u200d\ufeff\u00ad]/g, "").replace(/\s+/g, " ").trim();
@@ -25,6 +31,10 @@ function linesOf($: CheerioAPI, root: AnyNode): string[] {
       return;
     }
     if (node.type !== "tag") return;
+    if (node.name === "br") {
+      buf += BR;
+      return;
+    }
     const block = BLOCK.has(node.name);
     if (block) buf += "\n";
     else if (CELL.has(node.name)) buf += " ";
@@ -33,7 +43,7 @@ function linesOf($: CheerioAPI, root: AnyNode): string[] {
     else if (CELL.has(node.name)) buf += " ";
   };
   visit(root);
-  return buf.split("\n").map(cleanLine).filter(Boolean);
+  return buf.replace(BR_BEFORE_LOWER, " ").replace(BR_AFTER_OPEN_WORD, " ").replaceAll(BR, "\n").split("\n").map(cleanLine).filter(Boolean);
 }
 
 export interface NormalisedPage {

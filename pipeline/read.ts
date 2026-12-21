@@ -47,7 +47,10 @@ export async function readPages(requests: PageRequest[], reader: Reader): Promis
       out.set(q.key, { result: { url: q.url, outcome: "robots", fetcher: "browser" }, jsShell: false });
       continue;
     }
-    const result = { ...(await reader.browser!(url)), url: q.url };
+    await sleep(BROWSER_GAP_MS); // robots.txt may have been read a moment ago, from the same site
+    let result = { ...(await reader.browser!(url)), url: q.url };
+    // A page that sent the browser somewhere robots.txt closes off is not read.
+    if (result.finalUrl !== undefined && result.finalUrl !== url && !(await reader.allowed(result.finalUrl))) result = { url: q.url, outcome: "robots", fetcher: "browser" };
     // A browser that isn't installed leaves the page as what it is: a shell nobody has read yet.
     const failed = result.outcome === "network" && out.has(q.key);
     if (!failed) out.set(q.key, { result, jsShell: isShell(result) });

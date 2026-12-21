@@ -6,6 +6,7 @@ import { selectPolicies } from "../src/lib/policy";
 import { selectPublished, upcomingDeadlines } from "../src/lib/program-directory";
 import { absoluteUrl } from "../src/lib/site-url";
 import { pageRoute, programRoute, selectUpdates } from "../src/lib/updates";
+import type { ChecksFile } from "../src/lib/schemas";
 import type { Repo } from "./files";
 
 export const DIGEST_DAYS = 21;
@@ -20,8 +21,9 @@ export function isoWeek(day: string): string {
 }
 
 /** The digest text, or nothing when no approved change or deadline is there to report. */
-export function weeklyDigest(repo: Pick<Repo, "programs" | "policies" | "sources" | "updates" | "guides">, today: string): string | undefined {
-  const programs = selectPublished(repo.programs, {});
+export function weeklyDigest(repo: Pick<Repo, "programs" | "policies" | "sources" | "updates" | "guides">, today: string, checks: ChecksFile = {}): string | undefined {
+  // A page that has changed, or that can't be read, is left out: a pasted message can't carry the site's warning.
+  const programs = selectPublished(repo.programs, checks).filter((p) => p.check.kind !== "pending" && p.check.kind !== "unreachable");
   const updates = selectUpdates(repo.updates, {
     programs: new Set(programs.map((p) => p.program.slug)),
     policies: new Set(selectPolicies(repo.policies, repo.sources, {}).map((p) => p.item.slug)),

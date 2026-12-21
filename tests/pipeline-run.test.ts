@@ -6,6 +6,8 @@ import type { FetchResult } from "../pipeline/fetch";
 import { reviewedPath, safeName, type Repo } from "../pipeline/files";
 import { isDue, runPolicy, type PolicyReader } from "../pipeline/policy";
 import { runPrograms } from "../pipeline/programs";
+import { mayPublish } from "../pipeline/propose";
+import { readPages } from "../pipeline/read";
 import { MAX_BODY, fit, plain } from "../pipeline/report";
 import { nextState } from "../pipeline/state";
 import { isoWeek, weeklyDigest } from "../pipeline/digest";
@@ -229,6 +231,13 @@ describe("policy watch", () => {
     expect(isDue(page, checks("2026-12-15T00:00:00Z"), TODAY)).toBe(true);
     expect(isDue(page, {}, TODAY)).toBe(true);
   });
+
+  it("reads a page again every run while its change waits for review", () => {
+    const state = { url: page.url, fetcher: "fetch" as const, lastFetchedAt: "2026-12-20T00:00:00Z", lastOkAt: "2026-12-20T00:00:00Z", latestEvidenceHash: "x", consecutiveFailures: 0 };
+    expect(isDue(page, { "policy:tracker": state }, TODAY, true)).toBe(false);
+    expect(isDue(page, { "policy:tracker": state }, TODAY, false)).toBe(true);
+    expect(isDue(page, { "policy:tracker": { ...state, pendingSince: "2026-12-20T00:00:00Z" } }, TODAY, true)).toBe(true);
+  });
 });
 
 describe("the pull request's text", () => {
@@ -268,6 +277,11 @@ describe("weekly digest", () => {
     expect(text).toContain("- 5 Jan 2027: Example Program, application deadline (Open to F-1 students).");
     expect(text).not.toContain("Hidden");
     expect(weeklyDigest(repo(), TODAY)).toBeUndefined();
+    // A message can't carry the site's warning, so a page that has changed since is left out.
+    const changed = { url: URL, fetcher: "fetch" as const, lastFetchedAt: AT, latestEvidenceHash: "other", pendingSince: AT, consecutiveFailures: 0 };
+    const listed = repo({ programs: [near] });
+    expect(weeklyDigest(listed, TODAY)).toContain("5 Jan 2027");
+    expect(weeklyDigest(listed, TODAY, { "program:example": changed })).toBeUndefined();
   });
   it("names ISO weeks", () => {
     expect([isoWeek("2026-12-21"), isoWeek("2027-01-01"), isoWeek("2027-01-04")]).toEqual(["2026-W52", "2026-W53", "2027-W01"]);
@@ -279,5 +293,35 @@ describe("rule eval on the saved pages", () => {
   it("has no wrong open or restricted label", () => {
     expect(rows.length).toBeGreaterThanOrEqual(10);
     expect(rows.filter((r) => r.verdict === "wrong")).toEqual([]);
+  });
+});
+
+describe("what a merge may publish", () => {
+  const f1 = (over: object) => ({ label: "open" as const, strong: true, flags: [], matches: [], ...over });
+  it("needs a firm sentence, and never overrules NAMSA's research or a condition", () => {
+    expect(mayPublish({}, f1({}))).toBe(true);
+    expect(mayPublish({}, f1({ strong: false }))).toBe(false);
+    expect(mayPublish({ seedMeta: { expectedF1: "open" } }, f1({ strong: false }))).toBe(true);
+    expect(mayPublish({ seedMeta: { expectedF1: "restricted" } }, f1({}))).toBe(false);
+    expect(mayPublish({ seedMeta: { expectedF1: "open" } }, f1({ flags: ["conditional"] }))).toBe(false);
+    expect(mayPublish({}, f1({ label: "unclear" }))).toBe(false);
+  });
+});
+
+describe("the headless browser is as polite as the fetcher", () => {
+  const shell: FetchResult = { url: "https://app.example.org/", outcome: "ok", httpStatus: 200, body: "<div id=root></div>", fetcher: "fetch" };
+  const read = async (finalUrl: string) => {
+    const steps: string[] = [];
+    const pages = await readPages([{ key: "k", url: shell.url, prefer: "browser" }], {
+      page: async () => shell,
+      allowed: async (url) => (steps.push(`robots ${url}`), !url.includes("private")),
+      browser: async (url) => (steps.push(`load ${url}`), { ...shell, finalUrl, fetcher: "browser" }),
+      sleep: async (ms) => void steps.push(`wait ${ms}`),
+    });
+    return { steps, outcome: pages.get("k")!.result.outcome };
+  };
+  it("waits between robots.txt and the page, and refuses a redirect to a closed path", async () => {
+    expect((await read(shell.url)).steps).toEqual(["wait 1000", `robots ${shell.url}`, "wait 1000", `load ${shell.url}`]);
+    expect((await read("https://app.example.org/private")).outcome).toBe("robots");
   });
 });

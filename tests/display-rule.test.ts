@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { checkKey, policyCheck, programCheck, sourceCheckKey } from "../src/lib/display-rule";
 import type { CheckState } from "../src/lib/schemas";
 
-const published = { status: "published" as const, approvedEvidenceHash: "sha256:aaa", verifiedAt: "2026-11-02" };
+const published = { officialUrl: "https://example.org/program", status: "published" as const, approvedEvidenceHash: "sha256:aaa", verifiedAt: "2026-11-02" };
 
 function state(over: Partial<CheckState> = {}): CheckState {
   return {
@@ -37,6 +37,11 @@ describe("programCheck: the display rule", () => {
     expect(v.text).toBe("Checked 20 Dec 2026");
     expect(v.dateIso).toBe("2026-12-20");
     expect(v.useOfficialPage).toBe(false);
+  });
+
+  it("ignores what was seen at another address", () => {
+    const moved = { ...published, officialUrl: "https://example.org/moved" };
+    expect(programCheck(moved, state())!.kind).toBe("not_checked_yet");
   });
 
   it("evidence differs → changed on <pendingSince>, update pending, check the official page", () => {

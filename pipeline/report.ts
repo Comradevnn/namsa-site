@@ -15,6 +15,7 @@ export function plain(text: string): string {
     .replace(/>/g, "&gt;")
     .replace(/([\\`*_{}[\]()#+!|~-])/g, "\\$1")
     .replace(/@/g, "@<!-- -->")
+    .replace(/\\#(?=\d)/g, "\\#<!-- -->")
     .replace(/\b(https?|www)([:.])/gi, "$1<!-- -->$2")
     .trim();
 }
@@ -84,6 +85,8 @@ export interface ProgramReport {
   guides: GuideChange[];
   /** Proposals that failed validation and were left out. */
   rejected: { slug: string; reason: string }[];
+  /** Programs with a change waiting for review whose page couldn't be read this time. */
+  missed: string[];
 }
 
 export function programsBody(r: ProgramReport): string {
@@ -101,6 +104,7 @@ export function programsBody(r: ProgramReport): string {
     ...manualSection(r.manual),
     ...guideSection(r.guides),
     ...group("Drafts filled in", "Not published by merging: the page doesn't say enough for a clear label.", drafts),
+    ...(r.missed.length === 0 ? [] : ["## Changed earlier, not read this time", "", "These have a change waiting, but their page couldn't be read in this run, so it isn't in this pull request. It comes back once the page can be read.", "", ...r.missed.map((n) => `- ${plain(n)}`), ""]),
     ...(r.rejected.length === 0 ? [] : ["## Left out", "", ...r.rejected.map((x) => `- \`${x.slug}\`: ${plain(x.reason)}`), ""]),
   ];
   return fit(lines);
