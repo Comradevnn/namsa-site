@@ -90,6 +90,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Placeholders** live in `src/config/site.ts`, one `// PLACEHOLDER: <id>` per PLACEHOLDERS.md row; a unit test fails if the code and the table drift apart.
 - 2026-12-21: **Published policy items must send students to their DSO:** the policy schema rejects `published: true` when `whatToDo` doesn't mention the DSO. Four seed items need their `whatToDo` reworded before they can be published (M2.2).
 - 2026-12-21 (Revnn): **PC first.** Pages are designed at 1440 and 1280 wide, then adapted down to 375 with nothing lost.
+- 2026-12-21 (Revnn): **The site is hosted on Vercel, at `namsa.dev` once that domain is bought.** This replaces GitHub Pages in HANDOFF §14 (M4.4 becomes the Vercel project; `vercel.json` holds the build and headers). GitHub Actions still runs the scheduled checks. `npm run build` with `VERCEL=1` builds for the root of the domain; without it the site keeps the `/namsa-site/` base the tests use. Search engines are asked not to list it until launch.
 - 2026-12-21 (Revnn): **Students already in the US come first,** at any school and in any year. Transfer, summer and research options are for all of them; a program for community college students only says so.
 - 2026-12-21 (Revnn): **Success is a program and its deadline.** A visit should most often end with a program the student can apply to and its deadline in their calendar.
 - 2026-12-21 (Revnn): **Only the logo stays** from today's brand. Colours, type and layout are new; `data/seed/brand.json` is kept for reference.

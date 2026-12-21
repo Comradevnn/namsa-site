@@ -4,10 +4,10 @@ The build never blocks on these. Each row has a stand-in value now and a short n
 
 | id | What it is | Stand-in now | How to swap it later | Needs |
 |---|---|---|---|---|
-| `publish` | Putting the repo and site on GitHub | Not published until Revnn says yes (HANDOFF §18); runs locally | Run the four `gh` steps in HANDOFF §14 | Revnn's OK and a signed-in `gh` |
+| `publish` | Putting the site online | Hosting is Vercel (Revnn, 2026-12-21). `vercel.json` asks search engines not to list the site until launch | At launch, delete the `X-Robots-Tag` header from `vercel.json`; set `publish: true` once the GitHub repo is public and has the report form | Revnn's OK |
 | `github-owner` | Who owns the repo | Revnn's personal GitHub account | Transfer the repo to a NAMSA GitHub organisation, then update `owner` and `siteUrl` | A NAMSA GitHub org |
-| `site-url` | Public address | `https://<owner>.github.io/namsa-site/` | Set the custom domain (next row) | Nothing extra |
-| `custom-domain` | NAMSA's own domain | None | After the Wix move: add `public/CNAME`, set `basePath` to `/`, add a DNS record. `/resources/…` paths match today's Wix URL | DNS access for mynamsa.org |
+| `site-url` | Public address | On Vercel: the project's own production domain, at the root (`src/config/site.ts` reads `VERCEL_PROJECT_PRODUCTION_URL`). Anywhere else: `https://<owner>.github.io/namsa-site/` | Set `SITE_URL` and `BASE_PATH`, which win over both | Nothing extra |
+| `custom-domain` | The site's own domain | None yet; `namsa.dev` is the plan (Revnn, 2026-12-21) | Buy it, add it to the Vercel project under Settings → Domains, then redeploy; the site picks up the new address by itself | Revnn buys the domain |
 | `root-home` | The `/` page | A simple "new home being built" page linking to mynamsa.org and the hub | Replace it with NAMSA's real home page when moving off Wix | NAMSA home-page content |
 | `main-site-nav` | About, Team, Events, Newsletter | Header links out to mynamsa.org | Port those pages as Astro content collections | Content from Wix |
 | `wix-link` | A link to the hub from mynamsa.org | None | Add it on the Wix Resources page, or skip it if Wix is retired first | Wix admin |

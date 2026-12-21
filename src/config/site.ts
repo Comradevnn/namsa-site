@@ -1,9 +1,14 @@
 // Every placeholder from PLACEHOLDERS.md lives here, one per line, marked with its id.
-const slug = process.env.GITHUB_REPOSITORY ?? "OWNER/namsa-site";
+// On Vercel the site owns its whole domain; VERCEL_* values come from the build (the production domain, the linked repo).
+const env = process.env;
+const vercelRepo =
+  env.VERCEL_GIT_REPO_OWNER && `${env.VERCEL_GIT_REPO_OWNER}/${env.VERCEL_GIT_REPO_SLUG}`;
+const slug = env.GITHUB_REPOSITORY ?? (vercelRepo || "OWNER/namsa-site");
 const [owner = "OWNER", repo = "namsa-site"] = slug.split("/");
 
-const siteUrl = (process.env.SITE_URL ?? `https://${owner.toLowerCase()}.github.io/${repo}/`).replace(/\/*$/, "/"); // PLACEHOLDER: site-url
-const basePath = process.env.BASE_PATH ?? `/${repo}/`; // PLACEHOLDER: site-url
+const host = env.VERCEL_PROJECT_PRODUCTION_URL || `${owner.toLowerCase()}.github.io/${repo}`;
+const siteUrl = (env.SITE_URL ?? `https://${host}/`).replace(/\/*$/, "/"); // PLACEHOLDER: site-url
+const basePath = env.BASE_PATH ?? (env.VERCEL ? "/" : `/${repo}/`); // PLACEHOLDER: site-url
 const contactEmail = "namsaofficial@gmail.com"; // PLACEHOLDER: contact-email
 const mainSiteUrl = "https://www.mynamsa.org"; // PLACEHOLDER: main-site-nav
 
@@ -45,7 +50,7 @@ export const site = {
     email: contactEmail,
   },
   cms: null as string | null, // PLACEHOLDER: cms
-  assist: { provider: process.env.ASSIST_PROVIDER ?? "none" }, // PLACEHOLDER: assist
+  assist: { provider: env.ASSIST_PROVIDER ?? "none" }, // PLACEHOLDER: assist
   crawlBlocked: "listed-in-pr", // PLACEHOLDER: crawl-blocked
   analytics: null as string | null, // PLACEHOLDER: analytics
   locale: "en",

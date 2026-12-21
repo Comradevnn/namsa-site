@@ -7,7 +7,17 @@ async function load() {
 
 describe("site config", () => {
   beforeEach(() => {
-    for (const k of ["GITHUB_REPOSITORY", "SITE_URL", "BASE_PATH", "ASSIST_PROVIDER"]) vi.stubEnv(k, undefined);
+    for (const k of [
+      "GITHUB_REPOSITORY",
+      "SITE_URL",
+      "BASE_PATH",
+      "ASSIST_PROVIDER",
+      "VERCEL",
+      "VERCEL_PROJECT_PRODUCTION_URL",
+      "VERCEL_GIT_REPO_OWNER",
+      "VERCEL_GIT_REPO_SLUG",
+    ])
+      vi.stubEnv(k, undefined);
   });
   afterEach(() => vi.unstubAllEnvs());
 
@@ -39,5 +49,27 @@ describe("site config", () => {
     expect(site.assist.provider).toBe("ollama");
     vi.stubEnv("SITE_URL", "https://x.org/");
     expect((await load()).site.siteUrl).toBe("https://x.org/");
+  });
+  it("builds for the root of its own domain on Vercel", async () => {
+    vi.stubEnv("VERCEL", "1");
+    vi.stubEnv("VERCEL_PROJECT_PRODUCTION_URL", "hub.example");
+    vi.stubEnv("VERCEL_GIT_REPO_OWNER", "Acme");
+    vi.stubEnv("VERCEL_GIT_REPO_SLUG", "hub");
+    const { site, botUserAgent } = await load();
+    expect(site.siteUrl).toBe("https://hub.example/");
+    expect(site.basePath).toBe("/");
+    expect(site.slug).toBe("Acme/hub");
+    expect(botUserAgent).toBe(
+      "NAMSA-ResourceHub-Bot/1.0 (+https://hub.example/resources/about/#bot)",
+    );
+  });
+  it("lets SITE_URL and BASE_PATH win over Vercel's own values", async () => {
+    vi.stubEnv("VERCEL", "1");
+    vi.stubEnv("VERCEL_PROJECT_PRODUCTION_URL", "hub.example");
+    vi.stubEnv("SITE_URL", "https://x.org");
+    vi.stubEnv("BASE_PATH", "/sub/");
+    const { site } = await load();
+    expect(site.siteUrl).toBe("https://x.org/");
+    expect(site.basePath).toBe("/sub/");
   });
 });
