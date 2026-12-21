@@ -1,0 +1,21 @@
+---
+// The six pathway pages (HANDOFF §8): the pillar copy on the shared reading layout, then the
+// last-verified line, sources and point of contact. "Programs in this pathway" is added in M2.5 and
+// is left out while no program in the pillar is published.
+import { getCollection, render } from "astro:content";
+import DocLayout from "../../../layouts/DocLayout.astro";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("pages");
+  return pages
+    .filter((e) => /pages[\\/]pathways[\\/]/.test(e.filePath ?? ""))
+    .map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+
+<DocLayout {...entry.data} headings={headings} current="/resources/pathways/">
+  <Content />
+</DocLayout>
