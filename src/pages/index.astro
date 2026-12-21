@@ -1,6 +1,9 @@
 ---
 import { getEntry } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import PageMeta from "../components/PageMeta.astro";
+import { freshness } from "../lib/freshness";
+import { isoDay } from "../lib/dates";
 import Icon from "../components/Icon.astro";
 import { withBase } from "../lib/paths";
 import { renderMarkdown, splitSections } from "../lib/markdown-sections";
@@ -16,11 +19,16 @@ if (!m) throw new Error("root.md: the Resource Hub paragraph changed shape");
 const [, hubLabel = "", hubHref = "/resources/", hubText = ""] = m;
 const leadHtml = await renderMarkdown(lead);
 const restHtml = await renderMarkdown(rest.join("\n\n"));
+const fresh = freshness(
+  { lastVerified: root.data.lastVerified, updated: root.data.updated, reviewEveryDays: root.data.reviewEveryDays },
+  isoDay(new Date()),
+);
 ---
 
 <BaseLayout title="NAMSA Resource Hub" description={root.data.description}>
   <div class="wrap root">
     <h1>{h1}</h1>
+    <PageMeta freshness={fresh} />
     <div class="prose" set:html={leadHtml} />
     <a class="hub-link" href={withBase(hubHref)}>
       <span class="hub-name">

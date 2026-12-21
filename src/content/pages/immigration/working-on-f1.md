@@ -37,7 +37,7 @@ Campus jobs (library, dining, research assistant paid by your school) don't need
 - A year or more of full-time CPT makes you ineligible for OPT.
 
 > [!CAUTION]
-> **CPT policy has been in flux.** In August 2026, SEVP told schools to approve CPT only when the training is required for every student in a program. A federal court paused that guidance on Nov 17, 2026 while the case continues. Ask your DSO what your school is doing now before you accept an offer that depends on CPT. The [tracker](/resources/immigration/) has the latest.
+> **CPT policy has been in flux.** As of Dec 21, 2026, we couldn't confirm the current federal guidance on when schools may approve CPT at an official source, and schools may be handling it differently. Ask your DSO what your school is doing now before you accept an offer that depends on CPT. The [tracker](/resources/immigration/) lists each policy change once it's confirmed at an official source.
 
 ## OPT
 - Your DSO recommends you in SEVIS, then you file Form I-765 with USCIS within the window they give you. Post-completion OPT can be filed up to 90 days before your program end date and up to 60 days after.
@@ -45,7 +45,7 @@ Campus jobs (library, dining, research assistant paid by your school) don't need
 - Keep track of unemployment days and report your employer as your school instructs (often through the SEVP Portal).
 
 > [!NOTE]
-> **Proposed OPT fees, not in effect.** On Oct 8, 2026, DHS proposed charging schools $70,000 the first time they recommend a student for OPT and $30,000 for each later recommendation, including STEM OPT. It's only a proposal. Current OPT rules and fees still apply, and as proposed it wouldn't cover recommendations made before a final rule takes effect. Follow it on the [tracker](/resources/immigration/).
+> **Proposed OPT fees, not in effect.** On Oct 8, 2026, DHS proposed charging schools $70,000 the first time they recommend a student for OPT and $30,000 for each later recommendation, including STEM OPT. As of Dec 21, 2026 it's only a proposal: no final rule has been published, and current OPT rules and fees still apply. As proposed, it wouldn't cover DSO recommendations dated before a final rule takes effect. Follow it on the [tracker](/resources/immigration/).
 
 ## STEM OPT
 If your degree is on the DHS STEM list, you may be able to extend OPT by 24 months with an employer enrolled in E-Verify and a training plan (Form I-983). The [STEM OPT Hub](https://studyinthestates.dhs.gov/stem-opt-hub) explains the steps.

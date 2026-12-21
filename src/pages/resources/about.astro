@@ -18,11 +18,15 @@ const issueFormUrl = site.reportProblem.issueFormUrl;
 <DocLayout {...entry.data} headings={fixed} current="/resources/about/">
   <Content />
   <div slot="after" class="report-block">
-    <p>
-      <a class="report-link" href={issueFormUrl} rel="noopener">
-        Open a report on GitHub
-      </a>
-    </p>
+    {
+      site.publish && (
+        <p>
+          <a class="report-link" href={issueFormUrl} rel="noopener">
+            Open a report on GitHub
+          </a>
+        </p>
+      )
+    }
     <p class="report-warning">
       Don't include personal immigration details, such as your SEVIS ID, visa or I-20 details.
     </p>

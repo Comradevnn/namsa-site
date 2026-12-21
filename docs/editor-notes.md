@@ -111,6 +111,17 @@ The 18 seed programs without an official URL were looked up from their `findHint
 ### Watched sources (M2.2 slice 3, 2026-12-21)
 All 16 sources in `data/seed/sources.seed.json` were loaded once. 13 load and are the right page for their label; the Federal Register API answers the documented query without a key. 3 are on hosts that refuse automated requests (travel.state.gov twice, my.usembassy.gov), so the watcher lists them for a manual check. Each result is in the source's `urlCheck`.
 
+### Review fixes to the copy (M1.7, 2026-12-21)
+A fresh review of the built pages asked for these. Policy statements in the guides are now dated, and anything not confirmed at an official source was taken out rather than attributed.
+- 2026-12-21 · working-on-f1 (CPT caution) · secondary sources only · changed · the August 2026 SEVP guidance and the Nov 17 court pause were seen only through trackers, so the specifics came out; the caution now says the current federal guidance couldn't be confirmed at an official source as of Dec 21, 2026, that schools may handle it differently, and to ask the DSO. Re-check when the policy item `cpt-sevp-guidance-2026` is confirmed.
+- 2026-12-21 · working-on-f1 (OPT fees) · https://www.federalregister.gov/api/v1/documents/2026-20660.json · ok · proposed rule of Oct 8, 2026 confirmed: "$70,000 for initial OPT; and $30,000 for any subsequent OPT"; the rule text says schools pay, STEM OPT counts as subsequent OPT, and the fee applies to DSO recommendations dated on or after a final rule's effective date. No final rule found (Federal Register search, Dec 21, 2026); dated "As of Dec 21, 2026".
+- 2026-12-21 · after-graduation (fees) · https://www.federalregister.gov/api/v1/documents/2026-17324.json · changed · "courts have blocked" the $100,000 payment isn't confirmed at an official source, so it came out; the paragraph names the September 2025 proclamation and DHS's Aug 25, 2026 proposal of "a $103,265 fee, payable at the time of filing, for all H-1B cap-subject petitions" (no final rule found), and says the payment's current status couldn't be confirmed as of Dec 21, 2026.
+- 2026-12-21 · study-abroad (visa renewal) · matches travel-and-visas · changed · "generally not an option" overstated the State Department guidance; now "no longer encouraged and may be harder", as in Travel & visas.
+- 2026-12-21 · study-abroad (scholarships) · structure · changed · the Gilman, Freeman-ASIA and Fund for Education Abroad citizenship limit moved to the top of "Programs worth knowing" (limits stated early).
+- 2026-12-21 · summer-programs, undergraduate-research · structure · changed · removed "The live list below shows ..." until the program list renders (M2.5 shows that line with the list).
+- 2026-12-21 · immigration landing, study-abroad, exchange-programs · wording · changed · "changing quickly" became "changed several times since 2025" (neutral, no prediction).
+- 2026-12-21 · getting-help, about · placeholders · changed · `PLACEHOLDER` markers added beside the Education Malaysia contacts, the Welfare & Advocacy address and the contact email, so `npm run placeholders` lists them; editor comments are stripped from built pages.
+
 ### Link-checker notes
 Sites that block bots; exclusion candidates for M4.3:
 - ecfr.gov

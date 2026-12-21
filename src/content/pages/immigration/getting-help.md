@@ -40,11 +40,11 @@ If you get a notice that your **SEVIS record was terminated** or your **visa was
 
 ## Malaysian government support
 - **Embassy of Malaysia, Washington DC** and the **Consulates General in Los Angeles and New York** help Malaysians with consular matters: lost or expiring passports (including emergency travel documents), emergencies, and arrests. Each covers particular states; see the [Embassy's site](https://www.kln.gov.my/web/usa_washington/home) for which office serves you.
-- **Education Malaysia** (part of the Embassy) supports Malaysian students, including sponsored students. NAMSA lists its email as em.washingtondc@mohe.gov.my. The Embassy of Malaysia in Washington lists +1 (202) 375 4396 as its line for emergencies only.
+- **Education Malaysia** (part of the Embassy) supports Malaysian students, including sponsored students. NAMSA lists its email as em.washingtondc@mohe.gov.my. The Embassy of Malaysia in Washington lists +1 (202) 375 4396 as its line for emergencies only. <!-- PLACEHOLDER: education-malaysia-contacts -->
 - **Register as a Malaysian abroad** through [e-Konsular](https://ekonsular.kln.gov.my/login) or the MyWorldAlert app so the Embassy can reach you in an emergency.
 
 ## NAMSA
-NAMSA's Welfare & Advocacy team can help you find the right office and won't leave you to figure it out alone. Email namsaofficial@gmail.com. NAMSA can't give legal advice, but we can help you get to people who can.
+NAMSA's Welfare & Advocacy team can help you find the right office and won't leave you to figure it out alone. Email namsaofficial@gmail.com. <!-- PLACEHOLDER: welfare-contact --> NAMSA can't give legal advice, but we can help you get to people who can.
 
 ## Looking after yourself
 Status worries are stressful. Your campus counseling center is free for enrolled students. If you're in crisis in the US, call or text **988** (the Suicide & Crisis Lifeline), any time.

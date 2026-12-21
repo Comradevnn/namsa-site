@@ -57,7 +57,7 @@ F-1 students can study abroad in a third country (a semester in Barcelona, Seoul
 5. Keep terms under five months unless your DSO confirms the study-abroad exception applies to you.
 
 > [!IMPORTANT]
-> **If your F-1 visa will expire while you're away, plan to renew it in Malaysia.** Since September 2025 the State Department has directed visa applicants to interview in their country of nationality or residence, and most applicants, including people renewing, now need an in-person interview. Renewing in your host country is generally not an option, so build an appointment at the US Embassy in Kuala Lumpur into your plan, or choose dates that fit inside your current visa. See [Travel & visas](/resources/immigration/travel-and-visas/).
+> **If your F-1 visa will expire while you're away, plan to renew it in Malaysia.** Since September 2025 the State Department has directed visa applicants to interview in their country of nationality or residence, and most applicants, including people renewing, now need an in-person interview. Renewing in a third country, such as your host country, is no longer encouraged and may be harder, so build an appointment at the US Embassy in Kuala Lumpur into your plan, or choose dates that fit inside your current visa. See [Travel & visas](/resources/immigration/travel-and-visas/).
 
 **What it costs:** a provider semester typically runs $15,000–$22,000 (CIEE's own cost guide gives an average of $19,850 a semester, about $17,950 in Latin America and $20,950 in Europe, and calls them estimates), and short-term programs $3,500–$6,000. Budget $15,000–$30,000 all-in for a semester once you add flights, meals, insurance and visas. The number that matters most is the *extra* cost over what a normal semester at home would cost you.
 
@@ -76,6 +76,8 @@ F-1 students can study abroad in a third country (a semester in Barcelona, Seoul
 
 ## Programs worth knowing
 
+**The big national scholarships (Gilman, Freeman-ASIA and the Fund for Education Abroad) are limited to US citizens or permanent residents,** and F-1 students can't use US federal financial aid. Focus on the provider and university awards below.
+
 **Scholarships open to F-1 students:**
 - **[SIT Study Abroad](https://studyabroad.sit.edu/admissions-aid/financing-your-study-abroad/scholarships-grants/):** need-based awards open to all accepted students regardless of citizenship, typically $500–$5,000 per semester.
 - **[IES Abroad](https://www.iesabroad.org/scholarships-aid):** IES Abroad says it has awarded $7.9 million in scholarships and aid directly to students. The scholarships page doesn't say whether non-US citizens qualify; ask IES Abroad before you apply.
@@ -89,6 +91,5 @@ F-1 students can study abroad in a third country (a semester in Barcelona, Seoul
 - **AIFS / Forum Community College Access Scholarship:** $2,000–$5,000 for community college students (6+ credits, degree-seeking), first awarded for Spring and Summer 2027 programs.
 
 ## Good to know
-- **The big national scholarships (Gilman, Freeman-ASIA and the Fund for Education Abroad) are limited to US citizens or permanent residents.** F-1 students should focus on the provider and university awards above. F-1 students also can't use US federal financial aid.
 - If you plan to study abroad in your **final semester**, talk to your DSO first, as it can affect your post-graduation OPT.
-- **F-1 rules have been changing quickly.** Before you commit to a term abroad, check the live tracker on [Immigration & Status](/resources/immigration/) and confirm your plan with your DSO.
+- **F-1 rules have changed several times since 2025.** Before you commit to a term abroad, check the live tracker on [Immigration & Status](/resources/immigration/) and confirm your plan with your DSO.

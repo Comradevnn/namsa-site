@@ -50,8 +50,6 @@ At community colleges, course-based research (CUREs) is the most common way in, 
 ### For community college students only
 - **RECCS (CU Boulder):** a paid summer research internship for community college students in Colorado, Nebraska, Kansas, Wyoming and New Mexico. Open only to US citizens and permanent residents.
 
-The live list below shows each program's current deadlines and whether it's open to F-1 students, quoted from its own page.
-
 ## Timeline
 Applications for the following summer typically open in the fall and close between December and late February. Build backward from a target early-February deadline.
 

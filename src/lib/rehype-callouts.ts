@@ -87,16 +87,24 @@ function convert(bq: HastNode, kind: Kind, paragraph: HastNode): HastNode {
   };
 }
 
-function walk(node: HastNode): void {
+function textOf(node: HastNode): string {
+  if (node.type === "text") return node.value ?? "";
+  return (node.children ?? []).map(textOf).join("");
+}
+
+function walk(node: HastNode, ctx: { heading: string } = { heading: "" }): void {
   const children = node.children;
   if (!children) return;
   for (let i = 0; i < children.length; i++) {
     const child = children[i]!;
+    if (child.type === "element" && /^h[1-6]$/.test(child.tagName ?? "")) {
+      ctx.heading = textOf(child).replace(/\s+/g, " ").trim();
+    }
     if (isElement(child, "blockquote")) {
       const hit = detect(child);
       if (hit) {
         children[i] = convert(child, hit.kind, hit.paragraph);
-        walk(children[i]!);
+        walk(children[i]!, ctx);
         continue;
       }
     }
@@ -104,11 +112,11 @@ function walk(node: HastNode): void {
       children[i] = {
         type: "element",
         tagName: "div",
-        properties: { className: ["table-scroll"], role: "region", ariaLabel: "Table", tabIndex: 0 },
+        properties: { className: ["table-scroll"], role: "region", ariaLabel: ctx.heading || "Table", tabIndex: 0 },
         children: [child],
       };
     }
-    walk(child);
+    walk(child, ctx);
   }
 }
 

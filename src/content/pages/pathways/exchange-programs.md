@@ -69,4 +69,4 @@ Popular destinations like Japan, Korea, Australia and the UK fill first, so earl
 - **Host-country visa:** you apply for the host country's student visa as a Malaysian passport holder, so the requirements may differ from those your US classmates face.
 - **Funding:** your university's exchange-specific scholarships are the best place to look, and many are open to all enrolled students. The big national scholarships (Gilman, Freeman-ASIA, the Fund for Education Abroad) are limited to US citizens or permanent residents, and F-1 students can't use US federal aid.
 - **Want to avoid re-entry visa risk entirely?** NSE keeps you in the US.
-- **F-1 rules have been changing quickly.** Check the live tracker on [Immigration & Status](/resources/immigration/) and confirm with your DSO before you travel.
+- **F-1 rules have changed several times since 2025.** Check the live tracker on [Immigration & Status](/resources/immigration/) and confirm with your DSO before you travel.

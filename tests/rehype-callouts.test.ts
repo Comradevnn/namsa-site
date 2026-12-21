@@ -82,5 +82,17 @@ describe("rehypeCallouts", () => {
     expect(wrap.tagName).toBe("div");
     expect(wrap.properties).toMatchObject({ className: ["table-scroll"], role: "region", tabIndex: 0 });
     expect(wrap.children![0]).toBe(table);
+    expect(wrap.properties).toMatchObject({ ariaLabel: "Table" });
+  });
+
+  it("labels each table region from the nearest preceding heading", () => {
+    const t = () => el("table", {}, [el("tr", {}, [el("td", {}, [text("x")])])]);
+    const tree: N = {
+      type: "root",
+      children: [el("h2", {}, [text("Fees")]), t(), el("h2", {}, [text("Dates "), el("em", {}, [text("2026")])]), t()],
+    };
+    run(tree);
+    expect(tree.children![1]!.properties).toMatchObject({ ariaLabel: "Fees" });
+    expect(tree.children![3]!.properties).toMatchObject({ ariaLabel: "Dates 2026" });
   });
 });

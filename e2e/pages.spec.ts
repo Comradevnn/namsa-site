@@ -23,9 +23,9 @@ for (const size of sizes) {
       await expect(page.locator("#bot")).toBeVisible();
       await expect(page.locator("#bot")).toHaveText("Our crawler");
       await expect(page.locator("#report")).toBeVisible();
-      const link = page.getByRole("link", { name: "Open a report on GitHub" });
-      await expect(link).toBeVisible();
-      expect(await link.getAttribute("href")).toContain("/issues/new");
+      // The GitHub report link stays hidden until site.publish is true (no OWNER/... URL ships).
+      await expect(page.getByRole("link", { name: "Open a report on GitHub" })).toHaveCount(0);
+      expect(await page.content()).not.toContain("github.com/OWNER");
       await expect(
         page.getByText("Don't include personal immigration details, such as your SEVIS ID, visa or I-20 details."),
       ).toBeVisible();

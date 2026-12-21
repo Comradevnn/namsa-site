@@ -36,8 +36,6 @@ These programs are built for community college students. If you're already at a 
 - **UC Berkeley Transfer-to-Excellence (TTE):** the College of Engineering says the program is on indefinite hiatus.
 - **Cal State Fullerton Undergraduate Research Experience (URE):** a summer research program for community college students. International students aren't eligible.
 
-The live list below shows each program's current deadlines and whether it's open to F-1 students, quoted from its own page.
-
 ## Good to know
 - **Still in high school?** Pre-college financial aid is often limited by citizenship: Harvard's is for US citizens, permanent residents and DACA recipients, and Columbia's for US citizens and permanent residents. Check each program's aid policy before you assume funding is available.
 - **On F-1 at a US school?** Check with your DSO before you enroll in another school's summer session. It's usually straightforward, but the details depend on your school.

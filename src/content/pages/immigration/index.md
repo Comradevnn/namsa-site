@@ -13,7 +13,7 @@ verify: []
 
 # Immigration & Status
 
-Your F-1 status sits underneath every pathway on this hub: a transfer, a summer program, a term abroad, a paid research position. This section brings together the official sources, explains the general rules in plain language, and tracks the rule changes that have been coming quickly since 2025.
+Your F-1 status sits underneath every pathway on this hub: a transfer, a summer program, a term abroad, a paid research position. This section brings together the official sources, explains the general rules in plain language, and tracks rule changes: F-1 rules have changed several times since 2025.
 
 <!-- The status banner (HANDOFF §8.3) renders above this content on every /immigration/ page. -->
 

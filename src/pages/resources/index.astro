@@ -1,6 +1,8 @@
 ---
 import { getCollection, getEntry } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageMeta from "../../components/PageMeta.astro";
+import { freshness } from "../../lib/freshness";
 import Icon from "../../components/Icon.astro";
 import PathwayIndex from "../../components/PathwayIndex.astro";
 import DeadlineList from "../../components/DeadlineList.astro";
@@ -34,6 +36,10 @@ if (pathways.length === 0)
   throw new Error("No pathway pages found: check src/content/pages/pathways/");
 
 const today = isoDay(new Date());
+const fresh = freshness(
+  { lastVerified: home.data.lastVerified, updated: home.data.updated, reviewEveryDays: home.data.reviewEveryDays },
+  today,
+);
 ---
 
 <BaseLayout title="NAMSA Resource Hub" description={home.data.description} current="/resources/">
@@ -41,6 +47,7 @@ const today = isoDay(new Date());
     <div class="first">
       <div class="lead">
         <h1>{home.data.title}</h1>
+        <PageMeta freshness={fresh} />
         <div class="prose intro" set:html={introHtml} />
         <p class="action">
           <a class="btn" href={withBase("/resources/programs/")}>

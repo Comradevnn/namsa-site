@@ -68,7 +68,8 @@ const lastCheck = lastCheckLabel(runs);
   }
   .statement {
     font-size: var(--fs-md);
-    max-width: 70ch;
+    /* About 75 characters a line: Atkinson Hyperlegible sets ~1.4 characters per ch. */
+    max-width: 52ch;
     margin: 0 0 var(--s-7);
   }
   .cols {

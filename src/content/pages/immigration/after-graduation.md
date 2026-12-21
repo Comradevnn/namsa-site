@@ -32,7 +32,7 @@ Plan this with your DSO a full term before you graduate, because OPT has filing 
 - If your employer files a cap petition for you while you're on OPT, a **"cap-gap" extension** can keep your status and work authorization going until the H-1B starts (generally up to April 1).
 
 ## Fees and policy changes
-H-1B costs and rules changed several times in 2025–2026, including a $100,000 payment for some new petitions that courts have blocked and a separate proposed fee. USCIS said in 2025 that the $100,000 payment doesn't apply to people already in the US who change status (such as F-1 to H-1B). The [tracker](/resources/immigration/) keeps the current status of each item.
+H-1B costs and rules changed several times in 2025–2026. A presidential proclamation in September 2025 set a $100,000 payment for some new H-1B petitions, and in August 2026 DHS proposed a separate $103,265 fee for cap-subject petitions. As of Dec 21, 2026, that fee is only a proposal, and we couldn't confirm the $100,000 payment's current status at an official source, so check both with your employer before you rely on them. USCIS said in 2025 that the $100,000 payment doesn't apply to people already in the US who change status (such as F-1 to H-1B). The [tracker](/resources/immigration/) keeps the current status of each item.
 
 > [!IMPORTANT]
 > Your options depend on your degree, your employer and your dates. Talk to your DSO, and to your employer's immigration attorney once you have an offer.

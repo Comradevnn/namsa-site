@@ -51,6 +51,9 @@ p {
   text-wrap: pretty;
   margin: 0 0 1em;
 }
+li {
+  text-wrap: pretty;
+}
 .prose {
   max-width: 70ch;
 }

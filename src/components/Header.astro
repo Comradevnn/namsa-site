@@ -80,7 +80,7 @@ const isCurrent = (href: string) => {
       <label for="hub-search" class="visually-hidden">
         Search the hub
       </label>
-      <input id="hub-search" type="search" name="q" placeholder="Search programs and guides" />
+      <input id="hub-search" type="search" name="q" placeholder="Search guides and pages" />
       <button type="submit" class="search-btn">
         <Icon name="search" />
         <span class="visually-hidden">Search</span>
@@ -172,6 +172,10 @@ const isCurrent = (href: string) => {
     color: var(--ink);
     font: inherit;
     font-size: var(--fs-sm);
+  }
+  .search input::placeholder {
+    color: var(--ink-2);
+    opacity: 1;
   }
   .search-btn {
     display: inline-flex;
