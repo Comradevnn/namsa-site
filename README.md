@@ -29,9 +29,9 @@ Everything a Claude Code session needs to build the NAMSA Resource Hub end to en
 | `PROGRESS.md` | Task board (M0–M7), decisions and handoff log |
 | `PLACEHOLDERS.md` | Everything waiting on a person or account, and how to swap it later |
 | `.claude/agents/` | Subagents: `module-builder` (Sonnet), `source-checker` (Haiku), `reviewer` (Opus) |
-| `content/site/` | Page copy: placeholder root, hub home, six pathways, Immigration & Status plus six guides, Subscribe, About |
-| `content/editor-notes.md` | Notes for you, not for the site |
-| `data/` | 48 seed programs, 11 policy-tracker items, 16 watched sources, the official-links directory, NAMSA brand tokens |
+| `src/content/pages/` | Page copy: placeholder root, hub home, six pathways, Immigration & Status plus six guides, Subscribe, About |
+| `docs/editor-notes.md` | Notes for you, not for the site |
+| `data/seed/` | 48 seed programs, 11 policy-tracker items, 16 watched sources, the official-links directory, NAMSA brand tokens |
 
 ## Upgrading later (all optional)
 Custom domain, email alerts, an editing UI for non-technical volunteers, LLM help (a local open-source model, or the Claude API if NAMSA gets credits), Apify for hard-to-crawl pages, and Convex for real-time features are each one switch or adapter away. See HANDOFF §20.

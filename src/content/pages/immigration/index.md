@@ -34,7 +34,7 @@ The live tracker below lists rule changes that matter to F-1 students, with each
 
 ## Official sources
 
-<!-- The official-links directory renders here from data/links.seed.json. -->
+<!-- The official-links directory renders here from src/content/links.json (built from data/seed/links.seed.json). -->
 
 > [!IMPORTANT]
 > This hub gives general information that changes often. It isn't legal advice, and it can't tell you what applies to your own record. Before you travel, change schools, start a job or drop a class, talk to your school's international student office.
