@@ -1,0 +1,27 @@
+{
+  "slug": "uc-tag",
+  "name": "Transfer Admission Guarantee (TAG)",
+  "org": "University of California",
+  "pillar": "cc_adtp_transfer",
+  "kind": "deadline_page",
+  "officialUrl": "https://admission.universityofcalifornia.edu/admission-requirements/transfer-requirements/uc-transfer-programs/transfer-admission-guarantee-tag.html",
+  "summary": "Transfer Admission Guarantee (TAG), run by University of California.",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "transfer",
+    "uc",
+    "community-college"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Guaranteed admission at six UC campuses for eligible California community college students; filing Sept 1–30; major exclusions change yearly.",
+    "researchQuote": null,
+    "findHint": "UC Transfer Admission Guarantee TAG matrix official admissions"
+  }
+}

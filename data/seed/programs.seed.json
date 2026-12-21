@@ -98,7 +98,12 @@
       "expectedF1": null,
       "researchNotes": "Summer research program. Check the eligibility statement.",
       "researchQuote": null,
-      "tags": ["paid", "summer", "neuroscience"]
+      "tags": ["paid", "summer", "neuroscience"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "left_out",
+        "note": "Left out: Janelia's own page says the program was not run in Summer 2023; it looks paused."
+      }
     },
     {
       "slug": "cmu-riss",
@@ -201,16 +206,21 @@
     {
       "slug": "mayo-surf",
       "name": "Summer Undergraduate Research Fellowship (SURF)",
-      "org": "Mayo Clinic Graduate School of Biomedical Sciences",
+      "org": "Mayo Clinic College of Medicine and Science",
       "pillar": "research",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process",
       "findHint": "Mayo Clinic Graduate School SURF summer undergraduate research fellowship",
       "ccFriendly": null,
-      "expectedF1": null,
+      "expectedF1": "open",
       "researchNotes": "Biomedical summer research. Check the eligibility statement.",
       "researchQuote": null,
-      "tags": ["paid", "summer", "biomedical"]
+      "tags": ["paid", "summer", "biomedical"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "Mayo Clinic College of Medicine and Science page; says international students attending a US college full-time are eligible."
+      }
     },
     {
       "slug": "leadership-alliance-sreip",
@@ -224,7 +234,12 @@
       "expectedF1": null,
       "researchNotes": "Summer research at member institutions. Check citizenship rules.",
       "researchQuote": null,
-      "tags": ["paid", "summer", "research"]
+      "tags": ["paid", "summer", "research"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "left_out",
+        "note": "Left out: only the Leadership Alliance home page was confirmed, not an SR-EIP page with eligibility."
+      }
     },
     {
       "slug": "rockefeller-surf",
@@ -232,13 +247,18 @@
       "org": "The Rockefeller University",
       "pillar": "research",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
       "findHint": "Rockefeller University SURF summer undergraduate research fellowship",
       "ccFriendly": null,
-      "expectedF1": null,
+      "expectedF1": "open",
       "researchNotes": "Biomedical summer research. Check the eligibility statement.",
       "researchQuote": null,
-      "tags": ["paid", "summer", "biomedical"]
+      "tags": ["paid", "summer", "biomedical"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "accepted",
+        "note": "Rockefeller's own SURF application page; says international students are eligible to apply."
+      }
     },
     {
       "slug": "berkeley-tte",
@@ -252,7 +272,12 @@
       "expectedF1": null,
       "researchNotes": "Nine-week paid residential research internship in Berkeley science and engineering labs for California community college students; funded by NSF and the Hopper Dean Foundation. Check whether NSF citizenship rules apply.",
       "researchQuote": null,
-      "tags": ["paid", "summer", "community-college", "stem"]
+      "tags": ["paid", "summer", "community-college", "stem"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "left_out",
+        "note": "Left out: UC Berkeley Engineering says the program is on indefinite hiatus."
+      }
     },
     {
       "slug": "csuf-ure",
@@ -260,27 +285,37 @@
       "org": "California State University, Fullerton",
       "pillar": "research",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://www.fullerton.edu/projectraise/community-college-students/ure/",
       "findHint": "Cal State Fullerton Project RAISE Undergraduate Research Experience community college",
       "ccFriendly": true,
-      "expectedF1": null,
+      "expectedF1": "restricted",
       "researchNotes": "Eight-week summer research program exclusively for community college students.",
       "researchQuote": null,
-      "tags": ["summer", "community-college", "stem"]
+      "tags": ["summer", "community-college", "stem"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "accepted",
+        "note": "Confirmed in the M1.1 check (community college students; international students not eligible); timed out in this check."
+      }
     },
     {
       "slug": "reccs-colorado",
       "name": "Research Experience for Community College Students (RECCS)",
-      "org": "Host institution in Colorado (confirm)",
+      "org": "University of Colorado Boulder",
       "pillar": "research",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://ceee.colorado.edu/programs/reccs",
       "findHint": "RECCS Research Experience for Community College Students Colorado summer",
       "ccFriendly": true,
-      "expectedF1": null,
+      "expectedF1": "restricted",
       "researchNotes": "Paid summer research internship open to Colorado community college students.",
       "researchQuote": null,
-      "tags": ["paid", "summer", "community-college", "stem"]
+      "tags": ["paid", "summer", "community-college", "stem"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "CU Boulder page; community college students in five states; US citizens or permanent residents only."
+      }
     },
     {
       "slug": "cornell-cu-research-transfer",
@@ -294,7 +329,12 @@
       "expectedF1": null,
       "researchNotes": "Pre-matriculation summer research exposure plus two years of mentored research for community college transfer students in biology.",
       "researchQuote": null,
-      "tags": ["summer", "community-college", "biology"]
+      "tags": ["summer", "community-college", "biology"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "left_out",
+        "note": "Left out: no Cornell page for this program found; its likely successor's site did not resolve."
+      }
     },
     {
       "slug": "uncw-ccure",
@@ -302,13 +342,18 @@
       "org": "UNC Wilmington",
       "pillar": "research",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://uncw.edu/myuncw/academics/beyond-the-classroom/applied-learning/ccure",
       "findHint": "UNCW CCURE community college undergraduate research experience",
       "ccFriendly": true,
       "expectedF1": null,
       "researchNotes": "Course-embedded research for community college students before they transfer.",
       "researchQuote": null,
-      "tags": ["community-college", "research"]
+      "tags": ["community-college", "research"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "accepted",
+        "note": "UNCW's own CCURE page; serves community college students before transfer; no citizenship wording found."
+      }
     },
     {
       "slug": "stanford-foothill-summer",
@@ -316,13 +361,18 @@
       "org": "Foothill College and Stanford University",
       "pillar": "summer",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://foothill.edu/foothill-connect/stanford-summer-session.html",
       "findHint": "Foothill College Foothill Connect Stanford Summer Session free class",
       "ccFriendly": true,
       "expectedF1": null,
       "researchNotes": "5 Foothill students a year; a free 3-unit, 8-week, in-person Stanford Summer Session class plus biweekly Stanford events; fifth year. Foothill students only; the class isn't guaranteed to transfer.",
       "researchQuote": null,
-      "tags": ["summer", "community-college", "free"]
+      "tags": ["summer", "community-college", "free"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "Foothill's own page; Foothill students only."
+      }
     },
     {
       "slug": "ucla-cccp",
@@ -330,13 +380,18 @@
       "org": "UCLA",
       "pillar": "summer",
       "kind": "program_family",
-      "officialUrl": null,
+      "officialUrl": "https://cccp.ucla.edu/?p=141",
       "findHint": "UCLA Center for Community College Partnerships CCCP summer programs",
       "ccFriendly": true,
-      "expectedF1": null,
+      "expectedF1": "restricted",
       "researchNotes": "11 programs from one day to six weeks, including residential summer programs for community college students aiming for UCLA or UC.",
       "researchQuote": null,
-      "tags": ["summer", "community-college"]
+      "tags": ["summer", "community-college"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "UCLA CCCP apply page; California community college students who are California residents; F-1 and other visa holders not eligible."
+      }
     },
     {
       "slug": "stanford-summer-session",
@@ -448,7 +503,12 @@
       "expectedF1": null,
       "researchNotes": "$2,000–$5,000 for community college students enrolled in 6+ credit hours in a degree program, for programs between June 1, 2026 and May 31, 2027. Launched May 2026.",
       "researchQuote": null,
-      "tags": ["scholarship", "abroad", "community-college"]
+      "tags": ["scholarship", "abroad", "community-college"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "left_out",
+        "note": "Left out: only a press release found, not the scholarship's own page."
+      }
     },
     {
       "slug": "gilman",
@@ -568,13 +628,18 @@
       "org": "University of California",
       "pillar": "cc_adtp_transfer",
       "kind": "deadline_page",
-      "officialUrl": null,
+      "officialUrl": "https://admission.universityofcalifornia.edu/admission-requirements/transfer-requirements/uc-transfer-programs/transfer-admission-guarantee-tag.html",
       "findHint": "UC Transfer Admission Guarantee TAG matrix official admissions",
       "ccFriendly": true,
       "expectedF1": null,
       "researchNotes": "Guaranteed admission at six UC campuses for eligible California community college students; filing Sept 1–30; major exclusions change yearly.",
       "researchQuote": null,
-      "tags": ["transfer", "uc", "community-college"]
+      "tags": ["transfer", "uc", "community-college"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "UC Admissions TAG page; eligibility wording not re-checked."
+      }
     },
     {
       "slug": "ucla-tap",
@@ -582,13 +647,18 @@
       "org": "UCLA",
       "pillar": "cc_adtp_transfer",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://tap.ucla.edu/about-tap-transfer-and-admission",
       "findHint": "UCLA Transfer Alliance Program TAP honors community college",
       "ccFriendly": true,
       "expectedF1": null,
       "researchNotes": "Priority consideration through partner community college honors programs; reported two-year minimum at community college. Verify.",
       "researchQuote": null,
-      "tags": ["transfer", "uc", "community-college"]
+      "tags": ["transfer", "uc", "community-college"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "UCLA TAP page; students join their community college's honors/scholars program."
+      }
     },
     {
       "slug": "uc-transfer-application",
@@ -596,13 +666,18 @@
       "org": "University of California",
       "pillar": "cc_adtp_transfer",
       "kind": "deadline_page",
-      "officialUrl": null,
+      "officialUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/",
       "findHint": "UC admissions applying as a transfer student deadlines Transfer Academic Update",
       "ccFriendly": true,
       "expectedF1": null,
       "researchNotes": "Application window Oct 1–Dec 1; Transfer Academic Update due Jan 31.",
       "researchQuote": null,
-      "tags": ["transfer", "uc", "deadlines"]
+      "tags": ["transfer", "uc", "deadlines"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "accepted",
+        "note": "UC Admissions transfer page; gives the Fall 2027 filing period as October 1 to November 30 (the research notes' Dec 1 is out of date)."
+      }
     },
     {
       "slug": "iowa-state-adtp",
@@ -610,13 +685,18 @@
       "org": "Iowa State University",
       "pillar": "cc_adtp_transfer",
       "kind": "scholarship",
-      "officialUrl": null,
+      "officialUrl": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program",
       "findHint": "Iowa State University American Degree Transfer Program Malaysia",
       "ccFriendly": null,
       "expectedF1": "open",
       "researchNotes": "Names INTI, MCKL, Sunway and Taylor's with downloadable agreements; an automatic $4,000/yr award (up to 3 years) with a 3.00+ transfer GPA from Fall 2026; an extra $2,000/yr for LAS/CS majors. An award for international transfers, so expected open; confirm the wording.",
       "researchQuote": null,
-      "tags": ["adtp", "scholarship", "malaysia"]
+      "tags": ["adtp", "scholarship", "malaysia"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "Iowa State's ADTP page; the award is for students assessed international tuition."
+      }
     },
     {
       "slug": "sunway-asu-pathway",
@@ -638,13 +718,18 @@
       "org": "New York University",
       "pillar": "cc_adtp_transfer",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://www.sps.nyu.edu/join/undergraduate-admissions/tuition-and-financial-aid/daus-scholarships.html",
       "findHint": "NYU Division of Applied Undergraduate Studies community college transfer CCTOP scholarship",
       "ccFriendly": true,
-      "expectedF1": null,
+      "expectedF1": "restricted",
       "researchNotes": "No SAT/ACT; up to 80 transfer credits; CCTOP scholarship up to $7,500/yr for community college transfers. Verify all three.",
       "researchQuote": null,
-      "tags": ["transfer", "community-college", "scholarship"]
+      "tags": ["transfer", "community-college", "scholarship"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "confirmed",
+        "note": "NYU SPS DAUS scholarships page; CCTOP requires US citizenship or permanent residency and FAFSA eligibility."
+      }
     },
     {
       "slug": "columbia-gs",
@@ -666,13 +751,18 @@
       "org": "Cornell University",
       "pillar": "cc_adtp_transfer",
       "kind": "program",
-      "officialUrl": null,
+      "officialUrl": "https://as.cornell.edu/admissions/admissions-requirements-and-process",
       "findHint": "Cornell Transfer Option guaranteed transfer sophomore",
       "ccFriendly": null,
       "expectedF1": null,
       "researchNotes": "Guarantees some first-year applicants a sophomore place after a year elsewhere if conditions are met.",
       "researchQuote": null,
-      "tags": ["transfer"]
+      "tags": ["transfer"],
+      "urlCheck": {
+        "checkedAt": "2026-12-21",
+        "status": "accepted",
+        "note": "Cornell Arts and Sciences admissions page that describes the Transfer Option; no citizenship wording found."
+      }
     }
   ]
 }

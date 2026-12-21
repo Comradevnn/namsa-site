@@ -1,0 +1,27 @@
+{
+  "slug": "ucla-tap",
+  "name": "Transfer Alliance Program (TAP)",
+  "org": "UCLA",
+  "pillar": "cc_adtp_transfer",
+  "kind": "program",
+  "officialUrl": "https://tap.ucla.edu/about-tap-transfer-and-admission",
+  "summary": "Transfer Alliance Program (TAP), run by UCLA.",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "transfer",
+    "uc",
+    "community-college"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Priority consideration through partner community college honors programs; reported two-year minimum at community college. Verify.",
+    "researchQuote": null,
+    "findHint": "UCLA Transfer Alliance Program TAP honors community college"
+  }
+}

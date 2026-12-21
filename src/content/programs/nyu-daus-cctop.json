@@ -1,0 +1,27 @@
+{
+  "slug": "nyu-daus-cctop",
+  "name": "NYU DAUS and the CCTOP scholarship",
+  "org": "New York University",
+  "pillar": "cc_adtp_transfer",
+  "kind": "program",
+  "officialUrl": "https://www.sps.nyu.edu/join/undergraduate-admissions/tuition-and-financial-aid/daus-scholarships.html",
+  "summary": "NYU DAUS and the CCTOP scholarship, run by New York University.",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "transfer",
+    "community-college",
+    "scholarship"
+  ],
+  "seedMeta": {
+    "expectedF1": "restricted",
+    "researchNotes": "No SAT/ACT; up to 80 transfer credits; CCTOP scholarship up to $7,500/yr for community college transfers. Verify all three.",
+    "researchQuote": null,
+    "findHint": "NYU Division of Applied Undergraduate Studies community college transfer CCTOP scholarship"
+  }
+}

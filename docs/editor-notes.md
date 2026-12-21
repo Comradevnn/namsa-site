@@ -102,6 +102,12 @@ Both pages now put what students at any US college can apply to first, and label
 - 2026-12-21 · undergraduate-research · https://cra.org/cra-wp/dreu/ · changed · DREU encourages community college and four-year college students
 - 2026-12-21 · undergraduate-research · structure · changed · programs grouped as open to international students, US citizens and permanent residents only, and community college students only; the intro no longer says programs are built for international students
 
+### Official URLs for the seed programs (M2.2 slice 1, 2026-12-21)
+The 18 seed programs without an official URL were looked up from their `findHint`. Each URL is a page on the running organisation's own site; the outcome is also in each program's `urlCheck` in `data/seed/programs.seed.json`.
+- Set and seeded as drafts (13): mayo-surf, rockefeller-surf, csuf-ure, reccs-colorado, uncw-ccure, stanford-foothill-summer, ucla-cccp, uc-tag, ucla-tap, uc-transfer-application, iowa-state-adtp, nyu-daus-cctop, cornell-transfer-option.
+- Left out (5): janelia-usp (Janelia says the program was not run in Summer 2023), leadership-alliance-sreip (no SR-EIP page with eligibility found), berkeley-tte (on indefinite hiatus), cornell-cu-research-transfer (no page found; the likely successor's site did not resolve), aifs-forum-ccas (only a press release found).
+- Worth knowing for review: UC's Fall 2027 transfer filing period is October 1 to November 30; NYU's CCTOP scholarship is for US citizens and permanent residents; UCLA CCCP excludes students on an F-1 or other US visa.
+
 ### Link-checker notes
 Sites that block bots; exclusion candidates for M4.3:
 - ecfr.gov

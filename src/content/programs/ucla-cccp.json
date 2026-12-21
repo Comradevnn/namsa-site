@@ -1,0 +1,26 @@
+{
+  "slug": "ucla-cccp",
+  "name": "Center for Community College Partnerships (CCCP) summer programs",
+  "org": "UCLA",
+  "pillar": "summer",
+  "kind": "program_family",
+  "officialUrl": "https://cccp.ucla.edu/?p=141",
+  "summary": "Center for Community College Partnerships (CCCP) summer programs, run by UCLA.",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "summer",
+    "community-college"
+  ],
+  "seedMeta": {
+    "expectedF1": "restricted",
+    "researchNotes": "11 programs from one day to six weeks, including residential summer programs for community college students aiming for UCLA or UC.",
+    "researchQuote": null,
+    "findHint": "UCLA Center for Community College Partnerships CCCP summer programs"
+  }
+}

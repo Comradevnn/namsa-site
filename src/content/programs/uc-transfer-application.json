@@ -1,0 +1,27 @@
+{
+  "slug": "uc-transfer-application",
+  "name": "UC application for transfer students: key dates",
+  "org": "University of California",
+  "pillar": "cc_adtp_transfer",
+  "kind": "deadline_page",
+  "officialUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/",
+  "summary": "UC application for transfer students: key dates, run by University of California.",
+  "ccFriendly": true,
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "transfer",
+    "uc",
+    "deadlines"
+  ],
+  "seedMeta": {
+    "expectedF1": null,
+    "researchNotes": "Application window Oct 1–Dec 1; Transfer Academic Update due Jan 31.",
+    "researchQuote": null,
+    "findHint": "UC admissions applying as a transfer student deadlines Transfer Academic Update"
+  }
+}

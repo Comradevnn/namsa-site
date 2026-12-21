@@ -1,0 +1,26 @@
+{
+  "slug": "mayo-surf",
+  "name": "Summer Undergraduate Research Fellowship (SURF)",
+  "org": "Mayo Clinic College of Medicine and Science",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process",
+  "summary": "Summer Undergraduate Research Fellowship (SURF), run by Mayo Clinic College of Medicine and Science.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "paid",
+    "summer",
+    "biomedical"
+  ],
+  "seedMeta": {
+    "expectedF1": "open",
+    "researchNotes": "Biomedical summer research. Check the eligibility statement.",
+    "researchQuote": null,
+    "findHint": "Mayo Clinic Graduate School SURF summer undergraduate research fellowship"
+  }
+}

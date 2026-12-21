@@ -1,0 +1,26 @@
+{
+  "slug": "rockefeller-surf",
+  "name": "Summer Undergraduate Research Fellowship (SURF)",
+  "org": "The Rockefeller University",
+  "pillar": "research",
+  "kind": "program",
+  "officialUrl": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
+  "summary": "Summer Undergraduate Research Fellowship (SURF), run by The Rockefeller University.",
+  "deadlines": [],
+  "applicationStatus": "unknown",
+  "f1": {
+    "label": "unclear"
+  },
+  "status": "draft",
+  "tags": [
+    "paid",
+    "summer",
+    "biomedical"
+  ],
+  "seedMeta": {
+    "expectedF1": "open",
+    "researchNotes": "Biomedical summer research. Check the eligibility statement.",
+    "researchQuote": null,
+    "findHint": "Rockefeller University SURF summer undergraduate research fellowship"
+  }
+}
