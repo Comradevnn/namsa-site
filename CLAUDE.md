@@ -24,6 +24,7 @@ Read `HANDOFF.md` (the spec), `PROGRESS.md` (the task board) and `PLACEHOLDERS.m
 
 ## Commands (keep this list current)
 - `npm run dev` / `npm run build` / `npm run preview`
+- `npm run dev:fixtures`: the dev server with made-up programs, to see the filled programs directory (never used by a build)
 - `npm run check`: typecheck, lint, unit tests, zod validation of all content
 - `npm run e2e`: Playwright and axe against the built site
 - `npm run seed`: split `data/seed/*.json` into content files (drafts only)
