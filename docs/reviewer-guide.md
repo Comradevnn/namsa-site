@@ -7,7 +7,7 @@ A bot reads official pages and suggests changes. A suggestion is a "pull request
 ## Review a pull request
 
 1. Open the repository on GitHub and click **Pull requests**.
-2. Open `bot/programs` (weekly) or `bot/policy` (daily). No pull request means nothing to review.
+2. Open **Review program changes** (updated weekly) or **Review policy changes** (updated daily). If there is neither, look under **Issues** for the same titles: the bot opens an issue with a link when GitHub does not let it open the pull request. If that is missing too, there is nothing to review.
 3. For each item, open the official page from the link.
 4. Find each quote on that page and compare it word for word.
 5. Check the facts in the Before and After table against the quote.
@@ -15,7 +15,7 @@ A bot reads official pages and suggests changes. A suggestion is a "pull request
 7. Open any page listed under **Manual checks needed** yourself.
 8. When every item is checked, fixed or left out, click **Merge pull request**, then **Confirm merge**.
 
-**Finish before the next run.** The bot rebuilds its pull request from `main` every time it runs, so your unmerged edits may be replaced. If you cannot finish, leave out what you have not checked (below) and merge the rest, or copy your edited text somewhere safe.
+**The bot and your edits.** Until someone edits a file in the pull request, every run rebuilds it, and your ticks go with the old version. After the first edit, the bot leaves that pull request alone until you merge or close it. Then run the check by hand (last section) to pick up anything new.
 
 ## What the flags mean
 

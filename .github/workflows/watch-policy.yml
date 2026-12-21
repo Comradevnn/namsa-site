@@ -1,0 +1,38 @@
+# Reads the Federal Register and the official policy pages, then proposes what changed on the branch bot/policy.
+name: Watch policy
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+# The two bot runs share one state file, so they never run at the same time.
+concurrency:
+  group: bot-run
+  cancel-in-progress: false
+
+jobs:
+  policy:
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    uses: ./.github/workflows/bot-run.yml
+    with:
+      stream: policy
+      title: Review policy changes
+
+  # GitHub switches off schedules after 60 days without activity in the repository.
+  keepalive:
+    permissions:
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Keep the schedules on (1st of the month)
+        run: |
+          [ "$(date -u +%d)" = 01 ] || exit 0
+          for w in check-programs.yml watch-policy.yml links.yml; do gh workflow enable "$w"; done

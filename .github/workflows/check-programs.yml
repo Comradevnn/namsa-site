@@ -1,0 +1,23 @@
+# Reads every program page and guide source, then proposes what changed on the branch bot/programs.
+name: Check programs
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+# The two bot runs share one state file, so they never run at the same time.
+concurrency:
+  group: bot-run
+  cancel-in-progress: false
+
+jobs:
+  programs:
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    uses: ./.github/workflows/bot-run.yml
+    with:
+      stream: programs
+      title: Review program changes

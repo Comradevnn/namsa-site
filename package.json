@@ -54,6 +54,7 @@
     "check:programs": "tsx pipeline/cli.ts programs",
     "watch:policy": "tsx pipeline/cli.ts policy",
     "eval:rules": "tsx pipeline/eval.ts",
+    "links": "node scripts/links.mjs",
     "new:program": "tsx scripts/new-program.ts"
   }
 }

@@ -22,7 +22,7 @@ flowchart LR
 2. It keeps only the sentences that matter (the evidence) and hashes them.
 3. If the hash matches what a volunteer approved, only the check date moves.
 4. If it differs, rules (no paid service and no language model) propose new facts, each with a verbatim quote.
-5. The proposal goes into a pull request. Merging it is the approval.
+5. The proposal is tested as if it were merged (schemas, unit tests and a full build), then goes into a pull request. Merging it is the approval.
 6. The build reads the approved content and the machine state, and applies the display rule.
 
 ## What lives where
@@ -59,12 +59,16 @@ Only published items are shown, and each one shows its source link. The first ma
 | Where | How |
 |---|---|
 | `data/state/` and `digests/` | Committed straight to `main` |
-| Everything else, including `src/content/` and `data/reviewed/` | Only through a pull request that a person merges |
+| Programs, policy items and updates in `src/content/`, and `data/reviewed/` | Only through a pull request that a person merges |
+| Anything else | Never |
+
+Each run has two jobs. The first reads the pages and runs all the code, with a token that can only read. The second can write, but runs no npm package and reads no web page; it only copies the files listed above.
 
 ## Hosting and schedules
 
 - Vercel builds and publishes every push to `main`.
-- GitHub Actions runs the scheduled checks: programs weekly, policy daily.
+- Vercel does not build the bot's branches, so a proposal nobody has approved never gets a web address.
+- GitHub Actions runs the scheduled checks: programs weekly, policy daily, links weekly. A broken link opens the issue "Broken links".
 - The daily state commit also triggers a build, which refreshes hints such as "in 12 days".
 
 ## Why it costs nothing

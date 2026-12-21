@@ -9,6 +9,7 @@ describe("site config", () => {
   beforeEach(() => {
     for (const k of [
       "GITHUB_REPOSITORY",
+      "GITHUB_ACTIONS",
       "SITE_URL",
       "BASE_PATH",
       "ASSIST_PROVIDER",
@@ -62,6 +63,14 @@ describe("site config", () => {
     expect(botUserAgent).toBe(
       "NAMSA-ResourceHub-Bot/1.0 (+https://hub.example/resources/about/#bot)",
     );
+  });
+  it("points the bot at a page that exists when it runs in GitHub Actions", async () => {
+    vi.stubEnv("GITHUB_ACTIONS", "true");
+    vi.stubEnv("GITHUB_REPOSITORY", "Acme/hub");
+    vi.stubEnv("SITE_URL", ""); // what an unset repository variable looks like
+    expect((await load()).botUserAgent).toBe("NAMSA-ResourceHub-Bot/1.0 (+https://github.com/Acme/hub)");
+    vi.stubEnv("SITE_URL", "https://x.org");
+    expect((await load()).botUserAgent).toBe("NAMSA-ResourceHub-Bot/1.0 (+https://x.org/resources/about/#bot)");
   });
   it("lets SITE_URL and BASE_PATH win over Vercel's own values", async () => {
     vi.stubEnv("VERCEL", "1");

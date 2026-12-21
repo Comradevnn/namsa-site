@@ -46,11 +46,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [ ] M3.8 **reviewer** pass on M3
 
 ### M4: Workflows
-- [ ] M4.1 `check-programs.yml`: state-only commit and deploy dispatch, or a rolling PR via `peter-evans/create-pull-request` on `bot/programs`, with an issue fallback (§4, §7.5)
-- [ ] M4.2 `watch-policy.yml`: Federal Register and trackers, rolling PR `bot/policy`, monthly keepalive (§7.6)
-- [ ] M4.3 `links.yml`: lychee, then open or update a "Broken links" issue (§7.7)
-- [ ] M4.4 `deploy.yml`: Pages deploy on push, dispatch and daily (§14)
-- [ ] M4.5 Permissions audit, actions pinned to SHAs, job summaries and `runs.json` (§7.9, §13)
+- [x] M4.1 `check-programs.yml`: state-only commit and deploy dispatch, or a rolling PR via `peter-evans/create-pull-request` on `bot/programs`, with an issue fallback (§4, §7.5)
+- [x] M4.2 `watch-policy.yml`: Federal Register and trackers, rolling PR `bot/policy`, monthly keepalive (§7.6)
+- [x] M4.3 `links.yml`: lychee, then open or update a "Broken links" issue (§7.7)
+- [x] M4.4 Hosting is Vercel, so there is no `deploy.yml`: `vercel.json` builds every push to `main`, the daily state commit is the daily rebuild, and the bot's branches are not built
+- [x] M4.5 Permissions audit, actions pinned to SHAs, job summaries and `runs.json` (§7.9, §13)
 
 ### M5: Review tooling and docs
 - [x] M5.1 `docs/reviewer-guide.md` (§9) and `src/content/programs/_template.json`
@@ -122,6 +122,12 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **The bot keeps what a volunteer approved** while its quote is still on the page and the page still says the same; it proposes a replacement only when one of those stops being true.
 - 2026-12-21: **Classifier caution beyond §7.4:** non-discrimination notices never count as "open"; a citizenship limit on funding alone gives "check with program", not "restricted"; "open to all students" and "from around the world" are weak hints that never publish a draft by themselves; a page that says both things shows the limiting sentence. "Unclear" is used whenever a sentence doesn't state the rule.
 - 2026-12-21: **Fixtures are reduced pages:** only the sentences the pipeline reads, with the address and the day they were read, because full page text is never committed (§7.2). Each gives the same label as the full page did.
+
+- 2026-12-21: **Two jobs per bot run.** One reads the web and runs npm code with a read-only token and tests the proposal as if it were merged; the other has write access and only copies `data/state/`, `digests/` and the four proposal folders. Both streams share `bot-run.yml` and one queue, because they share one state file.
+- 2026-12-21: **The bot leaves a pull request alone once a person has edited it,** until it is merged or closed. It also makes no proposal when the content on `main` changed during the run.
+- 2026-12-21: **Bot branches get no Vercel preview** (`git.deploymentEnabled` in `vercel.json`): a preview would show unapproved facts at a public address.
+- 2026-12-21: **Links:** 403 and 429 count as "no robots", not as broken; sites known to block or hang are listed in `lychee.toml`. lychee doesn't read robots.txt, so it makes one request per address a week, one at a time per site. `npm run links` needs lychee installed, because it isn't an npm package.
+- 2026-12-21: **Schedules are not on yet.** The workflows start by hand until the final review (M7.2) is done and its findings fixed.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

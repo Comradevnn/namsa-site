@@ -7,8 +7,8 @@ const slug = env.GITHUB_REPOSITORY ?? (vercelRepo || "OWNER/namsa-site");
 const [owner = "OWNER", repo = "namsa-site"] = slug.split("/");
 
 const host = env.VERCEL_PROJECT_PRODUCTION_URL || `${owner.toLowerCase()}.github.io/${repo}`;
-const siteUrl = (env.SITE_URL ?? `https://${host}/`).replace(/\/*$/, "/"); // PLACEHOLDER: site-url
-const basePath = env.BASE_PATH ?? (env.VERCEL ? "/" : `/${repo}/`); // PLACEHOLDER: site-url
+const siteUrl = (env.SITE_URL || `https://${host}/`).replace(/\/*$/, "/"); // PLACEHOLDER: site-url
+const basePath = env.BASE_PATH || (env.VERCEL ? "/" : `/${repo}/`); // PLACEHOLDER: site-url
 const contactEmail = "namsaofficial@gmail.com"; // PLACEHOLDER: contact-email
 const mainSiteUrl = "https://www.mynamsa.org"; // PLACEHOLDER: main-site-nav
 
@@ -58,4 +58,7 @@ export const site = {
   essays: "generic", // PLACEHOLDER: essays
 };
 
-export const botUserAgent = `NAMSA-ResourceHub-Bot/1.0 (+${siteUrl}resources/about/#bot)`;
+// In GitHub Actions the site's own address is known only once the repository variable SITE_URL is set; until
+// then the bot points to the repository, which exists.
+const botPage = env.GITHUB_ACTIONS && !env.SITE_URL ? `https://github.com/${slug}` : `${siteUrl}resources/about/#bot`;
+export const botUserAgent = `NAMSA-ResourceHub-Bot/1.0 (+${botPage})`;

@@ -1,0 +1,126 @@
+# One run of the bot, shared by check-programs.yml and watch-policy.yml.
+#   read:    reads the official pages with a read-only token and checks that its proposal is valid and builds.
+#   publish: the only job that can write. It runs no npm package and reads no web page; it commits the bot's
+#            memory (data/state, digests) to main and puts everything else in a pull request for a volunteer.
+name: Bot run
+
+on:
+  workflow_call:
+    inputs:
+      stream:
+        description: programs or policy
+        required: true
+        type: string
+      title:
+        description: Title of the pull request
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  read:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      STREAM: ${{ inputs.stream }}
+      SITE_URL: ${{ vars.SITE_URL }}
+    outputs:
+      sha: ${{ steps.base.outputs.sha }}
+      valid: ${{ steps.validate.outputs.valid }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The tip of main, not the commit that queued this run: the run before it may have changed the state.
+          ref: main
+          persist-credentials: false
+      - id: base
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install a browser, only if a page needs one
+        run: |
+          if grep -q '"fetcher": "browser"' data/state/checks.json; then npx playwright install --with-deps chromium; fi
+      - name: Read the official pages
+        run: npx tsx pipeline/cli.ts "$STREAM"
+      - name: Pack the results
+        run: |
+          mkdir -p "$RUNNER_TEMP/run/files"
+          cp -R data/state "$RUNNER_TEMP/run/"
+          if [ -d digests ]; then cp -R digests "$RUNNER_TEMP/run/"; fi
+          if [ -d "data/proposals/$STREAM/files" ]; then cp -R "data/proposals/$STREAM/." "$RUNNER_TEMP/run/"; fi
+      - name: Check the proposal as if it were merged
+        id: validate
+        continue-on-error: true
+        run: |
+          cp -R "$RUNNER_TEMP/run/files/." .
+          npm run validate
+          npm test
+          npm run build
+          echo "valid=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: bot-run
+          path: ${{ runner.temp }}/run
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    needs: read
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      STREAM: ${{ inputs.stream }}
+      TITLE: ${{ inputs.title }}
+      BRANCH: bot/${{ inputs.stream }}
+      CHECKED_SHA: ${{ needs.read.outputs.sha }}
+      VALID: ${{ needs.read.outputs.valid }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: bot-run
+          path: ${{ runner.temp }}/run
+      - name: Commit the state and digest to main
+        run: bash .github/scripts/commit-state.sh
+      - name: Prepare the pull request
+        id: prepare
+        run: bash .github/scripts/prepare-proposal.sh
+      - name: Open, update or close the pull request
+        id: pr
+        if: steps.prepare.outputs.go == 'true'
+        continue-on-error: true
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          base: main
+          branch: bot/${{ inputs.stream }}
+          delete-branch: true
+          title: ${{ inputs.title }}
+          commit-message: ${{ inputs.title }}
+          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          committer: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          body-path: ${{ runner.temp }}/run/pr-body.md
+          add-paths: ${{ steps.prepare.outputs.paths }}
+      - name: Tell the reviewers another way if GitHub refused the pull request
+        if: steps.prepare.outputs.go == 'true'
+        env:
+          OUTCOME: ${{ steps.pr.outcome }}
+          PR_URL: ${{ steps.pr.outputs.pull-request-url }}
+        run: bash .github/scripts/after-pull-request.sh
+      - name: Fail if the proposal was not valid
+        if: env.VALID != 'true'
+        run: |
+          echo "::error::The proposal failed validation, the tests or the build, so no pull request was made. See the job 'read'."
+          exit 1

@@ -7,6 +7,7 @@ import {
   linkCategorySchema,
   policySchema,
   programSchema,
+  reviewedSourceSchema,
   runsFileSchema,
   sourceSchema,
   updateSchema,
@@ -97,6 +98,13 @@ export function validateContent(root: string = process.cwd()): ValidationResult 
     if (data === undefined) continue;
     counts[name] = Array.isArray(data) ? data.length : Object.keys(data as object).length;
     check(schema, data, `data/state/${name}.json`, errors);
+  }
+
+  for (const file of jsonFiles(join(root, "data", "reviewed"))) {
+    const data = readJson(file, errors);
+    if (data === undefined) continue;
+    counts.reviewed = (counts.reviewed ?? 0) + 1;
+    check(reviewedSourceSchema, data, `data/reviewed/${basename(file)}`, errors);
   }
 
   return { counts, errors };

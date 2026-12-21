@@ -1,0 +1,62 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { describe, expect, it } from "vitest";
+
+// The rules every workflow has to keep (HANDOFF §13). Read as text on purpose: a rule that needs a YAML
+// parser to be seen is a rule a reviewer would miss.
+const dir = ".github/workflows";
+const workflows = readdirSync(dir).map((name) => ({ name, text: readFileSync(join(dir, name), "utf8") }));
+
+/** Each job's name and its lines. Jobs are the two-space keys under `jobs:`. */
+function jobs(text: string): { name: string; body: string }[] {
+  const block = text.slice(text.indexOf("\njobs:\n") + 7);
+  return block
+    .split(/^(?= {2}[\w-]+:$)/m)
+    .map((part) => ({ name: /^ {2}([\w-]+):$/m.exec(part)?.[1] ?? "", body: part }))
+    .filter((j) => j.name !== "");
+}
+const writes = (body: string) => [...body.matchAll(/^ {6}([\w-]+): write$/gm)].map((m) => m[1]).sort();
+
+describe.each(workflows)("$name", ({ name, text }) => {
+  it("pins every third-party action to a full commit", () => {
+    const uses = [...text.matchAll(/uses: (\S+)/g)].map((m) => m[1]!).filter((u) => !u.startsWith("./"));
+    for (const u of uses) expect(u).toMatch(/^[\w.-]+\/[\w./-]+@[0-9a-f]{40}$/);
+  });
+
+  it("starts from no more than read access, and every job says what it needs", () => {
+    expect(text).toMatch(/^permissions:(?: \{\}|\n {2}contents: read)$/m);
+    expect(jobs(text).length).toBeGreaterThan(0);
+    for (const job of jobs(text)) expect(job.body, job.name).toMatch(/^ {4}permissions:\n(?: {6}[\w-]+: (?:read|write)\n)+/m);
+  });
+
+  it("uses no secret and never runs a pull request's code with write access", () => {
+    expect(text).not.toMatch(/secrets\.|secrets: inherit|pull_request_target|workflow_run|write-all/);
+    if (/^ {2}pull_request:/m.test(text)) expect(text).not.toMatch(/: write$/m);
+  });
+
+  it("passes values to scripts through the environment, not by pasting them in", () => {
+    const scripts = text.split(/^(?=\s+(?:- )?run: )/m).slice(1).map((s) => {
+      const indent = /^\s*/.exec(s)![0].length;
+      const lines = s.split("\n");
+      const end = lines.findIndex((l, i) => i > 0 && l.trim() !== "" && l.search(/\S/) <= indent);
+      return lines.slice(0, end === -1 ? undefined : end).join("\n");
+    });
+    for (const s of scripts) expect(s).not.toContain("${{");
+  });
+
+  it("gives write access only to jobs that run none of our npm packages", () => {
+    for (const job of jobs(text)) if (writes(job.body).length > 0) expect(job.body, `${name}: ${job.name}`).not.toMatch(/\bnpm |\bnpx |setup-node/);
+  });
+});
+
+it("gives each job only the write access it uses", () => {
+  const granted = Object.fromEntries(workflows.flatMap(({ name, text }) => jobs(text).map((j) => [`${name}/${j.name}`, writes(j.body)])).filter(([, w]) => w!.length > 0));
+  const bot = ["contents", "issues", "pull-requests"];
+  expect(granted).toEqual({
+    "bot-run.yml/publish": bot,
+    "check-programs.yml/programs": bot,
+    "watch-policy.yml/policy": bot,
+    "watch-policy.yml/keepalive": ["actions"],
+    "links.yml/report": ["issues"],
+  });
+});

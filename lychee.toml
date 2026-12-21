@@ -1,0 +1,26 @@
+# Link checks: .github/workflows/links.yml and `npm run links`.
+
+# One request at a time and at least a second apart for each site, like the rest of the bot.
+user_agent = "NAMSA-ResourceHub-Bot/1.0 (+https://github.com/Comradevnn/namsa-site)" # PLACEHOLDER: github-owner
+max_concurrency = 8
+host_concurrency = 1
+host_request_interval = "1s"
+timeout = 20
+max_retries = 1
+retry_wait_time = 5
+
+# 403 and 429 mean "no robots" or "too fast", not "gone".
+accept = ["200..=299", "403", "429"]
+index_files = ["index.html"]
+no_progress = true
+
+exclude = [
+  '^https?://hub\.invalid',              # our own full addresses; the same pages are checked as files
+  '^https?://([^/]+\.)?example\.(org|com)', # the program template
+  # Sites that refuse robots or hang, checked by hand (docs/editor-notes.md):
+  '^https?://([^/]+\.)?ecfr\.gov',
+  '^https?://my\.usembassy\.gov',
+  '^https?://travel\.state\.gov',
+  '^https?://([^/]+\.)?transferology\.com',
+  '^https?://([^/]+\.)?calstate\.edu',
+]
