@@ -1,0 +1,58 @@
+---
+// The six immigration guides, in order: title (link) and description.
+import { getCollection } from "astro:content";
+import Icon from "./Icon.astro";
+import { withBase } from "../lib/paths";
+
+interface Props {
+  /** A guide slug to leave out, such as the page being read. */
+  exclude?: string;
+}
+const { exclude } = Astro.props;
+const guides = (await getCollection("pages"))
+  .filter((e) => /pages[\\/]immigration[\\/]/.test(e.filePath ?? "") && e.data.slug !== "immigration" && e.data.slug !== exclude)
+  .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99));
+---
+
+<ul class="guides">
+  {
+    guides.map((g) => (
+      <li>
+        <a class="title" href={withBase(`/resources/immigration/${g.data.slug}/`)}>
+          {g.data.title}
+          <Icon name="arrow-right" size={18} />
+        </a>
+        <p>{g.data.description}</p>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .guides {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--rule);
+  }
+  li {
+    padding: var(--s-4) 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .title {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-2);
+    font-weight: 700;
+    font-size: var(--fs-md);
+    line-height: 1.25;
+  }
+  .title:hover {
+    color: var(--cover);
+  }
+  p {
+    margin: var(--s-1) 0 0;
+    font-size: 1rem;
+    color: var(--ink-2);
+  }
+</style>

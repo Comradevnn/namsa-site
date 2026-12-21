@@ -1,0 +1,59 @@
+---
+// The immigration landing: the page copy section by section, with the live tracker under "What's changing"
+// and the official-links directory under "Official sources", where the copy says they are (HANDOFF §8).
+import { getEntry } from "astro:content";
+import DocLayout from "../../../layouts/DocLayout.astro";
+import ImmigrationBanner from "../../../components/ImmigrationBanner.astro";
+import LinksDirectory from "../../../components/LinksDirectory.astro";
+import { renderMarkdown, splitSections } from "../../../lib/markdown-sections";
+
+const entry = await getEntry("pages", "immigration");
+if (!entry) throw new Error("src/content/pages/immigration/index.md is missing");
+const { intro, sections } = splitSections(entry.body ?? "");
+const introHtml = await renderMarkdown(intro);
+const parts = await Promise.all(
+  sections.map(async (s) => ({ ...s, html: await renderMarkdown(s.markdown) })),
+);
+for (const needed of ["What's changing", "Official sources"]) {
+  if (!parts.some((p) => p.heading === needed))
+    throw new Error(`immigration/index.md has no "## ${needed}" section`);
+}
+const headings = parts.map((p) => ({ depth: 2, slug: p.id, text: p.heading }));
+---
+
+<DocLayout {...entry.data} headings={headings} current="/resources/immigration/">
+  <ImmigrationBanner slot="banner" />
+  <h1>{entry.data.title}</h1>
+  <Fragment set:html={introHtml} />
+  {parts.map((p) => (
+    <section aria-labelledby={p.id}>
+      <h2 id={p.id}>{p.heading}</h2>
+      {p.heading === "Official sources" && <LinksDirectory />}
+      <Fragment set:html={p.html} />
+      {p.heading === "What's changing" && (
+        <div class="tracker">
+          <h3 id="policy-tracker">Policy tracker</h3>
+          <p>
+            No policy items are published yet. Each one appears here after a NAMSA volunteer has
+            checked it against its official sources.
+          </p>
+        </div>
+      )}
+    </section>
+  ))}
+</DocLayout>
+
+<style>
+  .tracker {
+    margin-top: var(--s-4);
+    padding: var(--s-4) var(--s-5);
+    border: 1.5px dotted var(--rule-strong);
+    border-radius: 12px;
+  }
+  .tracker h3 {
+    margin-top: 0;
+  }
+  .tracker p {
+    margin-bottom: 0;
+  }
+</style>

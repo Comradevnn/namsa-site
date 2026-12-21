@@ -1,0 +1,26 @@
+---
+import { getCollection, render } from "astro:content";
+import DocLayout from "../../../layouts/DocLayout.astro";
+import ImmigrationBanner from "../../../components/ImmigrationBanner.astro";
+import GuideList from "../../../components/GuideList.astro";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("pages");
+  return pages
+    .filter((e) => /pages[\\/]immigration[\\/]/.test(e.filePath ?? "") && e.data.slug !== "immigration")
+    .map((entry) => ({ params: { guide: entry.data.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+const extraHeadings = [{ slug: "more-guides", text: "More guides" }];
+---
+
+<DocLayout {...entry.data} headings={headings} extraHeadings={extraHeadings} current="/resources/immigration/">
+  <ImmigrationBanner slot="banner" />
+  <Content />
+  <section slot="after" aria-labelledby="more-guides" class="after-section">
+    <h2 id="more-guides">More guides</h2>
+    <GuideList exclude={entry.data.slug} />
+  </section>
+</DocLayout>

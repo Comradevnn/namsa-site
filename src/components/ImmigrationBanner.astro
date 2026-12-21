@@ -1,0 +1,38 @@
+---
+// HANDOFF §8: on every /resources/immigration/ page. Exact wording.
+import Icon from "./Icon.astro";
+---
+
+<div class="banner" role="note" aria-label="About this section">
+  <Icon name="info" size={26} />
+  <p>
+    This hub doesn't answer questions about your own immigration status. Your school's international student office
+    (your DSO) is the authority on your SEVIS record. Talk to them before you act.
+  </p>
+</div>
+
+<style>
+  .banner {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--s-4);
+    margin: var(--s-5) 0 var(--s-6);
+    padding: var(--s-4) var(--s-5);
+    background: var(--cover-tint);
+    border: 1.5px solid var(--cover);
+    border-radius: var(--radius);
+    color: var(--ink);
+  }
+  .banner :global(svg) {
+    flex: none;
+    margin-top: 2px;
+    color: var(--cover);
+  }
+  p {
+    margin: 0;
+    font-size: 1.0625rem;
+    font-weight: 560;
+    line-height: 1.5;
+    max-width: 80ch;
+  }
+</style>

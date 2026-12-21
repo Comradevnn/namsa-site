@@ -21,7 +21,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M1.3 Root placeholder `/` and hub home `/resources/` (static parts) (this commit; shared date helpers, Markdown section helpers, header nav fallback, component render tests)
 - [ ] M1.4 Six pathway pages
 - [ ] M1.4b Summer Programs and Undergraduate Research read as options for students at any US school: what anyone can apply to comes first, what is for community college students only is labelled so. Every program named is confirmed at its official page; nothing is added that is not.
-- [~] claimed: Claude Code 2026-12-21 · M1.5 Immigration landing (banner, guide cards, links directory) and six guides
+- [x] M1.5 Immigration landing (banner, guide cards, links directory) and six guides (this commit; shared reading layout `DocLayout` with contents, checked state and sources; callouts) — M1.3 was 4b9f914
 - [ ] M1.6 About (`#bot`, privacy, report a problem), Subscribe (static parts), 404, sitemap, robots.txt, meta/OG
 - [ ] M1.7 Pagefind; a11y and Lighthouse pass; **reviewer** pass on M0–M1
 

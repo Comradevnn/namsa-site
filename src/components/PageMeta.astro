@@ -1,0 +1,68 @@
+---
+// The checked state beside a page's title (HANDOFF §12): checked date, updated date, and a plain
+// "due for a re-check" notice. Every state is an icon plus words, never colour alone.
+import Icon from "./Icon.astro";
+import type { Freshness } from "../lib/freshness";
+
+interface Props {
+  freshness: Freshness;
+}
+const { freshness } = Astro.props;
+const checkedLabel = "Checked";
+const checkedDate = freshness.checkedText.replace(/^Checked /, "");
+const updatedDate = freshness.updatedText?.replace(/^Updated /, "");
+---
+
+<div class="page-meta">
+  <p class="line">
+    <Icon name="check" size={18} />
+    <span>{checkedLabel} <time class="mono" datetime={freshness.checkedIso}>{checkedDate}</time></span>
+  </p>
+  {
+    updatedDate && (
+      <p class="line">
+        <Icon name="calendar" size={18} />
+        <span>
+          Updated <time class="mono" datetime={freshness.updatedIso}>{updatedDate}</time>
+        </span>
+      </p>
+    )
+  }
+  {
+    freshness.dueText && (
+      <p class="line due">
+        <Icon name="alert" size={18} />
+        <span>{freshness.dueText}</span>
+      </p>
+    )
+  }
+</div>
+
+<style>
+  .page-meta {
+    font-size: var(--fs-sm);
+    line-height: 1.45;
+    color: var(--ink);
+  }
+  .line {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--s-2);
+    margin: 0 0 var(--s-2);
+  }
+  .line :global(svg) {
+    flex: none;
+    margin-top: 1px;
+    color: var(--cover);
+  }
+  .due {
+    padding: var(--s-2) var(--s-3);
+    background: var(--depends-bg);
+    color: var(--depends-fg);
+    border: 1.5px solid var(--depends-fg);
+    border-radius: 8px;
+  }
+  .due :global(svg) {
+    color: var(--depends-fg);
+  }
+</style>

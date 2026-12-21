@@ -1,0 +1,74 @@
+---
+// HANDOFF §12: sources render as a list at the bottom of a page.
+import Icon from "./Icon.astro";
+
+interface Props {
+  sources: { label: string; url: string }[];
+}
+const { sources } = Astro.props;
+const host = (u: string) => {
+  try {
+    return new URL(u).hostname.replace(/^www\./, "");
+  } catch {
+    return "";
+  }
+};
+---
+
+{
+  sources.length > 0 && (
+    <section class="sources" aria-labelledby="sources">
+      <h2 id="sources">Sources</h2>
+      <ul>
+        {sources.map((s) => (
+          <li>
+            <a href={s.url} rel="noopener noreferrer">
+              <span class="label">{s.label}</span>
+              <Icon name="external" size={16} />
+            </a>
+            <span class="host">{host(s.url)}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
+<style>
+  ul {
+    list-style: none;
+    margin: var(--s-3) 0 0;
+    padding: 0;
+    border-top: 1px solid var(--rule);
+  }
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 var(--s-4);
+    padding: var(--s-3) 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    min-width: 0;
+  }
+  a :global(svg) {
+    flex: none;
+    align-self: center;
+  }
+  .label {
+    overflow-wrap: anywhere;
+  }
+  .host {
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+    overflow-wrap: anywhere;
+  }
+</style>

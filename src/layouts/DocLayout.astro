@@ -1,0 +1,129 @@
+---
+// Read mode (the hub's guides): contents column on the left, a text column with the exercise-book
+// margin rule, and a narrow margin column with the checked state. Reused by pathway, About and Subscribe pages.
+import "../styles/prose.css";
+import BaseLayout from "./BaseLayout.astro";
+import Contents from "../components/Contents.astro";
+import PageMeta from "../components/PageMeta.astro";
+import SourcesList from "../components/SourcesList.astro";
+import { freshness } from "../lib/freshness";
+import { withBase } from "../lib/paths";
+import { isoDay } from "../lib/dates";
+
+interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+interface Props {
+  title: string;
+  description: string;
+  lastVerified: Date | string;
+  updated?: Date | string | undefined;
+  reviewEveryDays: number;
+  sources: { label: string; url: string }[];
+  contact?: string | undefined;
+  headings: Heading[];
+  /** Sections the page adds in the `after` slot, so they appear in "On this page" too. */
+  extraHeadings?: { slug: string; text: string }[];
+  current?: string;
+  /** For tests; defaults to the build day. */
+  today?: string;
+}
+const { title, description, lastVerified, updated, reviewEveryDays, sources, contact, headings, extraHeadings = [], current, today } = Astro.props;
+const fresh = freshness({ lastVerified, updated, reviewEveryDays }, today ?? isoDay(new Date()));
+const toc = [
+  ...headings.filter((h) => h.depth === 2).map((h) => ({ slug: h.slug, text: h.text })),
+  ...extraHeadings,
+  ...(sources.length > 0 ? [{ slug: "sources", text: "Sources" }] : []),
+];
+const reportHref = withBase("/resources/about/#report");
+---
+
+<BaseLayout title={title} description={description} current={current}>
+  <div class="wrap doc">
+    <slot name="banner" />
+    <div class="doc-grid">
+      <Contents items={toc} />
+      <div class="doc-flow prose reading">
+        <div class="page-meta-slot"><PageMeta freshness={fresh} /></div>
+        <slot />
+        <slot name="after" />
+        <SourcesList sources={sources} />
+        {
+          contact && (
+            <p class="contact">
+              <strong>Point of contact:</strong> {contact}
+            </p>
+          )
+        }
+        <p class="report">
+          Last checked <time class="mono" datetime={fresh.checkedIso}>{fresh.checkedText.replace(/^Checked /, "")}</time>. Spotted something wrong?{" "}
+          <a href={reportHref}>Report a problem</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<style is:global>
+  .doc {
+    padding-bottom: var(--s-8);
+  }
+  .doc-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-5);
+    align-items: start;
+  }
+  .reading {
+    position: relative;
+    max-width: calc(70ch + 28px);
+    width: 100%;
+    padding-left: 20px;
+  }
+  /* The margin rule: the guide's exercise-book line, decoration only. */
+  .reading::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--margin-red);
+  }
+  .reading .contact {
+    margin-top: var(--s-5);
+  }
+  .reading .report {
+    margin-top: var(--s-5);
+    padding-top: var(--s-4);
+    border-top: 1px solid var(--rule);
+    font-size: 1rem;
+    color: var(--ink-2);
+  }
+  @media (min-width: 960px) {
+    .doc-grid {
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: var(--s-7);
+    }
+    .reading {
+      padding-left: 28px;
+    }
+    /* Two columns at 1024; the checked state stays under the H1. */
+  }
+  @media (min-width: 1200px) {
+    .doc-grid {
+      grid-template-columns: 200px minmax(0, calc(70ch + 28px)) 190px;
+      gap: var(--s-6);
+    }
+    /* Three columns: the checked state moves into the right margin, beside the title. */
+    .reading > .page-meta-slot {
+      position: absolute;
+      top: 0.6rem;
+      left: calc(100% + var(--s-6));
+      width: 190px;
+      margin: 0;
+    }
+  }
+</style>

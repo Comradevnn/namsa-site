@@ -1,0 +1,108 @@
+---
+// "On this page": the h2 headings. A sticky column from 960px up, a closed <details> below.
+interface Props {
+  items: { slug: string; text: string }[];
+}
+const { items } = Astro.props;
+---
+
+{
+  items.length > 0 && (
+    <>
+      <nav class="contents contents-wide" aria-label="On this page">
+        <h2 class="contents-title">On this page</h2>
+        <ol>
+          {items.map((h) => (
+            <li>
+              <a href={`#${h.slug}`}>{h.text}</a>
+            </li>
+          ))}
+        </ol>
+      </nav>
+      <details class="contents contents-narrow">
+        <summary>On this page</summary>
+        <nav aria-label="On this page">
+          <ol>
+            {items.map((h) => (
+              <li>
+                <a href={`#${h.slug}`}>{h.text}</a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      </details>
+    </>
+  )
+}
+
+<style>
+  .contents-title {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-label);
+    font-weight: 750;
+    letter-spacing: 0.02em;
+  }
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    margin: 0;
+  }
+  a {
+    display: block;
+    padding: var(--s-1) 0 var(--s-1) var(--s-3);
+    border-left: 1px solid var(--rule);
+    color: var(--ink);
+    font-size: var(--fs-sm);
+    line-height: 1.35;
+    text-decoration: none;
+  }
+  a:hover {
+    color: var(--pen);
+    border-left-color: var(--pen);
+    text-decoration: underline;
+  }
+  .contents-wide {
+    position: sticky;
+    top: var(--s-5);
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+  }
+  .contents-narrow {
+    display: none;
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 8px;
+    background: var(--paper);
+  }
+  summary {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0 var(--s-4);
+    font-weight: 650;
+    cursor: pointer;
+    border-radius: 8px;
+  }
+  summary:hover {
+    background: var(--pen-tint);
+  }
+  .contents-narrow nav {
+    padding: 0 var(--s-4) var(--s-3);
+  }
+  .contents-narrow a {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+  }
+  @media (max-width: 959px) {
+    .contents-wide {
+      display: none;
+    }
+    .contents-narrow {
+      display: block;
+    }
+  }
+</style>

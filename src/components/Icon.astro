@@ -9,7 +9,8 @@ export type IconName =
   | "search"
   | "menu"
   | "rss"
-  | "arrow-right";
+  | "arrow-right"
+  | "alert";
 interface Props {
   name: IconName;
   size?: number;
@@ -93,4 +94,12 @@ const { name, size = 20 } = Astro.props;
     )
   }
   {name === "arrow-right" && <path d="M5 12h14M13 6l6 6-6 6" />}
+  {
+    name === "alert" && (
+      <>
+        <path d="M12 4l9 16H3z" />
+        <path d="M12 10v4.5M12 17.5h.01" />
+      </>
+    )
+  }
 </svg>

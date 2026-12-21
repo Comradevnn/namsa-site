@@ -1,0 +1,124 @@
+---
+// The official-links directory, grouped by category, from the `links` collection.
+import { getCollection } from "astro:content";
+import Icon from "./Icon.astro";
+
+const categories = (await getCollection("links")).map((e) => e.data).filter((c) => c.links.length > 0);
+---
+
+{
+  categories.length === 0 ? (
+    <p class="empty">The official-links directory is being checked and will appear here soon.</p>
+  ) : (
+    categories.map((c) => (
+      <section class="cat" aria-labelledby={`links-${c.id}`}>
+        <h3 id={`links-${c.id}`}>{c.title}</h3>
+        <ul>
+          {c.links.map((l) => (
+            <li>
+              <div class="main">
+                <a href={l.url} rel="noopener noreferrer">
+                  <span class="label">{l.label}</span>
+                  <Icon name="external" size={16} />
+                </a>
+                <p class="org">
+                  <span>{l.org}</span>
+                  {l.note && <span class="note">{l.note}</span>}
+                </p>
+              </div>
+              {l.official ? (
+                <span class="tag official">
+                  <Icon name="check" size={16} />
+                  Official source
+                </span>
+              ) : (
+                <span class="tag independent">
+                  <Icon name="info" size={16} />
+                  Independent tracker
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  )
+}
+
+<style>
+  .empty {
+    margin: 0;
+    color: var(--ink-2);
+  }
+  .cat + .cat {
+    margin-top: var(--s-6);
+  }
+  h3 {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-md);
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--rule);
+  }
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--s-2) var(--s-4);
+    padding: var(--s-3) 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .main {
+    flex: 1 1 22rem;
+    min-width: 0;
+  }
+  a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    font-weight: 650;
+    line-height: 1.35;
+  }
+  a :global(svg) {
+    flex: none;
+    align-self: center;
+  }
+  .label {
+    overflow-wrap: anywhere;
+  }
+  .org {
+    margin: 2px 0 0;
+    font-size: 1rem;
+    line-height: 1.45;
+    color: var(--ink-2);
+  }
+  .org .note::before {
+    content: " · ";
+  }
+  .tag {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px var(--s-3);
+    border-radius: 999px;
+    font-size: var(--fs-label);
+    font-weight: 650;
+    line-height: 1.6;
+    white-space: nowrap;
+  }
+  .official {
+    background: var(--open-bg);
+    color: var(--open-fg);
+    border: 1px solid var(--open-fg);
+  }
+  .independent {
+    background: var(--unclear-bg);
+    color: var(--unclear-fg);
+    border: 1px dotted var(--unclear-fg);
+  }
+</style>
