@@ -44,7 +44,8 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "placeholders": "tsx scripts/placeholders.ts",
-    "check": "astro check && eslint . && vitest run",
-    "e2e": "astro build && playwright test"
+    "check": "astro check && eslint . && vitest run && npm run validate",
+    "e2e": "astro build && playwright test",
+    "validate": "tsx scripts/validate-content.ts"
   }
 }

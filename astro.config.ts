@@ -2,6 +2,7 @@ import { defineConfig } from "astro/config";
 import { unified } from "@astrojs/markdown-remark";
 import { site } from "./src/config/site";
 import rehypeBaseLinks from "./src/lib/rehype-base-links";
+import verifyGuard from "./src/integrations/verify-guard";
 
 const base = site.basePath;
 
@@ -10,7 +11,8 @@ export default defineConfig({
   site: new URL(site.siteUrl).origin,
   base: base.replace(/\/+$/, "") || "/",
   trailingSlash: "always",
-  integrations: [],
+  // A production build fails while any inline TODO(verify) remains in the page copy (HANDOFF §12).
+  integrations: [verifyGuard()],
   // Content files use canonical /resources/… links; this prefixes the base path at build time (HANDOFF §8).
   markdown: {
     processor: unified({ rehypePlugins: [[rehypeBaseLinks, { base }]] }),
