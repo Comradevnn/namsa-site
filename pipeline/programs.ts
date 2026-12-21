@@ -44,6 +44,7 @@ export async function runPrograms(repo: Repo, reader: Reader, options: { today: 
   const rejected: ProgramReport["rejected"] = [];
   const guideChanges: GuideChange[] = [];
   const missed: string[] = [];
+  const eligibility: ProgramReport["eligibility"] = {};
   let unchanged = 0;
   let failures = 0;
 
@@ -71,6 +72,7 @@ export async function runPrograms(repo: Repo, reader: Reader, options: { today: 
       const proposal = propose(program, x, { url: result.finalUrl ?? program.officialUrl, text: normalise(result.body ?? "").text, today });
       if (!proposal) continue;
       proposals.push(proposal);
+      eligibility[program.slug] = x.evidence.filter((u) => u.topics.includes("eligibility")).map((u) => u.text);
       const slug = safeName(program.slug);
       files[`${PATHS.programs}/${slug}.json`] = toJson(proposal.after);
       if (proposal.update) files[`${PATHS.updates}/${today}-${slug}.json`] = toJson(proposal.update);
@@ -98,7 +100,7 @@ export async function runPrograms(repo: Repo, reader: Reader, options: { today: 
     }
   }
 
-  const report: ProgramReport = { checked: pages.size, unchanged, proposals, manual, guides: guideChanges, rejected, missed };
+  const report: ProgramReport = { checked: pages.size, unchanged, proposals, manual, guides: guideChanges, rejected, missed, eligibility };
   return {
     checks,
     files,

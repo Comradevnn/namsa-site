@@ -66,7 +66,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M7.1 Link check (129 links, two dead ones replaced); a source-checker spot-checked 10 random facts against their sources (two guide passages corrected; the log is in `docs/editor-notes.md`)
 - [~] claimed: Claude Code 2026-12-21 · M7.2 **reviewer** pass against all of §17; fix the findings
 - [ ] M7.3 Update README run and publish instructions (done, 85823da); final Handoff log entry (what's live or local, what's waiting on Revnn, known issues)
-- [ ] M7.4 Stretch: local-only `ollama` assist adapter (§7.8)
+- [x] M7.4 Stretch: local-only `ollama` assist adapter (§7.8), off by default, tested against a stand-in (no model was run)
 
 ## Needs Revnn (none of it blocks the build)
 - [ ] Say yes or no to publishing (HANDOFF §18), when asked
@@ -138,6 +138,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **A firm "open" is a list of plain sentences, not a list of exceptions.** The final review (M7.2) kept finding ways to turn a sentence around, so `PLAIN_OPEN` in `pipeline/classify.ts` names the shapes that count: present tense, about this program, nothing after it. Every other sentence is a hint and stays a draft unless research agrees. A limit that may be about something else (voting, one track, "unless") gives "check with program" and stops a firm "open" on the same page.
 - 2026-12-21: **What counts as a change on a page** now includes the heading above a bare date (two sessions can swap dates), "domestic students only", and a program that is cancelled or paused. "42 days left" is ignored, not the sentence around it.
 - 2026-12-21: **Deadlines:** last year's ("was due", a past cycle or year) are left out unless the page writes the full date; dates for graduation, visas, deposits, letters or an office closing are not deadlines; where citizens and international students have different dates, each is listed with its audience.
+- 2026-12-21: **Optional local helper (M7.4), off.** `pipeline/assist.ts` asks an Ollama model on the volunteer's own computer about flagged items during a dry run. It can only pick one of our labels and a sentence number, talks only to this computer, never runs in CI, and its suggestions are printed, never written to a file.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

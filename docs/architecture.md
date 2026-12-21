@@ -84,7 +84,7 @@ Each is off by default and listed in [PLACEHOLDERS.md](../PLACEHOLDERS.md).
 | Own domain (`custom-domain`) | Add it in Vercel and redeploy | Buying the domain |
 | Email alerts (`email-alerts`) | A `Notifier` adapter with a free-tier service or SMTP | An account, a secret and a privacy notice |
 | Editing without Git (`cms`) | Decap or Pages CMS | OAuth or GitHub App setup |
-| Help with unclear items (`assist`) | A local Ollama model, or the Claude API | A computer, or a key |
+| Help with unclear items (`assist`) | Built, off: a local Ollama model adds unverified suggestions to a dry run (`pipeline/assist.ts`). Later, perhaps the Claude API | A computer that can run a model, or a key |
 | Blocked pages (`crawl-blocked`) | Apify's free plan | An account |
 | Visitor statistics (`analytics`) | A privacy-friendly open-source tool | A decision |
 | Malay and Mandarin (`translations`) | Add a locale | Translators |

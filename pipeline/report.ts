@@ -85,6 +85,8 @@ export interface ProgramReport {
   guides: GuideChange[];
   /** Proposals that failed validation and were left out. */
   rejected: { slug: string; reason: string }[];
+  /** Each proposal's sentences about who may apply, by slug, for the optional local helper (assist.ts). */
+  eligibility: Record<string, string[]>;
   /** Programs with a change waiting for review whose page couldn't be read this time. */
   missed: string[];
 }

@@ -5,12 +5,14 @@
  * data/proposals/<stream>/: the workflow commits the first and opens a pull request with the second.
  * --dry-run writes everything under data/proposals/ and prints the pull request's text instead.
  * --fixtures reads the saved pages in /fixtures and never touches the network.
+ * With ASSIST_PROVIDER=ollama, a dry run of the programs also prints a local model's suggestions (assist.ts).
  */
 import { appendFileSync, existsSync, rmSync } from "node:fs";
 import { join } from "node:path";
-import { botUserAgent } from "../src/config/site";
+import { botUserAgent, site } from "../src/config/site";
 import { isoDay } from "../src/lib/dates";
 import { runsFileSchema, checksFileSchema } from "../src/lib/schemas";
+import { assistEnabled, suggestions } from "./assist";
 import { browserPage } from "./browserFetch";
 import { isoWeek, weeklyDigest } from "./digest";
 import { createFetcher } from "./fetch";
@@ -49,7 +51,8 @@ if (only) {
   repo.sources = repo.sources.filter((s) => only.includes(s.id));
 }
 
-const result = stream === "programs" ? await runPrograms(repo, reader, { today, at }) : await runPolicy(repo, reader, { today, at });
+const programs = stream === "programs" ? await runPrograms(repo, reader, { today, at }) : undefined;
+const result = programs ?? (await runPolicy(repo, reader, { today, at }));
 const run = { ...result.run, finishedAt: new Date().toISOString() };
 
 const state: FileChanges = {
@@ -79,4 +82,10 @@ if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMM
 if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `proposals=${changed > 0}\n`);
 console.log(summary);
 if (dryRun) console.log(changed > 0 ? result.body : "Nothing to propose.");
+if (programs && assistEnabled(site.assist.provider, dryRun, process.env)) {
+  const { proposals, eligibility } = programs.report;
+  const flagged = proposals.filter((p) => p.after.f1.label === "unclear" || p.flags.length > 0);
+  const items = flagged.map((p) => ({ name: p.after.name, label: p.after.f1.label, sentences: eligibility[p.slug] ?? [] }));
+  console.log((await suggestions(items, { model: site.assist.model })).join("\n")); // printed only, never written
+}
 console.log(existsSync(out) ? `Written to ${out.replaceAll("\\", "/")}/` : "");

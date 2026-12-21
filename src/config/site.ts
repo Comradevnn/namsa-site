@@ -50,7 +50,7 @@ export const site = {
     email: contactEmail,
   },
   cms: null as string | null, // PLACEHOLDER: cms
-  assist: { provider: env.ASSIST_PROVIDER ?? "none" }, // PLACEHOLDER: assist
+  assist: { provider: env.ASSIST_PROVIDER ?? "none", model: env.ASSIST_MODEL ?? "qwen3:8b" }, // PLACEHOLDER: assist
   crawlBlocked: "listed-in-pr", // PLACEHOLDER: crawl-blocked
   analytics: null as string | null, // PLACEHOLDER: analytics
   locale: "en",
