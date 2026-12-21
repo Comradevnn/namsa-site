@@ -1,0 +1,80 @@
+---
+// The newest policy items in brief, for the hub home. Each row keeps its checked state and an
+// official source (HANDOFF §2.2). Renders nothing when there are no published items.
+import Icon from "./Icon.astro";
+import StatusChip from "./StatusChip.astro";
+import { withBase } from "../lib/paths";
+import { policyRoute, type PublishedPolicy } from "../lib/policy";
+
+interface Props {
+  /** From `loadLive()`, already newest development first. */
+  policies: PublishedPolicy[];
+  max?: number;
+}
+const { policies, max = 3 } = Astro.props;
+
+const host = (url: string) => new URL(url).hostname.replace(/^www\./, "");
+---
+
+{policies.length > 0 && (
+  <ul class="policy-teaser">
+    {policies.slice(0, max).map(({ item, check }) => (
+      <li>
+        <StatusChip status={item.status} />
+        <a class="teaser-title" href={withBase(policyRoute(item.slug))}>{item.title}</a>
+        <p class="teaser-meta">
+          <span>{check.reviewed.before}{check.reviewed.dateText && <time class="mono" datetime={check.reviewed.dateIso}>{check.reviewed.dateText}</time>}{check.reviewed.after}</span>
+          {check.pending && (
+            <span class="pending">
+              <Icon name="alert" size={14} />
+              <span>{check.pending.before}{check.pending.dateText && <time class="mono" datetime={check.pending.dateIso}>{check.pending.dateText}</time>}{check.pending.after}</span>
+            </span>
+          )}
+          {item.officialSources.slice(0, 1).map((s) => (
+            <a href={s.url} rel="noopener">Source: {host(s.url)} <Icon name="external" size={14} /></a>
+          ))}
+        </p>
+      </li>
+    ))}
+  </ul>
+)}
+
+<style>
+  .policy-teaser {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    display: grid;
+    justify-items: start;
+    gap: var(--s-1);
+    margin: 0;
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule);
+    overflow-wrap: anywhere;
+  }
+  .teaser-title {
+    font-weight: 750;
+  }
+  .teaser-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-1) var(--s-3);
+    margin: 0;
+    font-size: var(--fs-label);
+    color: var(--ink-2);
+  }
+  .teaser-meta a,
+  .pending {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 24px;
+  }
+  .pending {
+    color: var(--depends-fg);
+    font-weight: 650;
+  }
+</style>

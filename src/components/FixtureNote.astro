@@ -1,0 +1,28 @@
+---
+// Shown only by the dev server's sample mode (`npm run dev:fixtures`), so nobody mistakes the made-up data for real.
+import Icon from "./Icon.astro";
+interface Props {
+  what?: string;
+}
+const { what = "programs" } = Astro.props;
+---
+
+<p class="fixture-note" role="note">
+  <Icon name="info" size={18} /> Sample {what} for design review. Not real {what}.
+</p>
+
+<style>
+  .fixture-note {
+    display: flex;
+    align-items: center;
+    gap: var(--s-2);
+    margin: var(--s-3) 0 0;
+    padding: var(--s-2) var(--s-3);
+    border: 1.5px solid var(--depends-fg);
+    border-radius: 8px;
+    background: var(--depends-bg);
+    color: var(--depends-fg);
+    font-size: var(--fs-sm);
+    font-weight: 650;
+  }
+</style>

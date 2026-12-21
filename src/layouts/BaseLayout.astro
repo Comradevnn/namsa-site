@@ -33,6 +33,8 @@ const csp =
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0B4D44" />
+    <link rel="alternate" type="application/rss+xml" title="NAMSA Resource Hub: updates" href={withBase("/resources/updates/feed.xml")} />
+    <link rel="alternate" type="application/rss+xml" title="NAMSA Resource Hub: immigration policy" href={withBase("/resources/immigration/feed.xml")} />
     <link rel="icon" type="image/svg+xml" href={withBase("/favicon.svg")} />
     {indexed ? <link rel="canonical" href={canonical} /> : <meta name="robots" content="noindex" />}
     <meta property="og:title" content={fullTitle} />

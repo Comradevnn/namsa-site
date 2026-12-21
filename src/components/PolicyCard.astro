@@ -1,0 +1,173 @@
+---
+// One policy item as a ruled ledger entry (HANDOFF §2.2, §6): status, review date, any pending
+// source change, who it affects, what to do, and the official sources in plain sight.
+// Everything is rendered as text. Pass only what `loadLive()` returned.
+import FactPlate from "./FactPlate.astro";
+import FactRow from "./FactRow.astro";
+import Icon from "./Icon.astro";
+import StatusChip from "./StatusChip.astro";
+import { formatDate, isoDay } from "../lib/dates";
+import type { PolicyCheckView } from "../lib/display-rule";
+import type { PolicyItem } from "../lib/schemas";
+
+interface Props {
+  item: PolicyItem;
+  check: PolicyCheckView;
+  headingLevel?: 2 | 3 | 4;
+}
+const { item, check, headingLevel = 3 } = Astro.props;
+const Heading = `h${headingLevel}` as "h2" | "h3" | "h4";
+const headingId = `policy-${item.slug}-title`;
+const { reviewed, pending } = check;
+const timeline = [...item.timeline].sort((a, b) => a.date.localeCompare(b.date));
+---
+
+<article class="policy-card" id={`policy-${item.slug}`} aria-labelledby={headingId}>
+  <Heading class="policy-title" id={headingId}>{item.title}</Heading>
+  <p class="policy-meta">
+    <StatusChip status={item.status} />
+    <span class="reviewed">{reviewed.before}{reviewed.dateText && <time class="mono" datetime={reviewed.dateIso}>{reviewed.dateText}</time>}{reviewed.after}</span>
+    {pending && (
+      <span class="pending">
+        <Icon name="alert" size={14} />
+        <span>{pending.before}{pending.dateText && <time class="mono" datetime={pending.dateIso}>{pending.dateText}</time>}{pending.after}</span>
+      </span>
+    )}
+  </p>
+  <p class="policy-summary">{item.summary}</p>
+  <FactPlate>
+    <FactRow label="Who it affects">{item.whoItAffects}</FactRow>
+    <FactRow label="What to do">{item.whatToDo}</FactRow>
+  </FactPlate>
+  <p class="list-label">Official sources</p>
+  <ul class="policy-sources">
+    {item.officialSources.map((s) => (
+      <li>
+        <a href={s.url} rel="noopener">{s.label} <Icon name="external" size={14} /></a>
+      </li>
+    ))}
+  </ul>
+  {timeline.length > 0 && (
+    <details class="timeline">
+      <summary>Timeline</summary>
+      <ol>
+        {timeline.map((row) => (
+          <li>
+            <time class="mono" datetime={isoDay(row.date)}>{formatDate(row.date)}</time>
+            <span>
+              {row.event}{" "}
+              {row.sourceUrl && (
+                <a href={row.sourceUrl} rel="noopener">Source<span class="visually-hidden">{` for ${formatDate(row.date)}`}</span> <Icon name="external" size={14} /></a>
+              )}
+            </span>
+          </li>
+        ))}
+      </ol>
+    </details>
+  )}
+  {item.trackers.length > 0 && (
+    <Fragment>
+      <p class="list-label">Trackers (not official):</p>
+      <ul class="policy-sources">
+        {item.trackers.map((t) => (
+          <li>
+            <a href={t.url} rel="noopener">{t.label} <Icon name="external" size={14} /></a>
+          </li>
+        ))}
+      </ul>
+    </Fragment>
+  )}
+</article>
+
+<style>
+  .policy-card {
+    padding: var(--s-5) 0 var(--s-6);
+    border-top: 1px solid var(--rule-strong);
+    scroll-margin-top: var(--s-5);
+    overflow-wrap: anywhere;
+  }
+  .policy-title {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-md);
+  }
+  .policy-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-2) var(--s-4);
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-label);
+    color: var(--ink-2);
+  }
+  .pending {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--depends-fg);
+    font-weight: 650;
+  }
+  .pending :global(svg) {
+    flex: none;
+  }
+  .policy-summary {
+    margin: 0 0 var(--s-4);
+  }
+  .list-label {
+    margin: var(--s-4) 0 var(--s-1);
+    font-size: var(--fs-sm);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .policy-sources {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+  }
+  .policy-sources li {
+    margin: 0;
+    padding: var(--s-1) 0;
+  }
+  a :global(svg) {
+    display: inline-block;
+    vertical-align: -0.1em;
+  }
+  .timeline {
+    margin-top: var(--s-4);
+  }
+  .timeline summary {
+    min-height: 44px;
+    padding: var(--s-2) 0;
+    font-weight: 650;
+    color: var(--pen);
+    cursor: pointer;
+  }
+  .timeline ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+  }
+  .timeline li {
+    display: grid;
+    grid-template-columns: 8rem minmax(0, 1fr);
+    column-gap: var(--s-4);
+    margin: 0;
+    padding: var(--s-2) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .timeline time {
+    color: var(--pen);
+    font-weight: 650;
+    text-align: right;
+    white-space: nowrap;
+  }
+  @media (max-width: 479px) {
+    .timeline li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .timeline time {
+      text-align: left;
+    }
+  }
+</style>

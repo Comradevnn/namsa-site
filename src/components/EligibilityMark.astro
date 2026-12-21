@@ -1,8 +1,7 @@
 ---
 import Icon from "./Icon.astro";
 import type { IconName } from "./Icon.astro";
-
-export type F1Label = "open" | "restricted" | "check_with_program" | "unclear";
+import { F1_TEXT, type F1Label } from "../lib/f1-text";
 
 interface Props {
   label: F1Label;
@@ -10,19 +9,17 @@ interface Props {
 }
 const { label, compact = false } = Astro.props;
 
-// Wording and icons follow the F-1 label table in HANDOFF section 6.
-const marks: Record<F1Label, { icon: IconName; text: string }> = {
-  open: { icon: "check", text: "Open to F-1 students" },
-  restricted: { icon: "lock", text: "US citizens / PRs only" },
-  check_with_program: { icon: "info", text: "Depends: check with program" },
-  unclear: { icon: "question", text: "Not stated: ask the program" },
+const icons: Record<F1Label, IconName> = {
+  open: "check",
+  restricted: "lock",
+  check_with_program: "info",
+  unclear: "question",
 };
-const mark = marks[label];
 ---
 
 <span class:list={["elig", `elig-${label}`, { compact }]} data-f1={label}>
-  <Icon name={mark.icon} size={compact ? 16 : 18} />
-  <span class="elig-text">{mark.text}</span>
+  <Icon name={icons[label]} size={compact ? 16 : 18} />
+  <span class="elig-text">{F1_TEXT[label]}</span>
 </span>
 
 <style>

@@ -1,0 +1,25 @@
+{
+  "slug": "example-unpublished-item",
+  "title": "Sample unpublished item that must never appear",
+  "status": "proposed",
+  "summary": "This invented draft is here to prove that unpublished items are never shown.",
+  "whoItAffects": "Nobody: this item is invented.",
+  "whatToDo": "Ask your DSO.",
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "event": "Sample draft.",
+      "sourceUrl": null
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "Example Agency: Sample unpublished item that must never appear",
+      "url": "https://www.example.gov/sample/example-unpublished-item/"
+    }
+  ],
+  "trackers": [],
+  "published": false,
+  "verifiedAt": "2026-12-15",
+  "needsVerification": false
+}

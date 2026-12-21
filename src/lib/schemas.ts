@@ -145,6 +145,8 @@ export const policySchema = z
     if (p.published && !p.verifiedAt) ctx.addIssue({ code: "custom", path: ["verifiedAt"], message: "verifiedAt is required when published is true" });
     // HANDOFF §6: "whatToDo" always routes to the DSO. Enforced for anything published.
     if (p.published && !/\bDSO\b/.test(p.whatToDo)) ctx.addIssue({ code: "custom", path: ["whatToDo"], message: "whatToDo must send students to their DSO when published is true" });
+    // HANDOFF §2.2: every policy item shows its source link.
+    if (p.published && p.officialSources.length === 0) ctx.addIssue({ code: "custom", path: ["officialSources"], message: "an official source is required when published is true" });
   });
 export type PolicyItem = z.infer<typeof policySchema>;
 
@@ -203,6 +205,15 @@ export const checksFileSchema = z.record(
   checkStateSchema,
 );
 export type ChecksFile = z.infer<typeof checksFileSchema>;
+
+/** What a volunteer last approved for a watched policy or guide source (`data/reviewed/`, changed only through a pull request). */
+export const reviewedSourceSchema = z.strictObject({
+  url,
+  evidenceHash: z.string().min(1),
+  reviewedAt: isoDateString,
+  units: z.array(z.string()),
+});
+export type ReviewedSource = z.infer<typeof reviewedSourceSchema>;
 
 export const runSummarySchema = z.strictObject({
   startedAt: z.string().min(1),

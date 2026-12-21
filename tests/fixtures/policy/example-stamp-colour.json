@@ -1,0 +1,19 @@
+{
+  "slug": "example-stamp-colour",
+  "title": "Sample notice: a made-up stamp colour",
+  "status": "unclear",
+  "summary": "This is an invented item for design review. Two imaginary notices give different colours for a stamp that does not exist.",
+  "whoItAffects": "Nobody: this item is invented.",
+  "whatToDo": "Nothing to do. Your DSO can point you to real guidance.",
+  "timeline": [],
+  "officialSources": [
+    {
+      "label": "Example Office: sample notice",
+      "url": "https://www.example.org/notice/"
+    }
+  ],
+  "trackers": [],
+  "published": true,
+  "verifiedAt": "2026-12-01",
+  "needsVerification": false
+}

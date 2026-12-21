@@ -1,0 +1,35 @@
+{
+  "slug": "example-library-card-form",
+  "title": "Sample rule: a made-up library card form",
+  "status": "in_effect",
+  "summary": "This is an invented item for design review. In it, an imaginary agency asks students to carry a made-up library card form. No such rule exists.",
+  "whoItAffects": "Nobody: this item is invented.",
+  "whatToDo": "Nothing to do. For any real question, ask your DSO.",
+  "timeline": [
+    {
+      "date": "2026-09-01",
+      "event": "Sample notice published.",
+      "sourceUrl": "https://www.example.gov/sample/example-library-card-form/"
+    },
+    {
+      "date": "2026-12-05",
+      "event": "Sample form takes effect.",
+      "sourceUrl": null
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "Example Agency: Sample rule: a made-up library card form",
+      "url": "https://www.example.gov/sample/example-library-card-form/"
+    }
+  ],
+  "trackers": [
+    {
+      "label": "Example Tracker: sample items",
+      "url": "https://www.example.org/tracker/"
+    }
+  ],
+  "published": true,
+  "verifiedAt": "2026-12-15",
+  "needsVerification": false
+}

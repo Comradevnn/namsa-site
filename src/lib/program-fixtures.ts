@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
+import { addDays, daysBetween } from "./dates";
 import {
   checksFileSchema,
   policySchema,
@@ -30,6 +31,18 @@ function loadFolder<T>(dir: string, schema: z.ZodType<T>): T[] {
 
 export function loadFixturePrograms(dir = `${ROOT}/programs`): Program[] {
   return loadFolder(dir, programSchema);
+}
+
+/** The day the sample deadlines were written for. */
+const FIXTURE_DAY = "2026-12-21";
+
+/** Moves the sample deadlines on with the calendar, so the filled layouts never run dry. Dates only, not quotes. */
+export function withCurrentDeadlines(programs: Program[], today: string): Program[] {
+  const days = daysBetween(FIXTURE_DAY, today);
+  return programs.map((p) => ({
+    ...p,
+    deadlines: p.deadlines.map((d) => (d.date === null ? d : { ...d, date: addDays(d.date, days) })),
+  }));
 }
 
 export function loadFixturePolicies(dir = `${ROOT}/policy`): PolicyItem[] {

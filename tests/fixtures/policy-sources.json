@@ -1,0 +1,12 @@
+[
+  {
+    "id": "example-parking-tracker",
+    "kind": "policy_page",
+    "label": "Example tracker page",
+    "url": "https://www.example.org/tracker/parking/",
+    "cadence": "daily",
+    "relatesTo": [
+      "example-campus-parking-fee"
+    ]
+  }
+]

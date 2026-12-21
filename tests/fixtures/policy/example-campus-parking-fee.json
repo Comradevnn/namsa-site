@@ -1,0 +1,25 @@
+{
+  "slug": "example-campus-parking-fee",
+  "title": "Sample proposal: a made-up campus parking fee",
+  "status": "proposed",
+  "summary": "This is an invented item for design review. An imaginary agency proposes a parking fee for bicycles owned by students. It is not real and nothing has changed.",
+  "whoItAffects": "Nobody: this item is invented.",
+  "whatToDo": "Nothing to do. Your DSO answers questions about real rules.",
+  "timeline": [
+    {
+      "date": "2026-11-12",
+      "event": "Sample proposal published; sample comments open.",
+      "sourceUrl": "https://www.example.gov/sample/example-campus-parking-fee/"
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "Example Agency: Sample proposal: a made-up campus parking fee",
+      "url": "https://www.example.gov/sample/example-campus-parking-fee/"
+    }
+  ],
+  "trackers": [],
+  "published": true,
+  "verifiedAt": "2026-12-15",
+  "needsVerification": false
+}

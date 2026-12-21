@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-20",
+  "entityType": "policy",
+  "entitySlug": "example-unpublished-item",
+  "summary": "Sample: an entry about the unpublished item, never shown.",
+  "sourceUrl": "https://www.example.gov/sample/example-unpublished-item/"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "example-mascot-registration",
+  "title": "Sample rule: made-up mascot registration",
+  "status": "paused_by_court",
+  "summary": "This is an invented item for design review. An imaginary court has paused an imaginary requirement to register campus mascots.",
+  "whoItAffects": "Nobody: this item is invented.",
+  "whatToDo": "Nothing to do. Check real rules with your DSO.",
+  "timeline": [
+    {
+      "date": "2026-10-20",
+      "event": "Sample rule announced.",
+      "sourceUrl": "https://www.example.gov/sample/example-mascot-registration/"
+    },
+    {
+      "date": "2026-11-30",
+      "event": "Sample court order pauses it.",
+      "sourceUrl": "https://www.example.gov/sample/example-mascot-registration/"
+    }
+  ],
+  "officialSources": [
+    {
+      "label": "Example Agency: Sample rule: made-up mascot registration",
+      "url": "https://www.example.gov/sample/example-mascot-registration/"
+    }
+  ],
+  "trackers": [],
+  "published": true,
+  "verifiedAt": "2026-12-15",
+  "needsVerification": false
+}

@@ -47,5 +47,13 @@
     "consecutiveFailures": 0,
     "lastOkAt": "2026-12-20T06:00:00Z",
     "latestEvidenceHash": "hash-example-exchange-partner"
+  },
+  "policy:example-parking-tracker": {
+    "url": "https://www.example.org/tracker/parking/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-20T06:00:00Z",
+    "lastOkAt": "2026-12-20T06:00:00Z",
+    "consecutiveFailures": 0,
+    "pendingSince": "2026-12-17T06:00:00Z"
   }
 }

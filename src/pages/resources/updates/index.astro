@@ -1,0 +1,221 @@
+---
+// The change log (HANDOFF §8): approved changes by month, each with its source, and the two feeds.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import FixtureNote from "../../../components/FixtureNote.astro";
+import Icon from "../../../components/Icon.astro";
+import { formatDate } from "../../../lib/dates";
+import { loadLive } from "../../../lib/live-data";
+import { withBase } from "../../../lib/paths";
+import { absoluteUrl } from "../../../lib/site-url";
+import type { VisibleUpdate } from "../../../lib/updates";
+
+const { updates, fixtureMode } = await loadLive();
+
+const monthName = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
+const months: { key: string; title: string; rows: VisibleUpdate[] }[] = [];
+for (const u of updates) {
+  const key = u.entry.date.slice(0, 7);
+  let month = months.at(-1);
+  if (month?.key !== key) {
+    month = { key, title: monthName.format(new Date(`${u.entry.date}T00:00:00Z`)), rows: [] };
+    months.push(month);
+  }
+  month.rows.push(u);
+}
+
+const kinds = { program: "Program", policy: "Immigration policy", page: "Page" } as const;
+const host = (url: string) => new URL(url).hostname.replace(/^www\./, "");
+const feeds = [
+  { label: "All updates (RSS)", route: "/resources/updates/feed.xml" },
+  { label: "Immigration policy (RSS)", route: "/resources/immigration/feed.xml" },
+];
+---
+
+<BaseLayout
+  title="Updates"
+  description="What has changed on the NAMSA Resource Hub: programs, immigration policy items and pages, each with its date and source."
+  current="/resources/updates/"
+>
+  <div class="wrap updates">
+    <h1>Updates</h1>
+    <p class="lede">What has changed on the hub, newest first, each with the source it comes from.</p>
+    {fixtureMode && <FixtureNote what="updates" />}
+    <div class="columns">
+      <div class="log">
+        {months.length === 0 ? (
+          <p class="empty">
+            Nothing has changed yet. Approved changes will be listed here with their date and source.
+          </p>
+        ) : (
+          months.map((m) => (
+            <section aria-labelledby={`m-${m.key}`}>
+              <h2 id={`m-${m.key}`}>{m.title}</h2>
+              <ol>
+                {m.rows.map(({ entry, route }) => (
+                  <li>
+                    <time class="mono" datetime={entry.date}>{formatDate(entry.date)}</time>
+                    <div class="what">
+                      <span class="kind">{kinds[entry.entityType]}</span>
+                      <a class="summary" href={withBase(route)}>{entry.summary}</a>
+                      <a class="source" href={entry.sourceUrl} rel="noopener">
+                        Source: {host(entry.sourceUrl)} <Icon name="external" size={14} />
+                      </a>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          ))
+        )}
+      </div>
+      <aside class="follow" aria-labelledby="follow-h">
+        <h2 id="follow-h">Follow the changes</h2>
+        <p>Paste a feed address into an RSS reader to see new changes there.</p>
+        <ul>
+          {feeds.map((f) => (
+            <li>
+              <a href={withBase(f.route)}><Icon name="rss" size={18} /> {f.label}</a>
+              <code class="mono">{absoluteUrl(f.route)}</code>
+            </li>
+          ))}
+        </ul>
+        <p class="more">
+          <a href={withBase("/resources/subscribe/")}>More ways to follow</a>
+        </p>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .updates {
+    padding-top: var(--s-6);
+    padding-bottom: var(--s-8);
+  }
+  h1 {
+    margin: 0 0 var(--s-3);
+    font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+  }
+  .lede {
+    max-width: 62ch;
+    margin: 0;
+    font-size: var(--fs-md);
+    line-height: 1.5;
+  }
+  .columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: var(--s-7);
+    align-items: start;
+    margin-top: var(--s-6);
+  }
+  .empty {
+    max-width: 70ch;
+    margin: 0;
+    padding: var(--s-5) 0;
+    border-block: 1.5px dotted var(--rule-strong);
+  }
+  .log h2 {
+    margin: var(--s-6) 0 var(--s-2);
+    font-size: var(--fs-lg);
+  }
+  .log section:first-child h2 {
+    margin-top: 0;
+  }
+  .log ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  .log li {
+    display: grid;
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    column-gap: var(--s-5);
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .log time {
+    text-align: right;
+    color: var(--pen);
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .what {
+    display: grid;
+    justify-items: start;
+    gap: 2px;
+    overflow-wrap: anywhere;
+  }
+  .kind {
+    font-size: var(--fs-label);
+    font-weight: 650;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-2);
+  }
+  .summary {
+    font-weight: 650;
+  }
+  .source {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 24px;
+    font-size: var(--fs-label);
+  }
+  .follow {
+    position: sticky;
+    top: var(--s-4);
+    padding: var(--s-5);
+    border: 1.5px solid var(--cover);
+    border-radius: 12px;
+  }
+  .follow h2 {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-md);
+  }
+  .follow ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .follow li {
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule);
+  }
+  .follow li a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-2);
+    min-height: 32px;
+    font-weight: 650;
+  }
+  .follow code {
+    display: block;
+    font-size: var(--fs-label);
+    color: var(--ink-2);
+    overflow-wrap: anywhere;
+    user-select: all;
+  }
+  .more {
+    margin: var(--s-3) 0 0;
+    font-weight: 600;
+  }
+  @media (max-width: 1023px) {
+    .columns {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .follow {
+      position: static;
+    }
+  }
+  @media (max-width: 479px) {
+    .log li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .log time {
+      text-align: left;
+    }
+  }
+</style>

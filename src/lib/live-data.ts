@@ -32,6 +32,7 @@ export interface LiveData {
 }
 
 export async function loadLive(): Promise<LiveData> {
+  const today = isoDay(new Date());
   let programs = (await getCollection("programs")).map((e) => e.data);
   let policies = (await getCollection("policy")).map((e) => e.data);
   let updates = (await getCollection("updates")).map((e) => e.data);
@@ -44,7 +45,7 @@ export async function loadLive(): Promise<LiveData> {
   let fixtureMode = false;
   if (import.meta.env.DEV && process.env.NAMSA_FIXTURES === "1") {
     const fx = await import("./program-fixtures");
-    programs = fx.loadFixturePrograms();
+    programs = fx.withCurrentDeadlines(fx.loadFixturePrograms(), today);
     policies = fx.loadFixturePolicies();
     updates = fx.loadFixtureUpdates();
     sources = fx.loadFixtureSources();
@@ -65,7 +66,7 @@ export async function loadLive(): Promise<LiveData> {
     .sort((a, b) => a.order - b.order);
 
   return {
-    today: isoDay(new Date()),
+    today,
     programs: shownPrograms,
     policies: shownPolicies,
     updates: selectUpdates(updates, {

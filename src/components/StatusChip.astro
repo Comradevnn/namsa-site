@@ -1,0 +1,58 @@
+---
+// A policy item's status: icon plus the exact words from HANDOFF §8. Policy copy is neutral, so no
+// good or bad colours, only three forms: filled (in effect), dotted (unclear) and outlined (the rest).
+import Icon, { type IconName } from "./Icon.astro";
+import { STATUS_TEXT } from "../lib/policy-status";
+import type { PolicyItem } from "../lib/schemas";
+
+interface Props {
+  status: PolicyItem["status"];
+}
+const { status } = Astro.props;
+
+const icons: Record<PolicyItem["status"], IconName> = {
+  proposed: "pencil",
+  final_not_yet_effective: "clock",
+  in_effect: "check",
+  paused_by_court: "pause",
+  vacated: "ban",
+  not_being_enforced: "eye-off",
+  enacted_not_collected: "file",
+  withdrawn: "undo",
+  unclear: "question",
+};
+const form = status === "in_effect" ? "filled" : status === "unclear" ? "dotted" : "outline";
+---
+
+<span class:list={["status-chip", form]} data-status={status}>
+  <Icon name={icons[status]} size={16} />
+  <span>{STATUS_TEXT[status]}</span>
+</span>
+
+<style>
+  .status-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 10px 2px 8px;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    font-size: var(--fs-label);
+    font-weight: 650;
+    line-height: 1.4;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  .status-chip :global(svg) {
+    flex: none;
+  }
+  .filled {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .dotted {
+    border: 1.5px dotted currentColor;
+    color: var(--unclear-fg);
+    background: var(--unclear-bg);
+  }
+</style>

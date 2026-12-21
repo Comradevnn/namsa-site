@@ -5,6 +5,11 @@ import { getEntry } from "astro:content";
 import DocLayout from "../../../layouts/DocLayout.astro";
 import ImmigrationBanner from "../../../components/ImmigrationBanner.astro";
 import LinksDirectory from "../../../components/LinksDirectory.astro";
+import PolicyCard from "../../../components/PolicyCard.astro";
+import FixtureNote from "../../../components/FixtureNote.astro";
+import Icon from "../../../components/Icon.astro";
+import { loadLive } from "../../../lib/live-data";
+import { withBase } from "../../../lib/paths";
 import { renderMarkdown, splitSections } from "../../../lib/markdown-sections";
 
 const entry = await getEntry("pages", "immigration");
@@ -18,6 +23,8 @@ for (const needed of ["What's changing", "Official sources"]) {
   if (!parts.some((p) => p.heading === needed))
     throw new Error(`immigration/index.md has no "## ${needed}" section`);
 }
+const { policies, fixtureMode } = await loadLive();
+const feedHref = withBase("/resources/immigration/feed.xml");
 const headings = parts.map((p) => ({ depth: 2, slug: p.id, text: p.heading }));
 ---
 
@@ -31,12 +38,28 @@ const headings = parts.map((p) => ({ depth: 2, slug: p.id, text: p.heading }));
       {p.heading === "Official sources" && <LinksDirectory />}
       <Fragment set:html={p.html} />
       {p.heading === "What's changing" && (
-        <div class="tracker">
+        <div class:list={["tracker", { empty: policies.length === 0 }]}>
           <h3 id="policy-tracker">Policy tracker</h3>
-          <p>
-            No policy items are published yet. Each one appears here after a NAMSA volunteer has
-            checked it against its official sources.
-          </p>
+          {fixtureMode && <FixtureNote what="policy items" />}
+          {policies.length === 0 ? (
+            <>
+              <p>
+                No policy items are published yet. Each one appears here after a NAMSA volunteer has
+                checked it against its official sources.
+              </p>
+              <p class="feed">
+                <a href={feedHref}><Icon name="rss" size={16} /> Follow the tracker by RSS</a>
+              </p>
+            </>
+          ) : (
+            <>
+              <p class="intro">
+                {policies.length === 1 ? "1 policy item" : `${policies.length} policy items`}, newest development first.{" "}
+                <a href={feedHref}>Follow the tracker by RSS</a>
+              </p>
+              {policies.map(({ item, check }) => <PolicyCard item={item} check={check} headingLevel={4} />)}
+            </>
+          )}
         </div>
       )}
     </section>
@@ -46,6 +69,8 @@ const headings = parts.map((p) => ({ depth: 2, slug: p.id, text: p.heading }));
 <style>
   .tracker {
     margin-top: var(--s-4);
+  }
+  .tracker.empty {
     padding: var(--s-4) var(--s-5);
     border: 1.5px dotted var(--rule-strong);
     border-radius: 12px;
@@ -53,7 +78,15 @@ const headings = parts.map((p) => ({ depth: 2, slug: p.id, text: p.heading }));
   .tracker h3 {
     margin-top: 0;
   }
-  .tracker p {
+  .tracker.empty p:last-child {
     margin-bottom: 0;
+  }
+  .intro {
+    margin: var(--s-3) 0 var(--s-4);
+  }
+  .feed a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--s-2);
   }
 </style>
