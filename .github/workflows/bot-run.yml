@@ -26,7 +26,8 @@ jobs:
     timeout-minutes: 45
     env:
       STREAM: ${{ inputs.stream }}
-      SITE_URL: ${{ vars.SITE_URL }}
+      # The hub's address, for the bot's name and the digest's links. The repository variable SITE_URL wins.
+      SITE_URL: ${{ vars.SITE_URL || 'https://namsa-site.vercel.app/' }}
     outputs:
       sha: ${{ steps.base.outputs.sha }}
       valid: ${{ steps.validate.outputs.valid }}

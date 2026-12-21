@@ -11,6 +11,7 @@ sources:
   - { label: "AIP: $100,000 H-1B fee tracker", url: "https://www.aip.org/research/visa-immigration/h-1b-fee" }
   - { label: "Study in the States: maintaining status", url: "https://studyinthestates.dhs.gov/students/maintaining-status" }
   - { label: "USCIS: cap-gap extension of OPT and F-1 status", url: "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/extension-of-post-completion-optional-practical-training-opt-and-f-1-status-for-eligible-students" }
+  - { label: "Federal Register: proposed fee for certain H-1B petitions (Aug 25, 2026)", url: "https://www.federalregister.gov/d/2026-17324" }
 verify: []
 ---
 
@@ -35,7 +36,7 @@ Plan this with your DSO a full term before you graduate, because OPT has filing 
 H-1B costs and rules changed several times in 2025–2026. As of Dec 21, 2026:
 
 - **The $100,000 payment.** A presidential proclamation in September 2025 set it for some new H-1B petitions. USCIS's [H-1B page](https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations) says a federal court vacated the agency guidance implementing it on June 8, 2026, and an appeals court denied the government's motion to pause that order on July 24, 2026. A [September 2026 proclamation](https://www.federalregister.gov/d/2026-19554) extended the payment, and we couldn't confirm at an official source where it stands now. USCIS says it doesn't apply when someone already in the US is granted a change of status (such as F-1 to H-1B).
-- **The $103,265 fee.** DHS proposed it in August 2026 for cap-subject petitions. It's only a proposal.
+- **The $103,265 fee.** DHS [proposed it on August 25, 2026](https://www.federalregister.gov/d/2026-17324) for cap-subject petitions. It's only a proposal.
 
 Check both with your employer before you rely on them. The [tracker](/resources/immigration/) keeps the current status of each item.
 

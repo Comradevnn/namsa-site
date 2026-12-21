@@ -145,3 +145,5 @@ Sites that block bots; exclusion candidates for M4.3:
 - ds-fixed-admission-rule (draft) · the August 28, 2025 row now links to the proposed rule itself, document 2025-16554.
 - Not reachable by a robot today: the $185 visa fee and the home-country interview rule (travel.state.gov refuses them). `HANDOFF.md` §19 records both as read on that site on 2026-12-21.
 - Links: 129 checked, two dead ones replaced (National Student Exchange's fees page, Caltech WAVE).
+- 2026-12-21 · travel-and-visas · https://www.federalregister.gov/d/2025-23570 · changed · the 39-country statement now has its date and source; counted in the proclamation (19 full, 20 partial), Malaysia not named, no later proclamation on the subject found through the Federal Register API
+- 2026-12-21 · after-graduation · https://www.federalregister.gov/d/2026-17324 · changed · the proposed $103,265 fee now links to its notice (published Aug 25, 2026, still a proposal)

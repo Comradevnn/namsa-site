@@ -17,6 +17,7 @@ sources:
   - { label: "CBP: get your I-94", url: "https://i94.cbp.dhs.gov/" }
   - { label: "Study in the States: travel signatures on the Form I-20", url: "https://studyinthestates.dhs.gov/schools/report/maintaining-accurate-sevis-records" }
   - { label: "State Department: interview waiver update (Sept 18, 2025)", url: "https://travel.state.gov/content/travel/en/News/visas-news/interview-waiver-update-sept-18-2025.html" }
+  - { label: "Federal Register: entry restrictions proclamation (Dec 19, 2025)", url: "https://www.federalregister.gov/d/2025-23570" }
 verify: []
 ---
 
@@ -47,7 +48,7 @@ If you'll be outside the US for **more than five months**, you can lose F-1 stat
 Check your **I-94** at [i94.cbp.dhs.gov](https://i94.cbp.dhs.gov/) within a few days. It should show F-1 and "D/S". If anything looks wrong, contact your DSO right away.
 
 ## Entry restrictions
-The US restricts entry for nationals of some countries (39 at the latest count). **Malaysia is not on the list.** The [tracker](/resources/immigration/) has details.
+As of Dec 21, 2026, the US restricts entry, fully or in part, for nationals of 39 countries, under a [December 2025 proclamation](https://www.federalregister.gov/d/2025-23570). **Malaysia is not on the list.** The [tracker](/resources/immigration/) lists each policy change once a volunteer has confirmed it.
 
 > [!IMPORTANT]
 > Visa policy has changed often since 2025. Before you book an international trip, check the [tracker](/resources/immigration/) and talk to your DSO.
