@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "startedAt": "2026-12-22T20:15:21.843Z",
+    "finishedAt": "2026-12-22T20:16:31.066Z",
+    "stream": "policy",
+    "fetched": 9,
+    "changed": 1,
+    "failures": 5,
+    "manualChecks": 2
+  }
+]

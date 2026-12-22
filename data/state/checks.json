@@ -1,1 +1,91 @@
-{}
+{
+  "policy:aip-bans": {
+    "url": "https://www.aip.org/research/visa-immigration/country-specific-bans",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "lastOkAt": "2026-12-22T20:15:21.843Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "99269318f1aa892797291fc7c2766d96370b5ec234fa648fd190836cede8ac8e",
+    "consecutiveFailures": 0
+  },
+  "policy:aip-h1b": {
+    "url": "https://www.aip.org/research/visa-immigration/h-1b-fee",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "lastOkAt": "2026-12-22T20:15:21.843Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "9919e622340f354031ab96a6fead5c2d040de6dfaefe9bb8eb331485ea3c6f68",
+    "consecutiveFailures": 0
+  },
+  "policy:federal-register": {
+    "url": "https://www.federalregister.gov/api/v1/documents.json",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "lastOkAt": "2026-12-22T20:15:21.843Z",
+    "consecutiveFailures": 0,
+    "seenFrDocuments": [
+      "2026-24440",
+      "2026-25049",
+      "2026-25224",
+      "2026-25225",
+      "2026-25257",
+      "2026-25482",
+      "2026-25519",
+      "2026-25675",
+      "2026-26032"
+    ]
+  },
+  "policy:heip-federal": {
+    "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "httpStatus": 403,
+    "consecutiveFailures": 1
+  },
+  "policy:nafsa-ds": {
+    "url": "https://www.nafsa.org/legal-defense-DS",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "lastOkAt": "2026-12-22T20:15:21.843Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "2f253b3878fd62656430bb7fef801b3414e89f2c865c8dbbba2f47542aeb3825",
+    "consecutiveFailures": 0
+  },
+  "policy:pa-cpt": {
+    "url": "https://www.presidentsalliance.org/cpt-litigation/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "httpStatus": 403,
+    "consecutiveFailures": 1
+  },
+  "policy:pa-ds": {
+    "url": "https://www.presidentsalliance.org/duration-of-status-litigation/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "httpStatus": 403,
+    "consecutiveFailures": 1
+  },
+  "policy:state-fees": {
+    "url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "consecutiveFailures": 1,
+    "needsManualCheck": "robots"
+  },
+  "policy:state-niv-residence": {
+    "url": "https://travel.state.gov/content/travel/en/News/visas-news/adjudicating-niv-applicants-in-their-country-of-residence.html",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "consecutiveFailures": 1,
+    "needsManualCheck": "robots"
+  },
+  "policy:uscis-h1b": {
+    "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-22T20:15:21.843Z",
+    "lastOkAt": "2026-12-22T20:15:21.843Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "838ae1c86d1c705b4150f2859d6ae8545b8250f9707c274d18de6fe737ee16f2",
+    "consecutiveFailures": 0
+  }
+}
