@@ -6,8 +6,8 @@ max_concurrency = 8
 host_concurrency = 1
 host_request_interval = "1s"
 timeout = 20
-max_retries = 1
-retry_wait_time = 5
+max_retries = 3
+retry_wait_time = 10
 
 # 403 and 429 mean "no robots" or "too fast", not "gone".
 accept = ["200..=299", "403", "429"]
