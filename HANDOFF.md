@@ -24,6 +24,8 @@ Read this whole file before writing code, then `PROGRESS.md` and `PLACEHOLDERS.m
 
 NAMSA (National Assembly of Malaysian Students in America) needs the current, F-1-aware source that Malaysian students in the US trust. It is **not** another transfer one-stop shop. NAMSA's edge is trust and distribution inside one community.
 
+**The goal since 2026-12-23 (Revnn): a personal counsellor for Malaysian students,** fed by a crawler that finds and checks the facts. The hub keeps to what is specifically available to Malaysian students: made for Malaysians, or open to someone like them in the official page's own words (any nationality, international or F-1 students). "Not stated" isn't enough to be listed. General F-1 rules stay only as far as a Malaysian student needs them, in short, with the official link. Where an older line in this file says more (six pillars, 48 programs, listing closed programs), this paragraph wins.
+
 **Audience:** Malaysian students already in the US on F-1 come first, at any school and in any year. Transfer, summer and research options are for all of them, not only for community college students. Students in Malaysia's ADTP/ADP programmes heading to US universities come next. They mostly read on a computer (Revnn, 2026-12-21), so pages are designed for a laptop or desktop screen first, and still work well on a phone.
 
 **Revnn's constraints (Dec 2026):**
@@ -32,7 +34,7 @@ NAMSA (National Assembly of Malaysian Students in America) needs the current, F-
 3. **As little API-reliant compute as possible.** v1 runs on GitHub's free tier (Actions and Pages, both free for public repositories), open-source libraries, and the free, keyless Federal Register API. It makes no paid API calls.
 
 **Three layers:**
-1. **Pathway pages:** a hub home and six pillars (CC & ADTP Transfer, University Transfer, Summer Programs, Study Abroad, Exchange Programs, Undergraduate Research). The copy is written in `content/site/`.
+1. **The counsellor and its pages:** a hub home that opens with the counsellor (§8), and pages for what it draws on: three pathways (Transfer to a US university; Summer research and courses; A term abroad), then sponsors and money, work and going home, and Malaysian offices and papers.
 2. **Immigration & Status:** six plain-language guides, an official-links directory, and a live policy tracker.
 3. **The live loop:** scheduled checks of official program pages (weekly) and immigration sources (daily). Deterministic extraction quotes the rule word for word, a NAMSA volunteer approves by merging a pull request, the site rebuilds, and students get the change through calendar and RSS feeds.
 
@@ -42,13 +44,13 @@ NAMSA (National Assembly of Malaysian Students in America) needs the current, F-
 
 ## 2. Non-negotiables
 
-1. **The hub never answers questions about a student's own immigration status.** There's no chatbot, no Q&A box, and no "check my eligibility" tool. Immigration pages explain general rules from official sources and send students to their DSO.
+1. **The hub never answers questions about a student's own immigration status.** There's no chatbot, no Q&A box, and no "check my eligibility" tool. The counsellor (§8) is none of these: it only sorts checked facts by year, field, sponsor and place and shows the official page's words; it never asks about a visa or status, and never says "you are eligible". Immigration pages explain general rules from official sources and send students to their DSO.
 2. **Every eligibility label and every policy item shows its source link and its checked state** (§6, display rule). "Unclear" beats a guess.
 3. **A wrong label should cost a student one click to the source, never a missed deadline.** The official link is always one tap away.
 4. **Nothing extracted automatically is published until a NAMSA volunteer approves it,** and approval means merging the bot's pull request. The bot may commit only machine state (`data/state/`) and digests directly to `main`.
 5. **Quotes shown as "the rule" are verbatim.** The extractor quotes whole sentences taken from the page text, so this holds by construction. Never paraphrase inside a quote.
 6. **Policy copy is neutral and factual:** what a rule does, its status, its dates, who it affects, and where to verify it. No commentary, no predictions, and the same tone whichever way a change cuts.
-7. **Frame things positively, but state limits honestly.** Lead with what's available, and state citizenship restrictions early and plainly.
+7. **Frame things positively, but state limits honestly.** Lead with what's available, and state citizenship restrictions early and plainly. Well-known programs that are closed to F-1 students get one sentence with its source, not an entry.
 8. **Always flag institutional variation.** Tell students to confirm with their own school.
 9. **Crawl politely.** Identify the bot, obey robots.txt, make at most 1 request per second per host, and check program pages weekly at most.
 10. **Privacy:** v1 collects no personal data. No sign-ups, no cookies, no analytics.
@@ -60,8 +62,8 @@ NAMSA (National Assembly of Malaysian Students in America) needs the current, F-
 ## 3. Scope
 
 **In v1:**
-- A placeholder root page, the hub home, six pathway pages, a programs directory, Immigration & Status (landing, live tracker, six guides, official links), Updates (change log with RSS), Subscribe (calendar and RSS), About, and a 404 page.
-- The live loop for 48 seed programs and 16 watched immigration sources, one of them the Federal Register watcher.
+- A placeholder root page, the hub home with the counsellor, three pathway pages, pages on sponsors, work at home and Malaysian offices, a programs directory, Immigration & Status (landing, live tracker, six guides, official links), Updates (change log with RSS), Subscribe (calendar and RSS), About, and a 404 page.
+- The live loop for the listed programs and 16 watched immigration sources, one of them the Federal Register watcher.
 - Bot pull requests as the review queue; a weekly copy-paste digest for NAMSA's channels; a link checker.
 - A GitHub Pages deployment, **only if Revnn says yes in §18**. Otherwise everything runs locally and publishing stays a placeholder.
 
@@ -181,6 +183,8 @@ Policy display: show **"Reviewed <verifiedAt>"**. If any watched source related 
 
 **Update entry** (`src/content/updates/<YYYY-MM-DD>-<slug>.json`): `{ date, entityType: "program"|"policy"|"page", entitySlug, summary, sourceUrl }`. The bot drafts these in its PR and the reviewer edits the wording.
 
+**Research facts** (second round, 2026-12-24). The rows of the research passes (sponsors, services, routes, work at home, programs) were each read at their official page and read again by a second reader. They are page copy, like the guides: each keeps its word-for-word quote, its link and the day it was read, and shows **"Read on <date>"**. They never say "checked" or "approved" until a volunteer's merge says so. A fact whose date has passed shows its next round as "not announced"; one not read again for 120 days says "check the page first". The pages and the counsellor read the same files, so they can't disagree. What the finder proposes later goes through the bot's pull request like everything else it extracts.
+
 **F-1 label meanings.** Apply them strictly:
 
 | Label | When the source page… | Badge text |
@@ -266,7 +270,7 @@ All routes go through a base-path helper, because the site is served from `/<rep
 | Route | Contents |
 |---|---|
 | `/` | **Placeholder** NAMSA landing: "NAMSA's new home is being built. Visit mynamsa.org", with a big link to the Resource Hub |
-| `/resources/` | Hub home from `pages/home.md`; six pathway cards (from each pillar's `hook`); "Deadlines in the next 60 days"; "What changed recently"; tracker teaser; subscribe call-to-action |
+| `/resources/` | Hub home from `pages/home.md`; the counsellor; pathway cards (from each pillar's `hook`); "Deadlines in the next 60 days"; "What changed recently"; tracker teaser; subscribe call-to-action |
 | `/resources/pathways/<slug>/` | Pillar copy, then "Programs in this pathway" (left out when empty), the last-verified line, sources, and point of contact |
 | `/resources/programs/` | Server-rendered list plus a filter island: search, pillar, F-1 label (with an "Open to F-1 only" toggle), CC-friendly, paid, deadline window, application status; sorted by next deadline. A detail drawer opens at `?p=<slug>` |
 | `/resources/immigration/` and `/resources/immigration/<guide>/` | Status banner, live tracker, six guides, official-links directory |
@@ -277,8 +281,9 @@ All routes go through a base-path helper, because the site is served from `/<rep
 | `/resources/about/` | How it works, the rules, `#bot` crawler policy, privacy, report a problem |
 | `/404` | |
 
-Slugs: `cc-adtp-transfer`, `university-transfer`, `summer-programs`, `study-abroad`, `exchange-programs`, `undergraduate-research`. Guides: `maintaining-status`, `transferring-schools`, `working-on-f1`, `travel-and-visas`, `after-graduation`, `getting-help`.
+Slugs: `transfer`, `summer`, `term-abroad`. The six earlier slugs (`cc-adtp-transfer`, `university-transfer`, `summer-programs`, `undergraduate-research`, `study-abroad`, `exchange-programs`) redirect to them. Guides: `maintaining-status`, `transferring-schools`, `working-on-f1`, `travel-and-visas`, `after-graduation`, `getting-help`.
 
+- **Counsellor:** at most six questions, all with buttons and all skippable: what are you after, where are you now, which year, which field, who pays, which US state. Then a list in this order: do this first (what the sponsor must agree to), coming up (by date), any time, not for you and why, ask a person. Every line opens to its quote, link and date. It runs in the browser with no server; the answers stay in the browser and one button clears them; the list prints, and its dates go into a calendar. It never asks for a name, visa, status, religion, income or grades: where a rule depends on one, it shows the rule. "We don't know" is an answer, with a person to ask. Without JavaScript the same facts are on the pages.
 - **ProgramCard:** name, org, pillar chip, EligibilityBadge, next deadline, cost or stipend, "CC-friendly" tag, **Add to calendar**, and **Official page ↗**. Expanding the badge shows "“<quote>” · Source ↗" and the display-rule line.
 - **CPT hint:** when `paid && offCampus` and the label is `open`, show "Paid and off-campus? You'll usually need CPT; ask your DSO" (linking to working-on-f1).
 - **Dates** look like "1 Feb 2027", with a relative hint ("in 12 days").
@@ -390,7 +395,7 @@ The milestones are M0–M7 in PROGRESS.md. Build the content site first, so ther
 ## 17. Acceptance criteria (Definition of Done)
 1. `npm run dev` and `npm run build` work with **no accounts, keys or secrets**.
 2. If Revnn approved publishing, the site is live on GitHub Pages and redeploys on push, on dispatch and daily. If not, `npm run preview` serves the same site and PLACEHOLDERS.md says why it isn't published.
-3. The root placeholder, hub home, six pathway pages, six guides, Subscribe, About, Updates and 404 render, with last-verified dates and sources. No inline `TODO(verify` remains.
+3. The root placeholder, hub home, three pathway pages, the pages on sponsors, work at home and Malaysian offices, six guides, Subscribe, About, Updates and 404 render, with last-verified dates and sources. No inline `TODO(verify` remains.
 4. The programs directory has search, the filters and sort in §8, and `?p=` deep links.
 5. Every program card and policy item shows its source link and display-rule line, and every F-1 badge expands to a verbatim quote or says "Not stated".
 6. The immigration banner is present, and no page accepts a personal immigration question.

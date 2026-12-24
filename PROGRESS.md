@@ -68,6 +68,15 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M7.3 README run and publish instructions (85823da); final Handoff log entry (below)
 - [x] M7.4 Stretch: local-only `ollama` assist adapter (§7.8), off by default, tested against a stand-in (no model was run)
 
+### M8: For Malaysian students (second round, from 2026-12-23)
+- [x] M8.1 Research at the official pages: sponsors, services and tax, routes from Malaysia, work at home, and the programs one by one; then a second reader who tried to prove every row wrong
+- [x] M8.2 The trim written into the spec: `PRODUCT.md`, `HANDOFF.md` §1, §2, §3, §6, §8 and §17, `CLAUDE.md`
+- [ ] M8.3 The trim on the site: three pathway pages instead of six, with redirects; programs and links that stay; the bot's lists follow
+- [ ] M8.4 The finder: the pipeline follows links inside official sites, proposes facts with quotes, and is measured against M8.1
+- [ ] M8.5 New pages from the research: sponsors and money, work and going home, Malaysian offices and papers; the hub home says at a glance whom it is for
+- [ ] M8.6 The counsellor (HANDOFF §8)
+- [ ] M8.7 Twenty invented students as tests, by a session that didn't build the counsellor
+
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
 - [ ] Review and merge the first `bot/programs` and `bot/policy` PRs. Until then, the trackers show empty states
@@ -140,6 +149,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-21: **Deadlines:** last year's ("was due", a past cycle or year) are left out unless the page writes the full date; dates for graduation, visas, deposits, letters or an office closing are not deadlines; where citizens and international students have different dates, each is listed with its audience.
 - 2026-12-21: **Optional local helper (M7.4), off.** `pipeline/assist.ts` asks an Ollama model on the volunteer's own computer about flagged items during a dry run. It can only pick one of our labels and a sentence number, talks only to this computer, never runs in CI, and its suggestions are printed, never written to a file.
 - 2026-12-21: **A label needs the whole page to agree, not only one sentence.** A second review of the rules (M7.2) put 96 limits beside a plain "open" and most went unnoticed. Now an "open" stands only when no other sentence about citizenship, visas or international students may take it back; otherwise the label is "check with program" and quotes that sentence. A firm "restricted" must be about all applicants and this program, with nothing but US statuses in its list. A bare "Yes", "No", date or amount is read, and compared, with the line above it.
+
+- 2026-12-24: **The hub is for what Malaysian students can really use** (Revnn, 2026-12-23): made for Malaysians, or open to someone like them in the page's own words. This replaces "the directory keeps everything" of 2026-12-21. Of the 43 listed programs, 12 stay, 12 are closed to F-1 students in plain words, and 19 don't say; those 31 go, and any of them comes back the day its page says yes.
+- 2026-12-24: **The counsellor is a list-maker in the student's own browser:** six questions with buttons, no server, no cost, nothing sent or stored elsewhere. A chat on top would cost money, need a key and send what students type to other companies, so it isn't built unless Revnn asks for it.
+- 2026-12-24: **Research facts say "Read on <date>",** never "checked", until a volunteer approves them (HANDOFF §6). Like the guides, they go live as page copy, each with its source and the day it was read.
+- 2026-12-24: **Second reading of the research.** 27 of 76 rows held as written; the others lost a wrong or unproven claim or gained a missing condition. The research notes are kept outside this repo.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

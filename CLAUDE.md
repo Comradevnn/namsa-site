@@ -5,7 +5,8 @@ Read `HANDOFF.md` (the spec), `PROGRESS.md` (the task board) and `PLACEHOLDERS.m
 ## Hard rules
 - **Free by default.** No paid API calls and no secrets in any default code path. Use GitHub Actions and Pages (free on public repos), open-source libraries, and the keyless Federal Register API. Optional services sit behind adapters that default to off.
 - **Don't block on manual steps.** Use a placeholder (`// PLACEHOLDER: <id>`, plus a row in PLACEHOLDERS.md) and keep going. The only question for Revnn is in HANDOFF §18.
-- The hub never answers questions about a student's own immigration status. No chatbot, no Q&A box. It links to official sources and tells students to confirm with their DSO.
+- **For Malaysian students only.** List what is made for Malaysians or is open to someone like them in the official page's own words; "not stated" isn't enough (HANDOFF §1).
+- The hub never answers questions about a student's own immigration status. No chatbot, no Q&A box. The counsellor sorts checked facts with buttons and never says "you are eligible" (HANDOFF §8). The hub links to official sources and tells students to confirm with their DSO.
 - Every eligibility label and policy item shows its source link and its checked state (the display rule in HANDOFF §6). "Unclear" beats a guess.
 - Nothing extracted automatically goes public until a volunteer merges the bot's PR. The bot commits only `data/state/` and `digests/` directly to `main`.
 - Quotes are whole sentences taken verbatim from the page. Never paraphrase inside a quote.
