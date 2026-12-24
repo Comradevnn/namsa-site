@@ -43,13 +43,6 @@
         "org": "DHS",
         "official": true,
         "note": "Transfer release dates and new I-20s."
-      },
-      {
-        "label": "F-1 transfers (guidance for schools)",
-        "url": "https://www.ice.gov/sevis/f1-transfers",
-        "org": "ICE",
-        "official": true,
-        "note": "The rules your DSO follows."
       }
     ]
   },
@@ -169,13 +162,6 @@
       },
       {
         "label": "Duration of status litigation",
-        "url": "https://www.nafsa.org/legal-defense-DS",
-        "org": "NAFSA",
-        "official": false,
-        "note": "Court tracker from the association of international educators."
-      },
-      {
-        "label": "Duration of status litigation",
         "url": "https://www.presidentsalliance.org/duration-of-status-litigation/",
         "org": "Presidents' Alliance",
         "official": false,
@@ -194,13 +180,6 @@
         "org": "Higher Ed Immigration Portal",
         "official": false,
         "note": "A running list of federal actions."
-      },
-      {
-        "label": "$100,000 H-1B fee",
-        "url": "https://www.aip.org/research/visa-immigration/h-1b-fee",
-        "org": "American Institute of Physics",
-        "official": false,
-        "note": "H-1B fee timeline."
       }
     ]
   },
@@ -289,82 +268,6 @@
         "org": "988 Lifeline",
         "official": true,
         "note": "Call or text 988 in the US, any time."
-      }
-    ]
-  },
-  {
-    "id": "pathway-tools",
-    "title": "Pathway tools",
-    "links": [
-      {
-        "label": "ASSIST",
-        "url": "https://assist.org",
-        "org": "California public colleges",
-        "official": true,
-        "note": "California course articulation."
-      },
-      {
-        "label": "California Virtual Campus",
-        "url": "https://cvc.edu",
-        "org": "California Community Colleges",
-        "official": true,
-        "note": "Online cross-enrollment between California community colleges."
-      },
-      {
-        "label": "Transferology",
-        "url": "https://transferology.com",
-        "org": "CollegeSource",
-        "official": false,
-        "note": "Nationwide credit lookup (exploratory)."
-      },
-      {
-        "label": "Common App",
-        "url": "https://www.commonapp.org",
-        "org": "Common App",
-        "official": true,
-        "note": "Includes the transfer application."
-      },
-      {
-        "label": "Pathways to Science",
-        "url": "https://www.pathwaystoscience.org",
-        "org": "Institute for Broadening Participation",
-        "official": false,
-        "note": "Database of funded STEM programs."
-      },
-      {
-        "label": "NSF REU: information for students",
-        "url": "https://www.nsf.gov/funding/initiatives/reu/students",
-        "org": "NSF",
-        "official": true,
-        "note": "REU eligibility and site search."
-      },
-      {
-        "label": "CCURI",
-        "url": "https://www.ccuri.org",
-        "org": "Community College Undergraduate Research Initiative",
-        "official": false,
-        "note": "Research at community colleges."
-      },
-      {
-        "label": "WES",
-        "url": "https://www.wes.org",
-        "org": "World Education Services",
-        "official": false,
-        "note": "Credential evaluations for ADTP transcripts."
-      },
-      {
-        "label": "ECE",
-        "url": "https://www.ece.org",
-        "org": "Educational Credential Evaluators",
-        "official": false,
-        "note": "Credential evaluations for ADTP transcripts."
-      },
-      {
-        "label": "Resources for students seeking to study abroad",
-        "url": "https://www.nafsa.org/about/about-international-education/resources-us-students-seeking-study-abroad",
-        "org": "NAFSA",
-        "official": false,
-        "note": "Study abroad planning."
       }
     ]
   }

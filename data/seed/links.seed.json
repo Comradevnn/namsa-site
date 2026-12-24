@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-21",
-  "note": "Official-links directory for /immigration/ and the pathway tools. official=true marks government, school or program-owner sources; trackers run by associations are official=false. verify=true means a source-checker must confirm the URL in M1.1 before it's published; the daily link checker keeps them all current.",
+  "note": "Official-links directory for /immigration/. official=true marks government, school or program-owner sources; trackers run by associations are official=false. verify=true means a source-checker must confirm the URL in M1.1 before it's published; the daily link checker keeps them all current.",
   "categories": [
     {
       "id": "status",
@@ -16,8 +16,7 @@
       "id": "transfer",
       "title": "Changing schools",
       "links": [
-        { "label": "Transferring to another school as an F-1 student", "url": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student", "org": "DHS", "official": true, "note": "Transfer release dates and new I-20s.", "verify": false },
-        { "label": "F-1 transfers (guidance for schools)", "url": "https://www.ice.gov/sevis/f1-transfers", "org": "ICE", "official": true, "note": "The rules your DSO follows.", "verify": false }
+        { "label": "Transferring to another school as an F-1 student", "url": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student", "org": "DHS", "official": true, "note": "Transfer release dates and new I-20s.", "verify": false }
       ]
     },
     {
@@ -50,11 +49,9 @@
       "title": "Policy trackers",
       "links": [
         { "label": "Federal Register", "url": "https://www.federalregister.gov", "org": "US Government", "official": true, "note": "Where proposed and final rules are published.", "verify": false },
-        { "label": "Duration of status litigation", "url": "https://www.nafsa.org/legal-defense-DS", "org": "NAFSA", "official": false, "note": "Court tracker from the association of international educators.", "verify": false },
         { "label": "Duration of status litigation", "url": "https://www.presidentsalliance.org/duration-of-status-litigation/", "org": "Presidents' Alliance", "official": false, "note": "Plaintiffs' case page.", "verify": false },
         { "label": "CPT litigation", "url": "https://www.presidentsalliance.org/cpt-litigation/", "org": "Presidents' Alliance", "official": false, "note": "Plaintiffs' case page.", "verify": false },
-        { "label": "Federal policies: international students and scholars", "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/", "org": "Higher Ed Immigration Portal", "official": false, "note": "A running list of federal actions.", "verify": false },
-        { "label": "$100,000 H-1B fee", "url": "https://www.aip.org/research/visa-immigration/h-1b-fee", "org": "American Institute of Physics", "official": false, "note": "H-1B fee timeline.", "verify": false }
+        { "label": "Federal policies: international students and scholars", "url": "https://www.higheredimmigrationportal.org/national/federal-policies/international-students-scholars/", "org": "Higher Ed Immigration Portal", "official": false, "note": "A running list of federal actions.", "verify": false }
       ]
     },
     {
@@ -83,22 +80,6 @@
       "title": "Wellbeing",
       "links": [
         { "label": "988 Suicide & Crisis Lifeline", "url": "https://988lifeline.org", "org": "988 Lifeline", "official": true, "note": "Call or text 988 in the US, any time.", "verify": false }
-      ]
-    },
-    {
-      "id": "pathway-tools",
-      "title": "Pathway tools",
-      "links": [
-        { "label": "ASSIST", "url": "https://assist.org", "org": "California public colleges", "official": true, "note": "California course articulation.", "verify": false },
-        { "label": "California Virtual Campus", "url": "https://cvc.edu", "org": "California Community Colleges", "official": true, "note": "Online cross-enrollment between California community colleges.", "verify": false },
-        { "label": "Transferology", "url": "https://transferology.com", "org": "CollegeSource", "official": false, "note": "Nationwide credit lookup (exploratory).", "verify": false },
-        { "label": "Common App", "url": "https://www.commonapp.org", "org": "Common App", "official": true, "note": "Includes the transfer application.", "verify": false },
-        { "label": "Pathways to Science", "url": "https://www.pathwaystoscience.org", "org": "Institute for Broadening Participation", "official": false, "note": "Database of funded STEM programs.", "verify": false },
-        { "label": "NSF REU: information for students", "url": "https://www.nsf.gov/funding/initiatives/reu/students", "org": "NSF", "official": true, "note": "REU eligibility and site search.", "verify": false },
-        { "label": "CCURI", "url": "https://www.ccuri.org", "org": "Community College Undergraduate Research Initiative", "official": false, "note": "Research at community colleges.", "verify": false },
-        { "label": "WES", "url": "https://www.wes.org", "org": "World Education Services", "official": false, "note": "Credential evaluations for ADTP transcripts.", "verify": false },
-        { "label": "ECE", "url": "https://www.ece.org", "org": "Educational Credential Evaluators", "official": false, "note": "Credential evaluations for ADTP transcripts.", "verify": false },
-        { "label": "Resources for students seeking to study abroad", "url": "https://www.nafsa.org/about/about-international-education/resources-us-students-seeking-study-abroad", "org": "NAFSA", "official": false, "note": "Study abroad planning.", "verify": false }
       ]
     }
   ]
