@@ -60,7 +60,8 @@
   border-collapse: collapse;
   font-size: 1rem;
   line-height: 1.45;
-  overflow-wrap: anywhere;
+  /* Not "anywhere": that lets a narrow column shrink until dates break mid-word ("Janu-ary 15"). */
+  overflow-wrap: break-word;
 }
 .prose th,
 .prose td {
@@ -79,7 +80,6 @@
 @media (max-width: 599px) {
   .prose .table-scroll table {
     min-width: 0;
-    overflow-wrap: break-word;
   }
   .prose tr > :first-child {
     min-width: 0;

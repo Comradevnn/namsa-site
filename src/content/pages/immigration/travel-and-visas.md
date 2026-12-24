@@ -42,7 +42,7 @@ An expired F-1 visa doesn't end your status. Status depends on following the F-1
 - **Free advice:** [EducationUSA Malaysia / MACEE](https://www.macee.org.my) helps with student visa questions in Malaysia.
 
 ## Long absences
-If you'll be outside the US for **more than five months**, you can lose F-1 status unless you're on an approved study-abroad program and stay enrolled at your US school. Plan any long absence with your DSO first. See [Study Abroad](/resources/pathways/study-abroad/).
+If you'll be outside the US for **more than five months**, you can lose F-1 status unless you're on an approved study-abroad program and stay enrolled at your US school. Plan any long absence with your DSO first. See [A term abroad](/resources/pathways/term-abroad/).
 
 ## When you land
 Check your **I-94** at [i94.cbp.dhs.gov](https://i94.cbp.dhs.gov/) within a few days. It should show F-1 and "D/S". If anything looks wrong, contact your DSO right away.

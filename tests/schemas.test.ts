@@ -14,7 +14,7 @@ const program = {
   slug: "gilman",
   name: "Gilman",
   org: "State Dept",
-  pillar: "study_abroad",
+  pillar: "term_abroad",
   kind: "scholarship",
   officialUrl: "https://example.org/gilman",
   summary: "A scholarship.",

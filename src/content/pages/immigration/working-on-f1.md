@@ -51,6 +51,6 @@ Campus jobs (library, dining, research assistant paid by your school) don't need
 If your degree is on the DHS STEM list, you may be able to extend OPT by 24 months with an employer enrolled in E-Verify and a training plan (Form I-983). The [STEM OPT Hub](https://studyinthestates.dhs.gov/stem-opt-hub) explains the steps.
 
 ## Good to know
-- **For-credit research on your own campus** usually needs no separate work authorization. **Paid research elsewhere** usually needs CPT. See [Undergraduate Research](/resources/pathways/undergraduate-research/).
+- **For-credit research on your own campus** usually needs no separate work authorization. **Paid research elsewhere** usually needs CPT. See [Summer research and courses](/resources/pathways/summer/).
 - **Unpaid doesn't automatically mean allowed.** An unpaid internship can still count as employment, so ask your DSO first.
 - **Freelancing, gig apps and remote work for a company abroad** raise their own questions. Ask before you take any of them on.

@@ -1,9 +1,9 @@
 ---
 slug: home
 title: "Beyond the Application."
-description: "NAMSA's guide to the pathways around US college admissions (transfer, summer programs, study abroad, exchange and research) for Malaysian students on F-1 visas."
-lastVerified: 2026-10-09
-updated: 2026-12-21
+description: "For Malaysian students in the US: summer research, transfers and terms abroad that are open to us, in each official page's own words, with the F-1 rules that matter."
+lastVerified: 2026-12-24
+updated: 2026-12-24
 reviewEveryDays: 180
 sources: []
 verify: []
@@ -11,9 +11,9 @@ verify: []
 
 # Beyond the Application.
 
-Getting into a US university is one decision among many. This is where NAMSA collects what actually works for the paths that come next, and the ones that come before, if the traditional route isn't the right fit.
+For Malaysian students in the US. NAMSA lists only what someone like us can really use: made for Malaysians, or open to international students in the official page's own words.
 
-<!-- The six pathway cards render here from each pillar's frontmatter `hook`, in `order`. -->
+<!-- The pathway cards render here from each pillar's frontmatter `hook`, in `order`. -->
 
 ## Kept current, checked by people
 

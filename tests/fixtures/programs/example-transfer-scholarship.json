@@ -2,7 +2,7 @@
   "slug": "example-transfer-scholarship",
   "name": "Example Transfer Scholarship",
   "org": "Example University",
-  "pillar": "university_transfer",
+  "pillar": "transfer",
   "kind": "scholarship",
   "officialUrl": "https://www.example.edu/aid/transfer-scholarship/",
   "summary": "A sample merit scholarship for incoming transfer students.",

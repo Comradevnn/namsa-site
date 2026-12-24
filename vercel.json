@@ -6,6 +6,14 @@
   "outputDirectory": "dist",
   "trailingSlash": true,
   "git": { "deploymentEnabled": { "bot/*": false } },
+  "redirects": [
+    { "source": "/resources/calendar/cc-adtp-transfer.ics", "destination": "/resources/calendar/transfer.ics", "statusCode": 301 },
+    { "source": "/resources/calendar/university-transfer.ics", "destination": "/resources/calendar/transfer.ics", "statusCode": 301 },
+    { "source": "/resources/calendar/summer-programs.ics", "destination": "/resources/calendar/summer.ics", "statusCode": 301 },
+    { "source": "/resources/calendar/undergraduate-research.ics", "destination": "/resources/calendar/summer.ics", "statusCode": 301 },
+    { "source": "/resources/calendar/study-abroad.ics", "destination": "/resources/calendar/term-abroad.ics", "statusCode": 301 },
+    { "source": "/resources/calendar/exchange-programs.ics", "destination": "/resources/calendar/term-abroad.ics", "statusCode": 301 }
+  ],
   "headers": [
     {
       "source": "/(.*)",

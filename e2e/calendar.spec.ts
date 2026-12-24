@@ -2,14 +2,7 @@ import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
 const BASE = "/namsa-site/";
-const PATHWAYS = [
-  "cc-adtp-transfer",
-  "university-transfer",
-  "summer-programs",
-  "study-abroad",
-  "exchange-programs",
-  "undergraduate-research",
-];
+const PATHWAYS = ["transfer", "summer", "term-abroad"];
 
 test("every calendar feed answers with a calendar", async ({ request }) => {
   for (const feed of ["all", ...PATHWAYS]) {
@@ -32,11 +25,11 @@ for (const size of [
     test("the Subscribe page's feed links resolve and it has no serious axe violations", async ({ page, request }) => {
       await page.goto(`${BASE}resources/subscribe/`);
       const main = page.getByRole("main");
-      await expect(main.getByRole("link", { name: /^Subscribe ?:/ })).toHaveCount(7);
+      await expect(main.getByRole("link", { name: /^Subscribe ?:/ })).toHaveCount(4);
       for (const link of await main.getByRole("link", { name: /^Subscribe ?:/ }).all()) {
         await expect(link).toHaveAttribute("href", /^webcal:\/\/.+\.ics$/);
       }
-      await expect(main.getByRole("link", { name: /^Download \.ics ?:/ })).toHaveCount(7);
+      await expect(main.getByRole("link", { name: /^Download \.ics ?:/ })).toHaveCount(4);
       const hrefs = await main.locator("a[href]").evaluateAll((links) => links.map((a) => a.getAttribute("href")!));
       const internal = hrefs.filter((h) => h.startsWith("/"));
       expect(internal.filter((h) => h.endsWith(".xml"))).toHaveLength(2);

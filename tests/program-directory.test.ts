@@ -16,7 +16,7 @@ import {
   type DirectoryItem,
 } from "../src/lib/program-directory";
 import { loadFixtureChecks, loadFixturePrograms } from "../src/lib/program-fixtures";
-import type { Program } from "../src/lib/schemas";
+import { PILLARS, type Program } from "../src/lib/schemas";
 
 const TODAY = "2027-01-20";
 const d = (date: string | null, rolling = false) => ({ label: "L", date, rolling, rawText: "", quote: "" });
@@ -98,8 +98,8 @@ describe("grouping and sorting", () => {
 describe("filters", () => {
   const items = [
     dated("open-cc", "2027-02-01", { name: "Alpha Camp", search: "alpha camp example college a summer course", ccFriendly: true, f1: "open", pillar: "summer" }),
-    dated("restricted", "2027-04-01", { f1: "restricted", pillar: "research", paid: true, applicationStatus: "closed" }),
-    item({ slug: "depends", f1: "check_with_program", pillar: "exchange", kind: "rolling", applicationStatus: "unknown" }),
+    dated("restricted", "2027-04-01", { f1: "restricted", pillar: "transfer", paid: true, applicationStatus: "closed" }),
+    item({ slug: "depends", f1: "check_with_program", pillar: "term_abroad", kind: "rolling", applicationStatus: "unknown" }),
     item({ slug: "unclear", f1: "unclear", pillar: "summer" }),
   ];
   const run = (over: Partial<typeof DEFAULT_FILTERS>) =>
@@ -118,7 +118,7 @@ describe("filters", () => {
   });
   it("pathway and F-1 label checkboxes", () => {
     expect(run({ pillars: ["summer"] })).toEqual(["open-cc", "unclear"]);
-    expect(run({ pillars: ["summer", "research"] })).toHaveLength(3);
+    expect(run({ pillars: ["summer", "transfer"] })).toHaveLength(3);
     expect(run({ f1Labels: ["restricted", "unclear"] })).toEqual(["restricted", "unclear"]);
   });
   it("CC-friendly and paid", () => {
@@ -141,7 +141,7 @@ describe("filters", () => {
   });
   it("combines filters", () => {
     expect(run({ pillars: ["summer"], f1Only: true, ccFriendly: true })).toEqual(["open-cc"]);
-    expect(run({ pillars: ["research"], f1Only: true })).toEqual([]);
+    expect(run({ pillars: ["transfer"], f1Only: true })).toEqual([]);
   });
 });
 
@@ -197,7 +197,7 @@ describe("fixtures", () => {
   const programs = loadFixturePrograms();
   it("are eight fake programs covering every pillar and label, on example domains", () => {
     expect(programs).toHaveLength(8);
-    expect(new Set(programs.map((p) => p.pillar)).size).toBe(6);
+    expect(new Set(programs.map((p) => p.pillar))).toEqual(new Set(PILLARS));
     expect(new Set(programs.map((p) => p.f1.label)).size).toBe(4);
     for (const p of programs) expect(new URL(p.officialUrl).hostname).toMatch(/(^|\.)example\.(edu|org)$/);
     expect(programs.filter((p) => showCptHint(p))).toHaveLength(1);

@@ -13,7 +13,7 @@ verify: []
 
 # Transferring schools on F-1
 
-When you move from a community college to a university, or from one university to another, you don't need a new visa to keep studying in the US. Your **SEVIS record transfers** from your current school to your new one. This is different from ADTP students coming from Malaysia, who get their first I-20 and visa; see [CC & ADTP Transfer](/resources/pathways/cc-adtp-transfer/).
+When you move from a community college to a university, or from one university to another, you don't need a new visa to keep studying in the US. Your **SEVIS record transfers** from your current school to your new one. This is different from ADTP students coming from Malaysia, who get their first I-20 and visa; see [Transfer to a US university](/resources/pathways/transfer/).
 
 ## How it works
 1. **Get admitted** to the new school and tell its international office you're transferring in from a US school.
@@ -30,7 +30,7 @@ When you move from a community college to a university, or from one university t
 If you'll leave the US between your old and new school, ask both offices before you book. You'll usually re-enter with the **new school's I-20**, and your F-1 visa must still be valid. If it isn't, see [Travel & visas](/resources/immigration/travel-and-visas/) about renewing in Kuala Lumpur.
 
 ## Two schools at once
-Taking one course at a second school (concurrent enrollment) isn't a transfer. You stay with your main school, and your DSO needs to approve how the extra course counts. See [CC & ADTP Transfer](/resources/pathways/cc-adtp-transfer/).
+Taking one course at a second school (concurrent enrollment) isn't a transfer. You stay with your main school, and your DSO needs to approve how the extra course counts.
 
 > [!IMPORTANT]
 > Schools run transfers on their own timelines and forms. Start the conversation with both international offices as soon as you accept your offer.

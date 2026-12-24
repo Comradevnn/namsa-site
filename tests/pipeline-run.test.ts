@@ -29,7 +29,7 @@ const draft: Program = programSchema.parse({
   slug: "example",
   name: "Example Program",
   org: "Example University",
-  pillar: "research",
+  pillar: "summer",
   kind: "program",
   officialUrl: URL,
   summary: "Example Program, run by Example University.",

@@ -2,7 +2,7 @@
   "slug": "example-cc-transfer-guarantee",
   "name": "Example Transfer Admission Guarantee",
   "org": "Example Community College",
-  "pillar": "cc_adtp_transfer",
+  "pillar": "transfer",
   "kind": "program",
   "officialUrl": "https://www.example.edu/transfer/guarantee/",
   "summary": "A sample guaranteed-admission agreement for community college students moving to a four-year campus.",

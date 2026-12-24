@@ -63,11 +63,11 @@ describe("pathwayPrograms and splitByAccess", () => {
       [
         make("b", { deadlines: [deadline("2027-04-01")] }),
         make("a", { deadlines: [deadline("2027-02-01")], f1: restricted }),
-        make("other", { pillar: "summer" }),
+        make("other", { pillar: "transfer" }),
       ],
       {},
     );
-    const list = pathwayPrograms(published, "research", TODAY);
+    const list = pathwayPrograms(published, "summer", TODAY);
     expect(list.map((p) => p.program.slug)).toEqual(["a", "b"]);
     const { possible, restricted: only } = splitByAccess(list);
     expect(possible.map((p) => p.program.slug)).toEqual(["b"]);

@@ -42,7 +42,7 @@ for (const size of sizes) {
       await expect(page.getByRole("heading", { level: 1 })).toHaveText("Get updates");
       await expect(page.locator("code", { hasText: "/namsa-site/resources/calendar/all.ics" })).toBeVisible();
       await expect(page.locator("code", { hasText: "/resources/updates/feed.xml" })).toBeVisible();
-      expect(await page.locator("code", { hasText: ".ics" }).count()).toBe(7);
+      expect(await page.locator("code", { hasText: ".ics" }).count()).toBe(4);
       await clean(page);
     });
 

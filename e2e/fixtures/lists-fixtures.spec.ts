@@ -4,7 +4,7 @@ import AxeBuilder from "@axe-core/playwright";
 
 for (const [name, path, anchor] of [
   ["hub home", "/namsa-site/resources/", ".deadlines .program-line"],
-  ["pathway page", "/namsa-site/resources/pathways/undergraduate-research/", "#programs-in-this-pathway"],
+  ["pathway page", "/namsa-site/resources/pathways/summer/", "#programs-in-this-pathway"],
 ] as const) {
   for (const width of [1440, 375]) {
     test(`filled ${name} at ${width}`, async ({ page }) => {
@@ -34,7 +34,7 @@ test("hints follow the visitor's own day, not the build's", async ({ page }) => 
 
 test("the pathway list is in the page's contents", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto("/namsa-site/resources/pathways/undergraduate-research/");
+  await page.goto("/namsa-site/resources/pathways/summer/");
   await expect(page.getByRole("link", { name: "Programs in this pathway" }).first()).toHaveAttribute(
     "href",
     "#programs-in-this-pathway",

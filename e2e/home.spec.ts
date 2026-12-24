@@ -20,10 +20,10 @@ for (const size of sizes) {
     await expect(page.getByRole("link", { name: /Find a program/ })).toBeVisible();
 
     const pathways = page.locator("#pathways a");
-    await expect(pathways).toHaveCount(6);
+    await expect(pathways).toHaveCount(3);
     await expect(pathways.first()).toHaveAttribute(
       "href",
-      /\/resources\/pathways\/cc-adtp-transfer\/$/,
+      /\/resources\/pathways\/transfer\/$/,
     );
 
     await expect(page.getByRole("heading", { name: "Deadlines in the next 60 days" })).toBeVisible();

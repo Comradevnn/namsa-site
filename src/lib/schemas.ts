@@ -1,13 +1,6 @@
 import { z } from "zod";
 
-export const PILLARS = [
-  "cc_adtp_transfer",
-  "university_transfer",
-  "summer",
-  "study_abroad",
-  "exchange",
-  "research",
-] as const;
+export const PILLARS = ["transfer", "summer", "term_abroad"] as const;
 export const PROGRAM_KINDS = ["program", "program_family", "scholarship", "deadline_page"] as const;
 export const APPLICATION_STATUSES = ["open", "closed", "opens_soon", "unknown"] as const;
 export const F1_LABELS = ["open", "restricted", "check_with_program", "unclear"] as const;

@@ -6,7 +6,7 @@ const seed: SeedProgram = {
   slug: "gilman",
   name: "Gilman Scholarship",
   org: "US Department of State",
-  pillar: "study_abroad",
+  pillar: "term_abroad",
   kind: "scholarship",
   officialUrl: "https://www.gilmanscholarship.org/",
   findHint: "gilman",

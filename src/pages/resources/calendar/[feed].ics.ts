@@ -1,4 +1,4 @@
-// The calendar feeds for everything and for each of the six pathways (HANDOFF §10). A pathway with
+// The calendar feeds for everything and for each pathway (HANDOFF §10). A pathway with
 // no dated deadline still gets its (empty) calendar, so a subscription made today keeps working.
 import type { APIRoute, GetStaticPaths } from "astro";
 import { buildCalendar, calendarResponse } from "../../../lib/ics";

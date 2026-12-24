@@ -25,7 +25,7 @@ export interface LiveData {
   programs: PublishedProgram[];
   policies: PublishedPolicy[];
   updates: VisibleUpdate[];
-  /** The six pathway pages, in their order. */
+  /** The pathway pages, in their order. */
   pathways: Pathway[];
   /** True only on the dev server started with `npm run dev:fixtures`: the data is made up. */
   fixtureMode: boolean;

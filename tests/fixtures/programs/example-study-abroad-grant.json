@@ -2,7 +2,7 @@
   "slug": "example-study-abroad-grant",
   "name": "Example Study Abroad Grant",
   "org": "Example Foundation",
-  "pillar": "study_abroad",
+  "pillar": "term_abroad",
   "kind": "scholarship",
   "officialUrl": "https://www.example.org/abroad/grant/",
   "summary": "A sample grant toward the cost of a semester abroad.",

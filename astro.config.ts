@@ -1,6 +1,7 @@
 import { defineConfig } from "astro/config";
 import { unified } from "@astrojs/markdown-remark";
 import { site } from "./src/config/site";
+import { pathwayRedirects } from "./src/lib/moved-pathways";
 import rehypeBaseLinks from "./src/lib/rehype-base-links";
 import rehypeCallouts from "./src/lib/rehype-callouts";
 import rehypeStripComments from "./src/lib/rehype-strip-comments";
@@ -17,6 +18,7 @@ export default defineConfig({
   site: new URL(site.siteUrl).origin,
   base: base.replace(/\/+$/, "") || "/",
   trailingSlash: "always",
+  redirects: pathwayRedirects(base),
   devToolbar: { enabled: false },
   // The page CSP allows no inline script, so a small island script must stay a file (HANDOFF §8).
   vite: { build: { assetsInlineLimit: 0 } },

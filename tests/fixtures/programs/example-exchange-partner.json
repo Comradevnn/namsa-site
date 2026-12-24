@@ -2,7 +2,7 @@
   "slug": "example-exchange-partner",
   "name": "Example Exchange Partner Term",
   "org": "Example International Office",
-  "pillar": "exchange",
+  "pillar": "term_abroad",
   "kind": "program",
   "officialUrl": "https://www.example.edu/exchange/",
   "summary": "A sample one-term exchange at a partner university abroad.",

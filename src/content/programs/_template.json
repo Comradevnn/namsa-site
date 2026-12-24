@@ -2,7 +2,7 @@
   "slug": "program-slug",
   "name": "Program name, as the official page writes it",
   "org": "Organisation that runs it",
-  "pillar": "research",
+  "pillar": "summer",
   "kind": "program",
   "officialUrl": "https://example.org/program",
   "summary": "One or two plain sentences on what the program is (280 characters at most).",

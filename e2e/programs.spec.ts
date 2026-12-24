@@ -11,13 +11,13 @@ async function clean(page: Page) {
 }
 
 // Until the first program is approved, the real page is the honest empty state.
-test("programs directory: empty state with the six pathways", async ({ page }) => {
+test("programs directory: empty state with the three pathways", async ({ page }) => {
   test.skip(publishedPrograms.length > 0, "programs are published");
   await page.goto(URL);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Programs");
   await expect(page.getByText("Programs appear here once a NAMSA volunteer has checked each one")).toBeVisible();
   const pathways = page.locator("#pathways a.pathway");
-  await expect(pathways).toHaveCount(6);
+  await expect(pathways).toHaveCount(3);
   await expect(pathways.first()).toHaveAttribute("href", /\/namsa-site\/resources\/pathways\/[a-z-]+\/$/);
   // No filters and no count when there is nothing to filter.
   await expect(page.locator("#program-filters")).toHaveCount(0);

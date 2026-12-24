@@ -1,15 +1,14 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { readFileSync } from "node:fs";
+import { MOVED_PATHWAYS } from "../src/lib/moved-pathways";
 import { publishedPrograms } from "./content";
 
 const BASE = "/namsa-site/resources/pathways/";
 const pathways = [
-  { slug: "cc-adtp-transfer", pillar: "cc_adtp_transfer", h1: "Community College & ADTP Transfer" },
-  { slug: "university-transfer", pillar: "university_transfer", h1: "University Transfer (4-year to 4-year)" },
-  { slug: "summer-programs", pillar: "summer", h1: "Summer Programs" },
-  { slug: "study-abroad", pillar: "study_abroad", h1: "Study Abroad" },
-  { slug: "exchange-programs", pillar: "exchange", h1: "Exchange Programs" },
-  { slug: "undergraduate-research", pillar: "research", h1: "Undergraduate Research" },
+  { slug: "transfer", pillar: "transfer", h1: "Transfer to a US university" },
+  { slug: "summer", pillar: "summer", h1: "Summer research and courses" },
+  { slug: "term-abroad", pillar: "term_abroad", h1: "A term abroad" },
 ];
 const sizes = [
   { width: 1440, height: 900 },
@@ -63,9 +62,54 @@ test("the hub home links to every pathway page that exists", async ({ page }) =>
   const hrefs = await page
     .locator("#pathways a")
     .evaluateAll((as) => as.map((a) => a.getAttribute("href")!));
-  expect(hrefs).toHaveLength(6);
+  expect(hrefs).toHaveLength(3);
   for (const href of hrefs) {
     const res = await page.request.get(href);
     expect(res.status(), href).toBe(200);
   }
 });
+
+for (const [from, to] of Object.entries(MOVED_PATHWAYS)) {
+  test(`the old address ${from} lands on ${to}`, async ({ page }) => {
+    await page.goto(`${BASE}${from}/`);
+    await expect(page).toHaveURL(new RegExp(`^http://[^/]+${BASE}${to}/$`));
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(pathways.find((p) => p.slug === to)!.h1);
+  });
+}
+
+test("the redirect pages carry the base path once and stay out of the sitemap and the search index", () => {
+  const sitemap = readFileSync("dist/sitemap-0.xml", "utf8");
+  for (const [from, to] of Object.entries(MOVED_PATHWAYS)) {
+    const html = readFileSync(`dist/resources/pathways/${from}/index.html`, "utf8");
+    expect(html, from).toMatch(new RegExp(`http-equiv="refresh" content="0;url=${BASE}${to}/"`));
+    // Pagefind indexes only pages with this mark, because the hub's own pages carry it.
+    expect(html, from).not.toContain("data-pagefind-body");
+    expect(sitemap, from).not.toContain(`/pathways/${from}/`);
+    expect(sitemap, to).toContain(`/pathways/${to}/`);
+  }
+});
+
+for (const width of [1440, 1024, 768]) {
+  test(`no word in a table breaks across lines at ${width}`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    for (const p of pathways) {
+      await page.goto(`${BASE}${p.slug}/`);
+      const broken = await page.locator(".prose :is(th, td)").evaluateAll((cells) => {
+        const out: string[] = [];
+        for (const cell of cells) {
+          const walker = document.createTreeWalker(cell, NodeFilter.SHOW_TEXT);
+          for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+            for (const word of (node.textContent ?? "").matchAll(/[A-Za-z0-9$,.]+/g)) {
+              const range = document.createRange();
+              range.setStart(node, word.index);
+              range.setEnd(node, word.index + word[0].length);
+              if (new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size > 1) out.push(word[0]);
+            }
+          }
+        }
+        return out;
+      });
+      expect(broken, p.slug).toEqual([]);
+    }
+  });
+}

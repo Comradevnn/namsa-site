@@ -5,10 +5,9 @@ const BASE = "/namsa-site/resources/";
 const PAGES = [
   "immigration/working-on-f1/",
   "immigration/maintaining-status/",
-  "pathways/cc-adtp-transfer/",
-  "pathways/university-transfer/",
-  "pathways/exchange-programs/",
-  "pathways/study-abroad/",
+  "pathways/transfer/",
+  "pathways/summer/",
+  "pathways/term-abroad/",
 ];
 
 test.use({ viewport: { width: 375, height: 812 } });
