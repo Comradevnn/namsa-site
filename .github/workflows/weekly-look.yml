@@ -1,0 +1,102 @@
+# The weekly look (HANDOFF §7.10): asks the pages behind our facts, and the official sites on our list, what changed.
+#   look:     reads the pages with a read-only token.
+#   tell:     writes the news into the issue "The weekly look"; a quiet week writes nothing.
+#   remember: commits the look's memory to main, last: what no issue told must not count as told.
+# Nothing on the site changes by it.
+name: Weekly look
+
+on:
+  schedule:
+    - cron: "20 16 * * 3" # Wednesdays, 16:20 UTC, past midnight in Malaysia
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: weekly-look
+  cancel-in-progress: false
+
+jobs:
+  look:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      changed: ${{ steps.look.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The tip of main, not the commit that queued this run: the run before it may have changed the memory.
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install the PDF reader
+        run: sudo apt-get install -y -q --no-install-recommends poppler-utils
+      - name: Look at the official pages
+        id: look
+        env:
+          # The hub's address, for the bot's name. The repository variable SITE_URL wins.
+          SITE_URL: ${{ vars.SITE_URL || 'https://namsa-site.vercel.app/' }}
+        run: npx tsx pipeline/finder/look-cli.ts
+      - name: Pack the results
+        run: |
+          mkdir -p "$RUNNER_TEMP/look"
+          cp data/proposals/look/report.md data/proposals/look/looks.json "$RUNNER_TEMP/look/"
+          cp -R data/state/look "$RUNNER_TEMP/look/memory"
+          cat data/proposals/look/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: weekly-look
+          path: ${{ runner.temp }}/look
+          if-no-files-found: error
+          retention-days: 60
+
+  tell:
+    needs: look
+    permissions:
+      contents: read
+      issues: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: weekly-look
+          path: ${{ runner.temp }}/look
+      - name: Write the issue
+        if: needs.look.outputs.changed == 'true'
+        run: |
+          run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          {
+            echo "Tick what you have looked at, and close this issue when you are through. While it is open, later weeks are added below. \`looks.json\` is in the files of [this run]($run) for 60 days."
+            echo
+            cat "$RUNNER_TEMP/look/report.md"
+          } > "$RUNNER_TEMP/issue.md"
+          bash .github/scripts/issue.sh "The weekly look" --add "$RUNNER_TEMP/issue.md"
+
+  remember:
+    needs: tell
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: weekly-look
+          path: ${{ runner.temp }}/look
+      - name: Commit the look's memory to main
+        run: bash .github/scripts/commit-look.sh

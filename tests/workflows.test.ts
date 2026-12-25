@@ -59,12 +59,14 @@ it("gives each job only the write access it uses", () => {
     "watch-policy.yml/policy": bot,
     "watch-policy.yml/keepalive": ["actions"],
     "links.yml/report": ["issues"],
+    "weekly-look.yml/tell": ["issues"],
+    "weekly-look.yml/remember": ["contents"],
   });
 });
 
 it("runs on the timetable in HANDOFF §7.1, and by hand", () => {
   const crons = Object.fromEntries(workflows.map(({ name, text }) => [name, [...text.matchAll(/^ {4}- cron: "([^"]+)"/gm)].map((m) => m[1])]).filter(([, c]) => c!.length > 0));
-  expect(crons).toEqual({ "check-programs.yml": ["0 15 * * 1"], "links.yml": ["0 9 * * 4"], "watch-policy.yml": ["0 14 * * *"] });
+  expect(crons).toEqual({ "check-programs.yml": ["0 15 * * 1"], "links.yml": ["0 9 * * 4"], "watch-policy.yml": ["0 14 * * *"], "weekly-look.yml": ["20 16 * * 3"] });
   for (const name of Object.keys(crons)) expect(workflows.find((w) => w.name === name)!.text, name).toMatch(/^ {2}workflow_dispatch:$/m);
 });
 
@@ -76,6 +78,20 @@ it("starts the finder by hand only, and sends on nothing but its proposal", () =
   // It read untrusted pages and has no state of its own on main, so nothing of its run is pushed there.
   expect(text("bot-run.yml")).toMatch(/- name: Commit the state and digest to main\n {8}if: inputs\.stream != 'finder'\n/);
   expect(readFileSync(".github/scripts/prepare-proposal.sh", "utf8")).toContain("finder) dirs=(src/content/facts) ;;");
+});
+
+it("tells people about the weekly look before it remembers it", () => {
+  const text = workflows.find((w) => w.name === "weekly-look.yml")!.text;
+  const [look, tell, remember] = ["look", "tell", "remember"].map((name) => jobs(text).find((j) => j.name === name)!.body);
+  expect(jobs(text)).toHaveLength(3);
+  // The other way round, a week's news would be marked as told though the issue never came.
+  expect(tell).toMatch(/^ {4}needs: look$/m);
+  expect(remember).toMatch(/^ {4}needs: tell$/m);
+  expect(look + tell! + remember!).not.toMatch(/continue-on-error|always\(\)/);
+  // A quiet week makes no issue, and is remembered all the same.
+  expect(tell).toMatch(/- name: Write the issue\n {8}if: needs\.look\.outputs\.changed == 'true'\n/);
+  // The report holds words from web pages: in the log they could give the runner commands.
+  expect(look).not.toMatch(/cat [^\n|>]*report\.md\s*$/m);
 });
 
 it("keeps every scheduled workflow switched on", () => {

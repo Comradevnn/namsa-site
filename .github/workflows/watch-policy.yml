@@ -37,4 +37,4 @@ jobs:
       - name: Keep the schedules on (1st of the month)
         run: |
           [ "$(date -u +%d)" = 01 ] || exit 0
-          for w in check-programs.yml watch-policy.yml links.yml; do gh workflow enable "$w"; done
+          for w in check-programs.yml watch-policy.yml links.yml weekly-look.yml; do gh workflow enable "$w"; done

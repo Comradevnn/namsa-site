@@ -78,6 +78,18 @@ A program left out comes back on the next run. A deleted policy draft does not: 
 
 A fact is `yes` only when the page itself says that someone like us may apply. When it doesn't settle it, the answer is `ask`, and `first` says what to ask. When you have checked a fact against its page, set `verifiedAt` to today: the site then says "Checked by a NAMSA volunteer" instead of "Read on".
 
+## The weekly look
+
+Every Wednesday a bot asks the pages behind our facts, and the official sites on our list, what has changed. If there is news, it writes an issue called **The weekly look** (under **Issues**). A quiet week writes nothing. Nothing on the site changes by it: it only says where to look.
+
+1. **Facts that may no longer stand:** our quote is gone from its page, or the page now says a no or a closing we don't have. Open the page. If the fact is still right, leave it, or take a new quote from the page. If not, edit its file in `src/content/facts/`.
+2. **Dates passed or announced:** see whether there is a next round, and put its date into the fact.
+3. **New pages worth a look:** read them as described under "Worth a look" above.
+4. **Told before and still so:** only a reminder.
+5. **What we couldn't read:** what is new on this list needs a person from now on, because the bot can't watch it.
+
+Tick what you have done and close the issue when you are through. While it is open, the next weeks are added below it, so nothing gets lost.
+
 ## Write a policy summary
 
 Say what the rule does, its status, its dates, who it affects and where to verify it. Stay neutral: no opinion and no prediction. `whatToDo` always sends students to their DSO (the school's international student office).
@@ -109,5 +121,5 @@ With the project on a computer, you can instead run `npm run new:program -- --sl
 ## Run a check by hand
 
 1. Click **Actions**.
-2. Pick the program check (`check-programs.yml`), the policy watch (`watch-policy.yml`) or the finder (`find-facts.yml`, about half an hour).
+2. Pick the program check (`check-programs.yml`), the policy watch (`watch-policy.yml`), the weekly look (`weekly-look.yml`, about ten minutes) or the finder (`find-facts.yml`, about half an hour).
 3. Click **Run workflow**, then the green **Run workflow** button.

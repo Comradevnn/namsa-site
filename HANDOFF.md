@@ -204,6 +204,7 @@ One file per fact in `src/content/facts/<slug>.json` (`factSchema`): what it is,
 - **`check-programs.yml`** runs weekly (Mon 15:00) and on dispatch. It checks program pages and guide sources, writes state, drafts the digest, and updates the PR.
 - **`watch-policy.yml`** runs daily (14:00) and on dispatch. It covers the Federal Register and tracker pages, and runs the monthly keepalive.
 - **`find-facts.yml`** runs on dispatch only, until a fresh reviewer can no longer trick the finder (§7.10). It proposes facts on `bot/finder`, and nothing else of its run reaches the repo.
+- **`weekly-look.yml`** runs weekly (Wed 16:20) and on dispatch. It asks the pages behind the facts and the listed sites what changed (§7.10), writes the news into one issue, and only then commits its memory (`data/state/look/`).
 - **`links.yml`** runs weekly (Thu 09:00) and on dispatch. It runs lychee over the built site and data, then updates the issue.
 - **`deploy.yml`** runs on push to `main`, on dispatch, and daily at 07:00 as a backstop.
 - **`ci.yml`** runs on pull requests from humans.
@@ -277,7 +278,11 @@ Each run writes a summary (fetched, changed, failures, manual checks) to the Act
 - It asks every page behind a fact, and every site in the list, only for what changed (`ETag`, `Last-Modified`, sitemaps, a fingerprint of the text). No browser, no model; ten minutes, 3,000 requests and 20 pages a site at most. What a run doesn't get to stays as it was and goes first next time.
 - It says which of our quotes no longer stand on their page, which dates have passed or are new, and at most ten new pages worth a person's look. It claims nothing, changes no fact and makes no file for the site. The first look at a site only learns what is there.
 - A server's "not changed" never answers a question we didn't ask: an edited fact is read in full, and so is every page once in eight weeks. Pages that don't answer go last, so they can't keep us from the others on their host.
-- Its memory, `data/state/look/`, is public machine state: addresses, validators, fingerprints, days and our own quotes, never the text of a page. It has no schedule until somebody who didn't build it has tried to break it.
+- Its memory, `data/state/look/`, is public machine state: addresses, validators, fingerprints, days and our own quotes, never the text of a page. It is written only after the report, so a run that is stopped tells its news next time.
+- **New** means: on a list or a page we had read before, and not there then. Links on a page we read for the first time, a site rebuilt under other addresses, a site whose line in our list changed, and sitemap files we hadn't opened are learned, not told. A page that changes is news only when it says something else: its sentence for us, a round that is open again, a new date.
+- A bot check, a login or a notice of works sent in a page's place is "turned away", never a lost quote. A new or changed page that gives no answer at two looks goes to a person by its address.
+- What can't be read is news once: at once when it is lasting (moved, forbidden, needs a browser), after three looks when it may pass.
+- It runs every Wednesday since a second session tried to break it and a third one its repairs (51 attacks on made-up sites, 44 of which got through; all are tests now). One issue, "The weekly look": opened when there is news, later weeks added as comments while it is open.
 
 ---
 

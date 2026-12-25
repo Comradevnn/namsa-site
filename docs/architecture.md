@@ -36,7 +36,7 @@ flowchart LR
 | `src/lib/` | Schemas, the display rule, dates and feeds |
 | `src/pages/`, `src/components/` | The site |
 | `pipeline/` | Fetching, extraction, proposals and reports |
-| `pipeline/finder/`, `data/finder/sites.json` | The finder: crawls the listed official sites and lists pages for a person. The weekly look (`npm run look`) asks only for what changed; its memory goes to `data/state/look/` |
+| `pipeline/finder/`, `data/finder/sites.json` | The finder: crawls the listed official sites and lists pages for a person. The weekly look (`npm run look`) asks only for what changed, on Wednesdays (`weekly-look.yml`), and writes one issue; its memory goes to `data/state/look/` |
 | `data/state/` | The bot's memory of each page and each run |
 | `data/reviewed/` | What a volunteer last approved for each watched policy or guide source |
 | `digests/` | Weekly plain-text digests |
