@@ -23,7 +23,7 @@
   "needs": [
     "A police report",
     "A visit in person",
-    "A penalty is possible"
+    "Possibly a penalty"
   ],
   "first": "Go to the police, then call your office.",
   "ask": [

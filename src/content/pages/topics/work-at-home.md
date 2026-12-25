@@ -22,7 +22,7 @@ A summer or a first job in Malaysia, and whether your US degree counts there.
 
 ## Your first job
 
-<!-- facts: khazanah-trainee, teach-for-malaysia, shell-graduate-programme, diaspora-career-fair, myheart -->
+<!-- facts: khazanah-trainee, teach-for-malaysia, shell-graduate-programme, diaspora-career-fair, ey-young-tax-professional, myheart -->
 
 **Does JPA pay for you?** Final years can ask to [work abroad first](/resources/sponsors/#if-jpa-pays-for-you).
 

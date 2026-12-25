@@ -28,13 +28,19 @@
   },
   "says": [
     {
+      "quote": "Emergency Telephone (after office hours and weekends ONLY): +1 (929) 428-0794 (Consular Matters) or +1 (929) 428-0786 (Passport & Visa)",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_new-york/home",
+      "source": "Consulate General, New York"
+    },
+    {
       "quote": "Please contact the Embassy/Consulate office depending on the state you live in:",
       "lang": "en",
       "url": "https://www.kln.gov.my/web/usa_washington/passport_renewal",
       "source": "Embassy of Malaysia"
     }
   ],
-  "gives": "+1 212 490 2722. After hours: +1 929 428 0794",
+  "gives": "+1 212 490 2722. After hours: +1 929 428 0794, or +1 929 428 0786 for passports",
   "needs": [
     "An appointment before you visit"
   ],
