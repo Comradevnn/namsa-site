@@ -1,0 +1,276 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { test, expect, type Page } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { buildList, type Answers } from "../src/lib/counsellor";
+import { answersInWords, QUESTIONS, writeAnswers } from "../src/lib/counsellor-page";
+import type { Fact } from "../src/lib/schemas";
+
+// "Your list" on the built site. What each list holds is worked out by the same rules for the page's own day, so these
+// tests stay true as dates pass; tests/counsellor.test.ts holds the rules themselves.
+const URL_ = "/namsa-site/resources/counsellor/";
+const dir = "src/content/facts/";
+const facts = readdirSync(dir)
+  .map((f) => ({ also: [], for: {}, dates: [], rolling: false, rank: 50, ...JSON.parse(readFileSync(dir + f, "utf8")) }) as Fact)
+  .filter((f) => f.status === "published");
+
+const AINA: Answers = { after: "summer", stage: "university", year: "second", field: "life", sponsor: "jpa", state: "CA" };
+const WEI_JIE: Answers = { after: "work", stage: "university", year: "final", field: "engineering", sponsor: "self", state: "IA" };
+const PRIYA: Answers = { after: "money", stage: "malaysia", year: "first" };
+
+/** Taps each answer, as a student would. */
+async function tap(page: Page, answers: Answers) {
+  for (const { key, ask, options } of QUESTIONS) {
+    const value = answers[key];
+    if (value === undefined) continue;
+    if (key !== "after" && !(await page.locator("#narrow").evaluate((d: HTMLDetailsElement) => d.open))) await page.locator("#narrow > summary").click();
+    if (key === "state") await page.getByLabel(ask).selectOption({ label: options[value]! });
+    else await page.getByRole("group", { name: ask }).locator("label", { hasText: new RegExp(`^\\s*${options[value]!.replace("?", "\\?")}\\s*$`) }).click();
+  }
+}
+
+const slugs = (page: Page, section: string) => page.locator(`#${section} > .lines > .fact`).evaluateAll((all) => all.map((li) => li.id.slice(2)));
+
+async function expectList(page: Page, answers: Answers) {
+  const today = await page.locator("#your-list").evaluate((root) => {
+    const d = new Date();
+    const local = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const built = root.dataset.today!;
+    return local > built ? local : built;
+  });
+  const list = buildList(facts, answers, today);
+  const of = (items: Fact[]) => items.map((f) => f.slug);
+  expect(await slugs(page, "s-first")).toEqual(of(list.first));
+  expect(await slugs(page, "s-coming")).toEqual(of(list.coming));
+  expect(await slugs(page, "s-any")).toEqual(of(list.anyTime));
+  await expect(page.locator("#s-not li")).toHaveCount(list.notForYou.length);
+  await expect(page.locator("#s-not > .lines > li")).toHaveCount(Math.min(5, list.notForYou.length));
+  return list;
+}
+
+const fits = (page: Page) => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth);
+
+for (const size of [
+  { width: 1440, height: 900 },
+  { width: 375, height: 812 },
+]) {
+  test.describe(`three students at ${size.width}`, () => {
+    test.use({ viewport: size });
+
+    test("Aina: summer research, with JPA first and her consulate last", async ({ page }) => {
+      await page.goto(URL_);
+      await tap(page, AINA);
+      expect(new URL(page.url()).hash).toBe(writeAnswers(AINA));
+      const { first } = await expectList(page, AINA);
+      expect(first.map((f) => f.slug)).toEqual(["jpa-rules"]);
+      await expect(page.locator("#s-first")).toContainText("Email your international office before you apply.");
+      await expect(page.locator("#s-first").getByRole("link", { name: "How work permission works" })).toHaveAttribute("href", "/namsa-site/resources/immigration/working-on-f1/");
+      const people = page.locator("#s-ask");
+      await expect(people.locator("li:visible strong")).toHaveText(["Your international office", "JPA", "Consulate General of Malaysia, Los Angeles", "NAMSA"]);
+      await expect(people.getByRole("link", { name: "+1 213 892 1238" })).toHaveAttribute("href", "tel:+12138921238");
+      await expect(page.locator("#your-list")).not.toContainText(/you are eligible|you qualify/i);
+    });
+
+    test("Wei Jie: work, without anyone's sponsor", async ({ page }) => {
+      await page.goto(URL_);
+      await tap(page, WEI_JIE);
+      await expectList(page, WEI_JIE);
+      await expect(page.locator("#s-first")).toBeHidden();
+      await expect(page.locator("#s-ask li:visible strong")).toHaveText(["Your international office", "Consulate General of Malaysia, New York", "NAMSA"]);
+    });
+
+    test("Priya: money, still in Malaysia, so no US state is asked", async ({ page }) => {
+      await page.goto(URL_);
+      await tap(page, PRIYA);
+      await expectList(page, PRIYA);
+      await expect(page.getByLabel("Which US state do you live in?")).toBeHidden();
+      await expect(page.locator("#any-office")).toBeVisible();
+      // She has no international office in the US yet.
+      await expect(page.locator("#s-ask li:visible strong")).toHaveText(["Your college's transfer adviser", "MACEE, Kuala Lumpur", "Malaysian offices in the US", "NAMSA"]);
+    });
+  });
+}
+
+test("the home page's eight answers open the list with that answer given", async ({ page }) => {
+  await page.goto("/namsa-site/resources/");
+  await expect(page.locator(".after a")).toHaveCount(8);
+  await page.getByRole("link", { name: "Summer research", exact: true }).click();
+  await expect(page).toHaveURL(`${URL_}#after=summer`);
+  await expect(page.getByRole("radio", { name: "Summer research" })).toBeChecked();
+  // Folded away on a phone, but still set to "Skip".
+  await expect(page.locator("input[name='stage'][value='']")).toBeChecked();
+  await expectList(page, { after: "summer" });
+});
+
+test("works by keyboard alone", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto(URL_);
+  // The skip link moves the focus and leaves the address alone.
+  await page.keyboard.press("Tab");
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#main")).toBeFocused();
+  expect(new URL(page.url()).hash).toBe("");
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("radio", { name: "Summer research" })).toBeFocused();
+  const pill = page.locator(".pill", { hasText: "Summer research" });
+  expect(await pill.evaluate((p) => getComputedStyle(p).outlineStyle)).toBe("solid");
+  await page.keyboard.press("Space");
+  await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("radio", { name: "Money" })).toBeChecked();
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("group", { name: "Where are you now?" }).getByRole("radio", { name: "Skip" })).toBeFocused();
+  await page.keyboard.press("ArrowRight");
+  await expect(page).toHaveURL(/#after=money&stage=malaysia$/);
+  await expectList(page, { after: "money", stage: "malaysia" });
+});
+
+test("Back takes back the last tap, and reload and leaving keep the list", async ({ page }) => {
+  await page.goto(URL_);
+  await tap(page, { after: "work", stage: "university" });
+  await page.goBack();
+  await expect(page).toHaveURL(/#after=work$/);
+  await expectList(page, { after: "work" });
+  await page.goForward();
+  await expect(page.getByRole("radio", { name: "US university", exact: true })).toBeChecked();
+  await page.reload();
+  await expectList(page, { after: "work", stage: "university" });
+  await page.goto("/namsa-site/resources/about/");
+  await page.goBack();
+  await expect(page.getByRole("status")).toContainText("on your list");
+  await expectList(page, { after: "work", stage: "university" });
+});
+
+test("Clear empties the answers, the list and the address", async ({ page }) => {
+  await page.goto(URL_ + writeAnswers(AINA));
+  await expect(page.locator("#s-any")).toBeVisible();
+  await page.getByRole("button", { name: "Clear my answers" }).click();
+  await expect(page).toHaveURL(URL_);
+  await expect(page.locator("#start")).toBeVisible();
+  await expect(page.locator("#s-any")).toBeHidden();
+  await expect(page.locator("input[name='after']:checked")).toHaveCount(0);
+  await expect(page.locator("input[name='after']").first()).toBeFocused();
+});
+
+test("a # with nonsense or markup in it does nothing", async ({ page }) => {
+  const trouble: string[] = [];
+  page.on("dialog", (d) => { trouble.push(d.message()); void d.dismiss(); });
+  page.on("pageerror", (e) => trouble.push(e.message));
+  for (const hash of ["#main", "#after=visa", "#after=constructor", "#%E0%A4%A", "#after=<img src=x onerror=alert(1)>", "#stage=university&name=<script>alert(1)</script>"]) {
+    await page.goto("about:blank");
+    await page.goto(URL_ + hash);
+    await expect(page.locator("#start")).toBeVisible();
+    await expect(page.locator("#s-coming, #s-any, #s-not").filter({ visible: true })).toHaveCount(0);
+    await expect(page.locator("main img")).toHaveCount(0);
+  }
+  await page.goto("about:blank");
+  await page.goto(`${URL_}#after=work&year=<b>x</b>&state=IA`);
+  await expectList(page, { after: "work", state: "IA" });
+  expect(trouble).toEqual([]);
+});
+
+test("nothing leaves the browser and nothing is stored while answering", async ({ page, context }) => {
+  await page.goto(URL_);
+  await page.waitForLoadState("networkidle");
+  const sent: string[] = [];
+  page.on("request", (r) => { if (!r.url().startsWith("blob:")) sent.push(r.url()); });
+  await tap(page, AINA);
+  await page.locator("#s-any summary").first().click();
+  await page.getByRole("button", { name: "Clear my answers" }).click();
+  await tap(page, WEI_JIE);
+  await page.waitForTimeout(300);
+  expect(sent).toEqual([]);
+  expect(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie])).toEqual([0, 0, ""]);
+  expect(await context.cookies()).toEqual([]);
+});
+
+test("a sponsor we don't know, and nothing to show, still says whom to ask", async ({ page }) => {
+  await page.goto(`${URL_}#after=sponsor&sponsor=other`);
+  await expect(page.locator("#s-first")).toContainText("Write to your sponsor before you say yes to a job, a program, or a change of course or university.");
+  await expect(page.getByText("We don't know of anything for this yet.")).toBeVisible();
+  await expect(page.locator("#s-ask li:visible strong").nth(1)).toHaveText("Your sponsor");
+  // A graduate gets no "do this first", so the empty list says it.
+  await page.goto("about:blank");
+  await page.goto(`${URL_}#after=sponsor&stage=graduated&sponsor=other`);
+  await expect(page.locator("#other-sponsor")).toHaveText("We only know JPA's and MARA's rules.");
+  await expect(page.locator("#other-sponsor")).toBeVisible();
+});
+
+test("dates follow the visitor's own day, long after the page was built", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2027-03-20T12:00:00"));
+  await page.goto(`${URL_}#after=term_abroad`);
+  const list = await expectList(page, { after: "term_abroad" });
+  test.skip(!list.coming.some((f) => f.slug === "ies-abroad-aid"), "this fact has new dates");
+  const ies = page.locator("#f-ies-abroad-aid");
+  await expect(ies.locator(".date")).toHaveText("1 Apr 2027");
+  await expect(ies.locator(".rel")).toHaveText("in 12 days");
+  await expect(ies.locator(".when .label")).toHaveText("Other summer programs");
+  await expect(ies.getByText("Then:").locator("..")).toHaveText("Then: 1 May 2027 Fall · 1 Nov 2027 Spring 2028");
+  // All its dates are over: it moves down and says so.
+  await page.clock.setFixedTime(new Date("2028-01-02T12:00:00"));
+  await page.reload();
+  await expect(page.locator("#s-any #f-ies-abroad-aid")).toContainText("Next round");
+  await expect(ies.locator("time")).toHaveCount(0);
+});
+
+test("the calendar file holds the dates the list shows", async ({ page }) => {
+  await page.goto(`${URL_}#after=closing`);
+  const shown = await page.locator("#s-coming time").count();
+  test.skip(shown === 0, "no date is coming up");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Add the dates to my calendar" }).click()]);
+  expect(download.suggestedFilename()).toBe("my-namsa-dates.ics");
+  const text = readFileSync(await download.path(), "utf8");
+  expect(text.startsWith("BEGIN:VCALENDAR\r\n")).toBe(true);
+  expect(text.match(/^BEGIN:VEVENT/gm)).toHaveLength(shown);
+  expect(text).toContain("Read on ");
+});
+
+test("on paper: the answers in one line, the list, and links with their address", async ({ page }) => {
+  await page.goto(URL_ + writeAnswers(AINA));
+  await expect(page.locator("#s-any")).toBeVisible();
+  await page.evaluate(() => { window.print = () => { document.body.dataset.printed = "yes"; }; });
+  await page.getByRole("button", { name: "Print" }).click();
+  await expect(page.locator("body")).toHaveAttribute("data-printed", "yes");
+  await page.emulateMedia({ media: "print" });
+  await page.evaluate(() => window.dispatchEvent(new Event("beforeprint")));
+  for (const gone of [".site-header", ".site-footer", ".rail", "#actions"]) await expect(page.locator(gone)).toBeHidden();
+  await expect(page.locator("#print-answers")).toHaveText(answersInWords(AINA));
+  await expect(page.locator("#print-answers")).toBeVisible();
+  await expect(page.locator("#your-list details:not([open])")).toHaveCount(0);
+  expect(await page.locator("#s-any h3 a").first().evaluate((a) => getComputedStyle(a, "::after").content)).toContain("https://");
+  await page.evaluate(() => window.dispatchEvent(new Event("afterprint")));
+  await expect(page.locator("#your-list details[open]")).toHaveCount(0);
+});
+
+test.describe("without JavaScript", () => {
+  test.use({ javaScriptEnabled: false });
+  test("the page leads to the pages with the same facts", async ({ page }) => {
+    await page.goto(URL_);
+    const words = page.locator(".no-script p");
+    await expect(words).toBeVisible();
+    await expect(words).toHaveText("This list needs JavaScript. The same facts are on these pages:");
+    await expect(page.locator(".no-script a")).toHaveCount(6);
+    await expect(page.locator(".no-script a").first()).toHaveAttribute("href", /^\/namsa-site\/resources\//);
+    await expect(page.locator("form#questions")).toBeHidden();
+  });
+});
+
+test("the search finds the page, but not the facts on it", async ({ page }) => {
+  await page.goto("/namsa-site/resources/search/?q=your+own+short+list");
+  await expect(page.locator(`#search a[href^="${URL_}"]`).first()).toBeVisible();
+  await page.goto("/namsa-site/resources/search/?q=zakat");
+  await expect(page.locator('#search a[href^="/namsa-site/resources/sponsors/"]').first()).toBeVisible();
+  await expect(page.locator(`#search a[href^="${URL_}"]`)).toHaveCount(0);
+});
+
+for (const width of [1440, 1280, 1024, 768, 375]) {
+  test(`a full list fits and is accessible at ${width}`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto(URL_);
+    expect(await fits(page)).toBe(true);
+    await tap(page, AINA);
+    await page.locator("#your-list details").evaluateAll((all) => all.forEach((d) => ((d as HTMLDetailsElement).open = true)));
+    expect(await fits(page)).toBe(true);
+    const bad = (await new AxeBuilder({ page }).analyze()).violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+    expect(bad).toEqual([]);
+  });
+}

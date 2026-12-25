@@ -1,0 +1,357 @@
+---
+// "Your list", the counsellor (HANDOFF §8). Every published fact stands once in a <template>; the script picks the ones
+// that fit the answers (rules: lib/counsellor.ts) and shows them. No server, nothing sent, nothing stored.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import CounsellorQuestions from "../../components/CounsellorQuestions.astro";
+import FactItem from "../../components/FactItem.astro";
+import Icon from "../../components/Icon.astro";
+import { site } from "../../config/site";
+import { toListFact } from "../../lib/counsellor-page";
+import { loadLive } from "../../lib/live-data";
+import { withBase } from "../../lib/paths";
+import { splitPhones, telHref } from "../../lib/rehype-phones";
+
+const { facts, today, index } = await loadLive();
+const offices = facts.filter((f) => f.slug.startsWith("office-"));
+/** An internal link as it reads on paper. */
+const address = (href: string) => new URL(withBase(href), Astro.site).href;
+const workGuide = "/resources/immigration/working-on-f1/";
+const officesPage = "/resources/malaysian-offices/";
+---
+
+<BaseLayout
+  title="Your list"
+  description="A few taps, and you get your own short list for Malaysian students in the US: summer research, money, work, sponsors and papers, each with its official page and date."
+  current="/resources/counsellor/"
+>
+  <div class="wrap counsellor">
+    <header class="head">
+      <h1>Your list</h1>
+      <p class="lede">A few taps, and the facts on this site become your own short list, each with its official page.</p>
+      <p class="privacy">Your answers stay in this browser. Nothing is sent or saved.</p>
+    </header>
+
+    <noscript>
+      <div class="no-script" data-pagefind-ignore>
+        <p>This list needs JavaScript. The same facts are on these pages:</p>
+        <ul>
+          {index.map((p) => <li><a href={withBase(p.route)}>{p.title}</a></li>)}
+        </ul>
+      </div>
+    </noscript>
+
+    <div class="rail" data-app hidden>
+      <CounsellorQuestions />
+    </div>
+
+    <div id="your-list" class="results" data-app data-today={today} data-facts={JSON.stringify(facts.map(toListFact))} data-pagefind-ignore hidden>
+      <p id="print-answers" class="print-answers"></p>
+      <p id="list-count" class="count" role="status"></p>
+      <div id="actions" class="actions" hidden>
+        <button type="button" class="btn-quiet" id="do-print">Print</button>
+        <button type="button" class="btn-quiet" id="do-calendar"><Icon name="calendar" size={18} /> Add the dates to my calendar</button>
+        <button type="button" class="btn-quiet" id="do-clear">Clear my answers</button>
+      </div>
+
+      <div id="sections">
+        <p id="start" class="empty">Choose what you are after, and your list starts here. You can skip every other question.</p>
+
+        <section id="s-first" aria-labelledby="h-first" hidden>
+          <h2 id="h-first">Do this first</h2>
+          <ul class="lines" role="list">
+            <li id="ask-sponsor" class="note" hidden>
+              Write to your sponsor before you say yes to a job, a program, or a change of course or university. We only
+              know JPA's and MARA's rules.
+            </li>
+            <li id="ask-office" class="note" hidden>
+              Email your international office before you apply. Most paid summer programs need work permission through
+              your own school (CPT or OPT). <a href={withBase(workGuide)} data-address={address(workGuide)}>How work permission works</a>
+            </li>
+          </ul>
+        </section>
+
+        <div id="nothing" class="empty" hidden>
+          <p>We don't know of anything for this yet. The people under "Ask a person" may.</p>
+          <p id="other-sponsor" hidden>We only know JPA's and MARA's rules.</p>
+        </div>
+
+        <section id="s-coming" aria-labelledby="h-coming" hidden>
+          <h2 id="h-coming">Coming up</h2>
+          <ul class="lines" role="list"></ul>
+        </section>
+
+        <section id="s-any" aria-labelledby="h-any" hidden>
+          <h2 id="h-any">Any time, or no date yet</h2>
+          <ul class="lines" role="list"></ul>
+        </section>
+
+        <section id="s-not" aria-labelledby="h-not" hidden>
+          <h2 id="h-not">Not for you, and why</h2>
+          <ul class="lines" role="list"></ul>
+          <details id="not-more" hidden>
+            <summary></summary>
+            <ul class="lines" role="list"></ul>
+          </details>
+        </section>
+
+        <section id="s-ask" aria-labelledby="h-ask">
+          <h2 id="h-ask">Ask a person</h2>
+          <ul class="lines people" role="list">
+            <li id="person-college" hidden>
+              <strong>Your college's transfer adviser</strong>
+              <span>Which US university takes which of your credits.</span>
+            </li>
+            <li id="person-macee" hidden>
+              <strong><a href="https://www.macee.org.my" rel="noopener">MACEE, Kuala Lumpur</a></strong>
+              <span>Free advice on studying in the US.</span>
+            </li>
+            <li id="person-office">
+              <strong>Your international office</strong>
+              <span>Anything about your visa, status or work permission. Only they can answer for your own case.</span>
+            </li>
+            <li id="person-sponsor" hidden>
+              <strong id="sponsor-name"></strong>
+              <span>What you may accept or change. Ask for the answer in writing.</span>
+            </li>
+            {offices.map((o) => (
+              <li data-office={o.slug} hidden>
+                <strong>{o.org}</strong>
+                <span>
+                  {splitPhones(o.gives ?? "").map((part, i) => (i % 2 === 1 ? <a class="phone" href={telHref(part)}>{part}</a> : part))}
+                </span>
+              </li>
+            ))}
+            <li id="any-office">
+              <strong><a href={withBase(officesPage)} data-address={address(officesPage)}>Malaysian offices in the US</a></strong>
+              <span>Passports, lost papers and emergencies. Your state decides which office is yours.</span>
+            </li>
+            <li>
+              <strong>NAMSA</strong>
+              <span>Anything on this site: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></span>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <template id="all-facts">
+        {facts.map((fact) => <FactItem fact={fact} today={today} dated />)}
+      </template>
+      <template id="not-line">
+        <li><a rel="noopener"></a> <span></span></li>
+      </template>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  import "../../scripts/counsellor-island";
+</script>
+
+<style>
+  .counsellor {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    grid-template-areas:
+      "rail head"
+      "rail results";
+    grid-template-rows: auto 1fr;
+    column-gap: var(--s-7);
+    padding-top: var(--s-6);
+    padding-bottom: var(--s-8);
+  }
+  [hidden] {
+    display: none !important;
+  }
+  .head {
+    grid-area: head;
+  }
+  h1 {
+    margin: 0 0 var(--s-3);
+    font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+  }
+  .lede {
+    max-width: 62ch;
+    margin: 0 0 var(--s-2);
+    font-size: var(--fs-md);
+    line-height: 1.5;
+  }
+  .privacy {
+    margin: 0 0 var(--s-4);
+    color: var(--ink-2);
+  }
+  .no-script {
+    grid-column: 2;
+  }
+  .rail {
+    grid-area: rail;
+    align-self: start;
+    position: sticky;
+    top: var(--s-4);
+    max-height: calc(100vh - 2 * var(--s-4));
+    overflow-y: auto;
+    padding: 4px 6px 4px 4px;
+  }
+  .results {
+    grid-area: results;
+    min-width: 0;
+  }
+  .count {
+    margin: 0 0 var(--s-3);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .count:empty,
+  .print-answers {
+    display: none;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-3);
+  }
+  .actions button {
+    padding: 0 var(--s-4);
+    font-size: 1rem;
+  }
+  .empty {
+    max-width: 70ch;
+    margin: var(--s-5) 0 0;
+    padding: var(--s-4) 0;
+    border-block: 1.5px dotted var(--rule-strong);
+  }
+  .empty p {
+    margin: 0;
+  }
+  h2 {
+    margin: var(--s-6) 0 var(--s-3);
+    font-size: var(--fs-lg);
+  }
+  .lines {
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid var(--rule-strong);
+    list-style: none;
+  }
+  .note,
+  .people li,
+  #s-not li {
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule-strong);
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+  .people li {
+    display: grid;
+    grid-template-columns: 17rem minmax(0, 1fr);
+    column-gap: var(--s-5);
+  }
+  .phone {
+    white-space: nowrap;
+  }
+  #s-not li {
+    padding: var(--s-2) 0;
+  }
+  #s-not li a {
+    margin-right: var(--s-2);
+    font-weight: 650;
+  }
+  #s-not li a :global(svg) {
+    display: inline;
+    margin-left: 5px;
+    vertical-align: -0.1em;
+  }
+  #s-not li span {
+    color: var(--ink-2);
+  }
+  #not-more summary {
+    min-height: 44px;
+    color: var(--pen);
+    font-size: 1rem;
+    font-weight: 650;
+    line-height: 44px;
+    cursor: pointer;
+  }
+  @media (max-width: 1023px) {
+    .counsellor {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas:
+        "head"
+        "rail"
+        "results";
+      grid-template-rows: none;
+    }
+    .no-script {
+      grid-column: 1;
+    }
+    .rail {
+      position: static;
+      max-height: none;
+      margin-bottom: var(--s-5);
+      padding: 0;
+      overflow: visible;
+    }
+  }
+  @media (max-width: 599px) {
+    .lede {
+      font-size: var(--fs-base);
+    }
+    .people li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  @media print {
+    .counsellor {
+      display: block;
+      padding: 0;
+    }
+    .rail,
+    .actions,
+    .lede,
+    .privacy,
+    .count {
+      display: none;
+    }
+    .print-answers {
+      display: block;
+      font-weight: 650;
+    }
+    h2 {
+      break-after: avoid;
+    }
+  }
+</style>
+
+<style is:global>
+  @media print {
+    .site-header,
+    .site-footer,
+    .skip-link,
+    #not-more > summary {
+      display: none !important;
+    }
+    html {
+      font-size: 12px;
+    }
+    #your-list li:not(.fact) {
+      break-inside: avoid;
+    }
+    #your-list h3,
+    #your-list .when {
+      break-after: avoid;
+    }
+    #your-list a[href^="https:"]::after,
+    #your-list a[data-address]::after {
+      display: inline-block;
+      margin-left: 4px;
+      font-size: 0.875rem;
+      font-weight: 400;
+      overflow-wrap: anywhere;
+    }
+    #your-list a[href^="https:"]::after {
+      content: "(" attr(href) ")";
+    }
+    #your-list a[data-address]::after {
+      content: "(" attr(data-address) ")";
+    }
+  }
+</style>

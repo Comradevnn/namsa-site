@@ -280,7 +280,8 @@ All routes go through a base-path helper, because the site is served from `/<rep
 | Route | Contents |
 |---|---|
 | `/` | **Placeholder** NAMSA landing: "NAMSA's new home is being built. Visit mynamsa.org", with a big link to the Resource Hub |
-| `/resources/` | Hub home from `pages/home.md`; the counsellor; pathway cards (from each pillar's `hook`); "Deadlines in the next 60 days"; "What changed recently"; tracker teaser; subscribe call-to-action |
+| `/resources/` | Hub home from `pages/home.md`; the counsellor's first question; "Closing next" (the six soonest dates); all pages (from each page's `hook` and `order`); "What changed recently"; tracker teaser; subscribe call-to-action |
+| `/resources/counsellor/` | "Your list", the counsellor. The answers stand in the address after `#`, which never leaves the browser |
 | `/resources/sponsors/`, `/resources/work-at-home/`, `/resources/malaysian-offices/` | Pages built from the research facts (§6): money and sponsors' rules; internships, first jobs and degree recognition; offices by state, passports, emergencies, voting and tax |
 | `/resources/pathways/<slug>/` | Pillar copy, then "Programs in this pathway" (left out when empty), the last-verified line, sources, and point of contact |
 | `/resources/programs/` | Server-rendered list plus a filter island: search, pillar, F-1 label (with an "Open to F-1 only" toggle), CC-friendly, paid, deadline window, application status; sorted by next deadline. A detail drawer opens at `?p=<slug>` |
@@ -324,6 +325,7 @@ Slugs: `transfer`, `summer`, `term-abroad`. The six earlier slugs (`cc-adtp-tran
 ## 10. Subscriptions and alerts (no accounts, no personal data)
 
 - **ICS feeds:** all-day events for each dated deadline; UIDs `<slug>-<label-slug>@namsa-resource-hub`, stable; `SEQUENCE` bumps when an event changes; `DESCRIPTION` holds the source link and the checked line; `X-WR-CALNAME` names the feed. Offer feeds for everything, per pillar and per program. The "Add to calendar" button gives a `webcal://` link, a `.ics` download, and short how-tos. Calendar apps refresh subscribed feeds on their own schedule, so say "usually within a day".
+- **The facts' dates are in the feeds too** (everything, and per pathway): dates still to come of facts that are `yes` or `ask`, each saying "Read on ...". A fact whose program a volunteer has approved is left out, because the program's own events are there.
 - **RSS:** all approved updates at `/resources/updates/feed.xml`, and policy items at `/resources/immigration/feed.xml`.
 - **Weekly digest:** `check-programs.yml` writes the past week's approved updates as short, plain, link-friendly text to the job summary and to `digests/<YYYY>-W<ww>.md`. Volunteers paste it into NAMSA's WhatsApp groups, Instagram or newsletter, reaching students "where they already are".
 - **Email alerts are a placeholder.** v1 collects no addresses. Provide a `Notifier` interface with a `none` implementation; §20 lists the options.

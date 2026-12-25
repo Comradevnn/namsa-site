@@ -181,7 +181,8 @@ Four fixed pairs, always with their icon and words (HANDOFF §6): **Open** (#0b6
 ## Layout
 
 A centred wrap up to 1320px with fluid side padding (clamp(20px, 4vw, 60px)). The width is used, not centred into a narrow column:
-- **Hub home at 1440:** a 7:5 grid; the H1, one sentence and the six pages as a ruled index on the left; "Closing next", the six soonest dates, sticky on the right. Below, two equal columns (what changed and how the hub is checked; the visa section and tracker teaser), then a full-width subscribe band.
+- **Hub home at 1440:** a 7:5 grid; the H1, one sentence and "What are you after?" with its eight answers as a two-column ruled index on the left; "Closing next", the six soonest dates, sticky on the right. Below, "All pages" as a full-width ruled index, two equal columns (what changed and how the hub is checked; the visa section and tracker teaser), then a full-width subscribe band.
+- **Your list (from 1024):** a 300px sticky rail with the questions, the list on the right. Below 1024 the first question stands above the list and the others fold into "Narrow it down".
 - **Guides, pathways, About, Subscribe (from 1200):** three columns: a 200px "On this page" contents column, the text column (70ch plus the margin rule) and a 190px right margin holding the checked state beside the title. From 960 to 1199 the margin column folds under the title; below 960 the contents become a closed "On this page" disclosure above the text.
 - **Header:** two tiers from 768 up (logo, hub name and search; then the nav). Under 768 the nav sits in a no-JS "Menu" disclosure that shares a row with the search box; opened, it takes the full width and the search box moves below it.
 - **Breakpoints in use:** 1200, 1100, 1024, 960, 768, 480.
@@ -228,6 +229,8 @@ Gently rounded and consistent: 4px for inline code and table cells, 8px for butt
 
 ### Inputs
 - **Search:** paper fill, Strong Rule 1.5px stroke, 8px corners, with a Cover Green square search button. Focus shows the Ballpoint Blue ring.
+
+- **Answer pills (Your list):** radio buttons as full pills with a 1.5px Strong Rule border, 34px high beside the list and 44px below 1024. The chosen one has Cover Wash, a Cover Green border and a check, and keeps its width.
 
 ### Navigation
 - Plain links in School Ink at 600; the current page carries a 3px Ballpoint Blue underline. The external mynamsa.org link carries an external icon.

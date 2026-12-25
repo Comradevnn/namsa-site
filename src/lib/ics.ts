@@ -11,7 +11,7 @@ import { F1_TEXT } from "./f1-text";
 import type { PublishedProgram } from "./program-directory";
 
 const UID_DOMAIN = "namsa-resource-hub";
-const SEQUENCE_EPOCH = "2026-01-01";
+export const SEQUENCE_EPOCH = "2026-01-01";
 const LINE_OCTETS = 75;
 /** RFC 5545 §3.6 wants at least one component, so a calendar with no event yet carries a time zone. */
 const UTC_ZONE = ["BEGIN:VTIMEZONE", "TZID:Etc/UTC", "BEGIN:STANDARD", "DTSTART:19700101T000000", "TZOFFSETFROM:+0000", "TZOFFSETTO:+0000", "TZNAME:UTC", "END:STANDARD", "END:VTIMEZONE"];
@@ -83,6 +83,53 @@ export function deadlineUids(slug: string, deadlines: { label: string }[]): stri
 
 const compact = (isoDate: string) => isoDate.replaceAll("-", "");
 
+/** "20261224T090000Z", the DTSTAMP of a file made now. */
+export const utcStamp = (now: Date): string => now.toISOString().replace(/[-:]|\.\d+/g, "");
+
+export interface AllDayEvent {
+  uid: string;
+  stamp: string;
+  sequence: number;
+  /** "YYYY-MM-DD". */
+  date: string;
+  summary: string;
+  /** One entry per line. */
+  description: string[];
+  url: string;
+}
+
+/** The lines of one all-day event that leaves the day free. Every text is escaped here. */
+export function allDayEvent(e: AllDayEvent): string[] {
+  return [
+    "BEGIN:VEVENT",
+    `UID:${escapeText(e.uid)}`,
+    `DTSTAMP:${e.stamp}`,
+    `SEQUENCE:${Math.max(0, e.sequence)}`,
+    `DTSTART;VALUE=DATE:${compact(e.date)}`,
+    `DTEND;VALUE=DATE:${compact(addDays(e.date, 1))}`,
+    "TRANSP:TRANSPARENT",
+    `SUMMARY:${escapeText(e.summary)}`,
+    `DESCRIPTION:${escapeText(e.description.join("\n"))}`,
+    `URL:${cleanUri(e.url)}`,
+    "END:VEVENT",
+  ];
+}
+
+/** A whole file: its own header lines, then the events, or a time zone when there are none. */
+export function calendarFile(header: string[], events: string[]): string {
+  const lines = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//NAMSA//NAMSA Resource Hub//EN",
+    "CALSCALE:GREGORIAN",
+    "METHOD:PUBLISH",
+    ...header,
+    ...(events.length > 0 ? events : UTC_ZONE),
+    "END:VCALENDAR",
+  ];
+  return lines.map(foldLine).join("\r\n") + "\r\n";
+}
+
 function events({ program, check }: PublishedProgram, stamp: string): { sort: string; lines: string[] }[] {
   const uids = deadlineUids(program.slug, program.deadlines);
   const verified = program.verifiedAt ?? SEQUENCE_EPOCH;
@@ -103,19 +150,15 @@ function events({ program, check }: PublishedProgram, stamp: string): { sort: st
     return [
       {
         sort: `${date} ${uid}`,
-        lines: [
-          "BEGIN:VEVENT",
-          `UID:${uid}`,
-          `DTSTAMP:${stamp}`,
-          `SEQUENCE:${Math.max(0, daysBetween(SEQUENCE_EPOCH, verified))}`,
-          `DTSTART;VALUE=DATE:${compact(date)}`,
-          `DTEND;VALUE=DATE:${compact(addDays(date, 1))}`,
-          "TRANSP:TRANSPARENT",
-          `SUMMARY:${escapeText(`${program.name}: ${deadline.label}${limit}`)}`,
-          `DESCRIPTION:${escapeText(description.join("\n"))}`,
-          `URL:${cleanUri(program.officialUrl)}`,
-          "END:VEVENT",
-        ],
+        lines: allDayEvent({
+          uid: uids[i]!,
+          stamp,
+          sequence: daysBetween(SEQUENCE_EPOCH, verified),
+          date,
+          summary: `${program.name}: ${deadline.label}${limit}`,
+          description,
+          url: program.officialUrl,
+        }),
       },
     ];
   });
@@ -125,22 +168,11 @@ function events({ program, check }: PublishedProgram, stamp: string): { sort: st
  * A whole calendar. `name` is what the feed is called, e.g. "Summer Programs". Pass only published
  * programs (`loadLive().programs`). Every dated deadline becomes an all-day event, past ones too.
  */
-export function buildCalendar(name: string, programs: PublishedProgram[], now: Date = new Date()): string {
-  const stamp = now.toISOString().replace(/[-:]|\.\d+/g, "");
-  const blocks = programs.flatMap((p) => events(p, stamp)).sort((a, b) => (a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : 0));
-  const lines = [
-    "BEGIN:VCALENDAR",
-    "VERSION:2.0",
-    "PRODID:-//NAMSA//NAMSA Resource Hub//EN",
-    "CALSCALE:GREGORIAN",
-    "METHOD:PUBLISH",
-    `X-WR-CALNAME:${escapeText(`NAMSA deadlines: ${name}`)}`,
-    "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
-    "X-PUBLISHED-TTL:PT12H",
-    ...(blocks.length > 0 ? blocks.flatMap((e) => e.lines) : UTC_ZONE),
-    "END:VCALENDAR",
-  ];
-  return lines.map(foldLine).join("\r\n") + "\r\n";
+export function buildCalendar(name: string, programs: PublishedProgram[], now: Date = new Date(), others: { date: string; lines: string[] }[] = []): string {
+  const stamp = utcStamp(now);
+  const blocks = [...programs.flatMap((p) => events(p, stamp)), ...others.map((e) => ({ sort: e.date, lines: e.lines }))].sort((a, b) => (a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : 0));
+  const header = [`X-WR-CALNAME:${escapeText(`NAMSA deadlines: ${name}`)}`, "REFRESH-INTERVAL;VALUE=DURATION:PT12H", "X-PUBLISHED-TTL:PT12H"];
+  return calendarFile(header, blocks.flatMap((e) => e.lines));
 }
 
 /** The response every calendar endpoint returns. */

@@ -1,4 +1,6 @@
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { factEvents, feedFacts } from "../src/lib/list-calendar";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import ICAL from "ical.js";
 import EligibilityMark from "../src/components/EligibilityMark.astro";
@@ -6,7 +8,7 @@ import { buildCalendar, deadlineUids, escapeText, foldLine } from "../src/lib/ic
 import { F1_TEXT } from "../src/lib/f1-text";
 import { selectPublished, type PublishedProgram } from "../src/lib/program-directory";
 import { loadFixtureChecks, loadFixturePrograms } from "../src/lib/program-fixtures";
-import { F1_LABELS, type Program } from "../src/lib/schemas";
+import { F1_LABELS, factSchema, type Program } from "../src/lib/schemas";
 
 const programs = loadFixturePrograms();
 const published = selectPublished(programs, loadFixtureChecks());
@@ -136,5 +138,24 @@ describe("buildCalendar", () => {
     const ics = buildCalendar("All", selectPublished([...hidden, summer.program], {}));
     expect(ics).not.toContain("Hidden");
     expect(eventsOf(ics)).toHaveLength(summer.program.deadlines.length);
+  });
+});
+
+describe("the facts in the feeds", () => {
+  const facts = readdirSync("src/content/facts").map((f) => factSchema.parse(JSON.parse(readFileSync(`src/content/facts/${f}`, "utf8"))));
+  const now = new Date("2026-12-24T12:00:00Z");
+  const feed = (approved: string[] = [], topic?: "summer") => buildCalendar("All", [], now, factEvents(feedFacts(facts, new Set(approved), topic), "2026-12-24", now));
+  it("carry the dates the pages show, each with the day it was read", () => {
+    const ics = feed();
+    expect(ics).toContain("DTSTART;VALUE=DATE:20270115");
+    expect(ics.replace(/\r\n /g, "")).toContain("Read on 24 Dec 2026");
+    expect(ics.split("BEGIN:VEVENT").length - 1).toBe(factEvents(feedFacts(facts, new Set()), "2026-12-24", now).length);
+  });
+  it("leave out what isn't for us, past dates, other topics, and what an approved program already says", () => {
+    expect(feedFacts(facts, new Set()).some((f) => f.answer === "no")).toBe(false);
+    expect(feed()).not.toContain("DTSTART;VALUE=DATE:20260815");
+    expect(feed([], "summer")).not.toContain("khazanah-trainee");
+    expect(feed(["cshl-urp"])).not.toContain("UID:cshl-urp-");
+    expect(feed()).toContain("UID:cshl-urp-");
   });
 });

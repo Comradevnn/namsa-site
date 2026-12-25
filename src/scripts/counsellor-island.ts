@@ -1,0 +1,237 @@
+// The counsellor's page: reads the answers, sorts the facts by the rules in lib/counsellor.ts and puts the page's own
+// rendered facts in place. The answers live only in the address after "#", which a browser never sends. Nothing is
+// fetched or stored, and no HTML is built from text.
+import { buildList, officeFor, questionsFor, type Answers } from "../lib/counsellor";
+import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, writeAnswers, type ListFact } from "../lib/counsellor-page";
+import { formatDate, localDay, relativeDays } from "../lib/dates";
+import { comingDates, factWhen } from "../lib/facts";
+import { buildListCalendar } from "../lib/list-calendar";
+
+const NOT_SHOWN = 5;
+const SPONSOR_NAMES: Partial<Record<NonNullable<Answers["sponsor"]>, string>> = { jpa: "JPA", mara: "MARA", other: "Your sponsor" };
+
+const el = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+const linesOf = (id: string) => document.querySelector<HTMLUListElement>(`#${id} > .lines`)!;
+
+function start(root: HTMLElement) {
+  const facts = JSON.parse(root.dataset.facts!) as ListFact[];
+  const form = el<HTMLFormElement>("questions");
+  const narrow = el<HTMLDetailsElement>("narrow");
+  const rendered = el<HTMLTemplateElement>("all-facts").content;
+  const notLine = el<HTMLTemplateElement>("not-line").content.querySelector("li")!;
+
+  /** The visitor's own day, and never one before the page was built (a clock can be wrong). */
+  const dayNow = () => (localDay() > root.dataset.today! ? localDay() : root.dataset.today!);
+  let today = dayNow();
+  let answers: Answers = {};
+  let coming: ListFact[] = [];
+
+  // One node per fact, kept while the page is open, so quotes a student opened stay open.
+  let nodes = new Map<string, { li: HTMLElement; when: HTMLElement }>();
+  function nodeOf(fact: ListFact) {
+    let node = nodes.get(fact.slug);
+    if (!node) {
+      const li = rendered.getElementById(`f-${fact.slug}`)!.cloneNode(true) as HTMLElement;
+      const when = li.querySelector<HTMLElement>(".when")!;
+      setDates(li, when, fact);
+      node = { li, when };
+      nodes.set(fact.slug, node);
+    }
+    return node;
+  }
+
+  /** The page was built on another day: bring the row's dates to today. */
+  function setDates(li: HTMLElement, when: HTMLElement, fact: ListFact) {
+    const time = when.querySelector("time");
+    if (!time) return; // it had no date to come when the page was built, so it has none now
+    const label = when.querySelector<HTMLElement>(".label")!;
+    const now = factWhen(fact, today);
+    const thenTime = li.querySelector<HTMLTimeElement>(".later");
+    const thenLine = thenTime?.closest("p");
+    if (now.kind === "date") {
+      when.querySelector(".rel")!.textContent = relativeDays(now.date, today);
+      if (time.dateTime === now.date) return;
+      time.dateTime = now.date;
+      time.textContent = formatDate(now.date);
+      label.textContent = now.label;
+      const later = comingDates(fact, today).slice(1);
+      if (later.length === 0) thenLine?.remove();
+      else if (thenLine && thenTime) {
+        const parts = later.flatMap((d, i) => {
+          const t = thenTime.cloneNode() as HTMLTimeElement;
+          t.dateTime = d.date;
+          t.textContent = formatDate(d.date);
+          return [i > 0 ? " · " : " ", t, ` ${d.label}`];
+        });
+        thenLine.replaceChildren(thenLine.querySelector(".k")!, ...parts);
+      }
+      return;
+    }
+    // Its last date is over: say so where the page would.
+    label.className = "no-date";
+    label.textContent = now.kind === "rolling" ? "Any time" : "No date yet";
+    when.replaceChildren(label);
+    li.querySelector(".after")?.remove();
+    thenLine?.remove();
+    const note = li.querySelector(".who")!.cloneNode() as HTMLElement;
+    note.className = "";
+    note.textContent = now.text;
+    (li.querySelector(".first") ?? li.querySelector(".origin")!).before(note);
+  }
+
+  /** Fills one ruled list; the date column goes when no line in it has a date, as in FactList. */
+  function fill(list: HTMLElement, items: ListFact[]) {
+    const dated = items.some((f) => factWhen(f, today).kind !== "none");
+    list.replaceChildren(
+      ...items.map((fact) => {
+        const { li, when } = nodeOf(fact);
+        li.classList.toggle("dated", dated);
+        if (dated) li.prepend(when);
+        else when.remove();
+        return li;
+      }),
+    );
+  }
+
+  function notFor(fact: ListFact): HTMLElement {
+    const row = rendered.getElementById(`f-${fact.slug}`)!;
+    const link = row.querySelector<HTMLAnchorElement>("h3 a")!;
+    const line = notLine.cloneNode(true) as HTMLElement;
+    const a = line.querySelector("a")!;
+    a.href = link.href;
+    a.append(...link.cloneNode(true).childNodes);
+    line.querySelector("span")!.append(...row.querySelector(".who")!.cloneNode(true).childNodes);
+    return line;
+  }
+
+  function showQuestions() {
+    const asked = questionsFor(facts, answers);
+    for (const { key } of QUESTIONS) {
+      if (key !== "after") form.querySelector<HTMLElement>(`[data-question="${key}"]`)!.hidden = !asked.includes(key);
+      const field = form.elements.namedItem(key);
+      if (field instanceof RadioNodeList) for (const radio of field as unknown as Iterable<HTMLInputElement>) radio.checked = radio.value === (answers[key] ?? "");
+      else (field as HTMLSelectElement).value = answers[key] ?? "";
+    }
+    narrow.hidden = asked.length === 0;
+    el("narrow-count").textContent = `: ${asked.filter((key) => answers[key]).length} of ${asked.length} answered`;
+  }
+
+  function show() {
+    if (today !== dayNow()) {
+      today = dayNow();
+      nodes = new Map();
+    }
+    const list = buildList(facts, answers, today);
+    const { first, notForYou } = list;
+    const started = answers.after !== undefined;
+    coming = list.coming;
+    showQuestions();
+
+    el("start").hidden = started;
+    el("list-count").textContent = started ? countText(list) : "";
+    el("print-answers").textContent = answersInWords(answers);
+    el("actions").hidden = !started;
+    el("do-print").hidden = first.length + coming.length + list.anyTime.length + notForYou.length === 0;
+    el("do-calendar").hidden = coming.length === 0;
+
+    const [askSponsor, askOffice] = [el("ask-sponsor"), el("ask-office")];
+    askSponsor.hidden = !list.askSponsor;
+    askOffice.hidden = !list.askOffice;
+    fill(linesOf("s-first"), first);
+    linesOf("s-first").append(askSponsor, askOffice);
+    el("s-first").hidden = first.length === 0 && !list.askSponsor && !list.askOffice;
+
+    el("nothing").hidden = !list.nothing;
+    // "Do this first" already says it to someone who is still studying.
+    el("other-sponsor").hidden = answers.sponsor !== "other" || list.askSponsor;
+
+    fill(linesOf("s-coming"), coming);
+    el("s-coming").hidden = coming.length === 0;
+    fill(linesOf("s-any"), list.anyTime);
+    el("s-any").hidden = list.anyTime.length === 0;
+
+    const rest = notForYou.slice(NOT_SHOWN);
+    linesOf("s-not").replaceChildren(...notForYou.slice(0, NOT_SHOWN).map(notFor));
+    linesOf("not-more").replaceChildren(...rest.map(notFor));
+    document.querySelector("#not-more > summary")!.textContent = `${rest.length} more that ${rest.length === 1 ? "isn't" : "aren't"} for you`;
+    el("not-more").hidden = rest.length === 0;
+    el("s-not").hidden = notForYou.length === 0;
+
+    const sponsor = answers.sponsor && SPONSOR_NAMES[answers.sponsor];
+    el("sponsor-name").textContent = sponsor ?? "";
+    el("person-sponsor").hidden = sponsor === undefined;
+    // A student still in Malaysia has no international office in the US yet.
+    const atHome = answers.stage === "malaysia";
+    el("person-office").hidden = atHome;
+    el("person-college").hidden = !atHome;
+    el("person-macee").hidden = !atHome;
+    const office = officeFor(facts, answers.state);
+    for (const line of document.querySelectorAll<HTMLElement>("[data-office]")) line.hidden = line.dataset.office !== office;
+    el("any-office").hidden = office !== undefined;
+  }
+
+  function change(next: Answers) {
+    answers = askedOnly(facts, next);
+    const hash = writeAnswers(answers);
+    if (hash !== location.hash) history.pushState(null, "", hash || location.pathname + location.search);
+    show();
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) el("sections").animate([{ opacity: 0.3 }, { opacity: 1 }], 160);
+  }
+
+  function fromAddress() {
+    answers = askedOnly(facts, readAnswers(location.hash));
+    show();
+  }
+
+  form.addEventListener("change", () => {
+    const given = [...new FormData(form)].map(([key, value]) => [key, String(value)]);
+    change(readAnswers(new URLSearchParams(given).toString()));
+  });
+  form.addEventListener("submit", (e) => e.preventDefault());
+  window.addEventListener("popstate", fromAddress);
+
+  el("do-clear").addEventListener("click", () => {
+    change({});
+    form.querySelector<HTMLElement>("input")!.focus();
+  });
+
+  // The skip link would put "#main" where the answers stand, so it moves the focus only.
+  document.querySelector(".skip-link")?.addEventListener("click", (e) => {
+    e.preventDefault();
+    el("main").focus();
+  });
+
+  el("do-print").addEventListener("click", () => window.print());
+  let opened: HTMLDetailsElement[] = [];
+  window.addEventListener("beforeprint", () => {
+    opened = [...root.querySelectorAll<HTMLDetailsElement>("details:not([open])")];
+    for (const d of opened) d.open = true;
+  });
+  window.addEventListener("afterprint", () => {
+    for (const d of opened) d.open = false;
+    opened = [];
+  });
+
+  el("do-calendar").addEventListener("click", () => {
+    const url = URL.createObjectURL(new Blob([buildListCalendar(coming, today)], { type: "text/calendar;charset=utf-8" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "my-namsa-dates.ics";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  });
+
+  // Beside the list from 1024px up, always open; one closed line above it below that.
+  const wide = matchMedia("(min-width: 1024px)");
+  const place = () => {
+    narrow.open = wide.matches;
+  };
+  place();
+  wide.addEventListener("change", place);
+
+  fromAddress();
+  for (const part of document.querySelectorAll<HTMLElement>("[data-app]")) part.hidden = false;
+}
+
+const root = document.getElementById("your-list");
+if (root) start(root);

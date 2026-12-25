@@ -30,7 +30,7 @@ The NAMSA Resource Hub is run by volunteers of the **National Assembly of Malays
 Everything here is general information that changes often. It isn't legal advice. Always confirm with the official source, your school, and, where needed, a qualified immigration attorney.
 
 ## Privacy
-We don't collect personal information. There are no sign-ups, no tracking cookies and no analytics. Calendar and RSS subscriptions work without an account, and your calendar or feed reader fetches updates directly from this site.
+We don't collect personal information. There are no sign-ups, no tracking cookies and no analytics. The answers you tap on [Your list](/resources/counsellor/) never leave your browser. Calendar and RSS subscriptions work without an account, and your calendar or feed reader fetches updates directly from this site.
 
 ## Our crawler {#bot}
 Our checker identifies itself as `NAMSA-ResourceHub-Bot`, follows robots.txt, makes at most one request per second to any site, and visits each program page about once a week. If you run a site we check and want us to stop or slow down, email namsaofficial@gmail.com. <!-- PLACEHOLDER: contact-email -->

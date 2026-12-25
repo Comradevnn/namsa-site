@@ -19,6 +19,10 @@ for (const size of sizes) {
     ).toBeVisible();
     await expect(page.getByRole("link", { name: /Find a program/ })).toHaveCount(0);
 
+    await expect(page.getByRole("heading", { level: 2, name: "What are you after?" })).toBeVisible();
+    await expect(page.locator(".after a")).toHaveCount(8);
+    await expect(page.locator(".after a").first()).toHaveAttribute("href", "/namsa-site/resources/counsellor/#after=summer");
+    await expect(page.getByRole("heading", { level: 2, name: "All pages" })).toBeVisible();
     const pathways = page.locator("#pathways a");
     expect(await pathways.evaluateAll((as) => as.map((a) => a.getAttribute("href")!.replace("/namsa-site/resources/", "")))).toEqual([
       "pathways/summer/",
@@ -48,11 +52,11 @@ for (const size of sizes) {
 
     if (size.width === 1440) {
       const panel = await page.getByRole("heading", { name: "Closing next" }).boundingBox();
-      const index = await page.locator("#pathways").boundingBox();
+      const index = await page.locator(".after").boundingBox();
       expect(panel).not.toBeNull();
       expect(index).not.toBeNull();
       expect(panel!.y).toBeLessThan(900);
-      // The whole index shows without scrolling.
+      // Every answer shows without scrolling.
       expect(index!.y + index!.height).toBeLessThanOrEqual(900);
       expect(panel!.x).toBeGreaterThan(index!.x + index!.width);
     }

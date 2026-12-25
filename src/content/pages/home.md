@@ -13,7 +13,7 @@ verify: []
 
 Money, summer research, work at home, your passport: only what someone like us can use, in the official page's own words.
 
-<!-- The index of pages renders here, from the `hook` and `order` of each page in pathways/ and topics/. -->
+<!-- The counsellor's first question renders here, and below the first screen the index of pages, from the `hook` and `order` of each page in pathways/ and topics/. -->
 
 ## Kept current, checked by people
 

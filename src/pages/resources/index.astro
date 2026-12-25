@@ -4,6 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageMeta from "../../components/PageMeta.astro";
 import { freshness } from "../../lib/freshness";
 import Icon from "../../components/Icon.astro";
+import AfterIndex from "../../components/AfterIndex.astro";
 import PathwayIndex from "../../components/PathwayIndex.astro";
 import PolicyTeaser from "../../components/PolicyTeaser.astro";
 import ClosingNext from "../../components/ClosingNext.astro";
@@ -41,12 +42,16 @@ const fresh = freshness(
         <h1>{home.data.title}</h1>
         <PageMeta freshness={fresh} />
         <div class="prose intro" set:html={introHtml} />
-        <PathwayIndex pages={index} heading="What is here" />
+        <AfterIndex />
       </div>
       <aside class="side" aria-label="Upcoming deadlines">
         <ClosingNext items={closingNext(facts, programs, factPages, today)} today={today} />
         {fixtureMode && <FixtureNote what="programs, policy items and updates" />}
       </aside>
+    </div>
+
+    <div class="all">
+      <PathwayIndex pages={index} heading="All pages" showHeading />
     </div>
 
     <div class="more">
@@ -127,13 +132,14 @@ const fresh = freshness(
     top: var(--s-4);
     margin-top: var(--s-3);
   }
+  .all {
+    margin-top: var(--s-8);
+  }
   .more {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     column-gap: var(--s-8);
-    margin-top: var(--s-8);
-    padding-top: var(--s-2);
-    border-top: 1px solid var(--rule-strong);
+    margin-top: var(--s-7);
   }
   .more h2 {
     font-size: var(--fs-lg);
@@ -185,9 +191,6 @@ const fresh = freshness(
     .side {
       position: static;
       margin-top: var(--s-7);
-    }
-    .first :global(.pathways) {
-      margin-bottom: 0;
     }
   }
   @media (max-width: 767px) {

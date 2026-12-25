@@ -68,6 +68,6 @@ test("the menu takes one row at 1024", async ({ page }) => {
   await page.setViewportSize({ width: 1024, height: 768 });
   await page.goto(BASE);
   const tops = await page.locator(".nav-wide a").evaluateAll((as) => as.map((a) => Math.round(a.getBoundingClientRect().top)));
-  expect(tops).toHaveLength(8);
+  expect(tops).toHaveLength(9);
   expect(new Set(tops).size).toBe(1);
 });

@@ -13,7 +13,7 @@ verify: []
 You don't need an account, and we don't collect your email address. Choose how you'd like updates to reach you.
 
 ## Deadlines in your calendar
-Subscribe to a calendar feed and program deadlines appear in Google Calendar, Apple Calendar or Outlook. When a NAMSA volunteer approves a change to a deadline, your calendar picks it up the next time it refreshes, usually within a day.
+Subscribe to a calendar feed and the dates on this site appear in Google Calendar, Apple Calendar or Outlook. When a NAMSA volunteer approves a change to a deadline, your calendar picks it up the next time it refreshes, usually within a day.
 
 <!-- Feed buttons render here: all deadlines, one per pathway, and "Add to calendar" on each program. -->
 
@@ -21,7 +21,7 @@ Subscribe to a calendar feed and program deadlines appear in Google Calendar, Ap
 **Apple Calendar:** File → New Calendar Subscription → paste the feed link. On iPhone, tap the button and choose Subscribe.
 **Outlook:** Add calendar → Subscribe from web → paste the feed link.
 
-Each event links to the program's official page. Always confirm a deadline there before you rely on it.
+Each event links to its official page and says when we read it. Always confirm a deadline there before you rely on it.
 
 ## Updates by RSS
 - **Everything that changes on the hub:** the Updates feed

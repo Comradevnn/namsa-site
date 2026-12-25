@@ -1,0 +1,75 @@
+---
+// The counsellor's first question on the hub home (HANDOFF §8): each answer opens the list with it already given.
+import Icon from "./Icon.astro";
+import { AFTER, QUESTIONS, writeAnswers } from "../lib/counsellor-page";
+import type { Answers } from "../lib/counsellor";
+import { withBase } from "../lib/paths";
+
+const answers = Object.entries(AFTER) as [NonNullable<Answers["after"]>, string][];
+---
+
+<section class="after" aria-labelledby="after-h">
+  <h2 id="after-h">{QUESTIONS[0]!.ask}</h2>
+  <ul role="list">
+    {answers.map(([after, text]) => (
+      <li>
+        <a href={withBase(`/resources/counsellor/${writeAnswers({ after })}`)}>
+          <span>{text}</span>
+          <Icon name="arrow-right" size={20} />
+        </a>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  h2 {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-lg);
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--s-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    border-top: 1px solid var(--rule-strong);
+  }
+  li:nth-last-child(-n + 2) {
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-3);
+    height: 100%;
+    min-height: 56px;
+    padding: var(--s-2);
+    font-weight: 750;
+    line-height: 1.3;
+  }
+  a :global(svg) {
+    flex: none;
+  }
+  a:hover {
+    background: var(--pen-tint);
+  }
+  a:focus-visible {
+    outline-offset: -3px;
+  }
+  @media (max-width: 599px) {
+    ul {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    li:nth-last-child(2) {
+      border-bottom: 0;
+    }
+    a {
+      min-height: 48px;
+    }
+  }
+</style>

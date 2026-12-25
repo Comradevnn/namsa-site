@@ -6,15 +6,16 @@ import type { IndexPage } from "../lib/live-data";
 
 interface Props {
   pages: IndexPage[];
-  /** For screen readers: the list needs no visible title. */
   heading?: string;
+  /** Where the list needs no visible title, only screen readers get it. */
+  showHeading?: boolean;
 }
-const { pages, heading = "Pathways" } = Astro.props;
+const { pages, heading = "Pathways", showHeading = false } = Astro.props;
 const items = [...pages].sort((a, b) => a.order - b.order);
 ---
 
 <div id="pathways" class="pathways">
-  <h2 class="visually-hidden">{heading}</h2>
+  <h2 class:list={{ "visually-hidden": !showHeading }}>{heading}</h2>
   <ul class="index">
     {items.map((p) => (
       <li>
@@ -34,6 +35,10 @@ const items = [...pages].sort((a, b) => a.order - b.order);
   .pathways {
     margin-top: var(--s-4);
     scroll-margin-top: var(--s-5);
+  }
+  h2 {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-lg);
   }
   .index {
     list-style: none;

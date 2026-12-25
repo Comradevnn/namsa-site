@@ -61,7 +61,7 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
         {later.map((d, i) => <>{i > 0 && " · "}<time class="mono later" datetime={d.date}>{formatDate(d.date)}</time> {d.label}</>)}
       </p>
     )}
-    {when.kind === "date" && fact.rolling && <p>After that date, for as long as there are places</p>}
+    {when.kind === "date" && fact.rolling && <p class="after">After that date, for as long as there are places</p>}
     {note && <p><Keep text={note} /></p>}
     {fact.first && <p class="first">First: <Keep text={fact.first} /></p>}
     <div class="origin">

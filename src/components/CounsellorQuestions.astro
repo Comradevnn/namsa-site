@@ -1,0 +1,160 @@
+---
+// The counsellor's questions: radio pills, each with "Skip" chosen at the start, except the first. The script shows only
+// the ones that can change the list. Under 1024px all but the first fold into one line, so the list stays near.
+import Icon from "./Icon.astro";
+import { QUESTIONS } from "../lib/counsellor-page";
+
+const [first, ...others] = QUESTIONS;
+const byRadio = others.filter((q) => q.key !== "state");
+const state = others.find((q) => q.key === "state")!;
+---
+
+<form id="questions" class="questions" aria-label="Questions for your list" autocomplete="off" data-pagefind-ignore>
+  <fieldset data-question={first!.key}>
+    <legend>{first!.ask}</legend>
+    <div class="pills">
+      {Object.entries(first!.options).map(([value, text]) => (
+        <label class="pill">
+          <input class="visually-hidden" type="radio" name={first!.key} value={value} />
+          <Icon name="check" size={16} />
+          {text}
+        </label>
+      ))}
+    </div>
+  </fieldset>
+  <details id="narrow" class="narrow" open hidden>
+    <summary>Narrow it down<span id="narrow-count" class="n"></span></summary>
+    <div class="others">
+      {byRadio.map((q) => (
+        <fieldset data-question={q.key} hidden>
+          <legend>{q.ask}</legend>
+          <div class="pills">
+            {[["", "Skip"], ...Object.entries(q.options)].map(([value, text]) => (
+              <label class="pill">
+                <input class="visually-hidden" type="radio" name={q.key} value={value} checked={value === ""} />
+                <Icon name="check" size={16} />
+                {text}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      ))}
+      <div class="field" data-question={state.key} hidden>
+        <label for="q-state">{state.ask}</label>
+        <select id="q-state" name={state.key}>
+          <option value="">Skip</option>
+          {Object.entries(state.options).map(([value, text]) => <option value={value}>{text}</option>)}
+        </select>
+      </div>
+    </div>
+  </details>
+</form>
+
+<style>
+  .questions,
+  .others {
+    display: grid;
+    gap: var(--s-4);
+    font-size: var(--fs-sm);
+  }
+  [hidden] {
+    display: none !important;
+  }
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  legend,
+  .field label {
+    display: block;
+    margin-bottom: 6px;
+    padding: 0;
+    font-size: 1rem;
+    font-weight: 750;
+    line-height: 1.3;
+  }
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  /* A chosen pill is as wide as before: the check takes the room of the side padding, so nothing jumps. */
+  .pill {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 999px;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+  .pill :global(svg) {
+    display: none;
+    flex: none;
+    margin-right: 4px;
+    color: var(--cover);
+  }
+  .pill:hover {
+    border-color: var(--cover);
+  }
+  .pill:has(input:checked) {
+    padding: 0 8px;
+    border-color: var(--cover);
+    background: var(--cover-tint);
+  }
+  .pill:has(input:checked) :global(svg) {
+    display: block;
+  }
+  .pill:has(input:focus-visible) {
+    outline: 3px solid var(--pen);
+    outline-offset: 2px;
+  }
+  select {
+    width: 100%;
+    min-height: 44px;
+    padding: 0 var(--s-3);
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 var(--fs-sm) / 1.3 var(--font-sans);
+  }
+  @media (min-width: 1024px) {
+    summary {
+      display: none;
+    }
+    .pill {
+      min-height: 34px;
+    }
+  }
+  @media (max-width: 1023px) {
+    .narrow {
+      padding: 0 var(--s-4);
+      border: 1.5px solid var(--cover);
+      border-radius: 12px;
+    }
+    summary {
+      min-height: 48px;
+      font-size: 1rem;
+      font-weight: 750;
+      line-height: 48px;
+      cursor: pointer;
+    }
+    .n {
+      font-weight: 400;
+      color: var(--ink-2);
+    }
+    .others {
+      padding: var(--s-2) 0 var(--s-4);
+    }
+  }
+  @media (forced-colors: active) {
+    .pill:has(input:checked) {
+      border-color: Highlight;
+    }
+  }
+</style>

@@ -41,7 +41,7 @@ test("the menu button and the search box share a row, and the open menu lists ev
   expect(Math.abs((await search.boundingBox())!.y - before.y)).toBeLessThan(6);
   expect((await button.locator("svg").boundingBox())!.width).toBeGreaterThan(14);
   await button.click();
-  await expect(page.locator("header details.menu nav a")).toHaveCount(8);
+  await expect(page.locator("header details.menu nav a")).toHaveCount(9);
   await expect(page.locator("header details.menu nav a").last()).toBeVisible();
   const after = (await button.boundingBox())!;
   expect([after.x, after.y]).toEqual([before.x, before.y]);

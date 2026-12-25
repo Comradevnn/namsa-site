@@ -8,6 +8,7 @@ interface Props {
 }
 const { current } = Astro.props;
 const links = [
+  { label: "Your list", href: "/resources/counsellor/" },
   { label: "Money", href: "/resources/sponsors/" },
   { label: "Work at home", href: "/resources/work-at-home/" },
   { label: "Offices & papers", href: "/resources/malaysian-offices/" },
@@ -192,6 +193,15 @@ const isCurrent = (href: string) => {
   }
   .search-btn:hover {
     background: var(--cover-hover);
+  }
+  /* Nine links in one row at 1024. */
+  @media (min-width: 768px) and (max-width: 1100px) {
+    nav ul {
+      column-gap: var(--s-4);
+    }
+    nav a {
+      font-size: 1rem;
+    }
   }
   @media (min-width: 768px) {
     .header-inner {

@@ -10,6 +10,10 @@ interface HastNode {
 
 const PHONE = /(\+1 \d{3} \d{3} \d{4})(?!\d)/;
 
+/** The text cut at its phone numbers: splitting on a group keeps the numbers, at the odd places. */
+export const splitPhones = (text: string): string[] => text.split(PHONE);
+export const telHref = (phone: string): string => `tel:${phone.replaceAll(" ", "")}`;
+
 function walk(node: HastNode, inCell: boolean): void {
   if (!node.children || node.tagName === "a") return;
   node.children = node.children.flatMap((c): HastNode[] => {
@@ -17,10 +21,9 @@ function walk(node: HastNode, inCell: boolean): void {
       walk(c, inCell || c.tagName === "td");
       return [c];
     }
-    // Splitting on a group keeps the numbers: they are at the odd places.
-    return (c.value ?? "").split(PHONE).flatMap((value, i): HastNode[] => {
+    return splitPhones(c.value ?? "").flatMap((value, i): HastNode[] => {
       const text: HastNode = { type: "text", value };
-      if (i % 2 === 1) return [{ type: "element", tagName: "a", properties: { href: `tel:${value.replaceAll(" ", "")}` }, children: [text] }];
+      if (i % 2 === 1) return [{ type: "element", tagName: "a", properties: { href: telHref(value) }, children: [text] }];
       return value === "" ? [] : [text];
     });
   });
