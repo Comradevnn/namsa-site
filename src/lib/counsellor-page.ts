@@ -36,6 +36,17 @@ export const AFTER = {
   closing: "Not sure: what closes soon?",
 } satisfies Record<NonNullable<Answers["after"]>, string>;
 
+/** The site's own pages behind each wish: a short list never has to be the end of the way. */
+export const MORE = {
+  summer: ["/resources/pathways/summer/"],
+  money: ["/resources/sponsors/"],
+  term_abroad: ["/resources/pathways/term-abroad/"],
+  work: ["/resources/work-at-home/", "/resources/immigration/working-on-f1/", "/resources/immigration/after-graduation/"],
+  sponsor: ["/resources/sponsors/"],
+  papers: ["/resources/malaysian-offices/", "/resources/immigration/travel-and-visas/"],
+  transfer: ["/resources/pathways/transfer/", "/resources/immigration/transferring-schools/"],
+} satisfies Partial<Record<NonNullable<Answers["after"]>, string[]>>;
+
 const STAGE = {
   malaysia: "Still in Malaysia",
   community_college: "US community college",

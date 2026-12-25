@@ -6,17 +6,20 @@ import CounsellorQuestions from "../../components/CounsellorQuestions.astro";
 import FactItem from "../../components/FactItem.astro";
 import Icon from "../../components/Icon.astro";
 import { site } from "../../config/site";
-import { toListFact } from "../../lib/counsellor-page";
+import { MORE, toListFact } from "../../lib/counsellor-page";
 import { loadLive } from "../../lib/live-data";
 import { withBase } from "../../lib/paths";
 import { splitPhones, telHref } from "../../lib/rehype-phones";
 
-const { facts, today, index } = await loadLive();
+const { facts, today, index, titles } = await loadLive();
 const offices = facts.filter((f) => f.slug.startsWith("office-"));
 /** An internal link as it reads on paper. */
 const address = (href: string) => new URL(withBase(href), Astro.site).href;
 const workGuide = "/resources/immigration/working-on-f1/";
 const officesPage = "/resources/malaysian-offices/";
+const help = "/resources/immigration/getting-help/";
+const emergencyLine = splitPhones(facts.find((f) => f.slug === "arrested")?.first ?? "")[1];
+const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: routes.map((route) => ({ route, title: titles.get(route)! })) }));
 ---
 
 <BaseLayout
@@ -42,6 +45,10 @@ const officesPage = "/resources/malaysian-offices/";
 
     <div class="rail" data-app hidden>
       <CounsellorQuestions />
+      <p class="status">
+        A question about your own visa or status? This list can't answer it, but your international office can.{" "}
+        <a href={withBase(help)}>Getting help</a>
+      </p>
     </div>
 
     <div id="your-list" class="results" data-app data-today={today} data-facts={JSON.stringify(facts.map(toListFact))} data-pagefind-ignore hidden>
@@ -56,12 +63,24 @@ const officesPage = "/resources/malaysian-offices/";
       <div id="sections">
         <p id="start" class="empty">Choose what you are after, and your list starts here. You can skip every other question.</p>
 
+        {emergencyLine && (
+          <p id="urgent" class="empty" hidden>
+            <strong>Arrested or hurt?</strong> Call the Embassy's emergency line, from any state:{" "}
+            <a class="phone" href={telHref(emergencyLine)}>{emergencyLine}</a>. <strong>Lost your passport?</strong> Go to the police first,
+            then call your office.
+          </p>
+        )}
+
         <section id="s-first" aria-labelledby="h-first" hidden>
           <h2 id="h-first">Do this first</h2>
           <ul class="lines" role="list">
-            <li id="ask-sponsor" class="note" hidden>
+            <li data-ask="other" class="note" hidden>
               Write to your sponsor before you say yes to a job, a program, or a change of course or university. We only
               know JPA's and MARA's rules.
+            </li>
+            <li data-ask="mara" class="note" hidden>
+              Write to MARA before you say yes to a job, a program or a grant. We haven't found its rule on jobs. Its loan
+              reduction is only for students who never had money from another sponsor.
             </li>
             <li id="ask-office" class="note" hidden>
               Email your international office before you apply. Most paid summer programs need work permission through
@@ -72,7 +91,6 @@ const officesPage = "/resources/malaysian-offices/";
 
         <div id="nothing" class="empty" hidden>
           <p>We don't know of anything for this yet. The people under "Ask a person" may.</p>
-          <p id="other-sponsor" hidden>We only know JPA's and MARA's rules.</p>
         </div>
 
         <section id="s-coming" aria-labelledby="h-coming" hidden>
@@ -84,6 +102,13 @@ const officesPage = "/resources/malaysian-offices/";
           <h2 id="h-any">Any time, or no date yet</h2>
           <ul class="lines" role="list"></ul>
         </section>
+
+        {more.map(({ after, pages }) => (
+          <p class="more" data-more={after} hidden>
+            More on this site:{" "}
+            {pages.map(({ route, title }, i) => <>{i > 0 && " · "}<a href={withBase(route)} data-address={address(route)}>{title}</a></>)}
+          </p>
+        ))}
 
         <section id="s-not" aria-labelledby="h-not" hidden>
           <h2 id="h-not">Not for you, and why</h2>
@@ -104,6 +129,10 @@ const officesPage = "/resources/malaysian-offices/";
             <li id="person-macee" hidden>
               <strong><a href="https://www.macee.org.my" rel="noopener">MACEE, Kuala Lumpur</a></strong>
               <span>Free advice on studying in the US.</span>
+            </li>
+            <li id="person-abroad" hidden>
+              <strong>Your study abroad office</strong>
+              <span>Your own university's exchanges and partners.</span>
             </li>
             <li id="person-office">
               <strong>Your international office</strong>
@@ -191,6 +220,12 @@ const officesPage = "/resources/malaysian-offices/";
     overflow-y: auto;
     padding: 4px 6px 4px 4px;
   }
+  .status {
+    margin: var(--s-4) 0 0;
+    color: var(--ink-2);
+    font-size: var(--fs-sm);
+    line-height: 1.45;
+  }
   .results {
     grid-area: results;
     min-width: 0;
@@ -247,6 +282,10 @@ const officesPage = "/resources/malaysian-offices/";
   }
   .phone {
     white-space: nowrap;
+  }
+  .more {
+    margin: var(--s-4) 0 0;
+    font-size: 1rem;
   }
   #s-not li {
     padding: var(--s-2) 0;
@@ -349,6 +388,14 @@ const officesPage = "/resources/malaysian-offices/";
     }
     #your-list a[href^="https:"]::after {
       content: "(" attr(href) ")";
+    }
+    /* A line's own address stands beside its title already. */
+    #your-list a.same::after {
+      content: none;
+    }
+    #your-list h3 svg,
+    #your-list .quotes svg {
+      display: none;
     }
     #your-list a[data-address]::after {
       content: "(" attr(data-address) ")";

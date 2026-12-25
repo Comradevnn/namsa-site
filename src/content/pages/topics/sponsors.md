@@ -24,9 +24,15 @@ Most Malaysian scholarships are given before you leave home. Here is what still 
 
 Little opens once you have started. Ask before you prepare any papers.
 
-<!-- facts: penang-zakat-grant, terengganu-zakat-grant, gamuda-scholarship, genting-scholarship, khazanah-first-degree -->
+<!-- facts: penang-zakat-grant, terengganu-zakat-grant, gamuda-scholarship, genting-scholarship -->
 
 **Bank Negara's scholarships:** its site doesn't let our reader in, so we can't tell you who may apply. Look at [Bank Negara's page](https://www.bnm.gov.my/careers/scholarships) yourself.
+
+## For people in Malaysia
+
+Pass these on to friends at home. Fulbright opens to you too once you are back.
+
+<!-- facts: fulbright-malaysia, khazanah-first-degree, jpa-national-programme -->
 
 ## If JPA pays for you
 
@@ -40,4 +46,4 @@ Your own agreement decides. These are the rules to know before you say yes to an
 
 ## Not for us, and why
 
-<!-- facts: mara-overseas, jpa-national-programme, fulbright-malaysia -->
+<!-- facts: mara-overseas -->

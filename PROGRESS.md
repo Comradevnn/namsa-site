@@ -75,7 +75,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M8.4 The finder: the pipeline follows links inside official sites, proposes facts with quotes, and is measured against M8.1. Given a page: 65 of 131 quotes on sites it was not tuned on, no wrong "may apply". From the front pages of 58 sites: 52 of 96 pages reached. By hand only, no timetable yet
 - [x] M8.5 New pages from the research: sponsors and money, work and going home, Malaysian offices and papers; the hub home says at a glance whom it is for. 79 facts in one list that the pages share
 - [x] M8.6 The counsellor (HANDOFF §8): "What are you after?" on the hub home, and "Your list" at `/resources/counsellor/`
-- [ ] M8.7 Twenty invented students as tests, by a session that didn't build the counsellor
+- [x] M8.7 Twenty invented students as tests (`tests/counsellor-students.test.ts`), by a session that didn't build the counsellor, with a fresh reviewer over the new pages. What they found is fixed
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
@@ -172,6 +172,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-24: **The calendar feeds carry the facts' dates too,** each saying when its page was read. Until now they held only approved programs, and there are none yet, so "Add all deadlines to your calendar" gave an empty calendar beside a list of real dates.
 - 2026-12-24: **A fact cites every page its numbers come from.** A check over all 79 facts found some amounts and phone numbers on a second page that wasn't linked; they are now.
 - 2026-12-24: **"Ask a person" fits the student:** someone still in Malaysia gets the college's transfer adviser and MACEE instead of a US international office they don't have yet.
+- 2026-12-25: **"Not for you" needs the page's own words.** A fresh reviewer and the twenty students found filters that turned people away without a sentence behind them: community-college students in their last year lost seven summer programs, engineers lost Cold Spring Harbor, final years lost the boards of their own trade, and Fulbright was "not for us" for the people it is made for. Every filter without a quote is gone or wider.
+- 2026-12-25: **The sponsor's rule fits the wish.** MARA's rule on changing course stands first for a transfer or a term abroad; for jobs and grants we don't know its rule, so the list says to write to MARA. Graduates are asked who paid too: JPA wants a report within 30 days, MARA a request in time. Passports need nobody's yes.
+- 2026-12-25: **Global UGRAD is listed** (a paid term in the US for students at Malaysian universities, until January 11, 2027), under "Still in Malaysia?". It takes nobody who already studies in the US, and says so.
+- 2026-12-25: **What was for a deadline goes with it.** "Ask for letters this week" disappears once the date is over, "Closing next" drops a passed date in the visitor's browser without waiting for a build, and the counsellor works out "check the page first" on the visitor's own day.
+- 2026-12-25: **On paper a page's address is printed once,** beside the title, and again only for a second page.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

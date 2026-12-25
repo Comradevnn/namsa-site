@@ -4,7 +4,7 @@
 import Icon from "./Icon.astro";
 import Keep from "./Keep.astro";
 import { formatDate, relativeDays } from "../lib/dates";
-import { comingDates, factRead, factWhen } from "../lib/facts";
+import { comingDates, factRead, factWhen, firstStep } from "../lib/facts";
 import type { Fact } from "../lib/schemas";
 
 interface Props {
@@ -19,6 +19,7 @@ const when = factWhen(fact, today);
 const read = factRead(fact, today);
 const coming = comingDates(fact, today);
 const later = coming.slice(1);
+const first = firstStep(fact, today);
 const page = fact.says[0]!;
 // A date's own sentence belongs with the others, unless it is one of them.
 const quotes = [
@@ -63,7 +64,7 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
     )}
     {when.kind === "date" && fact.rolling && <p class="after">After that date, for as long as there are places</p>}
     {note && <p><Keep text={note} /></p>}
-    {fact.first && <p class="first">First: <Keep text={fact.first} /></p>}
+    {first && <p class="first">First: <Keep text={first} /></p>}
     <div class="origin">
       <p class="source">
         {page.source} ·{" "}
@@ -76,7 +77,7 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
             <li>
               <p lang={q.lang === "ms" ? "ms" : undefined}>“{q.quote}”</p>
               {q.english && <p class="english">In English: {q.english} <span class="ours">(our words)</span></p>}
-              <a href={q.url} rel="noopener">{q.source}<Icon name="external" size={14} /></a>
+              <a class:list={[{ same: q.url === page.url }]} href={q.url} rel="noopener">{q.source}<Icon name="external" size={14} /></a>
             </li>
           ))}
         </ul>

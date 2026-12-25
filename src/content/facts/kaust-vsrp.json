@@ -4,11 +4,13 @@
   "org": "King Abdullah University of Science and Technology",
   "topic": "summer",
   "answer": "yes",
-  "who": "Third and fourth years and Master's students in science and engineering",
+  "who": "Third and fourth years, Master's students and those just finished, in science and engineering",
   "for": {
     "stage": [
+      "malaysia",
       "university",
-      "graduate"
+      "graduate",
+      "graduated"
     ],
     "year": [
       "third",
@@ -22,7 +24,13 @@
   },
   "says": [
     {
-      "quote": "offers internships for 3rd and 4th-year bachelor's and master's students in science, technology, engineering, and mathematics (STEM)",
+      "quote": "The Visiting Student Research Program (VSRP) at KAUST offers internships for 3rd and 4th-year bachelor’s and master’s students in science, technology, engineering, and mathematics (STEM).",
+      "lang": "en",
+      "url": "https://admissions.kaust.edu.sa/study/internships",
+      "source": "KAUST"
+    },
+    {
+      "quote": "Yes. You are eligible to apply if you will have completed your degree within one year of the internship start date.",
       "lang": "en",
       "url": "https://admissions.kaust.edu.sa/study/internships",
       "source": "KAUST"

@@ -4,7 +4,7 @@
 import { buildList, officeFor, questionsFor, type Answers } from "../lib/counsellor";
 import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, writeAnswers, type ListFact } from "../lib/counsellor-page";
 import { formatDate, localDay, relativeDays } from "../lib/dates";
-import { comingDates, factWhen } from "../lib/facts";
+import { comingDates, factRead, factWhen } from "../lib/facts";
 import { buildListCalendar } from "../lib/list-calendar";
 
 const NOT_SHOWN = 5;
@@ -18,6 +18,7 @@ function start(root: HTMLElement) {
   const form = el<HTMLFormElement>("questions");
   const narrow = el<HTMLDetailsElement>("narrow");
   const rendered = el<HTMLTemplateElement>("all-facts").content;
+  const askSponsor = [...document.querySelectorAll<HTMLElement>("[data-ask]")];
   const notLine = el<HTMLTemplateElement>("not-line").content.querySelector("li")!;
 
   /** The visitor's own day, and never one before the page was built (a clock can be wrong). */
@@ -42,6 +43,12 @@ function start(root: HTMLElement) {
 
   /** The page was built on another day: bring the row's dates to today. */
   function setDates(li: HTMLElement, when: HTMLElement, fact: ListFact) {
+    const read = factRead(fact, today);
+    const readLine = li.querySelector<HTMLElement>(".read")!;
+    if (read.stale && !readLine.classList.contains("stale")) {
+      readLine.classList.add("stale");
+      readLine.textContent = read.text;
+    }
     const time = when.querySelector("time");
     if (!time) return; // it had no date to come when the page was built, so it has none now
     const label = when.querySelector<HTMLElement>(".label")!;
@@ -72,11 +79,12 @@ function start(root: HTMLElement) {
     label.textContent = now.kind === "rolling" ? "Any time" : "No date yet";
     when.replaceChildren(label);
     li.querySelector(".after")?.remove();
+    li.querySelector(".first")?.remove(); // it was for that date
     thenLine?.remove();
     const note = li.querySelector(".who")!.cloneNode() as HTMLElement;
     note.className = "";
     note.textContent = now.text;
-    (li.querySelector(".first") ?? li.querySelector(".origin")!).before(note);
+    li.querySelector(".origin")!.before(note);
   }
 
   /** Fills one ruled list; the date column goes when no line in it has a date, as in FactList. */
@@ -134,21 +142,26 @@ function start(root: HTMLElement) {
     el("do-print").hidden = first.length + coming.length + list.anyTime.length + notForYou.length === 0;
     el("do-calendar").hidden = coming.length === 0;
 
-    const [askSponsor, askOffice] = [el("ask-sponsor"), el("ask-office")];
-    askSponsor.hidden = !list.askSponsor;
+    const askOffice = el("ask-office");
     askOffice.hidden = !list.askOffice;
+    for (const note of askSponsor) note.hidden = note.dataset.ask !== list.askSponsor;
     fill(linesOf("s-first"), first);
-    linesOf("s-first").append(askSponsor, askOffice);
+    linesOf("s-first").append(...askSponsor, askOffice);
     el("s-first").hidden = first.length === 0 && !list.askSponsor && !list.askOffice;
 
+    const papers = answers.after === "papers";
+    const urgent = document.getElementById("urgent");
+    if (urgent) urgent.hidden = !papers;
     el("nothing").hidden = !list.nothing;
-    // "Do this first" already says it to someone who is still studying.
-    el("other-sponsor").hidden = answers.sponsor !== "other" || list.askSponsor;
+    for (const more of document.querySelectorAll<HTMLElement>("[data-more]")) more.hidden = more.dataset.more !== answers.after;
 
     fill(linesOf("s-coming"), coming);
     el("s-coming").hidden = coming.length === 0;
     fill(linesOf("s-any"), list.anyTime);
     el("s-any").hidden = list.anyTime.length === 0;
+    // Someone after their passport needs the offices before next spring's tax forms.
+    if (papers) el("s-any").after(el("s-coming"));
+    else el("s-coming").after(el("s-any"));
 
     const rest = notForYou.slice(NOT_SHOWN);
     linesOf("s-not").replaceChildren(...notForYou.slice(0, NOT_SHOWN).map(notFor));
@@ -163,7 +176,9 @@ function start(root: HTMLElement) {
     // A student still in Malaysia has no international office in the US yet.
     const atHome = answers.stage === "malaysia";
     el("person-office").hidden = atHome;
-    el("person-college").hidden = !atHome;
+    // In the final year the question is a Master's, not which credits move.
+    el("person-college").hidden = !atHome || answers.year === "final";
+    el("person-abroad").hidden = answers.after !== "term_abroad" || atHome || answers.stage === "graduated";
     el("person-macee").hidden = !atHome;
     const office = officeFor(facts, answers.state);
     for (const line of document.querySelectorAll<HTMLElement>("[data-office]")) line.hidden = line.dataset.office !== office;

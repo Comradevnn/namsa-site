@@ -6,16 +6,6 @@
   "answer": "yes",
   "who": "Anyone who wants to work as an engineer in Malaysia",
   "for": {
-    "stage": [
-      "malaysia",
-      "community_college",
-      "university"
-    ],
-    "year": [
-      "first",
-      "second",
-      "third"
-    ],
     "field": [
       "engineering"
     ]
@@ -28,14 +18,14 @@
       "source": "Board of Engineers"
     },
     {
-      "quote": "intending candidates are advised to check with BEM before proceeding for further studies.",
+      "quote": "BEM reserves the right to review the list at any time without notice and intending candidates are advised to check with BEM before proceeding for further studies.",
       "lang": "en",
       "url": "https://bem.org.my/Landing/acc",
       "source": "Board of Engineers"
     }
   ],
   "gives": "For the US the board names ABET. Engineering technology is handled apart",
-  "first": "Check your program by name with ABET, then with the board, before you choose a major.",
+  "first": "Check your program by name with ABET, then with the board. Best done before you choose a major.",
   "ask": [
     "Board of Engineers Malaysia"
   ],

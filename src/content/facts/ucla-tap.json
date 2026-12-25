@@ -4,13 +4,22 @@
   "org": "UCLA",
   "topic": "transfer",
   "answer": "yes",
-  "who": "Community college students with more than one year in the honors program",
+  "who": "Students at a California community college, more than a year in its honors program",
   "for": {
     "stage": [
       "community_college"
+    ],
+    "state": [
+      "CA"
     ]
   },
   "says": [
+    {
+      "quote": "TAP is designed to enhance your ability to transfer to UCLA at the junior level from a participating California community college.",
+      "lang": "en",
+      "url": "https://tap.ucla.edu/about-tap-transfer-and-admission",
+      "source": "UCLA, about TAP"
+    },
     {
       "quote": "International students are reviewed separately. They can participate in TAP and be certified.",
       "lang": "en",

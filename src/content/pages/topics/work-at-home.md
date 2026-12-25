@@ -32,6 +32,6 @@ A summer or a first job in Malaysia, and whether your US degree counts there.
 
 ## Before you choose a major
 
-For these four jobs the wrong US degree can't be put right after you graduate. Ask the Malaysian board first.
+For these four jobs a Malaysian board decides which US degrees count. Ask it before you choose, or as early as you can.
 
 <!-- facts: engineers-bem, doctors-mmc, accountants-mia, lawyers-lpqb -->

@@ -4,14 +4,16 @@
   "org": "Medical College of Wisconsin",
   "topic": "summer",
   "answer": "yes",
-  "who": "Students aiming at graduate study in science",
+  "who": "Undergraduates aiming at graduate study in science",
   "for": {
     "stage": [
       "community_college",
       "university"
     ],
     "field": [
-      "life"
+      "life",
+      "engineering",
+      "science"
     ]
   },
   "says": [

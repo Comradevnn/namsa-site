@@ -45,6 +45,12 @@ export function withApprovedDates(fact: Fact, programs: Program[]): Fact {
   return newer;
 }
 
+/** What to do first, unless it was for a date that has gone by since we read the page ("ask for letters this week"). */
+export function firstStep(fact: Pick<Fact, "first" | "dates" | "readOn">, today: string | Date): string | undefined {
+  const missed = fact.dates.some((d) => d.date >= fact.readOn) && comingDates(fact, today).length === 0;
+  return missed ? undefined : fact.first;
+}
+
 export interface FactRead {
   text: string;
   /** Read too long ago to rely on. */

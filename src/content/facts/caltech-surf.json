@@ -4,9 +4,10 @@
   "org": "California Institute of Technology",
   "topic": "summer",
   "answer": "yes",
-  "who": "Two semesters done and not graduating; science and engineering",
+  "who": "Undergraduates with two semesters done, not graduating; science and engineering",
   "for": {
     "stage": [
+      "malaysia",
       "community_college",
       "university"
     ],
@@ -22,6 +23,12 @@
     ]
   },
   "says": [
+    {
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
+      "lang": "en",
+      "source": "Caltech",
+      "quote": "International students are eligible to participate in SURF on the Caltech campus. Only U.S. citizens and U.S. permanent residents are eligible for SURF placements at JPL. International students coming to the U.S. to participate in SURF will receive instructions about applying for the F-1 or J-1 student visa after receiving a SURF award."
+    },
     {
       "quote": "International students are eligible to participate in SURF on the Caltech campus. Only U.S. citizens and U.S. permanent residents are eligible for SURF placements at JPL.",
       "lang": "en",

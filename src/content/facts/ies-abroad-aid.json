@@ -11,7 +11,8 @@
   "for": {
     "stage": [
       "community_college",
-      "university"
+      "university",
+      "graduate"
     ]
   },
   "says": [
@@ -22,7 +23,7 @@
       "source": "IES Abroad"
     },
     {
-      "quote": "only students enrolled in IES Abroad signature or IES Internship programs are eligible",
+      "quote": "No, only students enrolled in IES Abroad signature or IES Internship programs are eligible to receive IES Abroad scholarships and aid.",
       "lang": "en",
       "url": "https://www.iesabroad.org/financial-aid-faqs",
       "source": "IES Abroad"

@@ -27,7 +27,9 @@ export function mismatch(fact: Pick<Fact, "for">, answers: Answers): Mismatch | 
   if (state && f.state && !f.state.includes(state)) return "state";
   if (stage && f.stage && !f.stage.includes(stage)) return "stage";
   const yearCounts = stage !== "graduate" && stage !== "graduated";
-  if (yearCounts && year && f.year && !f.year.includes(year)) return "year";
+  // The last year at a two-year college is the second.
+  const sameYear = year === "final" && stage === "community_college" ? "second" : year;
+  if (yearCounts && year && f.year && !f.year.includes(year) && !f.year.includes(sameYear!)) return "year";
   if (field && f.field && !f.field.includes(field)) return "field";
   return undefined;
 }
@@ -35,8 +37,8 @@ export function mismatch(fact: Pick<Fact, "for">, answers: Answers): Mismatch | 
 export interface StudentList<F extends Sortable = Sortable> {
   /** The sponsor's rule that comes before everything else. */
   first: F[];
-  /** Another sponsor pays: we don't know its rules, so the student asks it. */
-  askSponsor: boolean;
+  /** We don't know the sponsor's rule on this, so the student asks it: MARA on jobs and money, any other sponsor on everything. */
+  askSponsor: "mara" | "other" | undefined;
   /** Summer or work here in the US needs the international office first. */
   askOffice: boolean;
   /** With a date to come, soonest first. */
@@ -49,7 +51,16 @@ export interface StudentList<F extends Sortable = Sortable> {
   nothing: boolean;
 }
 
-const SPONSOR_FIRST: Partial<Record<NonNullable<Answers["sponsor"]>, string>> = { jpa: "jpa-rules", mara: "mara-change-course" };
+/** What the sponsor wants first: the slug of its rule, or whom to ask when we don't know its rule on this. */
+function sponsorFirst({ after, stage, sponsor }: Answers): { rule?: string; ask?: "mara" | "other" } {
+  // A lost passport or a tax form needs no sponsor's yes, and those who ask for the rules get them as their list.
+  if (after === undefined || after === "papers" || sponsor === undefined || sponsor === "self") return {};
+  if (sponsor === "other") return { ask: "other" };
+  if (after === "sponsor") return {};
+  if (stage === "graduated") return { rule: sponsor === "jpa" ? "jpa-finish" : "mara-loan-reduction" };
+  if (sponsor === "jpa") return { rule: "jpa-rules" };
+  return after === "transfer" || after === "term_abroad" ? { rule: "mara-change-course" } : { ask: "mara" };
+}
 const inTheUs = (stage: Answers["stage"]) => stage !== "malaysia";
 
 export function buildList<F extends Sortable>(facts: F[], answers: Answers, today: string): StudentList<F> {
@@ -59,8 +70,7 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
     if (after === "closing") return f.answer !== "no" && comingDates(f, today).length > 0;
     return f.topic === after || f.also.includes(after);
   });
-  const studying = stage !== "graduated";
-  const rule = sponsor && after !== undefined && after !== "sponsor" && studying ? SPONSOR_FIRST[sponsor] : undefined;
+  const { rule, ask } = sponsorFirst(answers);
   const first = facts.filter((f) => f.slug === rule);
 
   const coming: F[] = [];
@@ -84,8 +94,8 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
   const closedFirst = (a: F, b: F) => Number(b.answer === "no") - Number(a.answer === "no");
   return {
     first,
-    askSponsor: sponsor === "other" && after !== undefined && studying,
-    askOffice: after === "summer" && inTheUs(stage) && studying,
+    askSponsor: ask,
+    askOffice: after === "summer" && inTheUs(stage) && stage !== "graduated",
     coming: sorted(coming),
     anyTime: sorted(anyTime).sort(settled),
     notForYou: sorted(notForYou).sort(closedFirst),
@@ -100,14 +110,16 @@ export function questionsFor(facts: Pick<Fact, "topic" | "also" | "for" | "answe
   const { after, stage } = answers;
   if (after === undefined) return [];
   const about = after === "closing" ? facts : facts.filter((f) => f.topic === after || f.also.includes(after));
-  const asks = (key: "stage" | "year" | "field") => about.some((f) => f.answer !== "no" && f.for[key] !== undefined);
+  // Once we know where they are, a fact for someone elsewhere asks nothing more.
+  const asks = (key: "stage" | "year" | "field") => about.some((f) => f.answer !== "no" && f.for[key] !== undefined && (key === "stage" || mismatch(f, { stage }) === undefined));
   const pastDegree = stage === "graduate" || stage === "graduated";
   return [
     ...(asks("stage") ? (["stage"] as const) : []),
     ...(asks("year") && !pastDegree ? (["year"] as const) : []),
     ...(asks("field") ? (["field"] as const) : []),
-    // Who pays decides whom to ask first, and the state decides which Malaysian office to call, whatever the wish.
-    ...(stage === "graduated" && after !== "sponsor" ? [] : (["sponsor"] as const)),
+    // Who pays decides whom to ask first, after the degree too: a bond starts then. For papers it changes nothing.
+    ...(after === "papers" ? [] : (["sponsor"] as const)),
+    // The state decides which Malaysian office to call, whatever the wish.
     ...(stage === "malaysia" ? [] : (["state"] as const)),
   ];
 }

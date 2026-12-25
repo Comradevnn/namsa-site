@@ -187,11 +187,60 @@ test("a sponsor we don't know, and nothing to show, still says whom to ask", asy
   await expect(page.locator("#s-first")).toContainText("Write to your sponsor before you say yes to a job, a program, or a change of course or university.");
   await expect(page.getByText("We don't know of anything for this yet.")).toBeVisible();
   await expect(page.locator("#s-ask li:visible strong").nth(1)).toHaveText("Your sponsor");
-  // A graduate gets no "do this first", so the empty list says it.
+  // A bond starts after the degree, so a graduate reads it too.
   await page.goto("about:blank");
-  await page.goto(`${URL_}#after=sponsor&stage=graduated&sponsor=other`);
-  await expect(page.locator("#other-sponsor")).toHaveText("We only know JPA's and MARA's rules.");
-  await expect(page.locator("#other-sponsor")).toBeVisible();
+  await page.goto(`${URL_}#after=work&stage=graduated&sponsor=other`);
+  await expect(page.locator("#s-first")).toContainText("Write to your sponsor");
+});
+
+test("MARA: its rule where we know it, whom to write to where we don't", async ({ page }) => {
+  const note = page.getByText("Write to MARA before you say yes to a job, a program or a grant.");
+  await page.goto(`${URL_}#after=work&stage=university&sponsor=mara`);
+  await expect(note).toBeVisible();
+  await expect(page.locator("#f-mara-change-course")).toHaveCount(0);
+  await page.goto("about:blank");
+  await page.goto(`${URL_}#after=transfer&stage=community_college&sponsor=mara`);
+  await expect(page.locator("#s-first #f-mara-change-course")).toBeVisible();
+  await expect(note).toBeHidden();
+});
+
+test("no passport left: the emergency line first, then the offices, and tax forms last", async ({ page }) => {
+  await page.goto(`${URL_}#after=papers&stage=university&state=NY`);
+  await expect(page.locator("#urgent").getByRole("link", { name: "+1 202 375 4396" })).toHaveAttribute("href", "tel:+12023754396");
+  await expect(page.locator("#urgent")).toContainText("Go to the police first, then call your office.");
+  expect(await page.locator("#sections > section:visible").evaluateAll((all) => all.map((s) => s.id))).toEqual(["s-any", "s-coming", "s-not", "s-ask"]);
+  await page.getByRole("group", { name: "What are you after?" }).locator("label", { hasText: "Work" }).click();
+  await expect(page.locator("#urgent")).toBeHidden();
+  expect(await page.locator("#s-coming + #s-any").count()).toBe(1);
+});
+
+test("a question about someone's own status goes to a person, not to the list", async ({ page }) => {
+  await page.goto(URL_);
+  await expect(page.locator(".rail")).toContainText("A question about your own visa or status? This list can't answer it, but your international office can.");
+  await expect(page.locator(".rail").getByRole("link", { name: "Getting help" })).toHaveAttribute("href", "/namsa-site/resources/immigration/getting-help/");
+});
+
+test("a list with nothing on it still leads on", async ({ page }) => {
+  await page.goto(`${URL_}#after=term_abroad&stage=graduated`);
+  await expect(page.getByText("We don't know of anything for this yet.")).toBeVisible();
+  await expect(page.locator(".more:visible").getByRole("link")).toHaveAttribute("href", "/namsa-site/resources/pathways/term-abroad/");
+  // Someone who can still go is sent to the office that knows the partners.
+  await page.goto("about:blank");
+  await page.goto(`${URL_}#after=term_abroad&stage=graduate`);
+  await expect(page.getByText("We don't know of anything for this yet.")).toBeHidden();
+  await expect(page.locator("#s-ask li:visible strong").first()).toHaveText("Your study abroad office");
+});
+
+test("once its deadline has passed, a line no longer says what to do for it, and the home page drops it", async ({ page }) => {
+  await page.clock.setFixedTime(new Date("2027-01-16T12:00:00"));
+  await page.goto(`${URL_}#after=summer&field=life`);
+  const cshl = page.locator("#f-cshl-urp");
+  await expect(cshl).toBeVisible();
+  test.skip((await cshl.locator("time").count()) > 0, "this fact has new dates");
+  await expect(cshl).toContainText("Next round");
+  await expect(cshl).not.toContainText("letters this week");
+  await page.goto("/namsa-site/resources/");
+  for (const day of await page.locator("[data-closing]:visible time").evaluateAll((all) => all.map((t) => (t as HTMLTimeElement).dateTime))) expect(day >= "2027-01-16").toBe(true);
 });
 
 test("dates follow the visitor's own day, long after the page was built", async ({ page }) => {

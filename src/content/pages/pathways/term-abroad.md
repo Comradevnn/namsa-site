@@ -43,10 +43,10 @@ F-1 students can study in a third country for a term and keep their US status. Y
 
 - **The host country's visa.** You apply for it as a Malaysian passport holder, so what you need may differ from what your US classmates need.
 - **A sponsor.** If JPA, MARA or another body pays for you, ask it in writing before you apply.
-- **Renewing your US visa.** Since September 2025 the State Department has directed visa applicants to interview in their country of nationality or residence, and most applicants, including people renewing, now need an in-person interview. Renewing in a third country, such as your host country, is no longer encouraged and may be harder.
+- **Renewing your US visa.** Since September 2025 the State Department has directed visa applicants to interview in their country of nationality or residence, and most applicants, including people renewing, now need an in-person interview.
 
 > [!IMPORTANT]
-> **If your F-1 visa will expire while you're away, plan to renew it in Malaysia.** Build an appointment at the US Embassy in Kuala Lumpur into your plan, or choose dates that fit inside your current visa. See [Travel & visas](/resources/immigration/travel-and-visas/).
+> **Will your F-1 visa run out while you're away?** Ask your DSO how to plan for it before you agree to any dates. [Travel & visas](/resources/immigration/travel-and-visas/) has the general rules and their sources.
 
 ## Aid that is open to us
 
@@ -57,6 +57,12 @@ F-1 students can study in a third country for a term and keep their US status. Y
 <!-- facts: closed-abroad-awards -->
 
 F-1 students can't use US federal financial aid.
+
+## Still in Malaysia? A term in the US
+
+For friends at home: this one isn't open to anyone already studying in the US.
+
+<!-- facts: global-ugrad -->
 
 ## When to do what
 

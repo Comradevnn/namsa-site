@@ -1,19 +1,26 @@
 {
   "slug": "fulbright-malaysia",
-  "title": "Fulbright for Malaysians",
+  "title": "Fulbright: a Master's or PhD in the US",
   "org": "MACEE",
   "topic": "money",
-  "answer": "no",
-  "who": "For a Master's or PhD only, and not while you study or work outside Malaysia",
+  "answer": "yes",
+  "who": "Malaysians with an honours degree and a 3.0, once they are back in Malaysia",
   "for": {
     "stage": [
       "malaysia",
-      "graduate",
-      "graduated",
-      "university"
+      "graduated"
+    ],
+    "year": [
+      "final"
     ]
   },
   "says": [
+    {
+      "quote": "Have a minimum of a Bachelor’s degree with Honors and CGPA of 3.0 or equivalent",
+      "lang": "en",
+      "url": "https://www.macee.org.my/awards-to-the-us/fulbright-malaysian-graduate-study-research-program/",
+      "source": "MACEE"
+    },
     {
       "quote": "Working or currently studying anywhere outside Malaysia.",
       "lang": "en",
@@ -27,9 +34,26 @@
       "source": "MACEE"
     }
   ],
+  "gives": "US$35,000 a year for up to two years",
+  "needs": [
+    "TOEFL iBT 100",
+    "A new degree, not one you have begun in the US",
+    "Not at a US school of medicine, nursing, dentistry or veterinary medicine"
+  ],
+  "dates": [
+    {
+      "label": "2026 round closed",
+      "date": "2026-05-18",
+      "quote": "Open - 12 March, 2026 | Close - 18 May, 2026",
+      "url": "https://www.macee.org.my/awards-to-the-us/fulbright-malaysian-graduate-study-research-program/"
+    }
+  ],
+  "nextRound": "2027: not announced. The 2026 round ran from March 12 to May 18.",
+  "first": "Be home first: you can't apply while you study or work outside Malaysia.",
   "ask": [
     "MACEE"
   ],
-  "readOn": "2026-12-24",
+  "rank": 7,
+  "readOn": "2026-12-25",
   "status": "published"
 }

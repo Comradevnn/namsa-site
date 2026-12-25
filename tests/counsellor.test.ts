@@ -25,17 +25,17 @@ describe("three invented students", () => {
     const list = ask({ after: "work", stage: "university", year: "final", field: "engineering", sponsor: "self", state: "IA" });
     expect(list.first).toEqual([]);
     expect(slugs(list.coming)).toEqual(["khazanah-trainee"]);
-    expect(slugs(list.anyTime)).toEqual(expect.arrayContaining(["ey-summer-internship", "teach-for-malaysia", "shell-graduate-programme", "mqa-degree-check"]));
+    expect(slugs(list.anyTime)).toEqual(expect.arrayContaining(["ey-summer-internship", "teach-for-malaysia", "shell-graduate-programme", "mqa-degree-check", "engineers-bem"]));
     expect(JSON.stringify(list)).not.toMatch(/jpa-work-abroad|mara-/);
-    expect(slugs(list.notForYou)).toContain("engineers-bem"); // too late to choose a major
     expect(officeFor(facts, "IA")).toBe("office-new-york");
   });
 
   it("Priya: first year of an American degree programme in Malaysia, wants money", () => {
     const list = ask({ after: "money", stage: "malaysia", year: "first" });
     expect(slugs(list.coming)).toContain("iowa-state-adtp");
-    expect(slugs(list.anyTime)).toContain("khazanah-first-degree");
-    expect(slugs(list.notForYou)).toEqual(expect.arrayContaining(["mara-overseas", "jpa-national-programme", "fulbright-malaysia", "kings-scholarship", "khazanah-phd"]));
+    // Her page of JPA's speaks of school leavers and of the US "subject to current policy": hers to ask, not ours to refuse.
+    expect(slugs(list.anyTime)).toEqual(expect.arrayContaining(["khazanah-first-degree", "jpa-national-programme"]));
+    expect(slugs(list.notForYou)).toEqual(expect.arrayContaining(["mara-overseas", "fulbright-malaysia", "kings-scholarship", "khazanah-phd"]));
     expect(list.askOffice).toBe(false);
   });
 });
@@ -69,6 +69,11 @@ describe("what a list never does", () => {
 });
 
 describe("the edges", () => {
+  it("the last year at a community college is the second, so a summer after it still counts", () => {
+    const summer = (year: Answers["year"]) => slugs(ask({ after: "summer", stage: "community_college", year }).coming);
+    expect(summer("final")).toEqual(expect.arrayContaining(summer("second")));
+    expect(mismatch({ for: { year: ["second"] } }, { stage: "university", year: "final" })).toBe("year");
+  });
   it("a year says nothing about a Master's student or a graduate", () => {
     expect(mismatch({ for: { year: ["final"] } }, { stage: "graduate", year: "first" })).toBeUndefined();
     expect(mismatch({ for: { year: ["final"] } }, { stage: "university", year: "first" })).toBe("year");
@@ -77,7 +82,7 @@ describe("the edges", () => {
     const list = ask({ after: "sponsor", sponsor: "mara" });
     expect(slugs([...list.coming, ...list.anyTime, ...list.notForYou]).filter((s) => s.startsWith("jpa"))).toEqual([]);
     const other = ask({ after: "sponsor", sponsor: "other" });
-    expect(other).toMatchObject({ askSponsor: true, nothing: true });
+    expect(other).toMatchObject({ askSponsor: "other", nothing: true });
   });
   it("without a sponsor answer, sponsors' rules only show to those who ask for them", () => {
     expect(JSON.stringify(slugs(ask({ after: "work", stage: "university", year: "final" }).anyTime))).not.toContain("jpa");
@@ -103,7 +108,8 @@ describe("the questions", () => {
   it("are only the ones that change the list", () => {
     expect(questionsFor(facts, {})).toEqual([]);
     expect(questionsFor(facts, { after: "summer" })).toEqual(["stage", "year", "field", "sponsor", "state"]);
-    expect(questionsFor(facts, { after: "papers", stage: "university" })).not.toContain("field");
+    expect(questionsFor(facts, { after: "papers", stage: "university" })).toEqual(["stage", "state"]);
+    expect(questionsFor(facts, { after: "work", stage: "graduated" })).toContain("sponsor");
     expect(questionsFor(facts, { after: "money", stage: "graduate" })).not.toContain("year");
     expect(questionsFor(facts, { after: "transfer", stage: "malaysia" })).not.toContain("state");
   });

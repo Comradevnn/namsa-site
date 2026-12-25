@@ -21,7 +21,7 @@ const { items, today } = Astro.props;
   ) : (
     <ul class="rows" role="list">
       {items.map((d) => (
-        <li>
+        <li data-closing>
           <p class="when">
             <time class="mono date" datetime={d.date}>{formatDate(d.date)}</time>
             <span class="rel" data-rel={d.date}>{relativeDays(d.date, today)}</span>
@@ -43,6 +43,10 @@ const { items, today } = Astro.props;
 </section>
 
 <style>
+  /* A date that passed since the build (scripts/relative-dates.ts). */
+  [data-closing][hidden] {
+    display: none !important;
+  }
   .closing {
     border: 1.5px solid var(--cover);
     border-radius: 12px;

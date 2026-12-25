@@ -1,0 +1,71 @@
+{
+  "slug": "global-ugrad",
+  "title": "Global UGRAD: a paid term at a US university",
+  "org": "MACEE",
+  "topic": "term_abroad",
+  "answer": "yes",
+  "who": "Malaysians studying full-time for a first degree in Malaysia, with a semester left when they come back",
+  "for": {
+    "stage": [
+      "malaysia"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "life",
+      "engineering",
+      "science",
+      "business"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Be a Malaysian citizen.",
+      "lang": "en",
+      "url": "https://www.macee.org.my/awards-to-the-us/global-ugrad-exchange-program/",
+      "source": "MACEE"
+    },
+    {
+      "quote": "Be a full-time undergraduate student at a college, university, or other institution of higher education in a participating country.",
+      "lang": "en",
+      "url": "https://www.macee.org.my/awards-to-the-us/global-ugrad-exchange-program/",
+      "source": "MACEE"
+    },
+    {
+      "quote": "Individuals currently participating in academic, training, or research programs in the United States.",
+      "lang": "en",
+      "url": "https://www.macee.org.my/awards-to-the-us/global-ugrad-exchange-program/",
+      "source": "MACEE, on who can't apply"
+    },
+    {
+      "quote": "The Global UGRAD Program covers the following costs: pre-departure travel allowance, round-trip economy-class international airfare, tuition, required fees, on-campus housing, meals, required textbooks, a monthly maintenance stipend, and a limited health benefits program.",
+      "lang": "en",
+      "url": "https://www.macee.org.my/awards-to-the-us/global-ugrad-exchange-program/",
+      "source": "MACEE"
+    }
+  ],
+  "gives": "Flights, tuition, housing, meals and a monthly allowance, in fall 2027 or spring 2028",
+  "needs": [
+    "A field on its list: science, engineering, computing, business or economics",
+    "18 or over on August 1, 2027",
+    "To finish your degree in Malaysia afterwards, and the J-1 visa's two-year home rule"
+  ],
+  "dates": [
+    {
+      "label": "Applications close",
+      "date": "2027-01-11",
+      "quote": "Open - December 4, 2026 | Close - January 11, 2027",
+      "url": "https://www.macee.org.my/awards-to-the-us/global-ugrad-exchange-program/"
+    }
+  ],
+  "first": "Ask a lecturer and one person who knows you to recommend you.",
+  "ask": [
+    "MACEE"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

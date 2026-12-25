@@ -1,0 +1,213 @@
+// Twenty invented students beside the three in counsellor.test.ts (M8.7), each read as that student would read it. The
+// day is fixed, so the lists stay as they were judged; five of them are awkward on purpose.
+import { readdirSync, readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { buildList, officeFor, type Answers } from "../src/lib/counsellor";
+import { askedOnly } from "../src/lib/counsellor-page";
+import { factSchema, type Fact } from "../src/lib/schemas";
+
+const dir = "src/content/facts/";
+const facts: Fact[] = readdirSync(dir).map((f) => factSchema.parse(JSON.parse(readFileSync(dir + f, "utf8"))));
+const today = "2026-12-25";
+
+interface Student {
+  who: string;
+  taps: Answers;
+  /** The sponsor's rule on top, or whom to write to when we don't know its rule. */
+  first?: string;
+  ask?: "mara" | "other";
+  /** Everything with a date to come, in order. */
+  coming: string[];
+  /** Must be on the list, dated or not. */
+  has?: string[];
+  /** Must be under "Not for you". */
+  not?: string[];
+  /** Must be nowhere among the open lines. */
+  never?: string[];
+  nothing?: true;
+  office?: string;
+}
+
+const SUMMER_LIFE = ["cshl-urp", "purdue-surf", "stanford-summer-session", "mcw-spur", "rockefeller-surf", "mayo-surf", "caltech-surf"];
+const TAX = ["us-tax-return", "form-8843"];
+
+const students: Student[] = [
+  {
+    who: "Hafiz, community college in Washington state, MARA pays, wants to transfer",
+    taps: { after: "transfer", stage: "community_college", sponsor: "mara", state: "WA" },
+    first: "mara-change-course",
+    coming: [],
+    has: ["iowa-state-merit"],
+    never: ["ucla-tap"], // only for California's community colleges
+    office: "office-los-angeles",
+  },
+  {
+    who: "Mei Ling, community college in California, her family pays, wants to transfer",
+    taps: { after: "transfer", stage: "community_college", sponsor: "self", state: "CA" },
+    coming: [],
+    has: ["ucla-tap", "iowa-state-merit"],
+    not: ["spm-to-us", "taylors-adtp"],
+  },
+  {
+    who: "Arjun, third year in engineering, JPA pays, wants work",
+    taps: { after: "work", stage: "university", year: "third", field: "engineering", sponsor: "jpa", state: "TX" },
+    first: "jpa-rules",
+    coming: [],
+    has: ["ey-summer-internship", "mysip", "engineers-bem"],
+    not: ["jpa-work-abroad", "khazanah-trainee"], // both are for his last year
+    office: "office-washington",
+  },
+  {
+    who: "Siti, PhD in life sciences, a foundation pays, wants her passport renewed",
+    taps: { after: "papers", stage: "graduate", sponsor: "other", state: "MA" },
+    coming: TAX, // nobody's yes is needed for a passport
+    has: ["passport-new-york", "office-new-york"],
+    never: ["passport-washington", "passport-los-angeles"],
+    office: "office-new-york",
+  },
+  {
+    who: "Nurul, just graduated and bonded to JPA, wants work (awkward: bonded)",
+    taps: { after: "work", stage: "graduated", field: "science", sponsor: "jpa", state: "IL" },
+    first: "jpa-finish",
+    coming: ["khazanah-trainee"],
+    has: ["teach-for-malaysia", "mqa-degree-check"],
+    not: ["jpa-work-abroad"], // asked for in the final year
+  },
+  {
+    who: "Daniel, lost his passport and must fly home (awkward: no passport left)",
+    taps: { after: "papers", stage: "university", sponsor: "self", state: "NY" },
+    coming: TAX,
+    has: ["lost-passport", "emergency-certificate", "office-new-york"],
+    office: "office-new-york",
+  },
+  {
+    who: "Farah, final year, worried about her status, taps Work (awkward: asks about her status)",
+    taps: { after: "work", stage: "university", year: "final", field: "other", sponsor: "self", state: "GA" },
+    coming: ["khazanah-trainee"],
+    has: ["ey-summer-internship", "teach-for-malaysia"],
+    never: ["engineers-bem", "jpa-work-abroad"],
+  },
+  {
+    who: "Kumar, second year in biology, wants an NIH or NSF summer (awkward: barred by citizenship)",
+    taps: { after: "summer", stage: "university", year: "second", field: "life", sponsor: "self", state: "OH" },
+    coming: SUMMER_LIFE, // what he can have instead stands above the refusal
+    not: ["closed-summer-programs"],
+  },
+  {
+    who: "Jia Hui, first year in design, wants a full scholarship now (awkward: there is none)",
+    taps: { after: "money", stage: "university", year: "first", sponsor: "self", state: "PA" },
+    coming: ["penang-zakat-grant", "ies-abroad-aid"],
+    has: ["gamuda-scholarship", "genting-scholarship"],
+    not: ["mara-overseas", "jpa-national-programme", "kings-scholarship", "fulbright-malaysia"],
+  },
+  {
+    who: "Amir, SPM done, wants a US engineering degree",
+    taps: { after: "transfer", stage: "malaysia", sponsor: "self" },
+    coming: ["iowa-state-adtp"],
+    has: ["spm-to-us", "taylors-adtp", "sunway-adtp"],
+    not: ["ucla-tap"],
+    never: ["mara-change-course"],
+  },
+  {
+    who: "Grace, Master's in chemistry, wants a summer",
+    taps: { after: "summer", stage: "graduate", field: "science", sponsor: "self", state: "MI" },
+    coming: ["stanford-summer-session"],
+    has: ["kaust-vsrp", "mysip"],
+    not: ["purdue-surf", "caltech-surf", "mcw-spur"],
+  },
+  {
+    who: "Izzat, Master's in engineering, wants to know MARA's rules",
+    taps: { after: "sponsor", stage: "graduate", sponsor: "mara", state: "IN" },
+    coming: [],
+    has: ["mara-change-course", "mara-loan-reduction"],
+    never: ["jpa-rules"],
+  },
+  {
+    who: "Shalini, just graduated, wants money for a Master's",
+    taps: { after: "money", stage: "graduated", sponsor: "self", state: "CA" },
+    coming: [],
+    has: ["kings-scholarship", "jpa-masters-loan", "peo-peace-scholarship", "fulbright-malaysia"],
+    not: ["genting-scholarship"],
+  },
+  {
+    who: "Wei Ming, third year in business, wants a term abroad",
+    taps: { after: "term_abroad", stage: "university", year: "third", sponsor: "self", state: "WA" },
+    coming: ["isep-exchange", "ies-abroad-aid"],
+    not: ["closed-abroad-awards", "global-ugrad"], // Global UGRAD takes nobody who already studies in the US
+  },
+  {
+    who: "Alia, final year in engineering, MARA pays, wants work",
+    taps: { after: "work", stage: "university", year: "final", field: "engineering", sponsor: "mara", state: "TX" },
+    ask: "mara", // we know its rule on changing course, not on jobs
+    coming: ["khazanah-trainee"],
+    has: ["engineers-bem", "mqa-degree-check"],
+    never: ["mara-change-course", "jpa-work-abroad"],
+  },
+  {
+    who: "Ravi, second year in physics, JPA pays, doesn't know what he wants",
+    taps: { after: "closing", stage: "university", year: "second", field: "science", sponsor: "jpa", state: "NV" },
+    first: "jpa-rules",
+    coming: ["penang-zakat-grant", "cshl-urp", "purdue-surf", "cmu-riss", "stanford-summer-session", "mcw-spur", "rockefeller-surf", "stanford-engineering-surf", "mayo-surf", "caltech-surf", "isep-exchange", "ies-abroad-aid", ...TAX],
+    never: ["khazanah-trainee", "global-ugrad"],
+  },
+  {
+    who: "Chloe, second year at a community college, biology, wants a summer",
+    taps: { after: "summer", stage: "community_college", year: "second", field: "life", sponsor: "self", state: "AZ" },
+    coming: SUMMER_LIFE,
+    not: ["closed-summer-programs", "ey-summer-internship"],
+  },
+  {
+    who: "Haziq, final year at a university in Malaysia, wants money for a Master's in the US",
+    taps: { after: "money", stage: "malaysia", year: "final", sponsor: "self" },
+    coming: ["penang-zakat-grant", "iowa-state-adtp"],
+    has: ["fulbright-malaysia", "kings-scholarship", "jpa-masters-loan"],
+    not: ["ies-abroad-aid"],
+  },
+  {
+    who: "Balqis, first year in history, MARA pays, wants a summer",
+    taps: { after: "summer", stage: "university", year: "first", field: "other", sponsor: "mara", state: "FL" },
+    ask: "mara",
+    coming: ["stanford-summer-session"],
+    has: ["mysip", "ucla-summer-sessions"],
+    not: ["purdue-surf", "cshl-urp"],
+  },
+  {
+    who: "Ethan, just graduated, still hopes for a term abroad, and we know of none",
+    taps: { after: "term_abroad", stage: "graduated", sponsor: "self", state: "NC" },
+    coming: [],
+    not: ["isep-exchange", "ies-abroad-aid"],
+    nothing: true,
+  },
+];
+
+describe("twenty more invented students", () => {
+  it("are twenty", () => expect(students).toHaveLength(20));
+
+  it.each(students)("$who", (s) => {
+    const answers = askedOnly(facts, s.taps);
+    const list = buildList(facts, answers, today);
+    const slugs = (some: Fact[]) => some.map((f) => f.slug);
+    const open = slugs([...list.first, ...list.coming, ...list.anyTime]);
+    const not = slugs(list.notForYou);
+    expect(slugs(list.first)).toEqual(s.first === undefined ? [] : [s.first]);
+    expect(list.askSponsor).toBe(s.ask);
+    expect(slugs(list.coming)).toEqual(s.coming);
+    expect(open).toEqual(expect.arrayContaining(s.has ?? []));
+    expect(not).toEqual(expect.arrayContaining(s.not ?? []));
+    for (const slug of [...(s.not ?? []), ...(s.never ?? [])]) expect(open).not.toContain(slug);
+    expect(list.nothing).toBe(s.nothing ?? false);
+    if (s.office) expect(officeFor(facts, answers.state)).toBe(s.office);
+  });
+
+  it("someone past their first degree reads that a summer is for undergraduates, not a riddle", () => {
+    const { notForYou } = buildList(facts, { after: "summer", stage: "graduate" }, today);
+    for (const f of notForYou.filter((x) => x.answer !== "no")) expect(f.who, f.slug).toMatch(/undergraduate|(second|third|last two) years?|two years/i);
+  });
+
+  it("nobody is told a trade isn't for them because of their year: its board matters most near the end", () => {
+    for (const year of ["first", "second", "third", "final"] as const) {
+      const { anyTime } = buildList(facts, { after: "work", stage: "university", year, field: "engineering" }, today);
+      expect(anyTime.map((f) => f.slug)).toContain("engineers-bem");
+    }
+  });
+});

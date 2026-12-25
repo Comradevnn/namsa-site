@@ -41,6 +41,8 @@ export interface LiveData {
   pathways: Pathway[];
   /** The pathway and topic pages together, in their order: the hub home's index. */
   index: IndexPage[];
+  /** Every page's title, by its route. */
+  titles: Map<string, string>;
   /** True only on the dev server started with `npm run dev:fixtures`: the data is made up. */
   fixtureMode: boolean;
 }
@@ -102,6 +104,7 @@ export async function loadLive(): Promise<LiveData> {
     factPages,
     pathways,
     index,
+    titles: new Map(pages.map((p) => [pageRoutes.get(p.data.slug)!, p.data.title])),
     fixtureMode,
   };
 }

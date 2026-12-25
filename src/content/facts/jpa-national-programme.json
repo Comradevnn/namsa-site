@@ -3,8 +3,16 @@
   "title": "JPA's national sponsorship (PPN)",
   "org": "JPA",
   "topic": "money",
-  "answer": "no",
+  "answer": "ask",
   "who": "School leavers only, under 19 in their SPM year",
+  "for": {
+    "stage": [
+      "malaysia"
+    ],
+    "year": [
+      "first"
+    ]
+  },
   "says": [
     {
       "quote": "Umur belum mencapai 19 tahun (20 tahun bagi pelajar peralihan) pada 31 Disember tahun peperiksaan SPM diduduki",
@@ -14,9 +22,12 @@
       "source": "JPA"
     }
   ],
+  "nextRound": "2027: not announced.",
+  "first": "Ask JPA whether it sends anyone to the US this year.",
   "ask": [
     "JPA"
   ],
+  "rank": 14,
   "readOn": "2026-12-24",
   "status": "published"
 }

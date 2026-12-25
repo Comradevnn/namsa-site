@@ -6,23 +6,14 @@
   "answer": "ask",
   "who": "Anyone who wants to practise law in Malaysia",
   "for": {
-    "stage": [
-      "malaysia",
-      "community_college",
-      "university"
-    ],
-    "year": [
-      "first",
-      "second",
-      "third"
-    ],
     "field": [
+      "business",
       "other"
     ]
   },
   "says": [
     {
-      "quote": "holders of Bachelor of Laws (LL.B) conferred by universities in the United Kingdom, Australia and New Zealand as recognized by the Qualifying Board; and",
+      "quote": "Applications to sit for the CLP examination is open to – all Malaysian citizens or permanent residents of Malaysia; or citizens of Brunei Darussalam; and holders of Bachelor of Laws (LL.B) conferred by universities in the United Kingdom, Australia and New Zealand as recognized by the Qualifying Board;",
       "lang": "en",
       "url": "https://www.lpqb.org.my/clp/introduction",
       "source": "Qualifying Board"

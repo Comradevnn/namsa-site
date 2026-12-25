@@ -1,21 +1,11 @@
 {
   "slug": "accountants-mia",
-  "title": "Accountants: a US CPA isn't on the list",
+  "title": "Accountants: ask before you rely on a US CPA",
   "org": "Malaysian Institute of Accountants",
   "topic": "work",
   "answer": "ask",
   "who": "Anyone who wants to work as an accountant in Malaysia",
   "for": {
-    "stage": [
-      "malaysia",
-      "community_college",
-      "university"
-    ],
-    "year": [
-      "first",
-      "second",
-      "third"
-    ],
     "field": [
       "business"
     ]
@@ -28,7 +18,7 @@
       "source": "Institute of Accountants"
     }
   ],
-  "gives": "The bodies named are British, Australian, Irish, Canadian, Indian and Malaysian",
+  "gives": "We found no US body on its list. The ones named are British, Australian, Irish, Canadian, Indian and Malaysian",
   "first": "Ask the institute before you rely on a US CPA.",
   "ask": [
     "Malaysian Institute of Accountants"

@@ -4,7 +4,7 @@
   "org": "Cold Spring Harbor Laboratory",
   "topic": "summer",
   "answer": "yes",
-  "who": "Second and third years, full-time at a US college, in biology",
+  "who": "Second and third years, full-time at a US college; biology first, other sciences, computing and engineering welcome",
   "for": {
     "stage": [
       "community_college",
@@ -15,7 +15,9 @@
       "third"
     ],
     "field": [
-      "life"
+      "life",
+      "engineering",
+      "science"
     ]
   },
   "says": [
@@ -33,6 +35,12 @@
     },
     {
       "quote": "Current sophomores and juniors are eligible.",
+      "lang": "en",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+      "source": "Cold Spring Harbor"
+    },
+    {
+      "quote": "Although the Program emphasizes the biological sciences, students with engineering, chemistry, computer science, math, or physics backgrounds are also encouraged to apply.",
       "lang": "en",
       "url": "https://www.cshl.edu/education/undergraduate-research-program/",
       "source": "Cold Spring Harbor"

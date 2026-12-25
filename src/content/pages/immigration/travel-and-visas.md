@@ -36,7 +36,7 @@ Tell your DSO about trips that are longer than a short break, or that fall betwe
 An expired F-1 visa doesn't end your status. Status depends on following the F-1 rules. But you need a **valid** visa to come back after travelling abroad, so check its expiry date before you book any trip.
 
 ## Renewing your F-1 visa as a Malaysian
-- **Where:** plan to apply at the **US Embassy in Kuala Lumpur.** Since September 2025 the State Department has directed visa applicants to interview in their country of nationality or residence, so renewing in a third country (during a semester in Europe, say) is no longer encouraged and may be harder.
+- **Where:** plan to apply at the **US Embassy in Kuala Lumpur.** Since September 2025 the State Department has directed visa applicants to interview in their country of nationality or residence, so renewing in a third country (during a semester in Europe, say) is no longer encouraged.
 - **Interview:** most applicants, including people renewing, now need an in-person interview. Check [appointment wait times](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html) early, and build a buffer into trips home.
 - **Forms and fees:** complete the [DS-160](https://ceac.state.gov/genniv/) fully and accurately; it asks for the social media identifiers you've used. The visa application fee for students is $185. If you need a new SEVIS record (not just a visa renewal), the [I-901 SEVIS fee](https://www.fmjfee.com) is $350. Fees change, so check before you pay and watch the [tracker](/resources/immigration/) for the Visa Integrity Fee.
 - **Free advice:** [EducationUSA Malaysia / MACEE](https://www.macee.org.my) helps with student visa questions in Malaysia.

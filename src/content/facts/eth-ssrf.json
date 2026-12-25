@@ -4,9 +4,11 @@
   "org": "ETH Zurich",
   "topic": "summer",
   "answer": "ask",
-  "who": "Students of computer science, anywhere in the world",
+  "who": "Undergraduates and Master's students of computer science, anywhere in the world",
   "for": {
     "stage": [
+      "malaysia",
+      "community_college",
       "university",
       "graduate"
     ],
@@ -16,7 +18,7 @@
   },
   "says": [
     {
-      "quote": "is open to all students worldwide, except for students enrolled at ETH Zurich",
+      "quote": "The fellowship provided by the Computer Science Department of ETH takes place during two summer months and is open to all students worldwide, except for students enrolled at ETH Zurich.",
       "lang": "en",
       "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
       "source": "ETH Zurich"
