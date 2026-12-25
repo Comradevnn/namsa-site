@@ -1,6 +1,6 @@
 {
   "slug": "officers-at-the-door",
-  "title": "Officers at your door",
+  "title": "Officers at your door, and outside",
   "org": "Washington State Attorney General",
   "topic": "worry",
   "answer": "yes",
@@ -17,6 +17,18 @@
       "lang": "en",
       "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
       "source": "Washington State Attorney General"
+    },
+    {
+      "quote": "Form I-200 warrants authorize ICE to arrest people suspected of violating immigration law.",
+      "lang": "en",
+      "url": "https://www.ice.gov/immigration-enforcement-frequently-asked-questions",
+      "source": "ICE"
+    },
+    {
+      "quote": "ICE does not need judicial warrants to make arrests.",
+      "lang": "en",
+      "url": "https://www.ice.gov/immigration-enforcement-frequently-asked-questions",
+      "source": "ICE"
     },
     {
       "quote": "You may ask them to slip the document under a door or hold it up to a window so you can read it.",
@@ -49,7 +61,7 @@
       "source": "Washington State Attorney General"
     }
   ],
-  "gives": "Only a court's warrant counts: a judge's signature, your right name and address, a date that hasn't passed. A paper signed by an immigration officer or an immigration judge isn't one",
+  "gives": "To come into your home without your yes, they need a court's warrant: a federal judge's signature, the right name and address, a date that hasn't passed. A paper signed by an immigration officer or an immigration judge isn't one. An arrest outside your home is different: for that, ICE says, its officers need no judge's warrant",
   "ask": [
     "A lawyer",
     "Your international office"

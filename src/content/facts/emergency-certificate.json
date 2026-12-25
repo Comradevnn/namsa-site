@@ -13,6 +13,12 @@
       "source": "Embassy of Malaysia"
     },
     {
+      "quote": "In addition, please plan your trip accordingly as the following countries do not recognize our Emergency Certificate in lieu of a passport. Brunei • Canada • Chile • France • Germany • Holland • Iran • Iraq • Italy • Japan • Jordan • Kuwait • Norway • Oman • Papua New Guinea • U.A.E • Senegal • Sudan • Switzerland • Turkey • China",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/post/emergency-certificate-2",
+      "source": "Embassy of Malaysia"
+    },
+    {
       "quote": "THESE COUNTRIES ONLY: HONG KONG / TURKEY OR UNITED KINGDOM",
       "lang": "en",
       "url": "https://www.kln.gov.my/web/usa_new-york/passport_renewal",
@@ -33,11 +39,12 @@
   ],
   "gives": "One way to Malaysia. Coming back to the US needs a new passport",
   "needs": [
-    "A flight ticket, MyKad and photos",
-    "US$16 to US$18",
-    "New York: in person. Los Angeles: in person or by post, 3 to 5 business days"
+    "Your flight plan, MyKad, your old passport if you have it, and photos: three in Washington and Los Angeles, two in New York",
+    "Washington: a letter that asks for it, form IM42, the Embassy's registration and contact forms, and two notarised copies each of your MyKad and your birth certificate",
+    "Washington: US$16, only by USPS money order. New York and Los Angeles: US$18",
+    "New York: in person, by appointment. Los Angeles: by appointment or by post, 3 to 5 business days"
   ],
-  "first": "Ask your office where you may change planes before you buy the ticket. Los Angeles says Japan, Taiwan, China, Turkey and 19 more countries don't recognise it; New York allows only Hong Kong, Turkey and the UK.",
+  "first": "Before you buy the ticket, ask your office which route you may fly. New York allows only Hong Kong, the UK and Turkey. But not Turkey unless your own office says so in writing: Washington and Los Angeles say it doesn't recognise this paper. Japan and China are on both lists too, Taiwan on Los Angeles's.",
   "ask": [
     "Your Malaysian office",
     "Your international office"

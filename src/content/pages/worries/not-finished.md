@@ -35,7 +35,7 @@ You can get more time, **but the office must have said yes before that date.** A
 - Have your proof of money ready for the extra time. An office may ask for it.
 - If a sponsor pays, ask for its extension at the same time. It's a separate request.
 
-**Has the date already passed?** Go to the office today. There is a way back into status, with a limit of five months.
+**Has the date already passed?** Go to the office today, and stop any work until it says you may go on. There may be a way back into status, within five months of that date. It isn't open to everybody: the reason counts, and work without permission closes it.
 
 ## Whom to ask
 

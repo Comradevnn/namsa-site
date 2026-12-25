@@ -1,10 +1,10 @@
 {
   "slug": "jpa-finish",
-  "title": "JPA: report within 30 days of finishing",
+  "title": "JPA: report within 30 days of your last exam",
   "org": "JPA",
   "topic": "sponsor",
   "answer": "yes",
-  "who": "JPA scholars who have finished, passed or not",
+  "who": "JPA scholars who finish, passed or not",
   "for": {
     "sponsor": [
       "jpa"
@@ -20,18 +20,41 @@
   },
   "says": [
     {
+      "quote": "Tempoh yang diberikan untuk melapor diri adalah 30 hari selepas tamat pengajian (tarikh peperiksaan terakhir).",
+      "lang": "ms",
+      "english": "You have 30 days to report after your studies end (the date of the last exam)",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    },
+    {
       "quote": "Hanya pelajar tajaan JPA sebelum perkhidmatan sahaja dikehendaki melaporkan diri melalui MYSELF dalam tempoh 30 hari selepas menamatkan pengajian sama ada dengan jayanya atau tidak.",
       "lang": "ms",
       "english": "Report in MySELF within 30 days of finishing, whether you passed or not",
       "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
       "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Perkara-perkara yang perlu dibuat adalah seperti berikut: i. memaklumkan kepada PPL tiga (3) bulan sebelum tarikh tamat pengajian; ii. membuat urusan tempahan tiket pulang dengan PPL; iii. urusan lapor diri (Portal Myself); dan iv. mendaftar di Portal SPA.",
+      "lang": "ms",
+      "english": "What to do: tell PPL, JPA's advice and training office, three months before your studies end; book the ticket home with it; report in MySELF; register in the SPA portal",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Pelajar boleh dikenakan tindakan gantirugi kerana melanggar kontrak/perjanjian yang telah ditandatangani iaitu dengan membayar semula segala perbelanjaan yang telah dikeluarkan oleh pihak kerajaan secara lump sum (sekaligus) kepada pihak kerajaan.",
+      "lang": "ms",
+      "english": "Whoever refuses to report can be made to pay back everything the government spent, in one sum",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
     }
   ],
-  "nextRound": "30 days after your studies end.",
+  "gives": "The 30 days count from the last exam, not from graduation. The form asks for your degree or the Senate's letter, your transcript, and proof that you applied for a job through SPA. Whoever refuses to report can be made to pay everything back at once",
+  "nextRound": "30 days after your last exam.",
+  "first": "Tell JPA's office (PPL) three months before you finish, and book the ticket home with it. Ask it what to send if your transcript isn't out in time.",
   "ask": [
     "JPA"
   ],
   "rank": 3,
-  "readOn": "2026-12-24",
+  "readOn": "2026-12-25",
   "status": "published"
 }

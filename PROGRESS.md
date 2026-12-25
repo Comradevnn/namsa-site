@@ -87,6 +87,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M9.7 Somebody who didn't build the weekly look tries to break it; then its timetable: 51 attacks, 44 got through and were repaired, and it runs on Wednesdays (`weekly-look.yml`), first on 30 December
 - [x] M9.8 "On your campus": which universities have Malaysian students, by their own reports, then what is different for a Malaysian student at six of them (Harvard, Iowa State, Ohio State, Purdue, UC Berkeley, UCLA): 55 facts at `/resources/campus/` and in the counsellor (053076b)
 
+### M10: Repairs after an independent review (fourth round, from 2026-12-25)
+- [~] claimed: Claude Code 2026-12-25. M10.1 The rules a reviewer found wrong or incomplete, each corrected from its official page and read again by a second reader. First the six that can cost a status, a deadline or a flight, then thirteen smaller ones
+- [ ] M10.2 How it works for a student: titles that get an answer in the first lines, the rule itself on every card, a worry search that knows forms of a word, "Work" that starts with work in the US, the campus question without a state
+- [ ] M10.3 Fresh eyes: all twenty worry pages and the campus page held against the official pages by a session that did neither
+
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
 - [ ] Review and merge the first `bot/programs` and `bot/policy` PRs. Until then, the trackers show empty states
@@ -213,6 +218,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-25: **A campus fact stays with its campus.** It names the campus, and then stands only in that campus's section and in the list of a student who picked it: never on another page, in a feed or in "Closing next". At most ten for each, and only what is different there; a test holds the page to both.
 - 2026-12-25: **The counsellor asks for a campus only in a state where we have read one,** right under the state, and drops the answer when the state changes. Everybody else still sees six questions.
 - 2026-12-25: **CPT, as four universities put it.** Iowa State, Ohio State, UC Berkeley and UCLA each say that a court paused the August 2026 guidance and that they handle requests again. The guide now says so with their pages, and that we haven't read the order itself. The policy draft stays unpublished until somebody has.
+- 2026-12-25: **Five months decide how a student comes back after a break.** Study in the States and UC Berkeley: back in less than five months, the school can ask for the old record again, and the time towards CPT and OPT goes on; after that it is a new record. The page had only the second half, from Iowa State's page, as if it held for everybody.
+- 2026-12-25: **Not through Turkey on an Emergency Certificate,** although New York allows it: the Embassy and Los Angeles both list Turkey among the countries that don't recognise the paper. Where our offices contradict each other, the page takes the careful side and sends the student to their own office for the route in writing.
+- 2026-12-25: **The right to be silent and the F-1 duty to give full and truthful information (8 CFR 214.1(f)) stand side by side,** each with its source, and the page says that only a lawyer can say how they fit. It no longer gives a sentence to say about staying silent. ICE's own page is the source for arrests outside the home without a judge's warrant.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

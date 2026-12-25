@@ -21,13 +21,17 @@ Stay calm, stay polite, and **don't lie, run or sign anything.** You may say tha
 
 ## Right now
 
-1. **At your door:** you don't have to open it unless they have a warrant from a court, signed by a judge. A paper from the immigration office isn't one. Ask them to slide it under the door or hold it to the window.
-2. **In the street or in custody:** ask "Am I free to go?" If not, say: "I choose to remain silent. I want to speak to a lawyer."
+1. **At the door of your home:** you don't have to let them in unless they have a warrant from a court, signed by a judge. A paper from the immigration office isn't one. Ask them to slide it under the door or hold it to the window.
+2. **Outside your home:** for an arrest there, ICE says, its officers need no judge's warrant. Ask "Am I free to go?" If yes, go calmly. If not, say: "I want to speak to a lawyer."
 3. **As soon as you can,** call your international office. If you're arrested or detained, ask the officers to inform the Embassy of Malaysia, **+1 202 375 4396,** or your consulate.
+
+**What you must have on you:** from 18 on, proof that you're registered. That is your I-94, on your phone or on paper.
+
+**Other questions?** You have the right to be silent. But a student visa also comes with a duty to give Homeland Security full and truthful information, and whoever wilfully doesn't can lose their status. How the two fit together, only a lawyer can tell you. You may ask to speak to one. What is certain: never lie, and never show a false paper.
 
 ## This week
 
-- Save your I-94 and your I-20 on your phone. From 18 on, you must carry proof of registration.
+- Save your I-94 and your I-20 on your phone.
 - Write two numbers on paper: your international office and a lawyer. Your phone may be taken.
 - **After any arrest, also for drinking and driving,** see a lawyer who knows immigration before you go to court, and before you travel. It counts even if the charge is dropped.
 - **Cannabis** may be legal in your state and still cost you your visa. Don't buy it, carry it or work with it. Already asked about it? See a lawyer before you answer or travel.
@@ -40,7 +44,7 @@ Stay calm, stay polite, and **don't lie, run or sign anything.** You may say tha
 
 ## What the rule says
 
-<!-- facts: officers-at-the-door, carry-your-i94, arrest-and-visa, cannabis, arrested -->
+<!-- facts: officers-at-the-door, truth-to-dhs, carry-your-i94, arrest-and-visa, cannabis, arrested -->
 
 ## What we don't know
 

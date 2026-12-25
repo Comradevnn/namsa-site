@@ -93,6 +93,21 @@ describe("what they read first", () => {
   it("tells an immigration office's paper from a court's warrant", () => {
     expect(page("officers").sections["Right now"]).toMatch(/A paper from the immigration office isn't one/);
   });
+  it("tells the door of a home from the street, and leaves the right to silence to a lawyer", () => {
+    const now = page("officers").sections["Right now"];
+    expect(now).toMatch(/At the door of your home/);
+    expect(now).toMatch(/Outside your home:.* need no judge's warrant/);
+    expect(now).toMatch(/right to be silent.*duty to give Homeland Security full and truthful information.*only a lawyer can tell you/);
+  });
+  it("says what five months change for somebody who takes a term off", () => {
+    expect(page("time-off").sections["This week"]).toMatch(/less than five months.*old record made active again.*That has conditions:.*After five months, or if it's refused.*SEVIS fee again/);
+  });
+  it("doesn't call the way back into status open to everybody", () => {
+    expect(page("not-finished").sections["This week"]).toMatch(/stop any work.*There may be a way back.*It isn't open to everybody/);
+  });
+  it("sends nobody home through Turkey on an Emergency Certificate", () => {
+    expect(page("family-ill").sections["Right now"]).toMatch(/route, in writing, before you buy the ticket.*Not through Japan, China, Taiwan or Turkey/);
+  });
   it("promises nobody anything about their status", () => {
     for (const { slug, body } of pages) {
       const text = [body.lead, ...Object.values(body.sections)].join("\n");

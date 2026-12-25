@@ -25,14 +25,14 @@ Yes, you can go. **Speak to your international office before you fly,** or from 
 
 ## Right now
 
-1. **Call your international office.** Say when you fly and when you hope to be back. Closed? Write, and fly: the travel signature is for coming back, not for leaving.
+1. **Call your international office.** Say when you fly and when you hope to be back. Closed? Write to it before you go. You can leave without the travel signature on your I-20, but you can't come back without a valid one, so ask how you get it from Malaysia.
 2. **Look at three dates:** your passport, your visa, and the travel signature on your I-20.
-3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home, and not through every country: the Los Angeles consulate names Japan, Taiwan, China and 20 more that don't recognise it. Ask which route you may fly before you buy the ticket.
+3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home, and only through some countries. **Ask your own office for the route, in writing, before you buy the ticket.** Not through Japan, China, Taiwan or Turkey unless it says so.
 
 ## This week
 
 - Ask the dean of students to tell your professors. Ask each of them how you can finish the class.
-- **Don't withdraw from your classes yourself.** If you'll be gone for long, let the office do it with you.
+- **Don't withdraw from your classes yourself.** If you'll be gone for long, let the office do it with you, and ask what changes after five months.
 - **Has your visa run out?** You need a new one from the US Embassy in Kuala Lumpur before you fly back. Ask for a date as soon as you land.
 - **Waiting for an answer from USCIS,** about OPT for example? Ask your office what leaving does to it, before you go.
 - No money for the ticket? Ask the dean of students about emergency money.

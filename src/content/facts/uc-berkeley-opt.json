@@ -20,10 +20,40 @@
       "source": "Berkeley International Office"
     },
     {
+      "quote": "USCIS must receive your full and complete OPT application no more than 60 days after your expected program completion date",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/opt",
+      "source": "Berkeley International Office"
+    },
+    {
       "quote": "In addition, USCIS must receive your application within 30 days of when BIO recommends your I-20 for OPT.",
       "lang": "en",
       "url": "https://internationaloffice.berkeley.edu/students/employment/opt",
       "source": "Berkeley International Office"
+    },
+    {
+      "quote": "You must be physically present in the United States at the time USCIS receives your OPT application.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/opt",
+      "source": "Berkeley International Office"
+    },
+    {
+      "quote": "If you exit the United States after your program completion without applying for OPT, you will be ineligible to return in F-1 status to apply for OPT.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/opt",
+      "source": "Berkeley International Office"
+    },
+    {
+      "quote": "USCIS must receive your application before the expiration date of your OPT EAD card.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/stemopt",
+      "source": "Berkeley International Office, STEM OPT"
+    },
+    {
+      "quote": "USCIS must also receive your application within 60 days of when BIO recommends your I-20 for STEM OPT extension.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/stemopt",
+      "source": "Berkeley International Office, STEM OPT"
     },
     {
       "quote": "Submit your $595 Post-Completion Services Fee to BIO.",
@@ -34,9 +64,12 @@
   ],
   "gives": "The I-20 you need for OPT, within 5 working days",
   "needs": [
-    "US$250 for OPT, US$595 for the STEM extension. The government's own fee comes after that"
+    "US$250 for OPT, US$595 for the STEM extension. The government's own fee comes after that",
+    "First OPT: at USCIS within 30 days of the new I-20, and no later than 60 days after your completion date",
+    "STEM extension: at USCIS before your OPT card ends, and within 60 days of the new I-20. Ask Berkeley at least two weeks before the card ends",
+    "You, in the US, when USCIS receives it. If you leave after your completion date without having applied, you lose OPT"
   ],
-  "first": "Then file fast: USCIS must have it within 30 days of the new I-20.",
+  "first": "Don't wait: you can apply from 90 days before your completion date (OPT), or before your card ends (STEM).",
   "ask": [
     "Berkeley International Office"
   ],

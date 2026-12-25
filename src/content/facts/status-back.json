@@ -1,10 +1,10 @@
 {
   "slug": "status-back",
-  "title": "A way back into status, with a limit of five months",
+  "title": "A way back into status, for some, with a limit of five months",
   "org": "USCIS",
   "topic": "worry",
   "answer": "yes",
-  "who": "F-1 students who are out of status",
+  "who": "F-1 students out of status through something they couldn't control, or through fewer classes than the office could have allowed",
   "says": [
     {
       "quote": "The student filed the application no more than 5 months after being out of status, or exceptional circumstances resulted in the student’s failure to file within 5 months and the request for reinstatement was filed as soon as possible under the circumstances;",
@@ -25,6 +25,12 @@
       "source": "USCIS Policy Manual"
     },
     {
+      "quote": "The student does not have a record of repeated or willful violations of DHS regulations;",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
       "quote": "Note: A student who has worked without authorization is not eligible for reinstatement.",
       "lang": "en",
       "url": "https://isss.umn.edu/fstudents/maintain-your-legal-status/losing-and-regaining",
@@ -37,7 +43,11 @@
       "source": "University of Minnesota"
     }
   ],
-  "gives": "Either an application to USCIS (Form I-539) with your school's recommendation, or leaving and coming back on a new I-20. Both carry risks, and nobody can promise the result. While USCIS decides, you can't travel",
+  "gives": "Two ways. An application to USCIS (Form I-539) with your school's recommendation: not after work without permission, and not after repeated breaches. Or leaving and coming back on a new I-20: that costs a new SEVIS fee, and a full academic year before CPT or OPT. Both carry risks, and nobody can promise the result. While USCIS decides, you can't travel, and you can't work, on campus either",
+  "needs": [
+    "Five months at most, counted from the day you fell out of status",
+    "A cause you couldn't control. USCIS names a serious injury or illness, a school that closed, a natural disaster, or a mistake by the school's office"
+  ],
   "first": "See your international office, then an immigration lawyer, before you choose.",
   "ask": [
     "Your international office",
