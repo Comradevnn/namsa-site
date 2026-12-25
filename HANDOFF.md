@@ -273,6 +273,12 @@ Each run writes a summary (fetched, changed, failures, manual checks) to the Act
 - `npm run find:measure` compares it with an answer key read by hand. A wrong "may apply" counts ten times a missed one. Rules are tuned on half of the sites and judged on the other half.
 - It proposes; a volunteer approves. It has no schedule until a fresh reviewer can no longer trick the check on the facts already here.
 
+**The weekly look** (`npm run look`, third round, 2026-12-25) is the cheap half of it: the same rules and politeness, with a memory.
+- It asks every page behind a fact, and every site in the list, only for what changed (`ETag`, `Last-Modified`, sitemaps, a fingerprint of the text). No browser, no model; ten minutes, 3,000 requests and 20 pages a site at most. What a run doesn't get to stays as it was and goes first next time.
+- It says which of our quotes no longer stand on their page, which dates have passed or are new, and at most ten new pages worth a person's look. It claims nothing, changes no fact and makes no file for the site. The first look at a site only learns what is there.
+- A server's "not changed" never answers a question we didn't ask: an edited fact is read in full, and so is every page once in eight weeks. Pages that don't answer go last, so they can't keep us from the others on their host.
+- Its memory, `data/state/look/`, is public machine state: addresses, validators, fingerprints, days and our own quotes, never the text of a page. It has no schedule until somebody who didn't build it has tried to break it.
+
 ---
 
 ## 8. Public site

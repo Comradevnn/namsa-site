@@ -108,6 +108,7 @@ const TOPICS: Topic[] = [
   topic("united states|usa|amerika syarikat|amerika|washington|new york|los angeles", 3),
 ];
 const SUBJECT_BONUS = 3;
+const SITE_WORD = 8;
 
 const YEAR = /\b(?:19|20)\d\d\b/;
 const NEWS = /\b(?:news|newsroom|berita|press|media|siaran|archives?|arkib)\b/;
@@ -155,8 +156,15 @@ export function isTrap({ url: address, text }: Link): boolean {
   return EVENTS.test(words) && MONTH.test(words);
 }
 
+/** Whether one of the site's own words stands in the text, whatever the capitals and dashes. */
+export function hasWord(text: string, words: string[] | undefined): boolean {
+  if (!words?.length) return false;
+  const all = ` ${spaced(text)} `;
+  return words.some((w) => all.includes(` ${spaced(w)} `));
+}
+
 /** How likely a link is to lead to something for a Malaysian student. Below zero it is not opened. */
-export function scoreLink(link: FoundLink, site: Pick<Site, "subject">): number {
+export function scoreLink(link: FoundLink, site: Pick<Site, "subject" | "words">): number {
   if (isTrap(link)) return TRAP;
   const text = spaced(link.text);
   const address = addressWords(new URL(link.url));
@@ -168,6 +176,7 @@ export function scoreLink(link: FoundLink, site: Pick<Site, "subject">): number 
     if (hits > 0) score += weight + (own ? SUBJECT_BONUS : 0) + (hits - 1);
     else if (own && words.test(from)) score += 1; // "Read more" on a page about the subject
   }
+  if (hasWord(`${text} | ${address}`, site.words)) score += SITE_WORD;
   if (NEWS.test(address)) score -= YEAR.test(address) ? 7 : 2;
   for (const [words, cost] of MINUS) if (words.test(text) || words.test(address)) score -= cost;
   return score;

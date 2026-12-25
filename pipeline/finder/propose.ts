@@ -4,8 +4,8 @@
 import { formatDate } from "../../src/lib/dates";
 import type { Fact } from "../../src/lib/schemas";
 import { toJson, type FileChanges } from "../files";
-import { findFacts, flat, isYes, whatChanged } from "./facts";
-import { pageKey } from "./frontier";
+import { findFacts, flat, isYes, LONGEST_QUOTE, whatChanged, type Told } from "./facts";
+import { hasWord, pageKey } from "./frontier";
 import { address, code } from "./report";
 import { bareHost, type Site } from "./sites";
 import type { FinderPage, FoundFact } from "./types";
@@ -20,9 +20,18 @@ const ON_STUDY =
   /\b(?:scholar\w*|students?|stud(?:y|ies|ying)|undergraduates?|graduates?|degrees?|universit\w*|colleges?|intern\w*|fellow\w*|trainees?|biasiswa|pinjaman\s+(?:pelajaran|pendidikan)|pelajar\w*|pengajian|pendidikan|ijazah|siswazah|latihan\s+industri|ipt)\b/i;
 /** Topics about something to apply for. The others are services and rules, whose pages speak of every kind of case. */
 const OFFERS = new Set<Fact["topic"]>(["money", "summer", "term_abroad", "work"]);
+const OWN_WORD = { but: "Listed for a word on this site's own list: we saw no sentence about who may apply.", quoted: false };
 const NO_DOUBT_SEEN = { but: "We saw no doubt on the page, but our rules can be tricked: read all of it.", quoted: false };
 export interface ReadPage extends FinderPage {
   subject: Site["subject"];
+  words?: Site["words"];
+}
+/** A page that may be for us, and the sentence that says so. */
+export interface Look {
+  page: ReadPage;
+  fact: Pick<FoundFact, "quote" | "conditions">;
+  plain: boolean;
+  but: { but: string; quoted: boolean };
 }
 export interface Proposal {
   files: FileChanges;
@@ -49,6 +58,44 @@ function addressWords(url: string): string {
   }
 }
 
+/** What a page is compared with, beside the fact's own quotes. */
+export function toldBy(f: Fact, facts: Fact[]): Omit<Told, "quotes"> {
+  const mine = new Set(f.says.map((s) => pageKey(s.url)));
+  return {
+    text: [f.title, f.who, ...f.says.flatMap((s) => [s.quote, s.english ?? ""]), ...f.needs, ...f.dates.map((d) => d.quote ?? "")].join("\n"),
+    isNo: f.answer === "no",
+    isOffer: OFFERS.has(f.topic),
+    // Only when the page speaks of this one thing: elsewhere a new date may belong to its neighbour.
+    alone: facts.filter((g) => g.status === "published" && g.says.some((s) => mine.has(pageKey(s.url)))).length === 1,
+  };
+}
+
+/** Coming dates for applying that the fact doesn't have. */
+export function newDatesOn(page: FinderPage, f: Fact, today: string): FoundFact[] {
+  return findFacts(page, { today }).filter((x) => x.kind === "date" && x.date && x.date >= today && !f.dates.some((d) => d.date === x.date) && ON_APPLYING.test(x.quote));
+}
+
+/** The pages that may be for us and that no fact speaks of, the plainest first. */
+export function worthALook(pages: Iterable<ReadPage>, spokenFor: Set<string>, today: string): Look[] {
+  const looks: Look[] = [];
+  for (const page of pages) {
+    if ([page.url, page.finalUrl].some((u) => u && spokenFor.has(pageKey(u)))) continue;
+    const found = findFacts(page, { today });
+    const yes = found.find((f) => f.kind === "who" && isYes(f.label));
+    const said = yes ?? found.find((f) => f.leans);
+    const speaks = said && [page.title, addressWords(page.url), said.quote, ...(said.conditions ?? [])];
+    const forUs = speaks && (page.subject === "services" || speaks.some((t) => ON_STUDY.test(t))) ? said : undefined;
+    const own = forUs ? undefined : [page.title, ...page.lines].find((l) => hasWord(l, page.words));
+    const fact = forUs ?? (own === undefined ? undefined : { quote: own.slice(0, LONGEST_QUOTE) });
+    if (!fact) continue;
+    // A sentence in a site's menu or footer comes back on every page of it: once is enough.
+    const same = looks.some((l) => bareHost(new URL(l.page.url)) === bareHost(new URL(page.url)) && flat(l.fact.quote) === flat(fact.quote));
+    if (!same) looks.push({ page, fact, plain: forUs !== undefined && yes !== undefined, but: forUs ? (forUs.leans ?? NO_DOUBT_SEEN) : OWN_WORD });
+  }
+  // The plainest first, then the pages whose own words raise a doubt to settle, then those that say too little.
+  return looks.sort((a, b) => Number(b.plain) - Number(a.plain) || Number(b.but.quoted) - Number(a.but.quoted) || (b.fact.conditions?.length ?? 0) - (a.fact.conditions?.length ?? 0));
+}
+
 export function proposeFacts(pages: ReadPage[], facts: Fact[], options: { today: string }): Proposal {
   const { today } = options;
   const byAddress = new Map<string, ReadPage>();
@@ -62,15 +109,11 @@ export function proposeFacts(pages: ReadPage[], facts: Fact[], options: { today:
     for (const url of [...f.says, ...f.dates].map((s) => s.url)) spokenFor.add(pageKey(url));
     if (f.status !== "published") continue;
     const read = f.says.map((s) => ({ s, page: byAddress.get(pageKey(s.url)) }));
-    const known = new Set(f.dates.map((d) => d.date));
     const cited = new Set(read.flatMap(({ page }) => (page ? [page] : [])));
-    // Only when the page speaks of this one thing: elsewhere a new date may belong to its neighbour.
-    const alone = facts.filter((g) => g.status === "published" && g.says.some((s) => read.some((r) => pageKey(r.s.url) === pageKey(s.url)))).length === 1;
-    const text = [f.title, f.who, ...f.says.flatMap((s) => [s.quote, s.english ?? ""]), ...f.needs, ...f.dates.map((d) => d.quote ?? "")].join("\n");
-    const told = { text, isNo: f.answer === "no", isOffer: OFFERS.has(f.topic), alone };
+    const told = toldBy(f, facts);
     const changes = [...cited].flatMap((p) => whatChanged(p, { ...told, quotes: read.filter((r) => r.page === p).map((r) => r.s.quote) }).map((c) => ({ ...c, url: readAt(p) })));
     // The deadlines of something that isn't for us are no news.
-    const newDates = alone && f.answer !== "no" ? [...cited].flatMap((p) => findFacts(p, { today })).filter((x) => x.kind === "date" && x.date && x.date >= today && !known.has(x.date) && ON_APPLYING.test(x.quote)) : [];
+    const newDates = told.alone && !told.isNo ? [...cited].flatMap((p) => newDatesOn(p, f, today)) : [];
     if (changes.length > 0 || newDates.length > 0) {
       again.push({
         slug: f.slug,
@@ -87,22 +130,7 @@ export function proposeFacts(pages: ReadPage[], facts: Fact[], options: { today:
     }
   }
 
-  const looks: { page: ReadPage; fact: FoundFact; plain: boolean; but: { but: string; quoted: boolean } }[] = [];
-  for (const page of new Set(byAddress.values())) {
-    if ([page.url, page.finalUrl].some((u) => u && spokenFor.has(pageKey(u)))) continue;
-    const found = findFacts(page, { today });
-    const yes = found.find((f) => f.kind === "who" && isYes(f.label));
-    const fact = yes ?? found.find((f) => f.leans);
-    if (!fact) continue;
-    const speaks = [page.title, addressWords(page.url), fact.quote, ...(fact.conditions ?? [])];
-    if (page.subject !== "services" && !speaks.some((t) => ON_STUDY.test(t))) continue;
-    // A sentence in a site's menu or footer comes back on every page of it: once is enough.
-    const same = looks.some((l) => bareHost(new URL(l.page.url)) === bareHost(new URL(page.url)) && flat(l.fact.quote) === flat(fact.quote));
-    if (!same) looks.push({ page, fact, plain: yes !== undefined, but: fact.leans ?? NO_DOUBT_SEEN });
-  }
-
-  // The plainest first, then the pages whose own words raise a doubt to settle, then those that say too little.
-  looks.sort((a, b) => Number(b.plain) - Number(a.plain) || Number(b.but.quoted) - Number(a.but.quoted) || (b.fact.conditions?.length ?? 0) - (a.fact.conditions?.length ?? 0));
+  const looks = worthALook(new Set(byAddress.values()), spokenFor, today);
   const shown = looks.slice(0, MOST_LOOKS);
 
   const body = [

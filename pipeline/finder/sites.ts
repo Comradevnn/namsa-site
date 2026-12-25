@@ -17,6 +17,8 @@ export const siteSchema = z
     /** The main language first. */
     lang: z.array(z.enum(["en", "ms"])).min(1),
     subject: z.enum(["sponsor", "services", "tax", "transfer", "work", "summer", "term_abroad"]),
+    /** Words that by themselves make a page here worth a person's look. */
+    words: z.array(z.string().min(3).max(60).regex(/\p{L}/u)).optional(),
   })
   .refine((s) => s.start.every((u) => isInside(u, s)), "A start page lies outside `within`");
 export const sitesSchema = z.array(siteSchema).refine((all) => new Set(all.map((s) => s.id)).size === all.length, "Two sites share an id");

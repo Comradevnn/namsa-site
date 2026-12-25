@@ -571,6 +571,9 @@ function placeOf(all: Sentence[], quote: string): Place | undefined {
   return best;
 }
 
+/** Whether a quote is still on the page at all. */
+export const stillOn = (page: FinderPage, quote: string): boolean => placeOf(read(page).all, quote) !== undefined;
+
 /** The limits that shut most students out. A fact that doesn't speak of one leaves out what matters most. */
 const HARD_LIMITS = ["age", "born", "bumiputera", "state", "religion", "income"] as const;
 /** Most students are eighteen, so this one is no news. */

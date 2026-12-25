@@ -71,7 +71,7 @@ const jsonIn = (dir: string): unknown[] =>
     : [];
 
 function writeProposal(sites: Site[], out: string): void {
-  const pages = sites.flatMap((s) => jsonIn(join(out, "pages", s.id)).map((p): ReadPage => ({ ...(p as FinderPage), subject: s.subject })));
+  const pages = sites.flatMap((s) => jsonIn(join(out, "pages", s.id)).map((p): ReadPage => ({ ...(p as FinderPage), subject: s.subject, words: s.words })));
   const facts: Fact[] = jsonIn(FACTS).map((f) => factSchema.parse(f));
   const proposal = proposeFacts(pages, facts, { today: isoDay(new Date()) });
   rmSync(join(out, "files"), { recursive: true, force: true });

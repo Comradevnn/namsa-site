@@ -26,7 +26,7 @@ const visitSchema = waitingSchema.extend({
    * or text under another address. left: sent on to an address outside the site. skipped: sent on to a login or
    * the like. The rest is what went wrong.
    */
-  outcome: z.enum(["ok", "js", "pdf", "duplicate", "left", "skipped", "blocked", "robots", "http_error", "timeout", "network", "too_large", "not_html", "not_pdf"]),
+  outcome: z.enum(["ok", "js", "pdf", "duplicate", "left", "skipped", "blocked", "robots", "http_error", "timeout", "network", "too_large", "not_html", "not_pdf", "unchanged"]),
   finalUrl: z.url().optional(),
   readOn: z.iso.date(),
   /** sha256 of the text; the page's file is named after it. */
@@ -97,12 +97,19 @@ export function guessLang(text: string, fallback: Lang): Lang {
   return ms === en ? fallback : ms > en ? "ms" : "en";
 }
 
-/** Refuses every host that isn't on the list, so a redirect can't take the bot anywhere else. */
-export function onlyListedHosts(sites: Site[], fetchImpl: typeof fetch = fetch): typeof fetch {
+type Hosts = Pick<Site, "start" | "hosts">;
+
+/** Whether an address is on a host of the list, `www.` or not. */
+export function listedHosts(sites: Hosts[]): (address: string) => boolean {
   const hosts = new Set(sites.flatMap((s) => [...s.start.map((u) => bareHost(new URL(u))), ...(s.hosts ?? []).map((h) => h.replace(/^www\./, ""))]));
+  return (address) => hosts.has(bareHost(new URL(address)));
+}
+
+/** Refuses every host that isn't on the list, so a redirect can't take the bot anywhere else. */
+export function onlyListedHosts(sites: Hosts[], fetchImpl: typeof fetch = fetch): typeof fetch {
+  const isListed = listedHosts(sites);
   return async (input, init) => {
-    const url = new URL(input instanceof Request ? input.url : input);
-    if (!hosts.has(bareHost(url))) throw new Error("Not a listed host");
+    if (!isListed(input instanceof Request ? input.url : String(input))) throw new Error("Not a listed host");
     return fetchImpl(input, init);
   };
 }

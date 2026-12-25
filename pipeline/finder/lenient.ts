@@ -7,7 +7,7 @@ import { Readable } from "node:stream";
 
 const PAUSE_MS = 1000;
 /** The only headers the fetcher reads. The others may hold the characters that broke the first try. */
-const KEPT = ["content-type", "content-length", "location"];
+const KEPT = ["content-type", "content-length", "location", "etag", "last-modified", "date"];
 
 /** The error `fetch` gives for a malformed header, and no other. */
 export function isBadHeader(error: unknown): boolean {
