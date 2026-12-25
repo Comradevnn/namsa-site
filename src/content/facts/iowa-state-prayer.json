@@ -1,0 +1,27 @@
+{
+  "slug": "iowa-state-prayer",
+  "title": "Where to pray",
+  "org": "ISU Muslim Student Association",
+  "topic": "campus",
+  "campus": "iowa-state",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "says": [
+    {
+      "quote": "This place is mainly used by Muslim students for prayer.",
+      "lang": "en",
+      "url": "https://www.stuorg.iastate.edu/isumsa/prayer-rooms-at-isu",
+      "source": "ISU Muslim Student Association"
+    },
+    {
+      "quote": "The Chapel is located at the north end of the Browsing Library.",
+      "lang": "en",
+      "url": "https://www.stuorg.iastate.edu/isumsa/prayer-rooms-at-isu",
+      "source": "ISU Muslim Student Association"
+    }
+  ],
+  "gives": "The Mindfulness Room in Parks Library, where students often pray together; the chapel and the Multicultural Center in the Memorial Union, in their opening hours",
+  "rank": 23,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

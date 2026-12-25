@@ -1,0 +1,35 @@
+{
+  "slug": "harvard-college-aid",
+  "title": "Harvard College: the same aid as Americans",
+  "org": "Harvard College Financial Aid",
+  "topic": "money",
+  "campus": "harvard",
+  "answer": "yes",
+  "who": "Undergraduates at Harvard College, whatever their passport",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students are eligible for exactly the same aid as American students.",
+      "lang": "en",
+      "url": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "source": "Harvard College Financial Aid"
+    },
+    {
+      "quote": "Students receiving Harvard Scholarship assistance who incur unforeseeable, non-recurring expenses may apply for Beneficiary Aid to help cover a portion of those costs.",
+      "lang": "en",
+      "url": "https://college.harvard.edu/financial-aid/additional-funding-procedures",
+      "source": "Harvard College Financial Aid"
+    }
+  ],
+  "gives": "Aid by need. If you have a Harvard Scholarship, you can also ask for Beneficiary Aid when a doctor's or dentist's bill in term time is more than your family can bear",
+  "ask": [
+    "Harvard College Financial Aid Office"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

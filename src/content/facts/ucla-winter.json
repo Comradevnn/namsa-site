@@ -1,0 +1,38 @@
+{
+  "slug": "ucla-winter",
+  "title": "Staying in the halls over the winter break",
+  "org": "UCLA Residential Life",
+  "topic": "campus",
+  "campus": "ucla",
+  "answer": "yes",
+  "who": "Students in the halls who were approved to stay",
+  "says": [
+    {
+      "quote": "All BruinCards will be deactivated at 10:00 PM on Friday, December 11.",
+      "lang": "en",
+      "url": "https://reslife.ucla.edu/winter-break-stay-through",
+      "source": "UCLA Residential Life"
+    },
+    {
+      "quote": "Your front desk will reactivate your card if you’re an approved Stay-Through resident.",
+      "lang": "en",
+      "url": "https://reslife.ucla.edu/winter-break-stay-through",
+      "source": "UCLA Residential Life"
+    },
+    {
+      "quote": "The last meal on your regular dining plan before Winter Break is lunch on Friday, December 11.",
+      "lang": "en",
+      "url": "https://reslife.ucla.edu/winter-break-stay-through",
+      "source": "UCLA Residential Life"
+    }
+  ],
+  "gives": "Your room. Your meal plan stops, and Café 1919 opens on most days, not on December 23 to 25 and December 31 to January 1",
+  "first": "Ask the housing office well before December how to sign up, and what the room and meals cost.",
+  "ask": [
+    "Your hall's front desk",
+    "Covel front desk, day and night: +1 310 206 9633"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

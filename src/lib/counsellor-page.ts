@@ -1,5 +1,6 @@
 // What the counsellor's page needs besides its rules (lib/counsellor.ts): the words of the questions, and the answers
 // as they stand in the address after "#". Free of the DOM and of zod, so the browser loads little and the tests share it.
+import { CAMPUS_IDS, CAMPUSES } from "./campuses";
 import { questionsFor, type Answers, type Question, type Sortable, type StudentList } from "./counsellor";
 import type { Fact } from "./schemas";
 
@@ -12,6 +13,7 @@ export function toListFact(f: Fact): ListFact {
     title: f.title,
     org: f.org,
     topic: f.topic,
+    campus: f.campus,
     also: f.also,
     answer: f.answer,
     for: f.for,
@@ -92,6 +94,7 @@ export const QUESTIONS: readonly QuestionText[] = [
   { key: "field", ask: "Which field?", options: FIELD },
   { key: "sponsor", ask: "Who pays?", options: SPONSOR },
   { key: "state", ask: "Which US state do you live in?", options: STATE_NAMES },
+  { key: "campus", ask: "Do you study at one of these?", options: Object.fromEntries(CAMPUS_IDS.map((id) => [id, CAMPUSES[id].name])) },
 ];
 
 /** The answers in an address's "#..." part. Anything we don't offer is left out, whatever it holds. */
@@ -114,7 +117,10 @@ export function writeAnswers(answers: Answers): string {
 export function askedOnly(facts: Parameters<typeof questionsFor>[0], answers: Answers): Answers {
   const { after } = answers;
   const stage = questionsFor(facts, { after }).includes("stage") ? answers.stage : undefined;
-  const asked: readonly string[] = ["after", ...questionsFor(facts, { after, stage })];
+  const asked: readonly string[] = ["after", ...questionsFor(facts, { after, stage, state: answers.state })].filter(
+    // Another state was chosen since: that campus isn't among the answers any more.
+    (key) => key !== "campus" || (answers.campus !== undefined && CAMPUSES[answers.campus].state === answers.state),
+  );
   return Object.fromEntries(Object.entries(answers).filter(([key, value]) => value !== undefined && asked.includes(key))) as Answers;
 }
 
@@ -122,8 +128,8 @@ export function askedOnly(facts: Parameters<typeof questionsFor>[0], answers: An
 export const answersInWords = (answers: Answers): string => QUESTIONS.flatMap(({ key, options }) => options[answers[key] ?? ""] ?? []).join(" · ");
 
 /** How many lines the list holds, for the eye and for a screen reader. */
-export function countText({ first, coming, anyTime, notForYou }: Pick<StudentList, "first" | "coming" | "anyTime" | "notForYou">): string {
-  const lines = first.length + coming.length + anyTime.length;
+export function countText({ first, coming, atCampus, anyTime, notForYou }: Pick<StudentList, "first" | "coming" | "atCampus" | "anyTime" | "notForYou">): string {
+  const lines = first.length + coming.length + atCampus.length + anyTime.length;
   const start = lines === 0 ? "Nothing on your list yet" : `${lines} ${lines === 1 ? "line" : "lines"} on your list`;
   return notForYou.length === 0 ? start : `${start}, ${notForYou.length} not for you`;
 }

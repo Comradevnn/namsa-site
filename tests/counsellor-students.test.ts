@@ -211,3 +211,36 @@ describe("twenty more invented students", () => {
     }
   });
 });
+
+// M9.8: students at the campuses we have read. What is theirs alone comes on top of everything above.
+describe("invented students at a campus we have read", () => {
+  const atCampus = (taps: Answers) => {
+    const list = buildList(facts, askedOnly(facts, taps), today);
+    const slugs = (some: Fact[]) => some.map((f) => f.slug);
+    return { own: slugs(list.atCampus), not: slugs(list.notForYou), first: slugs(list.first), rest: slugs([...list.coming, ...list.anyTime]) };
+  };
+
+  it("Kavitha, first year at Iowa State, whose family's money falls through: the emergency award, and why not the scholarship yet", () => {
+    const { own, not } = atCampus({ after: "money", stage: "university", year: "first", sponsor: "self", state: "IA", campus: "iowa-state" });
+    expect(own).toContain("iowa-state-emergency");
+    expect(not).toContain("iowa-state-tuition-help"); // after two semesters only
+  });
+  it("Jun, final year at UCLA, JPA pays, wants work: JPA's rule first, then what UCLA itself asks for", () => {
+    const { own, first } = atCampus({ after: "work", stage: "university", year: "final", field: "engineering", sponsor: "jpa", state: "CA", campus: "ucla" });
+    expect(first).toEqual(["jpa-rules"]);
+    expect(own).toEqual(["ucla-cpt", "ucla-opt"]);
+  });
+  it("Anis, PhD at Harvard, wants money for fieldwork at home: the graduates' grant, not the undergraduates'", () => {
+    const { own, not } = atCampus({ after: "money", stage: "graduate", field: "other", sponsor: "self", state: "MA", campus: "harvard" });
+    expect(own).toEqual(["harvard-asia-grant-graduate"]);
+    expect(not).toContain("harvard-asia-grant");
+  });
+  it("Ravi, third year at Ohio State, only wants to know what closes soon: his campus's date is there too", () => {
+    const { own, rest } = atCampus({ after: "closing", stage: "university", year: "third", state: "OH", campus: "ohio-state" });
+    expect(own).toEqual(["ohio-state-grant"]);
+    expect(rest).not.toContain("ohio-state-grant");
+  });
+  it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
+    expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
+  });
+});

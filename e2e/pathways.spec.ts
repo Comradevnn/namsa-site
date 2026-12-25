@@ -62,7 +62,7 @@ test("the hub home links only to pages that exist", async ({ page }) => {
   const hrefs = await page
     .locator("#pathways a")
     .evaluateAll((as) => as.map((a) => a.getAttribute("href")!));
-  expect(hrefs).toHaveLength(6);
+  expect(hrefs).toHaveLength(7);
   for (const href of hrefs) {
     const res = await page.request.get(href);
     expect(res.status(), href).toBe(200);

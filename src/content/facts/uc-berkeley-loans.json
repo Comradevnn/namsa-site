@@ -1,0 +1,60 @@
+{
+  "slug": "uc-berkeley-loans",
+  "title": "Two loans for international students, no interest while you study",
+  "org": "Berkeley International Office",
+  "topic": "money",
+  "campus": "uc-berkeley",
+  "answer": "yes",
+  "who": "Registered international students who can show need. For the Shih Loan, students from China, Taiwan and Singapore come first",
+  "says": [
+    {
+      "quote": "Priority is given to students from China (including Hong Kong), Taiwan, and Singapore, but any qualified student who demonstrates need can be considered.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/current/shih_loan",
+      "source": "Berkeley International Office, Shih Loan"
+    },
+    {
+      "quote": "The Shih Loan is interest-free while the borrower is continuing education as a registered student.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/current/shih_loan",
+      "source": "Berkeley International Office, Shih Loan"
+    },
+    {
+      "quote": "The co-signer must be a U.S. citizen or Permanent Resident living in the U.S. and employed in a full-time position for at least the past year.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/current/shih_loan",
+      "source": "Berkeley International Office, Shih Loan"
+    },
+    {
+      "quote": "The interest rate on the Shih Loan is fixed at 5%.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/current/shih_loan",
+      "source": "Berkeley International Office, Shih Loan"
+    },
+    {
+      "quote": "Loans are up to $2,000 and free of interest.",
+      "lang": "en",
+      "url": "https://ihouse.berkeley.edu/sites/default/files/osher_short_term_loan_shared_file.pdf",
+      "source": "International House, Osher loan"
+    },
+    {
+      "quote": "The applicant must be a registered international student or scholar at UC Berkeley.",
+      "lang": "en",
+      "url": "https://ihouse.berkeley.edu/sites/default/files/osher_short_term_loan_shared_file.pdf",
+      "source": "International House, Osher loan"
+    }
+  ],
+  "gives": "Shih Loan: up to one semester of tuition and fees a year; after your studies it costs 5%. International House: up to US$2,000, paid back monthly or within four to six months",
+  "needs": [
+    "Shih Loan: full-time study, a Social Security number, and two semesters done or a sudden change. They may want a US citizen or permanent resident with a full-time job to sign with you"
+  ],
+  "rolling": true,
+  "first": "See an adviser at the international office: the Shih form is only given out there.",
+  "ask": [
+    "Berkeley International Office",
+    "International House, for its own loan"
+  ],
+  "rank": 6,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

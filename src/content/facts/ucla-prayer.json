@@ -1,0 +1,21 @@
+{
+  "slug": "ucla-prayer",
+  "title": "Friday prayer and quiet rooms",
+  "org": "UCLA Campus Life",
+  "topic": "campus",
+  "campus": "ucla",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "says": [
+    {
+      "quote": "Friday prayer only (1:15 pm)",
+      "lang": "en",
+      "url": "https://campuslife.ucla.edu/programs-services/religious",
+      "source": "UCLA Campus Life"
+    }
+  ],
+  "gives": "Friday prayer at 1:15 pm in the Wooden Center, Pyramid Room, second floor. On other days: the Magnolia Room in De Neve, third floor",
+  "rank": 23,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

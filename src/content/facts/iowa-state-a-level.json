@@ -1,0 +1,39 @@
+{
+  "slug": "iowa-state-a-level",
+  "title": "A-Levels: send them again, even after a college",
+  "org": "Iowa State Admissions",
+  "topic": "campus",
+  "campus": "iowa-state",
+  "answer": "yes",
+  "who": "Students with Cambridge A or AS Levels, also after a college in Malaysia. Ask about other boards",
+  "says": [
+    {
+      "quote": "Official AS- and A-Level examination certificates must be sent directly to the Office of Admissions.",
+      "lang": "en",
+      "url": "https://catalog.iastate.edu/admissions/",
+      "source": "Iowa State Catalog"
+    },
+    {
+      "quote": "Credit earned at another college or university for GAC or Cambridge Advanced exams may not be transferred directly to Iowa State University.",
+      "lang": "en",
+      "url": "https://catalog.iastate.edu/admissions/",
+      "source": "Iowa State Catalog"
+    },
+    {
+      "quote": "Iowa State will allow a maximum of 60 credits of prior learning credit to satisfy a student's undergraduate degree requirements, of which no more than 32 credits may come from the credit by exam.",
+      "lang": "en",
+      "url": "https://www.iastate.edu/admission-and-aid/admissions/first-year-students/credit-by-exam",
+      "source": "Iowa State Admissions"
+    }
+  ],
+  "gives": "Credit for A and AS Levels, up to 32 credits by exam",
+  "needs": [
+    "The certificates, sent by the exam board. A line on your college's transcript doesn't count"
+  ],
+  "ask": [
+    "Office of Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

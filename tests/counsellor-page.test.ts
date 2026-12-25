@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import ICAL from "ical.js";
 import { describe, expect, it } from "vitest";
+import { CAMPUS_IDS } from "../src/lib/campuses";
 import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, STATE_NAMES, toListFact, writeAnswers } from "../src/lib/counsellor-page";
 import { buildListCalendar, type CalendarFact } from "../src/lib/list-calendar";
 import { FACT_FIELDS, FACT_SPONSORS, FACT_STAGES, FACT_TOPICS, FACT_YEARS, factSchema, US_STATES } from "../src/lib/schemas";
@@ -18,6 +19,7 @@ describe("the questions", () => {
       field: [...FACT_FIELDS].sort(),
       sponsor: [...FACT_SPONSORS].sort(),
       state: [...US_STATES].sort(),
+      campus: [...CAMPUS_IDS].sort(),
     });
   });
   it("list the states by name", () => {
@@ -47,6 +49,11 @@ describe("the answers in the address", () => {
     expect(askedOnly(facts, { after: "summer", stage: "graduate", year: "second" })).toEqual({ after: "summer", stage: "graduate" });
     expect(askedOnly(facts, { after: "money", stage: "malaysia", state: "CA" })).toEqual({ after: "money", stage: "malaysia" });
   });
+  it("drop a campus once another state, or none, is chosen", () => {
+    const at = (more: object) => askedOnly(facts, { after: "money", stage: "university", campus: "ucla", ...more }).campus;
+    expect(at({ state: "CA" })).toBe("ucla");
+    for (const more of [{ state: "OH" }, { state: "TX" }, {}, { state: "CA", stage: "malaysia" }, { state: "CA", stage: "community_college" }]) expect(at(more), JSON.stringify(more)).toBeUndefined();
+  });
   it("read as words on paper", () => {
     expect(answersInWords({ after: "summer", stage: "university", state: "CA" })).toBe("Summer research · US university · California");
     expect(answersInWords({})).toBe("");
@@ -55,9 +62,9 @@ describe("the answers in the address", () => {
 
 it("the count says how many lines there are", () => {
   const f = facts[0]!;
-  expect(countText({ first: [f], coming: [], anyTime: [], notForYou: [] })).toBe("1 line on your list");
-  expect(countText({ first: [f], coming: [f], anyTime: [f], notForYou: [f, f] })).toBe("3 lines on your list, 2 not for you");
-  expect(countText({ first: [], coming: [], anyTime: [], notForYou: [] })).toBe("Nothing on your list yet");
+  expect(countText({ first: [f], coming: [], atCampus: [], anyTime: [], notForYou: [] })).toBe("1 line on your list");
+  expect(countText({ first: [f], coming: [f], atCampus: [f], anyTime: [f], notForYou: [f, f] })).toBe("4 lines on your list, 2 not for you");
+  expect(countText({ first: [], coming: [], atCampus: [], anyTime: [], notForYou: [] })).toBe("Nothing on your list yet");
 });
 
 describe("the calendar file", () => {

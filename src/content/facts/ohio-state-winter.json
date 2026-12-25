@@ -1,0 +1,40 @@
+{
+  "slug": "ohio-state-winter",
+  "title": "Only some halls stay open in winter",
+  "org": "Ohio State",
+  "topic": "campus",
+  "campus": "ohio-state",
+  "answer": "yes",
+  "who": "Students in a hall with an academic-year contract",
+  "says": [
+    {
+      "quote": "During winter break, only academic year buildings* will remain open.",
+      "lang": "en",
+      "url": "https://parent.osu.edu/resources/academic-breaks",
+      "source": "Ohio State, break planning"
+    },
+    {
+      "quote": "Students living in academic year housing will need to submit a notice to the Housing and Residence Education office if they plan to stay for any amount of time during the break.",
+      "lang": "en",
+      "url": "https://parent.osu.edu/resources/academic-breaks",
+      "source": "Ohio State, break planning"
+    },
+    {
+      "quote": "For all academic breaks, students can utilize the free Academic Break Airport Shuttle to and from John Glenn Columbus International Airport (CMH).",
+      "lang": "en",
+      "url": "https://parent.osu.edu/resources/academic-breaks",
+      "source": "Ohio State, break planning"
+    }
+  ],
+  "gives": "Your room over the break, for US$125 more a year. And a free shuttle to Columbus airport in every break",
+  "needs": [
+    "A notice to the housing office if you stay, even for a few days"
+  ],
+  "first": "Choose one of these halls when you sign up: the page names them.",
+  "ask": [
+    "Housing and Residence Education"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

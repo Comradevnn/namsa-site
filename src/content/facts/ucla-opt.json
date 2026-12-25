@@ -1,0 +1,47 @@
+{
+  "slug": "ucla-opt",
+  "title": "OPT at UCLA: US$423, and an adviser's signature",
+  "org": "UCLA Dashew Center",
+  "topic": "work",
+  "campus": "ucla",
+  "answer": "yes",
+  "who": "Students finishing a degree, and again for the STEM extension",
+  "says": [
+    {
+      "quote": "Students are required to pay the Dashew Center Visa Services Fee and the SEVIS Maintenance Fee each time they apply for Post-Completion OPT or STEM OPT Extension per degree level.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/OPT__Workshop",
+      "source": "UCLA Dashew Center"
+    },
+    {
+      "quote": "Your Post-Completion OPT I-20 request will be processed within 10 business days of a completed and correct submission request.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/OPT__Workshop",
+      "source": "UCLA Dashew Center"
+    },
+    {
+      "quote": "This form must be completed by an Academic Adviser / Student Affairs Officer (SAO), who must confirm your expected program completion date.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/OPT__Workshop",
+      "source": "UCLA Dashew Center"
+    },
+    {
+      "quote": "All fees are non-refundable because service has already been rendered.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/DashewCenterFeeStructure26",
+      "source": "UCLA Dashew Center, table of fees"
+    }
+  ],
+  "gives": "The I-20 you need for OPT, within 10 working days",
+  "needs": [
+    "US$423 until June 30, 2027, and a yearly SEVIS fee on top. The government's own fee comes after that",
+    "The Verification of Degree Completion form, filled in by your adviser"
+  ],
+  "first": "Get the adviser's form first: without it the request isn't complete.",
+  "ask": [
+    "UCLA Dashew Center"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

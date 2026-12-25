@@ -1,0 +1,33 @@
+{
+  "slug": "uc-berkeley-halal",
+  "title": "Halal at Café 3, and rooms to pray",
+  "org": "Berkeley Dining",
+  "topic": "campus",
+  "campus": "uc-berkeley",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "says": [
+    {
+      "quote": "Halal-certified and mechanically-slaughtered chicken and beef are also available at the allergen-friendly stations in each dining hall.",
+      "lang": "en",
+      "url": "https://dining.berkeley.edu/nutrition/special-diets/",
+      "source": "Berkeley Dining"
+    },
+    {
+      "quote": "All meats served at the main entrée station at Cafe 3 are certified Halal and sourced hand-slaughtered.",
+      "lang": "en",
+      "url": "https://dining.berkeley.edu/nutrition/special-diets/",
+      "source": "Berkeley Dining"
+    },
+    {
+      "quote": "Eshleman Hall Meditation Room, Basement Room 40 (open to all students)",
+      "lang": "en",
+      "url": "https://supportal.berkeley.edu/religious-and-spiritual-communities",
+      "source": "Berkeley Support Portal"
+    }
+  ],
+  "gives": "Hand-slaughtered halal meat at Café 3's main counter. Other halls have machine-slaughtered halal chicken and beef at the allergen-friendly station. To pray: Eshleman Hall, basement room 40, or the reflection space in Moffitt Library",
+  "rank": 22,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

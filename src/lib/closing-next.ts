@@ -17,8 +17,8 @@ export const factRoute = (pageRoute: string, slug: string): string => `${pageRou
 
 /**
  * One line for each fact or program, by its next date. Left out: what isn't for us or only for people still in
- * Malaysia (the page is for students in the US), tax forms and office papers, facts for a worry, facts that stand on no page, and programs
- * that a fact already speaks for.
+ * Malaysia (the page is for students in the US), tax forms and office papers, facts for a worry or for one campus, facts that stand on
+ * no page, and programs that a fact already speaks for.
  */
 export function closingNext(facts: Fact[], programs: PublishedProgram[], factPages: ReadonlyMap<string, string>, today: string, max = 6): ClosingItem[] {
   const spokenFor = new Set(facts.map((f) => f.program));
@@ -26,7 +26,7 @@ export function closingNext(facts: Fact[], programs: PublishedProgram[], factPag
     const page = factPages.get(f.slug);
     const next = comingDates(f, today)[0];
     const onlyAtHome = f.for.stage?.every((s) => s === "malaysia") ?? false;
-    if (!page || !next || f.answer === "no" || f.topic === "papers" || f.topic === "worry" || onlyAtHome) return [];
+    if (!page || !next || f.answer === "no" || f.topic === "papers" || f.topic === "worry" || f.campus || onlyAtHome) return [];
     return [{ title: f.title, date: next.date, route: factRoute(page, f.slug), ...(f.gives && { gives: f.gives }) }];
   });
   const fromPrograms = programs.flatMap(({ program }): ClosingItem[] => {

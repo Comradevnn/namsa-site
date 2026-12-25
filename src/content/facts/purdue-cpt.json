@@ -1,0 +1,52 @@
+{
+  "slug": "purdue-cpt",
+  "title": "CPT at Purdue: apply a month ahead",
+  "org": "Purdue International Students and Scholars",
+  "topic": "work",
+  "campus": "purdue",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "F-1 students after one full academic year, with a job offer",
+  "says": [
+    {
+      "quote": "You must apply no later than 21 business days prior to your intended start date to give your academic advisor and ISS sufficient time to process your request.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html",
+      "source": "Purdue International Students and Scholars"
+    },
+    {
+      "quote": "You may apply for CPT up to 90 days before the end of the semester prior to when you would like to begin participating in CPT.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html",
+      "source": "Purdue International Students and Scholars"
+    },
+    {
+      "quote": "Because CPT is integral to your established curriculum and is associated with a course or research credit which you must enroll in, pay for, and receive a completed grade for, you must purchase/maintain your Purdue sponsored health insurance benefits while participating in part-time or full-time CPT with an employer while inside the United States.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html",
+      "source": "Purdue International Students and Scholars"
+    },
+    {
+      "quote": "Undergraduates and Master’s Non-Thesis students may not participate in CPT in their final semester unless the practical training is required for every student in the same program of study in order to complete degree requirements.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/employment/cpt.html",
+      "source": "Purdue International Students and Scholars"
+    }
+  ],
+  "gives": "Permission for one semester at a time",
+  "needs": [
+    "A course or research credit that you pay for and finish with a grade",
+    "Purdue's health insurance for as long as you work",
+    "Undergraduates and Master's without a thesis: not in your last semester, unless everyone in your program must"
+  ],
+  "first": "Apply at least 21 working days before you start.",
+  "ask": [
+    "Purdue International Students and Scholars",
+    "Your academic adviser"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

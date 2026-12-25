@@ -1,0 +1,21 @@
+{
+  "slug": "purdue-halal",
+  "title": "A halal counter at Windsor",
+  "org": "Purdue Dining",
+  "topic": "campus",
+  "campus": "purdue",
+  "answer": "yes",
+  "who": "Anyone who eats on campus",
+  "says": [
+    {
+      "quote": "Windsor also has a Halal station which serves halal-certified meat and vegetarian choices.",
+      "lang": "en",
+      "url": "https://www.dining.purdue.edu/residentialdining/locations/windsor.html",
+      "source": "Purdue Dining"
+    }
+  ],
+  "gives": "Halal-certified meat at Windsor Dining Court",
+  "rank": 22,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

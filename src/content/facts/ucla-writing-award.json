@@ -1,0 +1,30 @@
+{
+  "slug": "ucla-writing-award",
+  "title": "Kurnitz award for creative writing",
+  "org": "UCLA",
+  "topic": "money",
+  "campus": "ucla",
+  "answer": "yes",
+  "who": "Undergraduates born outside the US who aren't US citizens",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "A scholarship opportunity for current undergraduate students who are foreign born and non-US citizens",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/resources/financial-aid",
+      "source": "UCLA Dashew Center"
+    }
+  ],
+  "gives": "A scholarship for a piece of writing; the amount isn't stated",
+  "nextRound": "The page gives no date: ask whether it runs this year.",
+  "ask": [
+    "UCLA Dashew Center"
+  ],
+  "rank": 12,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

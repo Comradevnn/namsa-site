@@ -1,6 +1,7 @@
 // The counsellor (HANDOFF §8): sorts the checked facts by what a student taps. It runs in the browser and keeps
 // nothing anywhere else. It never asks about a visa, status, religion, income or grades, and never says that
 // someone is eligible: where a rule depends on one of those, the fact shows the rule and the student judges.
+import { campusesIn, type Campus } from "./campuses";
 import { byWhen, comingDates } from "./facts";
 import type { Fact, FACT_FIELDS, FACT_SPONSORS, FACT_STAGES, FACT_TOPICS, FACT_YEARS } from "./schemas";
 
@@ -12,10 +13,12 @@ export interface Answers {
   field?: (typeof FACT_FIELDS)[number];
   sponsor?: (typeof FACT_SPONSORS)[number];
   state?: string;
+  /** One of the campuses we have read in that state. */
+  campus?: Campus;
 }
 
 /** What the browser needs of a fact to sort it. */
-export type Sortable = Pick<Fact, "slug" | "title" | "topic" | "also" | "answer" | "for" | "dates" | "rolling" | "rank">;
+export type Sortable = Pick<Fact, "slug" | "title" | "topic" | "campus" | "also" | "answer" | "for" | "dates" | "rolling" | "rank">;
 
 export type Mismatch = "stage" | "year" | "field" | "sponsor" | "state";
 
@@ -43,6 +46,8 @@ export interface StudentList<F extends Sortable = Sortable> {
   askOffice: boolean;
   /** With a date to come, soonest first. */
   coming: F[];
+  /** What is different at the student's own campus, for this wish. */
+  atCampus: F[];
   /** No date: all year, or its next round isn't known. */
   anyTime: F[];
   /** Closed to all of us, or not for this student. The fact's `who` is the reason. */
@@ -66,7 +71,7 @@ const inTheUs = (stage: Answers["stage"]) => stage !== "malaysia";
 export function buildList<F extends Sortable>(facts: F[], answers: Answers, today: string): StudentList<F> {
   const { after, stage, sponsor } = answers;
   const wanted = facts.filter((f) => {
-    if (after === undefined || f.topic === "worry") return false;
+    if (after === undefined || f.topic === "worry" || (f.campus && f.campus !== answers.campus)) return false;
     if (after === "closing") return f.answer !== "no" && comingDates(f, today).length > 0;
     return f.topic === after || f.also.includes(after);
   });
@@ -74,6 +79,7 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
   const first = facts.filter((f) => f.slug === rule);
 
   const coming: F[] = [];
+  const atCampus: F[] = [];
   const anyTime: F[] = [];
   const notForYou: F[] = [];
   for (const f of wanted) {
@@ -85,7 +91,8 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
     if (f.for.sponsor && !sponsor && after !== "sponsor") continue;
     if (why || f.answer === "no") {
       if (after !== "closing") notForYou.push(f);
-    } else if (comingDates(f, today).length > 0) coming.push(f);
+    } else if (f.campus) atCampus.push(f);
+    else if (comingDates(f, today).length > 0) coming.push(f);
     else anyTime.push(f);
   }
   const sorted = (list: F[]) => list.sort((a, b) => byWhen(today)(a as unknown as Fact, b as unknown as Fact));
@@ -97,19 +104,20 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
     askSponsor: ask,
     askOffice: after === "summer" && inTheUs(stage) && stage !== "graduated",
     coming: sorted(coming),
+    atCampus: sorted(atCampus).sort(settled),
     anyTime: sorted(anyTime).sort(settled),
     notForYou: sorted(notForYou).sort(closedFirst),
-    nothing: after !== undefined && coming.length + anyTime.length === 0,
+    nothing: after !== undefined && coming.length + atCampus.length + anyTime.length === 0,
   };
 }
 
-export type Question = "stage" | "year" | "field" | "sponsor" | "state";
+export type Question = "stage" | "year" | "field" | "sponsor" | "state" | "campus";
 
 /** The questions that can change this list, in the order they are asked. The others aren't asked at all. */
-export function questionsFor(facts: Pick<Fact, "topic" | "also" | "for" | "answer">[], answers: Pick<Answers, "after" | "stage">): Question[] {
-  const { after, stage } = answers;
+export function questionsFor(facts: Pick<Fact, "topic" | "campus" | "also" | "for" | "answer">[], answers: Pick<Answers, "after" | "stage" | "state">): Question[] {
+  const { after, stage, state } = answers;
   if (after === undefined) return [];
-  const about = facts.filter((f) => f.topic !== "worry" && (after === "closing" || f.topic === after || f.also.includes(after)));
+  const about = facts.filter((f) => f.topic !== "worry" && !f.campus && (after === "closing" || f.topic === after || f.also.includes(after)));
   // Once we know where they are, a fact for someone elsewhere asks nothing more.
   const asks = (key: "stage" | "year" | "field") => about.some((f) => f.answer !== "no" && f.for[key] !== undefined && (key === "stage" || mismatch(f, { stage }) === undefined));
   const pastDegree = stage === "graduate" || stage === "graduated";
@@ -121,6 +129,8 @@ export function questionsFor(facts: Pick<Fact, "topic" | "also" | "for" | "answe
     ...(after === "papers" ? [] : (["sponsor"] as const)),
     // The state decides which Malaysian office to call, whatever the wish.
     ...(stage === "malaysia" ? [] : (["state"] as const)),
+    // Nobody is asked for a campus we haven't read, nor someone who studies at none of these universities.
+    ...(stage === "malaysia" || stage === "community_college" || campusesIn(state).length === 0 ? [] : (["campus"] as const)),
   ];
 }
 

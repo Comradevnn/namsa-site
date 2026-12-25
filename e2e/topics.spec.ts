@@ -35,6 +35,33 @@ for (const t of topics) {
   }
 }
 
+test("campus/ gives each university its own section, reached from its name", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto(BASE + "campus/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("On your campus");
+  const ids = await page.locator(".reading h2[id]").evaluateAll((all) => all.map((h) => h.id));
+  expect(ids).toEqual(["harvard", "iowa-state", "ohio-state", "purdue", "uc-berkeley", "ucla"]);
+  for (const id of ids) await expect(page.locator(`#${id} ~ .facts`).first().locator(`[id^="f-${id}-"]`).first()).toBeVisible();
+  await page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Purdue" }).click();
+  await expect(page.locator("#purdue")).toBeInViewport();
+  // On a phone the contents are folded away, so the names stand in the text too.
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto(BASE + "campus/");
+  await page.locator(".reading p").getByRole("link", { name: "UCLA" }).click();
+  await expect(page.locator("#ucla")).toBeInViewport();
+});
+
+for (const width of [1440, 1280, 1024, 768, 375]) {
+  test(`campus/ fits and is accessible at ${width}`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto(BASE + "campus/");
+    await page.locator(".fact details").evaluateAll((all) => all.forEach((d) => ((d as HTMLDetailsElement).open = true)));
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    const bad = (await new AxeBuilder({ page }).analyze()).violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+    expect(bad).toEqual([]);
+  });
+}
+
 test("a fact with a date to come shows it with a hint", async ({ page }) => {
   await page.goto(BASE + "pathways/summer/");
   const dates = page.locator(".fact .date");

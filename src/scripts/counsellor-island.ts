@@ -1,6 +1,7 @@
 // The counsellor's page: reads the answers, sorts the facts by the rules in lib/counsellor.ts and puts the page's own
 // rendered facts in place. The answers live only in the address after "#", which a browser never sends. Nothing is
 // fetched or stored, and no HTML is built from text.
+import { CAMPUSES } from "../lib/campuses";
 import { buildList, officeFor, questionsFor, type Answers } from "../lib/counsellor";
 import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, writeAnswers, type ListFact } from "../lib/counsellor-page";
 import { formatDate, localDay, relativeDays } from "../lib/dates";
@@ -26,7 +27,8 @@ function start(root: HTMLElement) {
   const dayNow = () => (localDay() > root.dataset.today! ? localDay() : root.dataset.today!);
   let today = dayNow();
   let answers: Answers = {};
-  let coming: ListFact[] = [];
+  /** What "Add the dates to my calendar" adds. */
+  let dated: ListFact[] = [];
 
   // One node per fact, kept while the page is open, so quotes a student opened stay open.
   let nodes = new Map<string, { li: HTMLElement; when: HTMLElement }>();
@@ -121,6 +123,7 @@ function start(root: HTMLElement) {
       if (field instanceof RadioNodeList) for (const radio of field as unknown as Iterable<HTMLInputElement>) radio.checked = radio.value === (answers[key] ?? "");
       else (field as HTMLSelectElement).value = answers[key] ?? "";
     }
+    for (const pill of form.querySelectorAll<HTMLElement>("[data-in]")) pill.hidden = pill.dataset.in !== answers.state;
     narrow.hidden = asked.length === 0;
     el("narrow-count").textContent = `: ${asked.filter((key) => answers[key]).length} of ${asked.length} answered`;
   }
@@ -131,17 +134,17 @@ function start(root: HTMLElement) {
       nodes = new Map();
     }
     const list = buildList(facts, answers, today);
-    const { first, notForYou } = list;
+    const { first, coming, atCampus, notForYou } = list;
     const started = answers.after !== undefined;
-    coming = list.coming;
+    dated = [...coming, ...atCampus.filter((f) => comingDates(f, today).length > 0)];
     showQuestions();
 
     el("start").hidden = started;
     el("list-count").textContent = started ? countText(list) : "";
     el("print-answers").textContent = answersInWords(answers);
     el("actions").hidden = !started;
-    el("do-print").hidden = first.length + coming.length + list.anyTime.length + notForYou.length === 0;
-    el("do-calendar").hidden = coming.length === 0;
+    el("do-print").hidden = first.length + coming.length + atCampus.length + list.anyTime.length + notForYou.length === 0;
+    el("do-calendar").hidden = dated.length === 0;
 
     const askOffice = el("ask-office");
     askOffice.hidden = !list.askOffice;
@@ -158,11 +161,20 @@ function start(root: HTMLElement) {
 
     fill(linesOf("s-coming"), coming);
     el("s-coming").hidden = coming.length === 0;
+    fill(linesOf("s-campus"), atCampus);
+    const { campus } = answers;
+    el("s-campus").hidden = campus === undefined;
+    if (campus) {
+      for (const name of document.querySelectorAll("[data-campus-name]")) name.textContent = CAMPUSES[campus].name;
+      const link = el<HTMLAnchorElement>("campus-link");
+      link.hash = campus;
+      link.dataset.address = link.dataset.address!.replace(/#.*|$/, `#${campus}`); // as it reads on paper
+    }
     fill(linesOf("s-any"), list.anyTime);
     el("s-any").hidden = list.anyTime.length === 0;
     // Someone after their passport needs the offices before next spring's tax forms.
-    if (papers) el("s-any").after(el("s-coming"));
-    else el("s-coming").after(el("s-any"));
+    const order = papers ? ["s-campus", "s-any", "s-coming"] : ["s-coming", "s-campus", "s-any"];
+    el("nothing").after(...order.map((id) => el(id)));
 
     const rest = notForYou.slice(NOT_SHOWN);
     linesOf("s-not").replaceChildren(...notForYou.slice(0, NOT_SHOWN).map(notFor));
@@ -199,9 +211,11 @@ function start(root: HTMLElement) {
     show();
   }
 
-  form.addEventListener("change", () => {
+  form.addEventListener("change", (e) => {
     const given = [...new FormData(form)].map(([key, value]) => [key, String(value)]);
     change(readAnswers(new URLSearchParams(given).toString()));
+    // The question about the campus comes up under the state, often below the edge of the column.
+    if ((e.target as HTMLElement).id === "q-state") form.querySelector('[data-question="campus"]')!.scrollIntoView({ block: "nearest" });
   });
   form.addEventListener("submit", (e) => e.preventDefault());
   window.addEventListener("popstate", fromAddress);
@@ -221,7 +235,7 @@ function start(root: HTMLElement) {
   openForPrint(root);
 
   el("do-calendar").addEventListener("click", () => {
-    const url = URL.createObjectURL(new Blob([buildListCalendar(coming, today)], { type: "text/calendar;charset=utf-8" }));
+    const url = URL.createObjectURL(new Blob([buildListCalendar(dated, today)], { type: "text/calendar;charset=utf-8" }));
     const link = document.createElement("a");
     link.href = url;
     link.download = "my-namsa-dates.ics";

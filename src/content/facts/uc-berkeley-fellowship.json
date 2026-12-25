@@ -1,0 +1,48 @@
+{
+  "slug": "uc-berkeley-fellowship",
+  "title": "Southeast Asia fellowships for graduate students",
+  "org": "Berkeley, Center for Southeast Asia Studies",
+  "topic": "money",
+  "campus": "uc-berkeley",
+  "answer": "ask",
+  "who": "Graduate students who go on at Berkeley. The page names no citizenship rule, so ask",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The Center for Southeast Asia Studies is committed to offering financial assistance to continuing UC Berkeley graduate students.",
+      "lang": "en",
+      "url": "https://ieas.berkeley.edu/centers/center-southeast-asia-studies-cseas/fellowships-grants",
+      "source": "Berkeley, Center for Southeast Asia Studies"
+    },
+    {
+      "quote": "CSEAS will accept applications for academic purposes including pre-dissertation research, dissertation research, dissertation writing, and summer language study.",
+      "lang": "en",
+      "url": "https://ieas.berkeley.edu/centers/center-southeast-asia-studies-cseas/fellowships-grants",
+      "source": "Berkeley, Center for Southeast Asia Studies"
+    }
+  ],
+  "gives": "Usually US$1,500 to US$3,500, at most US$6,000",
+  "needs": [
+    "Two letters of recommendation",
+    "A research proposal and a budget"
+  ],
+  "dates": [
+    {
+      "label": "Closes",
+      "date": "2027-04-01",
+      "quote": "All application materials must be saved as a PDF and submitted on or before April 1, 2027.",
+      "url": "https://ieas.berkeley.edu/centers/center-southeast-asia-studies-cseas/fellowships-grants"
+    }
+  ],
+  "first": "Ask two professors for a letter.",
+  "ask": [
+    "Berkeley, Center for Southeast Asia Studies"
+  ],
+  "rank": 10,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

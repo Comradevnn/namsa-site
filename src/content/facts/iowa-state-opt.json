@@ -1,0 +1,41 @@
+{
+  "slug": "iowa-state-opt",
+  "title": "OPT at Iowa State: a test first, and 45 days, not 60",
+  "org": "Iowa State International Students and Scholars",
+  "topic": "work",
+  "campus": "iowa-state",
+  "answer": "yes",
+  "who": "Students finishing a degree",
+  "says": [
+    {
+      "quote": "Students can request their OPT Recommendation I-20 up to 100 days prior to their program completion date but no later than 45 days following the date all degree requirements are completed to allow time for ISSO processing.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/students/f-1-students/optional-practical-training",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "A score of 100% is required in order to continue with the OPT application process.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/students/f-1-students/optional-practical-training",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "ISSO can take up to 10 working days to process the OPT Recommendation I-20 request.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/students/f-1-students/optional-practical-training",
+      "source": "Iowa State International Students and Scholars"
+    }
+  ],
+  "gives": "The I-20 you need for OPT, up to 10 working days after your adviser has answered",
+  "needs": [
+    "Its online workshop, with every answer right",
+    "Your academic adviser's part of the form"
+  ],
+  "first": "Ask up to 100 days before you finish.",
+  "ask": [
+    "Your International Student Advisor"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

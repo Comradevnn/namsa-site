@@ -1,0 +1,49 @@
+{
+  "slug": "ucla-emergency-loan",
+  "title": "Short of money: the crisis team (ECRT)",
+  "org": "UCLA Economic Crisis Response Team",
+  "topic": "money",
+  "campus": "ucla",
+  "answer": "ask",
+  "who": "Enrolled students. The aid office says F-1 students may get short-term loans; ask about its grants and meals",
+  "says": [
+    {
+      "quote": "ECRT provides emergency short-term loans and financial crisis support for enrolled university students facing urgent basic needs or housing instability",
+      "lang": "en",
+      "url": "https://studentincrisis.ucla.edu/emergency-short-term-loans",
+      "source": "UCLA, emergency loans"
+    },
+    {
+      "quote": "International Students may be eligible for Scholarships, Private Loans and Short-Term Loans.",
+      "lang": "en",
+      "url": "https://financialaid.ucla.edu/how-aid-works/apply-for-aid",
+      "source": "UCLA Financial Aid"
+    },
+    {
+      "quote": "Due to a high volume of inquires and limited staff capacity, ECRT turnaround time for any inquiry is now 4-5 business days until further notice.",
+      "lang": "en",
+      "url": "https://studentincrisis.ucla.edu/economic-crisis-response",
+      "source": "UCLA Economic Crisis Response Team"
+    },
+    {
+      "quote": "ECRT is CLOSED for Winter Holiday Curtailment from Wednesday December 23, 2026 through Sunday January 3, 2027.",
+      "lang": "en",
+      "url": "https://studentincrisis.ucla.edu/economic-crisis-response",
+      "source": "UCLA Economic Crisis Response Team"
+    }
+  ],
+  "gives": "A loan to pay back, maybe meals or a grant. An answer takes 4 to 5 working days, and the office is closed until January 3, 2027",
+  "needs": [
+    "No other short-term loan still open",
+    "Student services fees paid",
+    "Other help tried first"
+  ],
+  "first": "Ask Financial Aid, then send the team's self-assessment form.",
+  "ask": [
+    "The Economic Crisis Response Team",
+    "UCLA Dashew Center"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

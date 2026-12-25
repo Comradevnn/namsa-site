@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { CAMPUS_IDS } from "./campuses";
 import { messageProblems } from "./worry-messages";
 
 export const PILLARS = ["transfer", "summer", "term_abroad"] as const;
@@ -185,8 +186,13 @@ export const factSchema = z
     slug: z.string().min(1),
     title: z.string().min(1).max(90),
     org: z.string().min(1),
-    /** The wish it answers in the counsellor. "worry" is no wish: such a fact stands only on worry pages. */
-    topic: z.enum([...FACT_TOPICS, "worry"]),
+    /**
+     * The wish it answers in the counsellor. Two are no wish: "worry" stands only on worry pages, and "campus" (food,
+     * prayer rooms, winter housing) only in its campus's section.
+     */
+    topic: z.enum([...FACT_TOPICS, "worry", "campus"]),
+    /** Only at this campus, so it never enters a general list, a feed or "Closing next". */
+    campus: z.enum(CAMPUS_IDS).optional(),
     /** Other wishes it also answers. */
     also: z.array(z.enum(FACT_TOPICS)).default([]),
     /** yes: the page says someone like us may. ask: the page doesn't settle it. no: not for us, and `who` says why. */
@@ -229,9 +235,11 @@ export const factSchema = z
       if (s.lang === "ms" && !s.english) ctx.addIssue({ code: "custom", path: ["says", i, "english"], message: "a Malay quote needs a short English gloss" });
       if (!s.url.startsWith("https:")) ctx.addIssue({ code: "custom", path: ["says", i, "url"], message: "an https address is required" });
     });
-    if (f.topic === "worry") {
-      if (f.also.length > 0) ctx.addIssue({ code: "custom", path: ["also"], message: "a worry fact answers no wish" });
+    if (f.topic === "worry" || f.topic === "campus") {
+      if (f.also.length > 0) ctx.addIssue({ code: "custom", path: ["also"], message: `a ${f.topic} fact answers no wish` });
     } else if (f.also.includes(f.topic)) ctx.addIssue({ code: "custom", path: ["also"], message: "repeats the topic" });
+    if (f.topic === "campus" && !f.campus) ctx.addIssue({ code: "custom", path: ["campus"], message: "name the campus" });
+    if (f.topic === "worry" && f.campus) ctx.addIssue({ code: "custom", path: ["campus"], message: "a worry fact is for every campus" });
   });
 export type Fact = z.infer<typeof factSchema>;
 

@@ -1,0 +1,30 @@
+{
+  "slug": "harvard-extension",
+  "title": "The Extension School gives no F-1 visa",
+  "org": "Harvard Extension School",
+  "topic": "campus",
+  "campus": "harvard",
+  "answer": "yes",
+  "who": "Extension School students who want to study on campus",
+  "says": [
+    {
+      "quote": "Harvard Extension School is a part-time school and does not sponsor F-1 student visas or issue the Form I-20.",
+      "lang": "en",
+      "url": "https://extension.harvard.edu/registration-admissions/international-student-registration-admissions/",
+      "source": "Harvard Extension School"
+    },
+    {
+      "quote": "To study full-time on campus on an F-1 visa, you enroll through Harvard Summer School in a summer session, not Harvard Extension School in a fall or spring term.",
+      "lang": "en",
+      "url": "https://extension.harvard.edu/registration-admissions/international-student-registration-admissions/",
+      "source": "Harvard Extension School"
+    }
+  ],
+  "gives": "On F-1 you can come for a summer only: full-time at Harvard Summer School, with its I-20",
+  "ask": [
+    "Harvard Summer School"
+  ],
+  "rank": 19,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

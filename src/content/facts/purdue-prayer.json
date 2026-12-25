@@ -1,0 +1,24 @@
+{
+  "slug": "purdue-prayer",
+  "title": "Prayer room in Stewart Center",
+  "org": "Purdue Memorial Union",
+  "topic": "campus",
+  "campus": "purdue",
+  "answer": "ask",
+  "who": "Students and staff",
+  "says": [
+    {
+      "quote": "The space, located in Stewart Center, Room 213, accommodates students, faculty and staff who wish to participate in prayer, reflection and meditation activities that promote mental health on campus.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/newsroom/archive/purduetoday/releases/2020/Q4/new-interfaith-prayer-and-meditation-room-open-within-stewart-center.html",
+      "source": "Purdue Today, 2020"
+    }
+  ],
+  "gives": "Room 213, no booking, with a shelf for mats. Purdue wrote this in 2020: check that it is still there",
+  "ask": [
+    "The Union's front desk"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

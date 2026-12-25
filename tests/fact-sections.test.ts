@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import FactList from "../src/components/FactList.astro";
+import { CAMPUS_IDS } from "../src/lib/campuses";
 import { closingNext } from "../src/lib/closing-next";
 import { factHomes, factsOn, splitFacts } from "../src/lib/fact-sections";
 import { renderBody, renderMarkdown } from "../src/lib/markdown-sections";
@@ -113,6 +114,22 @@ describe("the pages", () => {
     expect(new Set(onTopics).size).toBe(onTopics.length);
     const worries = read("src/content/facts").map(([, t]) => JSON.parse(t) as Fact).filter((f) => f.topic === "worry").map((f) => f.slug);
     expect(onTopics.filter((slug) => worries.includes(slug))).toEqual([]);
+  });
+  it("give every campus we have read its own section, with its own facts and no others", () => {
+    const facts = read("src/content/facts").map(([, t]) => JSON.parse(t) as Fact);
+    const [, ...sections] = readFileSync("src/content/pages/topics/campus.md", "utf8").split(/^## /m);
+    expect(sections.map((s) => /\{#([\w-]+)\}/.exec(s)?.[1])).toEqual([...CAMPUS_IDS]);
+    for (const section of sections) {
+      const id = /\{#([\w-]+)\}/.exec(section)![1];
+      const own = facts.filter((f) => f.campus === id).map((f) => f.slug);
+      expect(own.length, id).toBeGreaterThan(3);
+      expect(own.length, id).toBeLessThanOrEqual(10); // only what is different there
+      expect(factsOn(splitFacts(section, "campus.md", published)).sort(), id).toEqual(own.sort());
+    }
+    // What is said of one campus stands under its name and nowhere else.
+    const campus = new Set(facts.filter((f) => f.campus).map((f) => f.slug));
+    const others = ["pathways", "topics", "worries"].flatMap((d) => read(`src/content/pages/${d}`)).filter(([f]) => f !== "campus.md");
+    expect(others.flatMap(([f, text]) => factsOn(splitFacts(text, f, published))).filter((slug) => campus.has(slug))).toEqual([]);
   });
 });
 

@@ -41,6 +41,7 @@ async function expectList(page: Page, answers: Answers) {
   const of = (items: Fact[]) => items.map((f) => f.slug);
   expect(await slugs(page, "s-first")).toEqual(of(list.first));
   expect(await slugs(page, "s-coming")).toEqual(of(list.coming));
+  expect(await slugs(page, "s-campus")).toEqual(of(list.atCampus));
   expect(await slugs(page, "s-any")).toEqual(of(list.anyTime));
   await expect(page.locator("#s-not li")).toHaveCount(list.notForYou.length);
   await expect(page.locator("#s-not > .lines > li")).toHaveCount(Math.min(5, list.notForYou.length));
@@ -211,7 +212,7 @@ test("no passport left: the emergency line first, then the offices, and tax form
   expect(await page.locator("#sections > section:visible").evaluateAll((all) => all.map((s) => s.id))).toEqual(["s-any", "s-coming", "s-not", "s-ask"]);
   await page.getByRole("group", { name: "What are you after?" }).locator("label", { hasText: "Work" }).click();
   await expect(page.locator("#urgent")).toBeHidden();
-  expect(await page.locator("#s-coming + #s-any").count()).toBe(1);
+  expect(await page.locator("#s-coming + #s-campus + #s-any").count()).toBe(1);
 });
 
 test("a question about someone's own status goes to a person, not to the list", async ({ page }) => {
@@ -260,6 +261,38 @@ test("dates follow the visitor's own day, long after the page was built", async 
   await expect(ies.locator("time")).toHaveCount(0);
 });
 
+test("a campus: asked only where we have read one, its own lines, and the way to all of them", async ({ page }) => {
+  await page.goto(`${URL_}#after=money&stage=university&year=third&sponsor=self`);
+  // On a phone the questions are folded into one line.
+  if (!(await page.locator("#narrow").evaluate((d: HTMLDetailsElement) => d.open))) await page.locator("#narrow > summary").click();
+  const which = page.getByRole("group", { name: "Do you study at one of these?" });
+  await expect(which).toBeHidden();
+  await page.getByLabel("Which US state do you live in?").selectOption("TX");
+  await expect(which).toBeHidden();
+  await page.getByLabel("Which US state do you live in?").selectOption("CA");
+  await expect(which.locator("label:visible")).toHaveText([/Skip/, /UC Berkeley/, /UCLA/]);
+  await expect(page.locator("#s-campus")).toBeHidden();
+  await page.getByLabel("Which US state do you live in?").selectOption("OH");
+  await expect(which.locator("label", { hasText: "Ohio State" })).toBeInViewport();
+  await which.locator("label", { hasText: "Ohio State" }).click();
+  expect(new URL(page.url()).hash).toContain("campus=ohio-state");
+  const own = page.locator("#s-campus");
+  await expect(own.getByRole("heading", { level: 2 })).toHaveText("At Ohio State");
+  await expectList(page, { after: "money", stage: "university", year: "third", sponsor: "self", state: "OH", campus: "ohio-state" });
+  await expect(own.locator("#f-ohio-state-grant")).toBeVisible();
+  const all = own.getByRole("link", { name: "All we found at Ohio State" });
+  await expect(all).toHaveAttribute("href", /\/namsa-site\/resources\/campus\/#ohio-state$/);
+  await expect(all).toHaveAttribute("data-address", /\/resources\/campus\/#ohio-state$/);
+  // Another state: the campus is no longer an answer.
+  await page.getByLabel("Which US state do you live in?").selectOption("MA");
+  await expect(own).toBeHidden();
+  expect(new URL(page.url()).hash).not.toContain("campus");
+  await page.goBack();
+  await expect(own).toBeVisible();
+  await all.click();
+  await expect(page.locator("#ohio-state")).toBeInViewport();
+});
+
 test("the calendar file holds the dates the list shows", async ({ page }) => {
   await page.goto(`${URL_}#after=closing`);
   const shown = await page.locator("#s-coming time").count();
@@ -296,7 +329,7 @@ test.describe("without JavaScript", () => {
     const words = page.locator(".no-script p");
     await expect(words).toBeVisible();
     await expect(words).toHaveText("This list needs JavaScript. The same facts are on these pages:");
-    await expect(page.locator(".no-script a")).toHaveCount(6);
+    await expect(page.locator(".no-script a")).toHaveCount(7);
     await expect(page.locator(".no-script a").first()).toHaveAttribute("href", /^\/namsa-site\/resources\//);
     await expect(page.locator("form#questions")).toBeHidden();
   });

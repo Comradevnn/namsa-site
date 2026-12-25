@@ -1,0 +1,34 @@
+{
+  "slug": "purdue-opt",
+  "title": "OPT at Purdue: ask for the I-20 early",
+  "org": "Purdue International Students and Scholars",
+  "topic": "work",
+  "campus": "purdue",
+  "answer": "yes",
+  "who": "Students finishing a degree",
+  "says": [
+    {
+      "quote": "The priority deadline for ISS submission to request an OPT I-20 is 21 days before the end of your 60-day grace period.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/employment/opt.html",
+      "source": "Purdue International Students and Scholars"
+    },
+    {
+      "quote": "ISS processing time may take up to 14 calendar days from the date we receive all required e-forms and documents (including submission of the final eform by your academic contact).",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/employment/opt.html",
+      "source": "Purdue International Students and Scholars"
+    }
+  ],
+  "gives": "The I-20 you need for OPT, up to 14 days after your department has done its part",
+  "needs": [
+    "Your department fills in a part, so tell it early"
+  ],
+  "first": "Ask before you finish. The last day is 21 days before your 60-day grace period ends.",
+  "ask": [
+    "Purdue International Students and Scholars"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

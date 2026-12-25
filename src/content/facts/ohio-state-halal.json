@@ -1,0 +1,27 @@
+{
+  "slug": "ohio-state-halal",
+  "title": "Halal food at five dining places",
+  "org": "Ohio State Dining",
+  "topic": "campus",
+  "campus": "ohio-state",
+  "answer": "yes",
+  "who": "Anyone who eats on campus",
+  "says": [
+    {
+      "quote": "Fried Chicken Tenders at EVO/breakfast Station (breakfast, lunch, and dinner)",
+      "lang": "en",
+      "url": "https://dining.osu.edu/nutrition-wellness/halal-and-kosher-options",
+      "source": "Ohio State Dining, under \"Halal Options\""
+    },
+    {
+      "quote": "Burgers and Chicken Breasts (on request)",
+      "lang": "en",
+      "url": "https://dining.osu.edu/nutrition-wellness/halal-and-kosher-options",
+      "source": "Ohio State Dining, under \"Halal Options\""
+    }
+  ],
+  "gives": "Traditions at Scott has most. Also Union Market, Curl Market, Marketplace on Neil, and Traditions at Kennedy, where you ask for the halal burger or chicken",
+  "rank": 22,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

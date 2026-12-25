@@ -1,0 +1,62 @@
+{
+  "slug": "ohio-state-grant",
+  "title": "International Student Grant",
+  "org": "Ohio State International Affairs",
+  "topic": "money",
+  "campus": "ohio-state",
+  "answer": "yes",
+  "who": "F-1 students past their first year who are close to graduating, or hit by an emergency. General need alone isn't enough",
+  "for": {
+    "year": [
+      "second",
+      "third",
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The Office of International Affairs offers small monetary grants each semester to international students at The Ohio State University.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/grants-and-scholarships/international-student-grant",
+      "source": "Ohio State International Affairs"
+    },
+    {
+      "quote": "If the student is not within two semesters of graduation, they must have a compelling, unforeseen emergency.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/grants-and-scholarships/international-student-grant",
+      "source": "Ohio State International Affairs"
+    },
+    {
+      "quote": "Not be in their first academic year",
+      "lang": "en",
+      "url": "https://oia.osu.edu/grants-and-scholarships/international-student-grant",
+      "source": "Ohio State International Affairs"
+    },
+    {
+      "quote": "Only one grant will be awarded per degree level.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/grants-and-scholarships/international-student-grant",
+      "source": "Ohio State International Affairs"
+    }
+  ],
+  "gives": "A small grant, once in each degree. Requests over US$5,000 aren't read",
+  "needs": [
+    "GPA 2.5, or 3.0 for graduate students",
+    "Proof of need, and that you tried other ways first"
+  ],
+  "dates": [
+    {
+      "label": "Applications are read again",
+      "date": "2027-01-06",
+      "quote": "Due to the holiday and university academic recess, applications will not be reviewed until January 6, 2027.",
+      "url": "https://oia.osu.edu/grants-and-scholarships/international-student-grant"
+    }
+  ],
+  "nextRound": "Every semester.",
+  "ask": [
+    "Ohio State International Affairs"
+  ],
+  "rank": 8,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

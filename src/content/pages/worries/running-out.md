@@ -47,5 +47,5 @@ Has something at home changed, or is next term's bill the problem? See [when the
 
 ## What we don't know
 
-- What your own campus has. It takes one search, or one email.
+- What your own campus has, unless it is one of [the six we have read](/resources/campus/). It takes one search, or one email.
 - Whether a certain kind of aid can matter for a later visa. Ask your international office before you apply.

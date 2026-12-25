@@ -2,11 +2,13 @@
 // The counsellor's questions: radio pills, each with "Skip" chosen at the start, except the first. The script shows only
 // the ones that can change the list. Under 1024px all but the first fold into one line, so the list stays near.
 import Icon from "./Icon.astro";
+import { CAMPUS_IDS, CAMPUSES } from "../lib/campuses";
 import { QUESTIONS } from "../lib/counsellor-page";
 
 const [first, ...others] = QUESTIONS;
-const byRadio = others.filter((q) => q.key !== "state");
+const byRadio = others.filter((q) => q.key !== "state" && q.key !== "campus");
 const state = others.find((q) => q.key === "state")!;
+const campus = others.find((q) => q.key === "campus")!;
 ---
 
 <form id="questions" class="questions" aria-label="Questions for your list" autocomplete="off" data-pagefind-ignore>
@@ -46,6 +48,24 @@ const state = others.find((q) => q.key === "state")!;
           {Object.entries(state.options).map(([value, text]) => <option value={value}>{text}</option>)}
         </select>
       </div>
+      {/* Asked only in a state where we have read a campus; the script leaves that state's names. */}
+      <fieldset data-question={campus.key} hidden>
+        <legend>{campus.ask}</legend>
+        <div class="pills">
+          <label class="pill">
+            <input class="visually-hidden" type="radio" name={campus.key} value="" checked />
+            <Icon name="check" size={16} />
+            Skip
+          </label>
+          {CAMPUS_IDS.map((id) => (
+            <label class="pill" data-in={CAMPUSES[id].state}>
+              <input class="visually-hidden" type="radio" name={campus.key} value={id} />
+              <Icon name="check" size={16} />
+              {CAMPUSES[id].name}
+            </label>
+          ))}
+        </div>
+      </fieldset>
     </div>
   </details>
 </form>

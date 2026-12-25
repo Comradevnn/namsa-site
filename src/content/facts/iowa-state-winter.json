@@ -1,0 +1,28 @@
+{
+  "slug": "iowa-state-winter",
+  "title": "The halls stay open in winter, the kitchens don't",
+  "org": "Iowa State Department of Residence",
+  "topic": "campus",
+  "campus": "iowa-state",
+  "answer": "yes",
+  "who": "Students in the residence halls and apartments",
+  "says": [
+    {
+      "quote": "The residence halls and apartments are open, and staff are available 24/7.",
+      "lang": "en",
+      "url": "https://www.housing.iastate.edu/guide/breaks/",
+      "source": "Iowa State, winter break"
+    },
+    {
+      "quote": "Most dining options close Friday, Dec. 18, sometime in the afternoon or evening and remain closed for the break.",
+      "lang": "en",
+      "url": "https://www.housing.iastate.edu/guide/breaks/",
+      "source": "Iowa State, winter break"
+    }
+  ],
+  "gives": "Your room until classes start on January 19, 2027. Outside doors are locked, so carry your ISUCard",
+  "first": "Buy food before the break.",
+  "rank": 21,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

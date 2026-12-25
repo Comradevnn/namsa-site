@@ -1,0 +1,31 @@
+{
+  "slug": "uc-berkeley-tax",
+  "title": "Free tax software, if you had US income in 2026",
+  "org": "Berkeley International Office",
+  "topic": "papers",
+  "campus": "uc-berkeley",
+  "answer": "yes",
+  "who": "F-1 students who worked on campus, on CPT or on OPT in 2026, or had a taxed scholarship (Form 1042-S)",
+  "says": [
+    {
+      "quote": "To assist international students and scholars with tax concerns, Berkeley International Office is sponsoring free access to GLACIER Tax Prep (GTP), an online federal income tax filing program designed exclusively for international students, scholars, teachers, researchers, trainees and their dependents who are nonresident aliens for tax purposes in the U.S.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/taxes/tax-prep",
+      "source": "Berkeley International Office"
+    },
+    {
+      "quote": "F-1 students with Curricular Practical Training (CPT) authorization in 2026",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/taxes/tax-prep",
+      "source": "Berkeley International Office"
+    }
+  ],
+  "gives": "GLACIER Tax Prep, for the federal return only",
+  "nextRound": "The link comes in the middle of February 2027.",
+  "ask": [
+    "Berkeley International Office"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

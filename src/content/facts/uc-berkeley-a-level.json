@@ -1,0 +1,46 @@
+{
+  "slug": "uc-berkeley-a-level",
+  "title": "A-Levels count with an A, B or C",
+  "org": "Berkeley College of Engineering",
+  "topic": "campus",
+  "campus": "uc-berkeley",
+  "answer": "yes",
+  "who": "Students with GCE or Singapore-Cambridge A-Levels. STPM and UEC aren't named",
+  "says": [
+    {
+      "quote": "UC grants credit for GCE and Singapore-Cambridge Advanced Level exams on which a student earns a grade of A, B or C.",
+      "lang": "en",
+      "url": "https://engineering.berkeley.edu/students/undergraduate-guide/exams/",
+      "source": "Berkeley College of Engineering"
+    },
+    {
+      "quote": "UC does not grant credit for any of the following A-Level exams: exams that are not designated as GCE, International A-Level exams, or other country-specific A-Level exams (except Singapore-Cambridge).",
+      "lang": "en",
+      "url": "https://engineering.berkeley.edu/students/undergraduate-guide/exams/",
+      "source": "Berkeley College of Engineering"
+    },
+    {
+      "quote": "Credits are awarded for official, final exam scores received directly from the testing agency or other authorized organization.",
+      "lang": "en",
+      "url": "https://ceu.berkeley.edu/transfer-credit/examinations/",
+      "source": "Berkeley Central Evaluation Unit"
+    },
+    {
+      "quote": "A-Level credit will not be awarded if the test is taken after enrolling at UC Berkeley.",
+      "lang": "en",
+      "url": "https://engineering.berkeley.edu/students/undergraduate-guide/exams/",
+      "source": "Berkeley College of Engineering"
+    }
+  ],
+  "gives": "Units for each subject, in your first semester. Each major decides what they count for",
+  "needs": [
+    "The results, sent by the exam board"
+  ],
+  "first": "Does your certificate say International A-Level? Ask: the page can be read both ways.",
+  "ask": [
+    "Your college's advisers"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

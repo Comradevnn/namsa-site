@@ -1,0 +1,25 @@
+{
+  "slug": "purdue-food",
+  "title": "Free food with your Purdue ID",
+  "org": "ACE Campus Food Pantry",
+  "topic": "money",
+  "campus": "purdue",
+  "answer": "yes",
+  "who": "Students and staff in West Lafayette with a Purdue ID",
+  "says": [
+    {
+      "quote": "All you need is your Purdue ID!",
+      "lang": "en",
+      "url": "https://www.purdue.edu/studentsuccess/basicneeds/resources-wl.php",
+      "source": "Purdue, basic needs"
+    }
+  ],
+  "gives": "Food from the campus pantry",
+  "first": "Look up its opening hours: its own page didn't load for us.",
+  "ask": [
+    "Office of the Dean of Students"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

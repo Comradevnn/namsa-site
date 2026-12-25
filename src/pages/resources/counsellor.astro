@@ -12,8 +12,9 @@ import { withBase } from "../../lib/paths";
 import { splitPhones, telHref } from "../../lib/rehype-phones";
 
 const { facts: all, today, index, titles } = await loadLive();
-/** The facts for a worry answer no wish, so they stay on their own pages. */
-const facts = all.filter((f) => f.topic !== "worry");
+/** The facts for a worry, and a campus's food and prayer rooms, answer no wish, so they stay on their own pages. */
+const facts = all.filter((f) => f.topic !== "worry" && f.topic !== "campus");
+const campusPage = "/resources/campus/";
 const offices = facts.filter((f) => f.slug.startsWith("office-"));
 /** An internal link as it reads on paper. */
 const address = (href: string) => new URL(withBase(href), Astro.site).href;
@@ -99,6 +100,14 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
         <section id="s-coming" aria-labelledby="h-coming" hidden>
           <h2 id="h-coming">Coming up</h2>
           <ul class="lines" role="list"></ul>
+        </section>
+
+        <section id="s-campus" aria-labelledby="h-campus" hidden>
+          <h2 id="h-campus">At <span data-campus-name></span></h2>
+          <ul class="lines" role="list"></ul>
+          <p class="more">
+            <a id="campus-link" href={withBase(campusPage)} data-address={address(campusPage)}>All we found at <span data-campus-name></span></a>: food, prayer rooms, winter housing and more
+          </p>
         </section>
 
         <section id="s-any" aria-labelledby="h-any" hidden>
@@ -283,6 +292,9 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
     padding: 0;
     border-bottom: 1px solid var(--rule-strong);
     list-style: none;
+  }
+  .lines:empty {
+    display: none;
   }
   .note,
   .people li,

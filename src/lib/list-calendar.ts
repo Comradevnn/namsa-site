@@ -38,8 +38,8 @@ export function buildListCalendar(facts: CalendarFact[], today: string, now: Dat
 /**
  * The facts whose dates a feed carries: what someone like us can use, or has to ask about first. A fact whose program a
  * volunteer has approved is left out, because the feed already has that program's own events, and so is one that only
- * belongs to a worry.
+ * belongs to a worry or to one campus.
  */
 export function feedFacts(facts: Fact[], approved: ReadonlySet<string>, topic?: Fact["topic"]): Fact[] {
-  return facts.filter((f) => f.answer !== "no" && f.topic !== "worry" && !(f.program && approved.has(f.program)) && (topic === undefined || f.topic === topic));
+  return facts.filter((f) => f.answer !== "no" && f.topic !== "worry" && !f.campus && !(f.program && approved.has(f.program)) && (topic === undefined || f.topic === topic));
 }

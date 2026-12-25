@@ -1,6 +1,9 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { CAMPUS_IDS, CAMPUSES } from "../src/lib/campuses";
 import { buildList, mismatch, officeFor, questionsFor, type Answers } from "../src/lib/counsellor";
+import { closingNext } from "../src/lib/closing-next";
+import { feedFacts } from "../src/lib/list-calendar";
 import { FACT_FIELDS, FACT_SPONSORS, FACT_STAGES, FACT_TOPICS, FACT_YEARS, factSchema, US_STATES, type Fact } from "../src/lib/schemas";
 
 const dir = "src/content/facts/";
@@ -104,6 +107,56 @@ describe("the edges", () => {
   });
 });
 
+describe("a campus of their own", () => {
+  const at = (slug: string, more: Record<string, unknown> = {}): Fact =>
+    factSchema.parse({
+      ...{ slug, title: slug, org: "Org", topic: "money", answer: "yes", who: "Anyone there", readOn: today, status: "published" },
+      says: [{ quote: "International students may apply.", lang: "en", url: "https://example.org/", source: "Org" }],
+      ...more,
+    });
+  const soon = { dates: [{ label: "Closes", date: "2027-01-10", url: "https://example.org/" }] };
+  const made = [
+    at("general", soon),
+    at("here", { campus: "ucla" }),
+    at("here-soon", { campus: "ucla", ...soon }),
+    at("here-seniors", { campus: "ucla", for: { year: ["final"] } }),
+    at("here-food", { campus: "ucla", topic: "campus" }),
+    at("there", { campus: "uc-berkeley", ...soon }),
+  ];
+  const list = (answers: Answers) => buildList(made, { stage: "university", state: "CA", ...answers }, today);
+
+  it("shows its lines apart, by the wish, and no other campus's", () => {
+    const mine = list({ after: "money", campus: "ucla", year: "second" });
+    expect(slugs(mine.atCampus)).toEqual(["here-soon", "here"]);
+    expect(slugs(mine.coming)).toEqual(["general"]);
+    expect(slugs(mine.notForYou)).toEqual(["here-seniors"]);
+    expect(slugs(list({ after: "closing", campus: "ucla" }).atCampus)).toEqual(["here-soon"]);
+  });
+  it("is nowhere for a student who picked none", () => {
+    for (const after of [...FACT_TOPICS, "closing" as const]) {
+      const { first, coming, atCampus, anyTime, notForYou } = list({ after });
+      expect(slugs([...first, ...coming, ...atCampus, ...anyTime, ...notForYou]).filter((s) => s !== "general"), after).toEqual([]);
+    }
+  });
+  it("never reaches a feed or Closing next", () => {
+    expect(slugs(feedFacts(made, new Set()))).toEqual(["general"]);
+    const pages = new Map(made.map((f) => [f.slug, "/resources/campus/"]));
+    expect(closingNext(made, [], pages, today).map((i) => i.title)).toEqual(["general"]);
+  });
+  it("needs its name: a campus's own topic without one is refused, and a worry is for everybody", () => {
+    expect(() => at("x", { topic: "campus" })).toThrow(/name the campus/);
+    expect(() => at("x", { topic: "campus", campus: "ucla", also: ["money"] })).toThrow(/answers no wish/);
+    expect(() => at("x", { topic: "worry", campus: "ucla" })).toThrow(/every campus/);
+    expect(() => at("x", { campus: "hogwarts" })).toThrow();
+  });
+  it("has real states, and an id that can stand in an address", () => {
+    for (const id of CAMPUS_IDS) {
+      expect(US_STATES).toContain(CAMPUSES[id].state);
+      expect(id).toMatch(/^[a-z]+(-[a-z]+)*$/);
+    }
+  });
+});
+
 describe("the questions", () => {
   it("are only the ones that change the list", () => {
     expect(questionsFor(facts, {})).toEqual([]);
@@ -112,6 +165,13 @@ describe("the questions", () => {
     expect(questionsFor(facts, { after: "work", stage: "graduated" })).toContain("sponsor");
     expect(questionsFor(facts, { after: "money", stage: "graduate" })).not.toContain("year");
     expect(questionsFor(facts, { after: "transfer", stage: "malaysia" })).not.toContain("state");
+  });
+  it("ask for a campus only in a state where we have read one", () => {
+    const asked = (state: string | undefined, stage: Answers["stage"] = "university") => questionsFor(facts, { after: "money", stage, state: state! }).includes("campus");
+    for (const state of US_STATES) expect(asked(state), state).toBe(Object.values(CAMPUSES).some((c) => c.state === state));
+    expect(asked(undefined)).toBe(false);
+    expect(asked("CA", "malaysia")).toBe(false);
+    expect(asked("CA", "community_college")).toBe(false);
   });
   it("never go beyond six with the first one, and never ask about a person's status or money", () => {
     for (const after of [...FACT_TOPICS, "closing" as const]) expect(questionsFor(facts, { after }).length).toBeLessThanOrEqual(5);

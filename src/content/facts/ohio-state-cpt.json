@@ -1,0 +1,63 @@
+{
+  "slug": "ohio-state-cpt",
+  "title": "CPT at Ohio State: in term time only in Ohio",
+  "org": "Ohio State International Affairs",
+  "topic": "work",
+  "campus": "ohio-state",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "F-1 students after one full academic year, with a job offer",
+  "says": [
+    {
+      "quote": "CPT for a company not located in Ohio can only be approved when the employer confirms that the student will work fully remotely from Ohio.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/international-students/employment/curricular-practical-training",
+      "source": "Ohio State International Affairs"
+    },
+    {
+      "quote": "Otherwise, CPT outside Ohio will not be approved during autumn and spring semesters.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/international-students/employment/curricular-practical-training",
+      "source": "Ohio State International Affairs"
+    },
+    {
+      "quote": "Students may complete out-of-state CPT during the annual summer vacation term.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/international-students/employment/curricular-practical-training",
+      "source": "Ohio State International Affairs"
+    },
+    {
+      "quote": "You must apply at least five business days before your requested CPT start date, and you may only begin work on CPT after receiving your new Form I-20, showing the CPT authorization on page two.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/international-students/employment/curricular-practical-training",
+      "source": "Ohio State International Affairs"
+    },
+    {
+      "quote": "On November 17, a federal judge issued a preliminary injunction preventing the enforcement of the federal government’s Curricular Practical Training (CPT) guidance issued in August 2026.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/international-students/immigration-information/immigration-updates",
+      "source": "Ohio State International Affairs, updates"
+    },
+    {
+      "quote": "Ohio State plans to revert to CPT policies in place prior to August 2026 with some minor adjustments.",
+      "lang": "en",
+      "url": "https://oia.osu.edu/international-students/immigration-information/immigration-updates",
+      "source": "Ohio State International Affairs, updates"
+    }
+  ],
+  "gives": "Permission for one semester at a time: up to 20 hours a week in term, your campus job included, and full-time in the breaks. The rule rests on a court order of November 17, 2026",
+  "needs": [
+    "GPA 2.0, or 3.0 for graduate students",
+    "An internship or independent study course in the same semester"
+  ],
+  "first": "Apply at least five working days before you start. For a job outside Ohio, choose the summer.",
+  "ask": [
+    "Ohio State International Affairs",
+    "Your academic adviser"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "ucla-a-level",
+  "title": "A-Levels count, if the exam board sends them",
+  "org": "UCLA Undergraduate Admission",
+  "topic": "campus",
+  "campus": "ucla",
+  "answer": "yes",
+  "who": "Students who passed GCE or Singapore-Cambridge A-Levels. STPM and UEC aren't named",
+  "says": [
+    {
+      "quote": "UCLA grants university credit for GCE and Singapore-Cambridge A-Level examinations with passing grades.",
+      "lang": "en",
+      "url": "https://admission.ucla.edu/admitted-students/first-year-submit-transcripts",
+      "source": "UCLA Undergraduate Admission"
+    },
+    {
+      "quote": "To receive university credit for A-Level exams passed, you must submit a Certifying Statement of Results directly from the examining board.",
+      "lang": "en",
+      "url": "https://admission.ucla.edu/admitted-students/first-year-submit-transcripts",
+      "source": "UCLA Undergraduate Admission"
+    },
+    {
+      "quote": "Credit will not be awarded from certified true copies of your A-Level results or transcripts.",
+      "lang": "en",
+      "url": "https://admission.ucla.edu/admitted-students/first-year-submit-transcripts",
+      "source": "UCLA Undergraduate Admission"
+    },
+    {
+      "quote": "UCLA does not award university credit for GCSE/IGCSE/O-level or AS-Level exams.",
+      "lang": "en",
+      "url": "https://admission.ucla.edu/admitted-students/first-year-submit-transcripts",
+      "source": "UCLA Undergraduate Admission"
+    }
+  ],
+  "gives": "Credit for each A-Level passed; none for AS or O-Levels",
+  "needs": [
+    "A Certifying Statement of Results from the exam board itself",
+    "New students: by July 1, or by the end of August if results come in August"
+  ],
+  "ask": [
+    "Undergraduate Admission",
+    "Your academic counsellor: what it counts for in your major"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

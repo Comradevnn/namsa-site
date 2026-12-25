@@ -1,0 +1,46 @@
+{
+  "slug": "uc-berkeley-opt",
+  "title": "OPT at Berkeley: US$250, then US$595 for STEM",
+  "org": "Berkeley International Office",
+  "topic": "work",
+  "campus": "uc-berkeley",
+  "answer": "yes",
+  "who": "Students finishing a degree, and again for the STEM extension",
+  "says": [
+    {
+      "quote": "Note that the E-Form contains an integrated payment form for the BIO Post-Completion Services Fee of $250, which is payable by credit/debit card.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/opt",
+      "source": "Berkeley International Office"
+    },
+    {
+      "quote": "Processing time for an OPT I-20 from Berkeley International Office is 5 business days.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/opt",
+      "source": "Berkeley International Office"
+    },
+    {
+      "quote": "In addition, USCIS must receive your application within 30 days of when BIO recommends your I-20 for OPT.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/opt",
+      "source": "Berkeley International Office"
+    },
+    {
+      "quote": "Submit your $595 Post-Completion Services Fee to BIO.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/stemopt",
+      "source": "Berkeley International Office, STEM OPT"
+    }
+  ],
+  "gives": "The I-20 you need for OPT, within 5 working days",
+  "needs": [
+    "US$250 for OPT, US$595 for the STEM extension. The government's own fee comes after that"
+  ],
+  "first": "Then file fast: USCIS must have it within 30 days of the new I-20.",
+  "ask": [
+    "Berkeley International Office"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

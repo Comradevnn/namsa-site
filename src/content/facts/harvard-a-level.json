@@ -1,0 +1,27 @@
+{
+  "slug": "harvard-a-level",
+  "title": "Harvard College gives no credit for A-Levels",
+  "org": "Harvard College",
+  "topic": "campus",
+  "campus": "harvard",
+  "answer": "yes",
+  "who": "Undergraduates at Harvard College. STPM and UEC aren't named",
+  "says": [
+    {
+      "quote": "Harvard College does not grant degree credit for these kinds of pre-matriculation credentials.",
+      "lang": "en",
+      "url": "https://college.harvard.edu/resources/faq/can-i-fulfill-academic-requirements-previous-coursework",
+      "source": "Harvard College"
+    },
+    {
+      "quote": "Credentials such as the International Baccalaureate (IB) diploma, Advanced Placement (AP) examinations, and other international credentials earned in secondary school can serve as valuable placement tools, and in some cases may be used to fulfill the language requirement.",
+      "lang": "en",
+      "url": "https://college.harvard.edu/resources/faq/can-i-fulfill-academic-requirements-previous-coursework",
+      "source": "Harvard College"
+    }
+  ],
+  "gives": "They can place you in a higher course, and some cover the language requirement",
+  "rank": 20,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "iowa-state-tuition-help",
+  "title": "When tuition money falls through: ISSO scholarship",
+  "org": "Iowa State International Students and Scholars",
+  "topic": "money",
+  "campus": "iowa-state",
+  "answer": "yes",
+  "who": "Students who pay international tuition, after two semesters at Iowa State. Not for graduate assistants",
+  "for": {
+    "year": [
+      "second",
+      "third",
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "They are designed as temporary financial support for students who have had an unexpected financial hardship in paying their university tuition and fees.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/resources/isso-scholarships",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "Only students that pay the international tuition rate are eligible for these awards.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/resources/isso-scholarships",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "Applicants must have been continuously enrolled at Iowa State University for two semesters at their current education level (undergraduate or graduate) at time of applying.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/resources/isso-scholarships",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "ISSO will review applications roughly once per month and awards will be provided for the current term.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/resources/isso-scholarships",
+      "source": "Iowa State International Students and Scholars"
+    }
+  ],
+  "gives": "Help with this term's tuition and fees; the amount isn't stated",
+  "needs": [
+    "GPA 2.0, or 3.0 for graduate students",
+    "A campus job, or a good reason why not",
+    "What changed in your funding, and how you will pay after this"
+  ],
+  "dates": [
+    {
+      "label": "The form closes for this year",
+      "date": "2027-03-25",
+      "quote": "Application open through March 25, 2027, when the OneApp system closes for the academic year.",
+      "url": "https://isso.dso.iastate.edu/resources/isso-scholarships"
+    }
+  ],
+  "first": "Apply early: they read the forms once a month, and you can apply only once a year.",
+  "ask": [
+    "Your International Student Advisor"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

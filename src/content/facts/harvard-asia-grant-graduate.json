@@ -1,0 +1,51 @@
+{
+  "slug": "harvard-asia-grant-graduate",
+  "title": "Asia Center: summer research grant for graduates",
+  "org": "Harvard University Asia Center",
+  "topic": "money",
+  "campus": "harvard",
+  "also": [
+    "summer"
+  ],
+  "answer": "ask",
+  "who": "Graduate students who come back to Harvard for a term afterwards. The page names no citizenship rule, so ask",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Individual country topics may only be considered for Southeast Asian countries or if they are part of broader, multi-country research.",
+      "lang": "en",
+      "url": "https://asiacenter.harvard.edu/funding-affiliation-opportunities/student/asia-center-graduate-summer-research-grant",
+      "source": "Harvard University Asia Center"
+    },
+    {
+      "quote": "Grants are open to students who will be returning to Harvard for at least one semester following the funded activity.",
+      "lang": "en",
+      "url": "https://asiacenter.harvard.edu/funding-affiliation-opportunities/student/asia-center-graduate-summer-research-grant",
+      "source": "Harvard University Asia Center"
+    }
+  ],
+  "gives": "Money for research that compares Asian countries; Malaysia alone can be considered. The amount isn't stated",
+  "needs": [
+    "One letter of recommendation",
+    "A statement with a research plan, transcript and CV"
+  ],
+  "dates": [
+    {
+      "label": "Closes, 11:59 pm",
+      "date": "2027-02-12",
+      "quote": "Friday, February 12, 2027, 11:59 p.m.",
+      "url": "https://asiacenter.harvard.edu/funding-affiliation-opportunities/student/asia-center-graduate-summer-research-grant"
+    }
+  ],
+  "first": "Ask a professor for the letter now.",
+  "ask": [
+    "Harvard University Asia Center"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

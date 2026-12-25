@@ -31,6 +31,7 @@ for (const size of sizes) {
       "pathways/term-abroad/",
       "pathways/transfer/",
       "malaysian-offices/",
+      "campus/",
     ]);
 
     await expect(page.getByRole("heading", { name: "Closing next" })).toBeVisible();

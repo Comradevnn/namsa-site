@@ -1,0 +1,40 @@
+{
+  "slug": "purdue-a-level",
+  "title": "A and AS Levels count: with Cambridge, even an E",
+  "org": "Purdue Admissions",
+  "topic": "campus",
+  "campus": "purdue",
+  "answer": "yes",
+  "who": "Students with A or AS Levels. STPM and UEC aren't named for credit",
+  "says": [
+    {
+      "quote": "Undistributed credit will be granted for grades of e/E and higher on qualifying Cambridge International Exams.",
+      "lang": "en",
+      "url": "https://admissions.purdue.edu/become-student/transfer/credit/a-level/",
+      "source": "Purdue Admissions"
+    },
+    {
+      "quote": "Direct course equivalencies (where available) require a minimum grade of b/B or higher.",
+      "lang": "en",
+      "url": "https://admissions.purdue.edu/become-student/transfer/credit/a-level/",
+      "source": "Purdue Admissions"
+    },
+    {
+      "quote": "Following admission, consult with your Purdue academic advisor to determine how undistributed credit may be best used to meet curriculum requirements within your degree plan.",
+      "lang": "en",
+      "url": "https://admissions.purdue.edu/become-student/transfer/credit/a-level/",
+      "source": "Purdue Admissions"
+    }
+  ],
+  "gives": "Credit in the subject; with a B or better, the course itself where Purdue has one",
+  "needs": [
+    "Cambridge: its score report or a copy of the certificate. Other boards: the certificate or a certified copy"
+  ],
+  "ask": [
+    "Office of Admissions",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

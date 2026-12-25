@@ -1,0 +1,48 @@
+{
+  "slug": "ucla-tax-codes",
+  "title": "Cheaper tax software, first come, first served",
+  "org": "UCLA Dashew Center",
+  "topic": "papers",
+  "campus": "ucla",
+  "answer": "yes",
+  "who": "International students at UCLA",
+  "says": [
+    {
+      "quote": "The Dashew Center purchases discount codes for International UCLA students and scholars every tax season.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/resources/taxes",
+      "source": "UCLA Dashew Center"
+    },
+    {
+      "quote": "NOTE: As of March 2026 all discount codes have been used.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/resources/taxes",
+      "source": "UCLA Dashew Center"
+    },
+    {
+      "quote": "Only utilize VITA if you have a UCLA GLACIER record and have received your federal return from GLACIER.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/resources/taxes",
+      "source": "UCLA Dashew Center"
+    }
+  ],
+  "gives": "A discount on Sprintax, for the federal and the California return",
+  "needs": [
+    "If UCLA paid you: GLACIER does the federal return, then UCLA's volunteers (VITA) help with the state one for free"
+  ],
+  "dates": [
+    {
+      "label": "Codes should be out",
+      "date": "2027-01-15",
+      "quote": "Discount codes for the 2026 tax season should be available on 01/15/2027.",
+      "url": "https://internationalcenter.ucla.edu/resources/taxes"
+    }
+  ],
+  "nextRound": "In January, yearly. Last season's codes were gone by March.",
+  "ask": [
+    "UCLA Dashew Center"
+  ],
+  "rank": 17,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

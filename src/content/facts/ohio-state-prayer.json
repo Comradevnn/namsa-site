@@ -1,0 +1,27 @@
+{
+  "slug": "ohio-state-prayer",
+  "title": "A prayer room with a place to wash",
+  "org": "Ohio Union",
+  "topic": "campus",
+  "campus": "ohio-state",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "says": [
+    {
+      "quote": "Interfaith Prayer and Reflection Room, 3020C Ohio Union (contains two ablution rooms)",
+      "lang": "en",
+      "url": "https://u.osu.edu/interfaith/interfaith-reflection-and-quiet-rooms/",
+      "source": "Ohio State, list of rooms"
+    },
+    {
+      "quote": "Designed to meet the diverse needs of our students and the community, the space also features two Ablution rooms and two Meditation rooms.",
+      "lang": "en",
+      "url": "https://ohiounion.osu.edu/whats-inside/our-spaces/interfaith-reflection-room/",
+      "source": "Ohio Union"
+    }
+  ],
+  "gives": "Room 3020C in the Ohio Union. Another prayer room is 246 Atwell Hall. Events can book the Union's room, so look before you count on it",
+  "rank": 23,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "purdue-winter",
+  "title": "Staying over the winter break costs extra",
+  "org": "Purdue University Residences",
+  "topic": "campus",
+  "campus": "purdue",
+  "answer": "yes",
+  "who": "Students in the residence halls who come back in spring",
+  "says": [
+    {
+      "quote": "Room-only-interim housing is available to students wishing to stay during the winter break for an additional charge, as contracted room and board charges do not cover this scheduled vacation period (with the exception of University Residences apartments).",
+      "lang": "en",
+      "url": "https://www.housing.purdue.edu/my-housing/options/special-housing/winter.html",
+      "source": "Purdue University Residences"
+    },
+    {
+      "quote": "Pre-registration is required for anyone staying over break, regardless of location.",
+      "lang": "en",
+      "url": "https://www.housing.purdue.edu/my-housing/options/special-housing/winter.html",
+      "source": "Purdue University Residences"
+    },
+    {
+      "quote": "Interim housing is not available to students who are graduating in December or not returning in the spring.",
+      "lang": "en",
+      "url": "https://www.housing.purdue.edu/my-housing/options/special-housing/winter.html",
+      "source": "Purdue University Residences"
+    }
+  ],
+  "gives": "A room without meals, December 21 to January 6: US$650, even for a few days. The University Residences apartments cost nothing extra",
+  "needs": [
+    "Your registration. This winter the form opened on November 20 and closed on December 14"
+  ],
+  "first": "Look for the form in the housing portal in November.",
+  "ask": [
+    "Central Assignments Office: +1 765 494 1000"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "iowa-state-emergency",
+  "title": "Cyclone Success: emergency money and free food",
+  "org": "Iowa State International Students and Scholars",
+  "topic": "money",
+  "campus": "iowa-state",
+  "answer": "yes",
+  "who": "Enrolled international students hit by an illness, theft, a disaster, a scam or a housing emergency",
+  "says": [
+    {
+      "quote": "This funding source is designed to assist international students with immediate, emergency financial need.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/resources/isso-scholarships",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "Only one award per student.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/resources/isso-scholarships",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "The SHOP Pantry is open to all students and confidential.",
+      "lang": "en",
+      "url": "https://cyclonehealth.iastate.edu/basic-needs-support",
+      "source": "Iowa State, basic needs"
+    }
+  ],
+  "gives": "One award that you don't pay back. And free food at The SHOP, 1306 Beyer Hall: nobody asks about your income",
+  "needs": [
+    "Good progress in your studies",
+    "A campus job, or why you can't have one",
+    "Not for old doctor's bills or costs at home in Malaysia"
+  ],
+  "rolling": true,
+  "first": "Ask for it in OneApp, under Cyclone Success Assistance.",
+  "ask": [
+    "Your International Student Advisor"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

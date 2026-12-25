@@ -1,0 +1,31 @@
+{
+  "slug": "iowa-state-tax",
+  "title": "Free tax software for nonresidents",
+  "org": "Iowa State International Students and Scholars",
+  "topic": "papers",
+  "campus": "iowa-state",
+  "answer": "yes",
+  "who": "Nonresident international students who were at Iowa State during the tax year",
+  "says": [
+    {
+      "quote": "All nonresident international students and scholars who were at Iowa State University at some time during 2025 may use Sprintax to prepare their 2025 U.S. nonresident income tax return free of charge.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/resources/students_scholars/taxes/sprintax",
+      "source": "Iowa State International Students and Scholars"
+    },
+    {
+      "quote": "Note: Non-resident filers must make appointments at either the Gerdin Business Building or Boone DMACC site.",
+      "lang": "en",
+      "url": "https://www.ivybusiness.iastate.edu/vita-volunteer-income-tax-assistance-program/",
+      "source": "Ivy College of Business"
+    }
+  ],
+  "gives": "Sprintax for the federal return. A free tax clinic on campus ran from February to April, for household incomes up to US$68,675",
+  "nextRound": "This was last season's offer. The code came by email from issotax@iastate.edu.",
+  "ask": [
+    "Your International Student Advisor"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

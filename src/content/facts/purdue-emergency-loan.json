@@ -1,0 +1,46 @@
+{
+  "slug": "purdue-emergency-loan",
+  "title": "Emergency loan, and a fund when nothing else is left",
+  "org": "Purdue, Dean of Students",
+  "topic": "money",
+  "campus": "purdue",
+  "answer": "ask",
+  "who": "Registered students. The pages don't mention F-1, so ask. The fund is for undergraduates",
+  "says": [
+    {
+      "quote": "Emergency loans are interest-free for thirty (30) days and are available to Purdue University students who are registered in the current semester.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/students/emergency-loans.php",
+      "source": "Purdue, Dean of Students"
+    },
+    {
+      "quote": "Students who meet all eligibility criteria may borrow up to $1000 at a time and a maximum of $2000 per semester.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/students/emergency-loans.php",
+      "source": "Purdue, Dean of Students"
+    },
+    {
+      "quote": "If you are currently receiving financial aid, please be aware that receiving funding from the Critical Need Fund may affect your future aid packages and funds received may be taxed as income.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/resources/campus/critical-need-fund.php",
+      "source": "Purdue, Critical Need Fund"
+    },
+    {
+      "quote": "Funds distributed do not generally exceed $500.00.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/resources/campus/critical-need-fund.php",
+      "source": "Purdue, Critical Need Fund"
+    }
+  ],
+  "gives": "Up to US$1,000 for costs of your studies, paid back in 30 days without interest. Or a grant of about US$500 at most, which may be taxed",
+  "needs": [
+    "No hold of US$100 or more on your account"
+  ],
+  "first": "Call the Dean of Students at +1 765 494 1747.",
+  "ask": [
+    "Office of the Dean of Students"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

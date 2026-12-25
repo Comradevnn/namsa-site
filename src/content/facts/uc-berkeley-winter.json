@@ -1,0 +1,47 @@
+{
+  "slug": "uc-berkeley-winter",
+  "title": "Most halls close over the winter break",
+  "org": "Berkeley Housing",
+  "topic": "campus",
+  "campus": "uc-berkeley",
+  "answer": "yes",
+  "who": "Undergraduates in the residence halls",
+  "says": [
+    {
+      "quote": "Residents are not allowed to reside in residence halls during semester break due to energy curtailment.",
+      "lang": "en",
+      "url": "https://housing.berkeley.edu/moving-in-and-out/undergraduate-winter-break-closure/",
+      "source": "Berkeley Housing"
+    },
+    {
+      "quote": "Closure date: All residence halls, with the exception of Martinez Commons, will close on Saturday, December 19, 2026, by 10 a.m.",
+      "lang": "en",
+      "url": "https://housing.berkeley.edu/moving-in-and-out/undergraduate-winter-break-closure/",
+      "source": "Berkeley Housing"
+    },
+    {
+      "quote": "Space is currently limited to only 20 rooms, so be sure to explore other options (such as those listed in the resource guide) as well.",
+      "lang": "en",
+      "url": "https://housing.berkeley.edu/moving-in-and-out/undergraduate-winter-break-closure/",
+      "source": "Berkeley Housing"
+    },
+    {
+      "quote": "Students who participate in this program will be provided with accommodations at a nearby hotel for the duration of winter break.",
+      "lang": "en",
+      "url": "https://housing.berkeley.edu/moving-in-and-out/undergraduate-winter-break-closure/",
+      "source": "Berkeley Housing"
+    }
+  ],
+  "gives": "Martinez Commons and the campus apartments stay open. With very little money and nowhere to go, you can ask for one of 20 hotel rooms, for the whole break only",
+  "needs": [
+    "For the hotel: a hall place in the spring, and the form. This year it closed on December 12; those who asked by October 31 came first"
+  ],
+  "first": "Plan it in October.",
+  "ask": [
+    "Berkeley Housing",
+    "Student Advocate's Office"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

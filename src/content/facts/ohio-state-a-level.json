@@ -1,0 +1,39 @@
+{
+  "slug": "ohio-state-a-level",
+  "title": "A and AS Levels count, subject by subject",
+  "org": "Ohio State Registrar",
+  "topic": "campus",
+  "campus": "ohio-state",
+  "answer": "yes",
+  "who": "Students with A or AS Levels. STPM and UEC aren't named",
+  "says": [
+    {
+      "quote": "Ohio State will award credit for official results sent to the Undergraduate Admissions office.",
+      "lang": "en",
+      "url": "https://registrar.osu.edu/prior-learning-assessment/examination-credit/a-and-as-levels/",
+      "source": "Ohio State Registrar"
+    },
+    {
+      "quote": "Ohio State will award partial credit for AS Levels.",
+      "lang": "en",
+      "url": "https://registrar.osu.edu/prior-learning-assessment/examination-credit/a-and-as-levels/",
+      "source": "Ohio State Registrar"
+    },
+    {
+      "quote": "Note that we require the General Certificate of Education and will not accept the Statement of Results.",
+      "lang": "en",
+      "url": "https://registrar.osu.edu/prior-learning-assessment/examination-credit/a-and-as-levels/",
+      "source": "Ohio State Registrar"
+    }
+  ],
+  "gives": "Credit for grades A to D. The page lists the course for each subject",
+  "needs": [
+    "The certificate itself, or a copy certified by the exam board or your old school"
+  ],
+  "ask": [
+    "International Undergraduate Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-25",
+  "status": "published"
+}
