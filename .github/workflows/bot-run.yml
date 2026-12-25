@@ -1,4 +1,4 @@
-# One run of the bot, shared by check-programs.yml and watch-policy.yml.
+# One run of the bot, shared by check-programs.yml, watch-policy.yml and find-facts.yml.
 #   read:    reads the official pages with a read-only token and checks that its proposal is valid and builds.
 #   publish: the only job that can write. It runs no npm package and reads no web page; it commits the bot's
 #            memory (data/state, digests) to main and puts everything else in a pull request for a volunteer.
@@ -8,7 +8,7 @@ on:
   workflow_call:
     inputs:
       stream:
-        description: programs or policy
+        description: programs, policy or finder
         required: true
         type: string
       title:
@@ -46,15 +46,21 @@ jobs:
       - run: npm ci
       - name: Install a browser, only if a page needs one
         run: |
-          if grep -q '"fetcher": "browser"' data/state/checks.json; then npx playwright install --with-deps chromium; fi
+          if [ "$STREAM" = finder ] || grep -q '"fetcher": "browser"' data/state/checks.json; then npx playwright install --with-deps chromium; fi
+      - name: Install the PDF reader, only for the finder
+        run: |
+          if [ "$STREAM" = finder ]; then sudo apt-get install -y -q --no-install-recommends poppler-utils; fi
       - name: Read the official pages
-        run: npx tsx pipeline/cli.ts "$STREAM"
+        run: |
+          if [ "$STREAM" = finder ]; then npx tsx pipeline/finder/cli.ts --minutes 25; else npx tsx pipeline/cli.ts "$STREAM"; fi
       - name: Pack the results
         run: |
           mkdir -p "$RUNNER_TEMP/run/files"
           cp -R data/state "$RUNNER_TEMP/run/"
           if [ -d digests ]; then cp -R digests "$RUNNER_TEMP/run/"; fi
-          if [ -d "data/proposals/$STREAM/files" ]; then cp -R "data/proposals/$STREAM/." "$RUNNER_TEMP/run/"; fi
+          # The finder's folder also holds the pages it read; only its proposal goes further.
+          if [ "$STREAM" = finder ]; then cat data/proposals/finder/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -d "data/proposals/$STREAM/files" ]; then cp -R "data/proposals/$STREAM/files" "data/proposals/$STREAM/pr-body.md" "$RUNNER_TEMP/run/"; fi
       - name: Check the proposal as if it were merged
         id: validate
         continue-on-error: true

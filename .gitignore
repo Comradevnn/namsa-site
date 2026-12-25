@@ -9,6 +9,7 @@ coverage/
 .env
 .env.*
 *.log
+.eslintcache
 # Local working notes; not part of the project
 .runs/
 .build-lock/

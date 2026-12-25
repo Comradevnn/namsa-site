@@ -72,7 +72,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M8.1 Research at the official pages: sponsors, services and tax, routes from Malaysia, work at home, and the programs one by one; then a second reader who tried to prove every row wrong
 - [x] M8.2 The trim written into the spec: `PRODUCT.md`, `HANDOFF.md` §1, §2, §3, §6, §8 and §17, `CLAUDE.md` (fedf526)
 - [x] M8.3 The trim on the site: three pathway pages instead of six, with redirects; 12 programs and 32 links stay; the bot's lists follow (commit in the log below)
-- [ ] M8.4 The finder: the pipeline follows links inside official sites, proposes facts with quotes, and is measured against M8.1
+- [x] M8.4 The finder: the pipeline follows links inside official sites, proposes facts with quotes, and is measured against M8.1. Given a page: 65 of 131 quotes on sites it was not tuned on, no wrong "may apply". From the front pages of 58 sites: 52 of 96 pages reached. By hand only, no timetable yet
 - [x] M8.5 New pages from the research: sponsors and money, work and going home, Malaysian offices and papers; the hub home says at a glance whom it is for. 77 facts in one list that the pages share
 - [ ] M8.6 The counsellor (HANDOFF §8)
 - [ ] M8.7 Twenty invented students as tests, by a session that didn't build the counsellor
@@ -165,6 +165,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-24: **The menu names what students look for** (Money, Work at home, Offices & papers) instead of "Pathways" and "Subscribe", which stay on the home page.
 - 2026-12-24: **The counsellor asks only what changes the list,** and keeps the answers in the address after `#`, which a browser never sends to a server. Nothing is stored, and Back, reload and a bookmark still work.
 - 2026-12-24: **Another state's office or another sponsor's rules are left out** of a student's list; what is closed to them for their year, field or place is listed under "Not for you, and why".
+- 2026-12-24: **The finder's yes needs the page to rule our reader in.** "Malaysian citizen" alone is never a yes: the same part of the page must say that studying abroad, or having started, is fine. Listing what may rule a student out never ended (the same lesson as the F-1 labels).
+- 2026-12-24: **"Worth a look" instead of looser rules.** A page that welcomes people like us and leaves a doubt is listed in the pull request with both sentences. Nothing is claimed and no file is made. A firm yes becomes a draft, which never shows until a volunteer writes it out.
+- 2026-12-24: **A malformed header is read the lenient way,** with Node's own option and certificates still verified, because JPA's site sends one. A host that refuses the bot is left alone.
 - 2026-12-24: **The finder only enters listed hosts.** A redirect to any other host is refused, and a site whose certificate can't be verified goes on the open-by-hand list.
 
 ## Handoff log

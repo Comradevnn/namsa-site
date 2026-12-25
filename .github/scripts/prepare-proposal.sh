@@ -22,7 +22,7 @@ edited=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH" --state open --
   stop "Someone has edited the open pull request on $BRANCH, so the bot left it alone. Merge or close it, then run this workflow again."
 
 paths=()
-for dir in src/content/programs src/content/policy src/content/updates data/reviewed; do
+for dir in src/content/programs src/content/policy src/content/facts src/content/updates data/reviewed; do
   if [ -d "$RESULTS/files/$dir" ]; then
     mkdir -p "$dir"
     find "$RESULTS/files/$dir" -maxdepth 1 -type f -name '*.json' -exec cp {} "$dir/" \;

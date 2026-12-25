@@ -55,6 +55,7 @@ it("gives each job only the write access it uses", () => {
   expect(granted).toEqual({
     "bot-run.yml/publish": bot,
     "check-programs.yml/programs": bot,
+    "find-facts.yml/finder": bot,
     "watch-policy.yml/policy": bot,
     "watch-policy.yml/keepalive": ["actions"],
     "links.yml/report": ["issues"],
@@ -65,6 +66,13 @@ it("runs on the timetable in HANDOFF §7.1, and by hand", () => {
   const crons = Object.fromEntries(workflows.map(({ name, text }) => [name, [...text.matchAll(/^ {4}- cron: "([^"]+)"/gm)].map((m) => m[1])]).filter(([, c]) => c!.length > 0));
   expect(crons).toEqual({ "check-programs.yml": ["0 15 * * 1"], "links.yml": ["0 9 * * 4"], "watch-policy.yml": ["0 14 * * *"] });
   for (const name of Object.keys(crons)) expect(workflows.find((w) => w.name === name)!.text, name).toMatch(/^ {2}workflow_dispatch:$/m);
+});
+
+it("starts the finder by hand only, and sends on nothing but its proposal", () => {
+  const text = (name: string) => workflows.find((w) => w.name === name)!.text;
+  expect(text("find-facts.yml")).toMatch(/^on:\n {2}workflow_dispatch:\n\n/m);
+  // Its folder also holds the pages it read, and a `state` folder of its own that must never mix with the bot's.
+  expect(text("bot-run.yml")).not.toContain('cp -R "data/proposals/$STREAM/."');
 });
 
 it("keeps every scheduled workflow switched on", () => {

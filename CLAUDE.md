@@ -31,6 +31,8 @@ Read `HANDOFF.md` (the spec), `PROGRESS.md` (the task board) and `PLACEHOLDERS.m
 - `npm run seed`: split `data/seed/*.json` into content files (drafts only)
 - `npm run check:programs` and `npm run watch:policy`: the pipeline (add `--dry-run` to write to `data/proposals/`; add `--fixtures` to use `/fixtures`)
 - `npm run eval:rules`: classifier accuracy on the saved fixture pages
+- `npm run find`: the finder crawls the official sites in `data/finder/sites.json` into `data/proposals/finder/` (`--only <id>`, `--max-pages`, `--minutes`, `--fresh`)
+- `npm run find:measure`: the finder's facts against an answer key (`--key --pages --truth --half tune|hold`)
 - `npm run links`: lychee link check
 - `npm run placeholders`: list open placeholders
 - `npm run new:program -- --slug <slug> --url <url> --pillar <pillar>`

@@ -1,0 +1,24 @@
+# Reads the official sites in data/finder/sites.json and proposes new or changed facts on the branch bot/finder.
+# Started by hand only: it gets a timetable when a reviewer has tried to break it (HANDOFF §7.10).
+name: Find facts
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+# The bot runs share one state file, so they never run at the same time.
+concurrency:
+  group: bot-run
+  cancel-in-progress: false
+
+jobs:
+  finder:
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    uses: ./.github/workflows/bot-run.yml
+    with:
+      stream: finder
+      title: Review what the finder found

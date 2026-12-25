@@ -13,6 +13,14 @@ export interface FetchResult {
   fetcher: "fetch" | "browser";
 }
 
+export interface PdfResult {
+  url: string;
+  finalUrl?: string;
+  outcome: FetchOutcome | "not_pdf";
+  httpStatus?: number;
+  bytes?: Uint8Array;
+}
+
 export interface FetcherOptions {
   userAgent: string;
   fetchImpl?: typeof fetch;
@@ -25,6 +33,7 @@ export interface FetcherOptions {
 }
 
 const MAX_HOPS = 5;
+const MAX_PDF_BYTES = 10_000_000;
 const MAX_CRAWL_DELAY_MS = 30_000;
 const HTML_TYPES = new Set(["text/html", "application/xhtml+xml"]);
 
@@ -47,6 +56,7 @@ interface Reply {
   outcome: FetchOutcome;
   httpStatus?: number;
   body?: string;
+  bytes?: Uint8Array;
   location?: string;
 }
 
@@ -55,6 +65,8 @@ interface ReadOptions {
   htmlOnly?: boolean;
   /** Keep the first maxBytes instead of giving up (robots.txt). */
   truncate?: boolean;
+  /** Give the bytes back undecoded, under a cap of their own (PDFs). */
+  rawUpTo?: number;
 }
 
 interface Rules {
@@ -121,6 +133,7 @@ export function createFetcher(o: FetcherOptions) {
   /** One request and its body, under one timeout. Never follows a redirect. */
   async function attempt(url: URL, read: ReadOptions): Promise<Reply> {
     await start(url.host);
+    const cap = read.rawUpTo ?? maxBytes;
     const controller = new AbortController();
     let timer: ReturnType<typeof setTimeout> | undefined;
     const timedOut = new Promise<never>((_, reject) => {
@@ -150,7 +163,7 @@ export function createFetcher(o: FetcherOptions) {
       const contentType = res.headers.get("content-type") ?? "";
       const mime = contentType.split(";")[0]!.trim().toLowerCase();
       if (read.htmlOnly && mime && !HTML_TYPES.has(mime)) return drop({ outcome: "not_html", httpStatus: status });
-      if (!read.truncate && Number(res.headers.get("content-length")) > maxBytes) return drop({ outcome: "too_large", httpStatus: status });
+      if (!read.truncate && Number(res.headers.get("content-length")) > cap) return drop({ outcome: "too_large", httpStatus: status });
 
       const chunks: Uint8Array[] = [];
       let size = 0;
@@ -160,13 +173,14 @@ export function createFetcher(o: FetcherOptions) {
         if (done) break;
         chunks.push(value);
         size += value.byteLength;
-        if (size > maxBytes) {
+        if (size > cap) {
           reader.cancel().catch(() => undefined);
           if (!read.truncate) return { outcome: "too_large", httpStatus: status };
           break;
         }
       }
-      const bytes = Buffer.concat(chunks).subarray(0, maxBytes);
+      const bytes = Buffer.concat(chunks).subarray(0, cap);
+      if (read.rawUpTo !== undefined) return { outcome: "ok", httpStatus: status, bytes };
       return { outcome: "ok", httpStatus: status, body: decode(bytes, contentType) };
     } catch {
       const outcome: FetchOutcome = controller.signal.aborted ? "timeout" : "network";
@@ -246,6 +260,18 @@ export function createFetcher(o: FetcherOptions) {
         return { url, ...reply, fetcher: "fetch" };
       } catch {
         return { url, outcome: "network", fetcher: "fetch" };
+      }
+    },
+
+    /** The bytes of a PDF, under the same rules as a page. A file that doesn't start like a PDF is not kept. */
+    async pdf(url: string): Promise<PdfResult> {
+      try {
+        const { bytes, ...reply } = await follow(url, { accept: "application/pdf", rawUpTo: MAX_PDF_BYTES });
+        if (reply.outcome !== "ok") return { url, ...reply };
+        const isPdf = Buffer.from(bytes ?? []).subarray(0, 5).toString("latin1") === "%PDF-";
+        return isPdf ? { url, ...reply, bytes } : { url, ...reply, outcome: "not_pdf" };
+      } catch {
+        return { url, outcome: "network" };
       }
     },
 
