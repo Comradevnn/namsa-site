@@ -9,7 +9,7 @@ const [owner = "OWNER", repo = "namsa-site"] = slug.split("/");
 const host = env.VERCEL_PROJECT_PRODUCTION_URL || `${owner.toLowerCase()}.github.io/${repo}`;
 const siteUrl = (env.SITE_URL || `https://${host}/`).replace(/\/*$/, "/"); // PLACEHOLDER: site-url
 const basePath = env.BASE_PATH || (env.VERCEL ? "/" : `/${repo}/`); // PLACEHOLDER: site-url
-const contactEmail = "namsaofficial@gmail.com"; // PLACEHOLDER: contact-email
+const contactEmail = "secretariat@mynamsa.org"; // PLACEHOLDER: contact-email
 const mainSiteUrl = "https://www.mynamsa.org"; // PLACEHOLDER: main-site-nav
 
 export const hubName = "NAMSA Resource Hub";
@@ -34,7 +34,7 @@ export const site = {
   ],
   wixLink: null as string | null, // PLACEHOLDER: wix-link
   contactEmail,
-  welfareContactEmail: "namsaofficial@gmail.com", // PLACEHOLDER: welfare-contact
+  welfareContactEmail: "secretariat@mynamsa.org", // PLACEHOLDER: welfare-contact
   pillarContactDefault: "To be announced", // PLACEHOLDER: pillar-contacts
   educationMalaysia: {
     // PLACEHOLDER: education-malaysia-contacts

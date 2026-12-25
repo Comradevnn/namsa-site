@@ -47,7 +47,7 @@ test("campus/ gives each university its own section, reached from its name", asy
   // On a phone the contents are folded away, so the names stand in the text too.
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto(BASE + "campus/");
-  await page.locator(".reading p").getByRole("link", { name: "UCLA" }).click();
+  await page.locator(".reading p").getByRole("link", { name: "UCLA", exact: true }).click();
   await expect(page.locator("#ucla")).toBeInViewport();
 });
 

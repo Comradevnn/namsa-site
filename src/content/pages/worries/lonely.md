@@ -20,7 +20,7 @@ It looks like that from outside. Loneliness is one of the worries campuses write
 
 ## Right now
 
-1. **Send one message** to a Malaysian at your university. Search for its name and "Malaysian Student Association".
+1. **Send one message** to a Malaysian at your university. Look for its group on [NAMSA's map](https://www.mynamsa.org/contact-us). Not there? Search for its name and "Malaysian Student Association".
 2. **Eat one meal today where other people are.**
 
 ## This week
@@ -35,7 +35,7 @@ It looks like that from outside. Loneliness is one of the worries campuses write
 
 ## Whom to ask
 
-- **The Malaysian group on your campus,** or NAMSA: namsaofficial@gmail.com.
+- **The Malaysian group on your campus,** or NAMSA: secretariat@mynamsa.org.
 - **Your international office:** ask what it has on this month.
 - **The counselling centre:** ask whether it has a group for international students.
 
@@ -45,5 +45,5 @@ It looks like that from outside. Loneliness is one of the worries campuses write
 
 ## What we don't know
 
-- Whether your campus has a Malaysian group. If you can't find one, ask NAMSA.
+- Whether your campus has a Malaysian group. The map doesn't show them all.
 - How long it takes. Give a new place more than one term before you judge it, or yourself.

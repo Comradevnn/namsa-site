@@ -54,7 +54,7 @@ Add `--fixtures` to the two pipeline commands to use the saved pages instead of 
 
 ## The crawler
 
-The bot calls itself `NAMSA-ResourceHub-Bot`. It obeys robots.txt, makes at most one request a second to a site, and reads each program page about once a week. To have a site left out or slowed down, email namsaofficial@gmail.com. <!-- PLACEHOLDER: contact-email -->
+The bot calls itself `NAMSA-ResourceHub-Bot`. It obeys robots.txt, makes at most one request a second to a site, and reads each program page about once a week. To have a site left out or slowed down, email secretariat@mynamsa.org. <!-- PLACEHOLDER: contact-email -->
 
 ## What's inside
 

@@ -11,8 +11,8 @@ The build never blocks on these. Each row has a stand-in value now and a short n
 | `root-home` | The `/` page | A simple "new home being built" page linking to mynamsa.org and the hub | Replace it with NAMSA's real home page when moving off Wix | NAMSA home-page content |
 | `main-site-nav` | About, Team, Events, Newsletter | Header links out to mynamsa.org | Port those pages as Astro content collections | Content from Wix |
 | `wix-link` | A link to the hub from mynamsa.org | None | Add it on the Wix Resources page, or skip it if Wix is retired first | Wix admin |
-| `contact-email` | General contact | namsaofficial@gmail.com (from mynamsa.org) | A NAMSA-domain address later | NAMSA decision |
-| `welfare-contact` | Welfare & Advocacy contact on Getting help | namsaofficial@gmail.com | A dedicated address | Revnn |
+| `contact-email` | General contact | secretariat@mynamsa.org (on mynamsa.org's home and contact pages) | Who reads it, and how often | NAMSA decision |
+| `welfare-contact` | Welfare & Advocacy contact on Getting help | secretariat@mynamsa.org | A dedicated address | Revnn |
 | `pillar-contacts` | Three pathway points of contact | "To be announced" | Set `contact` in each page's frontmatter | Pillar reps' names |
 | `education-malaysia-contacts` | Education Malaysia email and 24/7 hotline | Email copied from mynamsa.org/resources; the phone number is the Embassy's emergencies-only line (kln.gov.my, checked 2026-12-21) | Confirm with NAMSA or the Embassy, then delete this row | One confirmation |
 | `reviewers` | Who approves bot PRs | Revnn only | Add a CODEOWNERS file and branch protection with more reviewers | Volunteers' GitHub usernames |

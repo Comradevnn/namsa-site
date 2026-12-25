@@ -39,7 +39,7 @@ sources: []
 
 - **The counselling centre:** you can practise the call there.
 - **Your international office:** the facts, so that you have answers when they ask.
-- **A Malaysian senior** who has had this talk. NAMSA can help you find one: namsaofficial@gmail.com.
+- **A Malaysian senior** who has had this talk. The Malaysian group on your campus may know one: see [NAMSA's map](https://www.mynamsa.org/contact-us), or ask secretariat@mynamsa.org.
 
 ## What the rule says
 

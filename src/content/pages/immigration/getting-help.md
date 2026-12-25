@@ -47,7 +47,7 @@ If you get a notice that your **SEVIS record was terminated** or your **visa was
 - **Register as a Malaysian abroad** through [e-Konsular](https://ekonsular.kln.gov.my/login) or the MyWorldAlert app so the Embassy can reach you in an emergency.
 
 ## NAMSA
-NAMSA's Welfare & Advocacy team can help you find the right office and won't leave you to figure it out alone. Email namsaofficial@gmail.com. <!-- PLACEHOLDER: welfare-contact --> NAMSA can't give legal advice, but we can help you get to people who can.
+NAMSA is run by volunteers. For a question about where to turn, write to secretariat@mynamsa.org. <!-- PLACEHOLDER: welfare-contact --> We can't say how soon someone answers, so with anything urgent go to your DSO and the Embassy first. NAMSA can't give legal advice.
 
 ## Looking after yourself
 Status worries are stressful. What counselling is, what it costs and who hears of it: [I can't tell anybody](/resources/worries/low/). A friend in danger, or you: [where to call now](/resources/worries/crisis/). If you're in crisis in the US, call or text **988** (the Suicide & Crisis Lifeline), any time.

@@ -89,8 +89,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 ### M10: Repairs after an independent review (fourth round, from 2026-12-25)
 - [x] M10.1 (10e7779, ac02758) The rules a reviewer found wrong or incomplete, each corrected from its official page and read again by a second reader. First the six that can cost a status, a deadline or a flight, then thirteen smaller ones
-- [x] M10.2 (the commit after ac02758) How it works for a student: titles that get an answer in the first lines, the rule itself on every card, a worry search that knows forms of a word, "Work" that starts with work in the US, the campus question without a state
-- [ ] M10.3 Fresh eyes: all twenty worry pages and the campus page held against the official pages by a session that did neither
+- [x] M10.2 (e32c6a1) How it works for a student: titles that get an answer in the first lines, the rule itself on every card, a worry search that knows forms of a word, "Work" that starts with work in the US, the campus question without a state
+- [x] M10.2b (this commit) Revnn's answers: NAMSA's address is secretariat@mynamsa.org everywhere, with fewer promises beside it; the Malaysians at UCLA; links to NAMSA's own map of student groups
+- [ ] M10.3 (in progress) Fresh eyes: all twenty worry pages and the campus page held against the official pages by a session that did neither
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
@@ -227,6 +228,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-25: **The worry search knows an English word in any form** (harassing, harassed, harassment) by cutting its ending, in the browser, without a library. A word that only occurs inside a longer phrase of ours no longer brings up a page when something fits better: "driving licence" isn't "drunk driving". The page about a crisis is the exception: there a page too many is better than one too few.
 - 2026-12-25: **The counsellor asks "Do you study at one of these?" before the state,** and everybody at a US university sees it. The answer settles the state. That makes seven questions, all skippable; before, whoever skipped the state never learned that we had read their campus.
 - 2026-12-25: **"Work" starts with work in the US** for whoever studies there: a campus job, CPT, OPT (after the degree OPT and STEM OPT), as lines into the guide, not as facts, so they aren't counted as lines of the list. The jobs in Malaysia follow.
+- 2026-12-25: **NAMSA's address is secretariat@mynamsa.org** (Revnn): it stands on mynamsa.org's home and contact pages, the Gmail address only in the text of its Resources page. Nobody knows who reads it or how often, so no page promises an answer, and nothing urgent sends anybody there first.
+- 2026-12-25: **NAMSA's map of student groups is linked, never copied** (mynamsa.org/contact-us): it shows people's names and addresses. UCLA's group is a plain line without a quote, because our reader doesn't open Instagram.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

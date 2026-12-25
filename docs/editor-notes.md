@@ -19,7 +19,7 @@ Notes for Revnn and future volunteers. Claude Code adds to the "Verification log
 
 ## Open decisions for Revnn
 - Should pillar pages show the pillar rep's name and email, or route everything to a single NAMSA address?
-- Does Welfare & Advocacy have its own email, or should `namsaofficial@gmail.com` stay the contact?
+- Does Welfare & Advocacy have its own email, or should `secretariat@mynamsa.org` stay the contact? Who reads it, and how often?
 - Is NAMSA a 501(c)(3), an international equivalent, fiscally sponsored, or a student org? This decides eligibility for Claude for Nonprofits and the Bright Initiative (from the Cal Hacks doc).
 - Should the hub get Malay or Mandarin versions later? The UI strings are kept in one place to make that easier.
 

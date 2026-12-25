@@ -18,7 +18,7 @@ Six universities where many Malaysians study, and only what is **different there
 
 **Go to:** [Harvard](#harvard) · [Iowa State](#iowa-state) · [Ohio State](#ohio-state) · [Purdue](#purdue) · [UC Berkeley](#uc-berkeley) · [UCLA](#ucla)
 
-**Yours isn't here?** [Tell us](/resources/about/#report), so we know which one to read next.
+**Yours isn't here?** [NAMSA's map](https://www.mynamsa.org/contact-us) shows Malaysian student groups at more than 50 universities. [Tell us](/resources/about/#report) which campus to read next.
 
 ## Harvard {#harvard}
 
@@ -51,3 +51,5 @@ There is a Malaysian Student Association at Berkeley (MASA). Its page needs a Be
 ## UCLA {#ucla}
 
 <!-- facts: ucla-tax-codes, ucla-emergency-loan, ucla-writing-award, ucla-cpt, ucla-opt, ucla-a-level, ucla-winter, ucla-halal, ucla-prayer -->
+
+Malaysians at UCLA are mainly on Instagram, as [@ucla.malaysians](https://www.instagram.com/ucla.malaysians/). A student there told us; our reader can't open Instagram.
