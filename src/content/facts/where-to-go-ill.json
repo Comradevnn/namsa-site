@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Students with a campus clinic",
+  "rule": "The campus clinic costs least, the emergency room and the hospital most. When a life is in danger, call 911 or go to the nearest emergency room.",
   "says": [
     {
       "quote": "The cost of health care tends to rise with the level of care provided – with “Primary Care” being the least expensive, and “Emergency Care” and “Hospitalization” being the most expensive",
@@ -25,7 +26,7 @@
       "source": "University of Arizona"
     }
   ],
-  "gives": "From cheap to dear: campus clinic, urgent care, emergency room, hospital",
+  "gives": "An ambulance can cost several hundred dollars, and insurance pays only when it was serious",
   "ask": [
     "Your campus clinic",
     "The number on your insurance card"

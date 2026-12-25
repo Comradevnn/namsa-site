@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Everyone here on a visa",
+  "rule": "A rule for visa holders asks for full and truthful information to Homeland Security; wilfully not giving it breaks the status. You also have the right to be silent. Only a lawyer can say how the two fit together.",
   "says": [
     {
       "quote": "A condition of a nonimmigrant's admission and continued stay in the United States is the full and truthful disclosure of all information requested by DHS.",
@@ -19,7 +20,7 @@
       "source": "8 CFR 214.1(f)"
     }
   ],
-  "gives": "The rule says that whoever wilfully doesn't give the information asked for no longer keeps their status, even if the point was a small one. You also have the right to be silent. How the two fit together is a question for a lawyer, and this page doesn't settle it",
+  "gives": "The rule holds even where the question was about something small",
   "first": "Find out today who your lawyer would be: many campuses have a free legal service for students.",
   "ask": [
     "An immigration lawyer",

@@ -157,23 +157,38 @@ describe("a campus of their own", () => {
   });
 });
 
+describe("work in the US", () => {
+  const here = (stage: Answers["stage"], after: Answers["after"] = "work") => buildList(facts, { after, stage }, "2026-12-25").workHere;
+  it("comes first for whoever studies there or has just graduated there", () => {
+    expect([undefined, "community_college", "university", "graduate"].map((stage) => here(stage as Answers["stage"]))).toEqual(["student", "student", "student", "student"]);
+    expect(here("graduated")).toBe("graduated");
+  });
+  it("is no line for somebody still in Malaysia, or for another wish", () => {
+    expect(here("malaysia")).toBeUndefined();
+    for (const after of ["summer", "money", "papers", "closing"] as const) expect(here("university", after)).toBeUndefined();
+  });
+});
+
 describe("the questions", () => {
   it("are only the ones that change the list", () => {
     expect(questionsFor(facts, {})).toEqual([]);
-    expect(questionsFor(facts, { after: "summer" })).toEqual(["stage", "year", "field", "sponsor", "state"]);
-    expect(questionsFor(facts, { after: "papers", stage: "university" })).toEqual(["stage", "state"]);
+    expect(questionsFor(facts, { after: "summer" })).toEqual(["stage", "year", "field", "sponsor", "campus", "state"]);
+    expect(questionsFor(facts, { after: "papers", stage: "university" })).toEqual(["stage", "campus", "state"]);
     expect(questionsFor(facts, { after: "work", stage: "graduated" })).toContain("sponsor");
     expect(questionsFor(facts, { after: "money", stage: "graduate" })).not.toContain("year");
     expect(questionsFor(facts, { after: "transfer", stage: "malaysia" })).not.toContain("state");
   });
-  it("ask for a campus only in a state where we have read one", () => {
-    const asked = (state: string | undefined, stage: Answers["stage"] = "university") => questionsFor(facts, { after: "money", stage, state: state! }).includes("campus");
-    for (const state of US_STATES) expect(asked(state), state).toBe(Object.values(CAMPUSES).some((c) => c.state === state));
-    expect(asked(undefined)).toBe(false);
-    expect(asked("CA", "malaysia")).toBe(false);
-    expect(asked("CA", "community_college")).toBe(false);
+  it("ask for the campus before the state, so that nobody has to choose a state to hear of it", () => {
+    const asked = (stage: Answers["stage"]) => questionsFor(facts, { after: "money", stage });
+    for (const stage of [undefined, "university", "graduate", "graduated"] as const) {
+      expect(asked(stage), stage).toContain("campus");
+      expect(asked(stage).indexOf("campus")).toBeLessThan(asked(stage).indexOf("state"));
+    }
+    expect(asked("malaysia")).not.toContain("campus");
+    expect(asked("community_college")).not.toContain("campus");
+    for (const { state } of Object.values(CAMPUSES)) expect(US_STATES).toContain(state);
   });
-  it("never go beyond six with the first one, and never ask about a person's status or money", () => {
-    for (const after of [...FACT_TOPICS, "closing" as const]) expect(questionsFor(facts, { after }).length).toBeLessThanOrEqual(5);
+  it("never go beyond seven with the first one, and never ask about a person's status or money", () => {
+    for (const after of [...FACT_TOPICS, "closing" as const]) expect(questionsFor(facts, { after }).length).toBeLessThanOrEqual(6);
   });
 });

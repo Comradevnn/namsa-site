@@ -6,7 +6,7 @@ order: 3
 worry:
   part: health
   danger: true
-  say: ["sick", "doctor", "hospital", "health insurance", "medical bill", "hospital bill", "emergency room", "urgent care", "ambulance", "deductible", "dentist", "sakit", "demam", "klinik", "clinic", "pregnant", "hamil", "mengandung", "toothache", "sakit gigi", "tooth", "pening", "covid", "flu", "passed out", "drank too much", "drunk", "pengsan", "won't wake up", "car accident", "kemalangan", "broken bone", "glasses"]
+  say: ["sick", "doctor", "hospital", "health insurance", "medical bill", "hospital bill", "emergency room", "urgent care", "ambulance", "deductible", "dentist", "sakit", "demam", "klinik", "clinic", "pregnant", "hamil", "mengandung", "toothache", "sakit gigi", "tooth", "pening", "covid", "flu", "passed out", "drank too much", "drunk", "pengsan", "won't wake up", "car accident", "kemalangan", "broken bone", "glasses", "abortion", "pregnancy"]
   messages:
     - to: "The hospital's billing office"
       subject: "Financial assistance for my bill"
@@ -21,7 +21,7 @@ sources: []
 
 # I'm ill. Where do I go, and what will it cost me?
 
-**Trouble breathing, a bad injury, a very high fever, a friend who drank and won't wake up: call 911 or go to the nearest emergency room.** For everything else, start with your campus clinic. It's usually the cheapest door.
+**Trouble breathing, a bad injury, a very high fever, a friend who drank and won't wake up: call 911 or go to the nearest emergency room.** For everything else, start with your campus clinic. It's usually the cheapest door. **The cost** depends on your insurance: you pay yourself until its yearly limit, the deductible, is reached, then a share. Ask before the visit.
 
 ## Right now
 

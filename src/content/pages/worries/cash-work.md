@@ -5,7 +5,7 @@ description: "What work without permission can cost on F-1, what counts as work,
 order: 1
 worry:
   part: work
-  say: ["cash job", "off the books", "under the table", "illegal work", "Uber", "DoorDash", "freelance", "sell online", "remote job", "YouTube", "babysitting", "not paid", "unpaid wages", "boss threatens", "gaji", "salary", "part-time job", "kerja", "work remote", "work online for a Malaysian company", "side job", "extra money"]
+  say: ["cash job", "off the books", "under the table", "illegal work", "Uber", "DoorDash", "freelance", "sell online", "remote job", "YouTube", "babysitting", "not paid", "unpaid wages", "boss threatens", "gaji", "salary", "part-time job", "kerja", "work remote", "work online for a Malaysian company", "side job", "extra money", "Grab", "food delivery", "tutoring", "paid in cash", "Lyft"]
   list: work
   messages:
     - to: "Your international office"

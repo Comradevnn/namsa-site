@@ -5,7 +5,7 @@ description: "Flying home for an illness or a death in the family: what to check
 order: 1
 worry:
   part: heart
-  say: ["parent sick", "death in the family", "funeral", "go home urgently", "emergency flight", "kampung", "meninggal", "sakit tenat", "travel signature", "leave in the middle of the semester", "ayah", "ibu", "mak", "mother", "father", "grandmother", "died", "dad is sick", "mum is sick", "mom", "someone died at home", "atok", "nenek", "opah", "ayah masuk hospital", "grandfather", "sister", "brother", "accident at home", "fly home"]
+  say: ["parent sick", "death in the family", "funeral", "go home urgently", "emergency flight", "kampung", "meninggal", "sakit tenat", "travel signature", "leave in the middle of the semester", "ayah", "ibu", "mak", "mother", "father", "grandmother", "died", "dad is sick", "mum is sick", "mom", "someone died at home", "atok", "nenek", "opah", "ayah masuk hospital", "grandfather", "sister", "brother", "accident at home", "fly home", "passed away", "father is dead", "mother is dead"]
   list: papers
   messages:
     - to: "Your international office"

@@ -1,10 +1,11 @@
 {
   "slug": "education-malaysia",
-  "title": "Education Malaysia, and the JPA and MARA student offices",
+  "title": "The student offices at the Embassy, MARA's among them",
   "org": "Embassy of Malaysia",
   "topic": "papers",
   "answer": "ask",
   "who": "Malaysian students; what each office does isn't stated on its page",
+  "rule": "The Embassy lists an Education Malaysia Office, a Malaysian Students Department and a MARA Students Office. Call +1 202 572 9700 and ask for the one you need.",
   "says": [
     {
       "quote": "EDUCATION MALAYSIA OFFICE",
@@ -13,7 +14,6 @@
       "source": "Embassy, agencies"
     }
   ],
-  "gives": "Call the Embassy, +1 202 572 9700, and ask for them",
   "ask": [
     "Embassy of Malaysia, Washington"
   ],

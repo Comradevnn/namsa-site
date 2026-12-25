@@ -1,7 +1,7 @@
 // The counsellor (HANDOFF §8): sorts the checked facts by what a student taps. It runs in the browser and keeps
 // nothing anywhere else. It never asks about a visa, status, religion, income or grades, and never says that
 // someone is eligible: where a rule depends on one of those, the fact shows the rule and the student judges.
-import { campusesIn, type Campus } from "./campuses";
+import type { Campus } from "./campuses";
 import { byWhen, comingDates } from "./facts";
 import type { Fact, FACT_FIELDS, FACT_SPONSORS, FACT_STAGES, FACT_TOPICS, FACT_YEARS } from "./schemas";
 
@@ -13,7 +13,7 @@ export interface Answers {
   field?: (typeof FACT_FIELDS)[number];
   sponsor?: (typeof FACT_SPONSORS)[number];
   state?: string;
-  /** One of the campuses we have read in that state. */
+  /** One of the campuses we have read. It settles the state. */
   campus?: Campus;
 }
 
@@ -44,6 +44,8 @@ export interface StudentList<F extends Sortable = Sortable> {
   askSponsor: "mara" | "other" | undefined;
   /** Summer or work here in the US needs the international office first. */
   askOffice: boolean;
+  /** Work in the US, as lines that lead to the guide: for somebody who studies there, or has just graduated there. */
+  workHere: "student" | "graduated" | undefined;
   /** With a date to come, soonest first. */
   coming: F[];
   /** What is different at the student's own campus, for this wish. */
@@ -95,6 +97,7 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
     else if (comingDates(f, today).length > 0) coming.push(f);
     else anyTime.push(f);
   }
+  const workHere = after === "work" && inTheUs(stage) ? (stage === "graduated" ? "graduated" : "student") : undefined;
   const sorted = (list: F[]) => list.sort((a, b) => byWhen(today)(a as unknown as Fact, b as unknown as Fact));
   // What the page settles comes before what still has to be asked; closed to everyone before "not this year".
   const settled = (a: F, b: F) => Number(a.answer === "ask") - Number(b.answer === "ask");
@@ -103,19 +106,20 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
     first,
     askSponsor: ask,
     askOffice: after === "summer" && inTheUs(stage) && stage !== "graduated",
+    workHere,
     coming: sorted(coming),
     atCampus: sorted(atCampus).sort(settled),
     anyTime: sorted(anyTime).sort(settled),
     notForYou: sorted(notForYou).sort(closedFirst),
-    nothing: after !== undefined && coming.length + atCampus.length + anyTime.length === 0,
+    nothing: after !== undefined && workHere === undefined && coming.length + atCampus.length + anyTime.length === 0,
   };
 }
 
-export type Question = "stage" | "year" | "field" | "sponsor" | "state" | "campus";
+export type Question = "stage" | "year" | "field" | "sponsor" | "campus" | "state";
 
 /** The questions that can change this list, in the order they are asked. The others aren't asked at all. */
-export function questionsFor(facts: Pick<Fact, "topic" | "campus" | "also" | "for" | "answer">[], answers: Pick<Answers, "after" | "stage" | "state">): Question[] {
-  const { after, stage, state } = answers;
+export function questionsFor(facts: Pick<Fact, "topic" | "campus" | "also" | "for" | "answer">[], answers: Pick<Answers, "after" | "stage">): Question[] {
+  const { after, stage } = answers;
   if (after === undefined) return [];
   const about = facts.filter((f) => f.topic !== "worry" && !f.campus && (after === "closing" || f.topic === after || f.also.includes(after)));
   // Once we know where they are, a fact for someone elsewhere asks nothing more.
@@ -127,10 +131,10 @@ export function questionsFor(facts: Pick<Fact, "topic" | "campus" | "also" | "fo
     ...(asks("field") ? (["field"] as const) : []),
     // Who pays decides whom to ask first, after the degree too: a bond starts then. For papers it changes nothing.
     ...(after === "papers" ? [] : (["sponsor"] as const)),
+    // Before the state, and without it: somebody who skips the state must still learn that we have read their campus.
+    ...(stage === "malaysia" || stage === "community_college" ? [] : (["campus"] as const)),
     // The state decides which Malaysian office to call, whatever the wish.
     ...(stage === "malaysia" ? [] : (["state"] as const)),
-    // Nobody is asked for a campus we haven't read, nor someone who studies at none of these universities.
-    ...(stage === "malaysia" || stage === "community_college" || campusesIn(state).length === 0 ? [] : (["campus"] as const)),
   ];
 }
 

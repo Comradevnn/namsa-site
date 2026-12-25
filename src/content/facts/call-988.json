@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Anyone in the US, for yourself or for a friend",
+  "rule": "988 is free and confidential, by phone, text or chat, for you or for a friend.",
   "says": [
     {
       "quote": "Using the 988 Lifeline is free. When you call, text, or chat the 988 Lifeline, your conversation is confidential.",
@@ -37,7 +38,7 @@
       "source": "988 Lifeline, rules for its centres"
     }
   ],
-  "gives": "First a short menu and some music, then a person who listens. In English or Spanish; when you call, also through an interpreter: say the name of your language. More than 240 are offered, but the page doesn't say whether Malay is one. They look for a way together with you: only as a last resort do they send emergency services without your yes",
+  "gives": "First a short menu and some music, then a person who listens. In English or Spanish; when you call, also through an interpreter: say the name of your language. More than 240 are offered, but the page doesn't say whether Malay is one. They look for a way together with you: only as a last resort do they send emergency services without your yes.",
   "ask": [
     "988"
   ],

@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "F-1 students who stop studying for a while",
+  "rule": "If the office agreed first, you have 15 days to leave the US from the day it ends your record. Without its yes there are no extra days: you must leave at once.",
   "says": [
     {
       "quote": "F-1 students must leave the United States within 15 days of the termination date.",
@@ -49,7 +50,7 @@
       "source": "Iowa State University"
     }
   ],
-  "gives": "The 15 days count from the day the office ends your record; without its yes there are none at all. Back in less than five months, the school can ask for your old record to be made active again: your time towards CPT and OPT then goes on. After five months, or if that is refused, you need a new I-20, pay the SEVIS fee again, and wait a full academic year for CPT or OPT",
+  "gives": "Back in less than five months, the school can ask for your old record to be made active again: your time towards CPT and OPT then goes on. After five months, or if that is refused, you need a new I-20, pay the SEVIS fee again, and wait a full academic year for CPT or OPT.",
   "needs": [
     "For the old record, at Berkeley: the office's yes before you withdrew, out of the US within the 15 days, no trip back in between, not even as a tourist, and back less than five months after both the withdrawal and the flight. Ask for your own school's list"
   ],

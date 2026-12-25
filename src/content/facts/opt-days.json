@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Graduates on OPT",
+  "rule": "On OPT you may be without a job for 90 days in all, or 150 with the STEM extension. Only a job in your field of at least 20 hours a week stops the count.",
   "says": [
     {
       "quote": "Post-completion OPT: 90 days.",
@@ -31,7 +32,7 @@
       "source": "Study in the States"
     }
   ],
-  "gives": "In all, not in a row. A job that nobody reported counts as a day without one",
+  "gives": "In all, not in a row. A job that nobody reported counts as a day without one.",
   "first": "Ask your international office how many days your record shows.",
   "ask": [
     "Your international office"

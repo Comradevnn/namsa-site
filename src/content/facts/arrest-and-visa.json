@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "F-1 students stopped by the police, above all for drinking and driving",
+  "rule": "An arrest can get your visa cancelled, above all for drinking and driving, and then you may not get back in after a trip abroad. On the next visa form you must name every arrest, even if the charge was dropped.",
   "says": [
     {
       "quote": "It is possible that your current U.S. visa stamp could be cancelled, especially if you have a \"Driving Under the Influence\" (DUI) or \"Driving While Intoxicated\" (DWI) arrest or conviction.",
@@ -25,7 +26,7 @@
       "source": "Indiana University Indianapolis"
     }
   ],
-  "gives": "The visa form asks about every arrest. A false answer there can bar you for good",
+  "gives": "A false answer there can bar you for good. Get a lawyer's advice before you fly.",
   "ask": [
     "A criminal lawyer and an immigration lawyer",
     "Your international office"

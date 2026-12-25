@@ -261,20 +261,40 @@ test("dates follow the visitor's own day, long after the page was built", async 
   await expect(ies.locator("time")).toHaveCount(0);
 });
 
-test("a campus: asked only where we have read one, its own lines, and the way to all of them", async ({ page }) => {
+test("work: what a student may do in the US comes first, and leads to the guide", async ({ page }) => {
+  await page.goto(`${URL_}#after=work&stage=university&year=third&sponsor=self`);
+  const here = page.locator("#s-here");
+  await expect(here.getByRole("heading", { level: 2 })).toHaveText("Work in the US");
+  await expect(here.locator("li:visible a")).toHaveText(["A job on campus", "CPT", "OPT"]);
+  // Above every job in Malaysia.
+  const top = async (selector: string) => (await page.locator(selector).boundingBox())!.y;
+  expect(await top("#s-here")).toBeLessThan(Math.min(...(await Promise.all(["#s-coming", "#s-any"].map(async (s) => ((await page.locator(s).isVisible()) ? top(s) : Infinity))))));
+  // Just graduated: OPT and its extension. Still in Malaysia: nothing of the kind.
+  await page.goto(`${URL_}#after=work&stage=graduated`);
+  await expect(here.locator("li:visible a")).toHaveText(["OPT", "STEM OPT"]);
+  await page.goto(`${URL_}#after=work&stage=malaysia`);
+  await expect(page.locator("#s-ask")).toBeVisible();
+  await expect(here).toBeHidden();
+  await page.goto(`${URL_}#after=work&stage=university`);
+  const parts = await here.locator("a").evaluateAll((links) => links.map((a) => (a as HTMLAnchorElement).hash.slice(1)));
+  await here.getByRole("link", { name: "CPT", exact: true }).click();
+  await expect(page.locator("#cpt")).toBeInViewport();
+  for (const id of parts) await expect(page.locator(`#${id}`), id).toHaveCount(1);
+});
+
+test("a campus: asked without a state, its own lines, and the way to all of them", async ({ page }) => {
   await page.goto(`${URL_}#after=money&stage=university&year=third&sponsor=self`);
   // On a phone the questions are folded into one line.
   if (!(await page.locator("#narrow").evaluate((d: HTMLDetailsElement) => d.open))) await page.locator("#narrow > summary").click();
   const which = page.getByRole("group", { name: "Do you study at one of these?" });
-  await expect(which).toBeHidden();
-  await page.getByLabel("Which US state do you live in?").selectOption("TX");
-  await expect(which).toBeHidden();
-  await page.getByLabel("Which US state do you live in?").selectOption("CA");
-  await expect(which.locator("label:visible")).toHaveText([/Skip/, /UC Berkeley/, /UCLA/]);
+  const state = page.getByLabel("Which US state do you live in?");
+  await expect(state).toHaveValue("");
+  await expect(which.locator("label:visible")).toHaveText([/Skip/, /Harvard/, /Iowa State/, /Ohio State/, /Purdue/, /UC Berkeley/, /UCLA/]);
   await expect(page.locator("#s-campus")).toBeHidden();
-  await page.getByLabel("Which US state do you live in?").selectOption("OH");
-  await expect(which.locator("label", { hasText: "Ohio State" })).toBeInViewport();
   await which.locator("label", { hasText: "Ohio State" }).click();
+  // The campus settles the state, and with it the Malaysian office.
+  await expect(state).toHaveValue("OH");
+  await expect(page.locator('[data-office="office-washington"]')).toBeVisible();
   expect(new URL(page.url()).hash).toContain("campus=ohio-state");
   const own = page.locator("#s-campus");
   await expect(own.getByRole("heading", { level: 2 })).toHaveText("At Ohio State");
@@ -284,8 +304,9 @@ test("a campus: asked only where we have read one, its own lines, and the way to
   await expect(all).toHaveAttribute("href", /\/namsa-site\/resources\/campus\/#ohio-state$/);
   await expect(all).toHaveAttribute("data-address", /\/resources\/campus\/#ohio-state$/);
   // Another state: the campus is no longer an answer.
-  await page.getByLabel("Which US state do you live in?").selectOption("MA");
+  await state.selectOption("MA");
   await expect(own).toBeHidden();
+  await expect(which).toBeVisible();
   expect(new URL(page.url()).hash).not.toContain("campus");
   await page.goBack();
   await expect(own).toBeVisible();

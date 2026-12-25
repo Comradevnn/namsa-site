@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "F-1 students asked to help out, freelance or work online",
+  "rule": "Work is anything you do for money, food, a room, fees or another benefit, online too, as long as you are in the US. It needs permission first. Unpaid work can need it as well: ask before you start.",
   "says": [
     {
       "quote": "Employment is defined as any type of work performed or services provided in exchange for money, tuition, fees, books, supplies, room, food or any other benefit.",
@@ -19,7 +20,7 @@
       "source": "University of Rochester"
     }
   ],
-  "gives": "Being paid in food, a room or a discount counts too. So does working online for a company at home while you are in the US",
+  "gives": "Being paid in food, a room or a discount counts too. So does working online for a company at home while you are in the US.",
   "ask": [
     "Your international office"
   ],

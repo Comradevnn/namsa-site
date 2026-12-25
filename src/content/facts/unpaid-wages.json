@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "People who worked and weren't paid",
+  "rule": "You can complain to the government's Wage and Hour Division. It has to keep your name secret, and your employer may not punish you for it.",
   "says": [
     {
       "quote": "Many investigations are initiated by complaints, which are confidential. The name of the complainant, the nature of the complaint, and whether a complaint exists may not be disclosed.",
@@ -19,7 +20,7 @@
       "source": "US Department of Labor"
     }
   ],
-  "gives": "The Wage and Hour Division, 1-866-487-9243, tells you what to do",
+  "gives": "Its number is 1-866-487-9243",
   "ask": [
     "Your campus's student legal service",
     "The Wage and Hour Division"

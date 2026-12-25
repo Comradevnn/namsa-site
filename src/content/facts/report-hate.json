@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Students there. Most campuses have a form like it",
+  "rule": "If you think you were treated worse for any reason, report it to the university.",
   "says": [
     {
       "quote": "If you think you’re being discriminated against for any reason, you should report the incident.",
@@ -13,7 +14,7 @@
       "source": "Indiana University"
     }
   ],
-  "gives": "If somebody threatens or touches you, it's for the police: 911",
+  "gives": "If somebody threatens or touches you, it's for the police: 911.",
   "ask": [
     "The dean of students",
     "Your international office"

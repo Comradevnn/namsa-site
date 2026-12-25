@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Anyone in the US, whoever did it",
+  "rule": "After a sexual assault, call 800-656-4673. If a partner hurts or controls you, call 800-799-7233 or text START to 88788.",
   "says": [
     {
       "quote": "National Sexual Assault Hotline Call: 800-656-HOPE (800-656-4673)",
@@ -19,7 +20,6 @@
       "source": "Office for Victims of Crime"
     }
   ],
-  "gives": "Sexual assault: 800-656-4673. A partner who hurts or controls you: 800-799-7233, or text START to 88788",
   "ask": [
     "Your campus's confidential advocate"
   ],

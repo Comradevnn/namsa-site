@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "ask",
   "who": "Patients who can't afford the bill. Each hospital sets who may have it",
+  "rule": "Nonprofit hospitals must help patients who can't afford the bill, if they fit the hospital's own rules. It must give you those rules for free and tell you how to apply.",
   "says": [
     {
       "quote": "Nonprofit hospitals must give financial assistance to eligible patients who can’t afford to pay.",
@@ -19,7 +20,7 @@
       "source": "Consumer Financial Protection Bureau"
     }
   ],
-  "gives": "A smaller bill or none, if the hospital's rules let you in. A surprise bill is something else: the government's help desk, 1-800-985-3059, explains those rules in over 350 languages. It has no money to give",
+  "gives": "A smaller bill or none, if the hospital's rules let you in. A surprise bill is something else: the government's help desk, 1-800-985-3059, explains those rules in over 350 languages. It has no money to give.",
   "first": "Ask before you pay, and ask until when you can apply.",
   "ask": [
     "The hospital's billing office",

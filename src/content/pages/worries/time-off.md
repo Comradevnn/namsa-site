@@ -5,7 +5,7 @@ description: "How a break from your studies works on F-1: why the international 
 order: 3
 worry:
   part: school
-  say: ["leave of absence", "withdraw", "break", "gap term", "stop out", "burnout", "too ill to study", "medical leave", "go home for a term", "tangguh", "semester off", "rehat", "take a break", "stop studying", "nak berhenti"]
+  say: ["leave of absence", "withdraw", "break", "gap term", "stop out", "burnout", "too ill to study", "medical leave", "go home for a term", "tangguh", "semester off", "rehat", "take a break", "stop studying", "nak berhenti", "burned out"]
   messages:
     - to: "Your international office"
       subject: "I need to talk before I withdraw"

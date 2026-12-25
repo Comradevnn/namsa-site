@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Everyone without a US passport, in every state",
+  "rule": "Cannabis is against federal law in every state. Having or using it can cost you the visa, get you turned away at the border, or get you deported.",
   "says": [
     {
       "quote": "Also be aware that while marijuana use is legal in many U.S. states, it remains illegal at the federal level and use constitutes a violation of federal law.",
@@ -25,7 +26,7 @@
       "source": "Yale University"
     }
   ],
-  "gives": "Saying at the border that you had it can be enough to be turned away. Ask a lawyer before you travel or fill in a visa form",
+  "gives": "Even saying at the border that you once had it can be enough. Ask a lawyer before you travel or fill in a visa form.",
   "ask": [
     "An immigration lawyer"
   ],

@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Anyone in danger, or who sees somebody in danger",
+  "rule": "When a life is in danger, call 911 or go to the nearest emergency room. 911 sends the police, an ambulance or both.",
   "says": [
     {
       "quote": "Call 911 if you need immediate assistance, and a dispatcher will connect you with the police and/or an ambulance.",
@@ -19,7 +20,7 @@
       "source": "National Institute of Mental Health"
     }
   ],
-  "gives": "Say where you are first, then what happened. The police may come as well as the ambulance",
+  "gives": "Say where you are first, then what happened",
   "ask": [
     "911"
   ],

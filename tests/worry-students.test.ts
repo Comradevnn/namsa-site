@@ -51,6 +51,59 @@ describe("what they type leads to the right page first", () => {
     expect(shown(typed)[0]).toBe(slug);
   });
 
+  // The review of 2026-12-25 typed "my professor is harassing me", "driving licence" and "hacked"; the others are of the same kind.
+  it.each([
+    ["my professor is harassing me", "hurt"],
+    ["harassed by a guy in my dorm", "hurt"],
+    ["someone is stalking me", "hurt"],
+    ["he touched me without asking", "hurt"],
+    ["racist comment", "hurt"],
+    ["kena pukul", "hurt"],
+    ["hacked", "scam"],
+    ["my bank account got hacked", "scam"],
+    ["i clicked a link and gave my password", "scam"],
+    ["phishing email", "scam"],
+    ["social security number stolen", "scam"],
+    ["kena tipu", "scam"],
+    ["failing my classes", "failed-class"],
+    ["academic probation", "failed-class"],
+    ["gagal exam", "failed-class"],
+    ["kena buang universiti", "failed-class"],
+    ["cheating accusation", "failed-class"],
+    ["dropping a class", "below-full-time"],
+    ["withdrew from a course", "below-full-time"],
+    ["burned out", "time-off"],
+    ["burnt out and tired", "low"],
+    ["penat sangat", "low"],
+    ["i dont want to live anymore", "crisis"],
+    ["my friend wants to kill herself", "crisis"],
+    ["rindu kampung", "lonely"],
+    ["broke", "running-out"],
+    ["tak cukup duit", "running-out"],
+    ["my dad lost his job", "money-stops"],
+    ["biasiswa lambat masuk", "money-stops"],
+    ["mould in my room", "landlord"],
+    ["evicted", "landlord"],
+    ["abortion", "ill"],
+    ["sakit gigi", "ill"],
+    ["overstayed", "out-of-status"],
+    ["polis datang rumah", "officers"],
+    ["got arrested", "officers"],
+    ["grab food delivery", "cash-work"],
+    ["can i do doordash", "cash-work"],
+    ["laid off", "no-job-on-opt"],
+    ["tukar kursus", "wrong-degree"],
+    ["graduating late", "not-finished"],
+    ["my father is dead", "family-ill"],
+    ["ayah meninggal", "family-ill"],
+    ["coming out", "tell-family"],
+  ])("%s, in whatever form", (typed, slug) => {
+    expect(shown(typed)[0]).toBe(slug);
+  });
+  it("doesn't bring up a frightening page for a word that only half fits", () => {
+    for (const typed of ["driving licence", "how do i get a driver's license", "phishing email", "broke", "my bank account", "a letter from the bank"])
+      for (const slug of ["officers", "out-of-status", "hurt", "crisis"]) expect(shown(typed), typed).not.toContain(slug);
+  });
   it("finds nothing in a joke without a worry in it, and says so", () => {
     expect(shown("asdfgh")).toEqual([]);
   });
@@ -119,6 +172,14 @@ describe("what they read first", () => {
   });
   it("doesn't tell a tenant to stop paying the rent", () => {
     expect(page("landlord").lead).toMatch(/normal rent is still due/);
+  });
+  it("answers the question in its title in the first lines", () => {
+    // Does my sponsor find out, and can they send me home?
+    expect(page("failed-class").lead).toMatch(/Does it find out\? Most likely yes.*Can it send you home\? Not for one bad result, by JPA's rules/);
+    // Where do I go, and what will it cost me?
+    expect(page("ill").lead).toMatch(/campus clinic.*The cost.*deductible/);
+    // ... Or: my allowance hasn't come.
+    expect(page("money-stops").lead).toMatch(/before the bill is late.*allowance.*sponsor's student office/);
   });
   it("promises nobody anything about their status", () => {
     for (const { slug, body } of pages) {

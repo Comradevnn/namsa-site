@@ -123,7 +123,6 @@ function start(root: HTMLElement) {
       if (field instanceof RadioNodeList) for (const radio of field as unknown as Iterable<HTMLInputElement>) radio.checked = radio.value === (answers[key] ?? "");
       else (field as HTMLSelectElement).value = answers[key] ?? "";
     }
-    for (const pill of form.querySelectorAll<HTMLElement>("[data-in]")) pill.hidden = pill.dataset.in !== answers.state;
     narrow.hidden = asked.length === 0;
     el("narrow-count").textContent = `: ${asked.filter((key) => answers[key]).length} of ${asked.length} answered`;
   }
@@ -152,6 +151,9 @@ function start(root: HTMLElement) {
     fill(linesOf("s-first"), first);
     linesOf("s-first").append(...askSponsor, askOffice);
     el("s-first").hidden = first.length === 0 && !list.askSponsor && !list.askOffice;
+
+    el("s-here").hidden = list.workHere === undefined;
+    for (const line of document.querySelectorAll<HTMLElement>("[data-here]")) line.hidden = !line.dataset.here!.includes(list.workHere ?? "-");
 
     const papers = answers.after === "papers";
     const urgent = document.getElementById("urgent");
@@ -198,8 +200,8 @@ function start(root: HTMLElement) {
     el("any-office").hidden = office !== undefined;
   }
 
-  function change(next: Answers) {
-    answers = askedOnly(facts, next);
+  function change(next: Answers, changed?: string) {
+    answers = askedOnly(facts, next, changed);
     const hash = writeAnswers(answers);
     if (hash !== location.hash) history.pushState(null, "", hash || location.pathname + location.search);
     show();
@@ -213,9 +215,7 @@ function start(root: HTMLElement) {
 
   form.addEventListener("change", (e) => {
     const given = [...new FormData(form)].map(([key, value]) => [key, String(value)]);
-    change(readAnswers(new URLSearchParams(given).toString()));
-    // The question about the campus comes up under the state, often below the edge of the column.
-    if ((e.target as HTMLElement).id === "q-state") form.querySelector('[data-question="campus"]')!.scrollIntoView({ block: "nearest" });
+    change(readAnswers(new URLSearchParams(given).toString()), (e.target as HTMLInputElement).name);
   });
   form.addEventListener("submit", (e) => e.preventDefault());
   window.addEventListener("popstate", fromAddress);

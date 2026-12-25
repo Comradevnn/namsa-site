@@ -219,7 +219,7 @@ Gently rounded and consistent: 4px for inline code and table cells, 8px for butt
 - Rows divided by hairlines; the name in Ballpoint Blue 750 with an underline, the hook in Faded Ink at 0.875rem, a trailing arrow. Hover tints the row Blotting Blue.
 
 ### Fact row (FactItem, FactList)
-- What the pages say about one thing a student can use: a ruled row at 1rem, with the next date and its label in a 7rem mono column on the left (left out when nothing in the list has a date), then the title as a link to the official page, whom it is for in Faded Ink, what it gives, "You need:", and "First:" in 650 when something comes before applying.
+- What the pages say about one thing a student can use: a ruled row at 1rem, with the next date and its label in a 7rem mono column on the left (left out when nothing in the list has a date), then the title as a link to the official page, the rule itself in one or two plain sentences a touch larger (1.0625rem) where the fact is a rule, whom it is for in Faded Ink, what it gives, "You need:", and "First:" in 650 when something comes before applying.
 - The last line is quiet: the source, "Read on 24 Dec 2026" and "In the page's own words", which opens the quotes. Our English of a Malay quote says "(our words)".
 - Marks only for the exceptions: "Ask first" in the Depends pair, "Not for us" in the US-citizens pair. A plain yes has none.
 

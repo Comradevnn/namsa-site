@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Anyone in the US",
+  "rule": "Call 211, day or night, to find help near you, food for example. The call is confidential, and you needn't say who you are.",
   "says": [
     {
       "quote": "Call 211 to find agencies and community organizations that can assist you with finding food in an emergency.",
@@ -19,7 +20,6 @@
       "source": "United Way 211"
     }
   ],
-  "gives": "One phone number that knows what is open near you",
   "ask": [
     "211"
   ],

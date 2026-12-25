@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "ask",
   "who": "Students who can't go home in December. Each college decides",
+  "rule": "Some colleges keep rooms open over the winter break only for international students and a few others.",
   "says": [
     {
       "quote": "winter break housing will only be available to international students and other students with special exemptions",
@@ -13,7 +14,6 @@
       "source": "Smith College"
     }
   ],
-  "gives": "Some colleges keep rooms open for international students",
   "first": "Ask in October: there is often a form with a date.",
   "ask": [
     "The housing office",

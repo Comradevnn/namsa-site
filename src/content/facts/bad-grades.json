@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Every school has its own rules: these two show how fast it goes",
+  "rule": "A warning for grades doesn't itself change your status. A suspension or dismissal does: at Minnesota your status ends 21 days after the last day to appeal, unless the appeal is granted.",
   "says": [
     {
       "quote": "Academic warning does not directly affect a student’s visa status.",
@@ -31,7 +32,7 @@
       "source": "Arizona State University"
     }
   ],
-  "gives": "After a dismissal: an appeal, another school that takes you and your record, or leaving. The letter has the dates",
+  "gives": "After a dismissal: an appeal, another school that takes you and your record, or leaving. The letter has the dates.",
   "ask": [
     "Your international office",
     "Your academic adviser"

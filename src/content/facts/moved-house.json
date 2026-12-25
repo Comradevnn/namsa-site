@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Everyone who moves",
+  "rule": "Report a new address to USCIS within 10 days of moving, and to your school.",
   "says": [
     {
       "quote": "Additionally, all aliens in the United States must report a change of address to USCIS within 10 days of moving.",
@@ -19,7 +20,7 @@
       "source": "University of Minnesota"
     }
   ],
-  "gives": "Tell your school too. Ask whether its report also counts for USCIS",
+  "gives": "Ask your school whether its report also counts for USCIS. At Minnesota a wrong address can end your record.",
   "ask": [
     "Your international office"
   ],

@@ -199,6 +199,8 @@ export const factSchema = z
     answer: z.enum(FACT_ANSWERS),
     /** Whom it is for, in our plain words. Also the reason shown to someone it isn't for. */
     who: z.string().min(1).max(160),
+    /** The rule itself in one or two plain sentences of ours. Every fact on a worry page has one; its quotes carry it. */
+    rule: z.string().min(1).max(240).optional(),
     /** Left out means everyone. `year` says nothing about someone in a Master's or PhD, or who has graduated. */
     for: z
       .strictObject({

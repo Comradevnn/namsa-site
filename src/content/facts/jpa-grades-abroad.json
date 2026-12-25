@@ -5,6 +5,7 @@
   "topic": "sponsor",
   "answer": "yes",
   "who": "JPA scholars abroad whose grades fall",
+  "rule": "Miss JPA's grade once and you get a warning. Miss it twice in a row and the sponsorship ends. If the university dismisses you, you must be back in Malaysia and report to JPA within a month.",
   "for": {
     "sponsor": [
       "jpa"

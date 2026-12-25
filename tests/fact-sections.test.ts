@@ -54,6 +54,26 @@ describe("splitFacts", () => {
   });
 });
 
+describe("the rule on a card", () => {
+  const worries = readdirSync("src/content/pages/worries").map((file) => readFileSync(`src/content/pages/worries/${file}`, "utf8"));
+  const named = [...new Set(worries.flatMap((body) => [...body.matchAll(/<!-- facts: (.*?) -->/g)].flatMap((m) => m[1]!.split(",").map((s) => s.trim()))))];
+  it("stands on every fact of a worry page, and the line under it says something else", () => {
+    expect(named.length).toBeGreaterThan(50);
+    for (const slug of named) {
+      const f = factSchema.parse(JSON.parse(readFileSync(`src/content/facts/${slug}.json`, "utf8")));
+      expect(f.rule, slug).toMatch(/[.]$/);
+      expect(f.gives, slug).not.toBe(f.rule);
+    }
+  });
+  it("is read without opening anything, and the page's own words stay folded", async () => {
+    const html = await list([fact({ rule: "Ask before you leave." })]);
+    expect(html.indexOf("Ask before you leave.")).toBeGreaterThan(-1);
+    expect(html.indexOf("Ask before you leave.")).toBeLessThan(html.indexOf("<details"));
+    expect(html.indexOf("Anyone may apply.")).toBeGreaterThan(html.indexOf("<details"));
+    expect(await list([fact()])).not.toContain('class="rule"');
+  });
+});
+
 describe("factHomes", () => {
   it("keeps a topic page as a fact's home, and takes the first worry page for the others", () => {
     const homes = factHomes([

@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "ask",
   "who": "Students there. Ask your own centre the same two questions",
+  "rule": "Without your written yes, the counselling centre tells nobody: not your parents, not your sponsor, not the university, not a government. Only a life in danger, abuse or the law can change that.",
   "says": [
     {
       "quote": "In the United States, your counseling information is confidential and will not be disclosed to anyone outside the Counseling Center's professional staff without your written permission.",
@@ -31,7 +32,7 @@
       "source": "University of Miami"
     }
   ],
-  "gives": "Not your parents, not your sponsor, not the government, unless you agree in writing, a life is in danger or the law requires it. A psychiatrist's bill can show up on your insurance's statement",
+  "gives": "A psychiatrist's bill can show up on your insurance's statement",
   "first": "Ask: \"Who hears that I was here? What does it cost?\"",
   "ask": [
     "Your campus's counselling centre"

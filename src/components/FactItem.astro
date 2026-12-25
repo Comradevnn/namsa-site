@@ -54,7 +54,8 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
       {fact.answer === "ask" && <span class="mark ask"><Icon name="info" size={16} /> Ask first</span>}
       {fact.answer === "no" && <span class="mark no"><Icon name="lock" size={16} /> Not for us</span>}
     </div>
-    <p class="who"><Keep text={fact.who} /></p>
+    {fact.rule && <p class="rule"><PhoneText text={fact.rule} /></p>}
+    <p class="who">{fact.rule && <span class="k">For:</span>} <Keep text={fact.who} /></p>
     {fact.gives && <p><PhoneText text={fact.gives} /></p>}
     {fact.needs.length > 0 && <p><span class="k">You need:</span> <Keep text={fact.needs.join(" · ")} /></p>}
     {later.length > 0 && (
@@ -136,9 +137,9 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
   .what {
     min-width: 0;
   }
-  /* DESIGN.md holds prose to 70ch; on the wide "Your list" these lines ran past 100 characters. */
+  /* 60 of this face's wide zeros are about 80 characters, the most a line should hold (DESIGN.md). */
   .what p {
-    max-width: 70ch;
+    max-width: 60ch;
   }
   .head {
     display: flex;
@@ -161,6 +162,10 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
   }
   .who {
     color: var(--ink-2);
+  }
+  .rule {
+    margin-bottom: var(--s-1) !important;
+    font-size: 1.0625rem;
   }
   .k,
   .first {

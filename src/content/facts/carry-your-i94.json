@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "F-1 students of 18 and over",
+  "rule": "From 18 on you must always carry proof that you're registered. Your I-94 counts, on your phone or on paper.",
   "says": [
     {
       "quote": "All aliens 18 years of age and over present in the United States and required to register under INA 262, including but not limited to those who register using the G-325R process, must carry and have in their personal possession evidence of their registration at all times.",
@@ -25,7 +26,7 @@
       "source": "USCIS"
     }
   ],
-  "gives": "On your phone or on paper. Without it you risk a fine or up to 30 days in jail",
+  "gives": "Without it you risk a fine of up to US$5,000 or up to 30 days in jail",
   "first": "Save your I-94 on your phone, from i94.cbp.dhs.gov.",
   "ask": [
     "Your international office"

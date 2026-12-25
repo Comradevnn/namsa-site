@@ -12,6 +12,3 @@ export const CAMPUSES: Readonly<Record<Campus, { name: string; state: string }>>
   "uc-berkeley": { name: "UC Berkeley", state: "CA" },
   ucla: { name: "UCLA", state: "CA" },
 };
-
-/** The campuses we have read in a state: the only places where the counsellor asks for one. */
-export const campusesIn = (state: string | undefined): Campus[] => CAMPUS_IDS.filter((id) => CAMPUSES[id].state === state);

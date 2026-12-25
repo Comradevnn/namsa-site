@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "F-1 students who change or add a major",
+  "rule": "You don't need the government's approval for a new major, but your I-20 must always show what you study: the change must be in your record within 21 days of being approved.",
   "says": [
     {
       "quote": "You do not need U.S. government approval to change your major or academic program. However, your Form I-20 must always reflect your current program.",
@@ -25,7 +26,7 @@
       "source": "University of Illinois Chicago"
     }
   ],
-  "gives": "Tell the office at once: it has 21 days. If it takes longer than your I-20 says, it wants to see the money for the extra time",
+  "gives": "If it takes longer than your I-20 says, the office wants to see the money for the extra time",
   "ask": [
     "Your academic adviser",
     "Your international office"

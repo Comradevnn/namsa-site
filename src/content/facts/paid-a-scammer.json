@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Everyone who sent money or gave away a number",
+  "rule": "Tell whoever moved the money at once, and ask for it back: your bank, the card's issuer, the payment app, the wire company, the gift card's issuer or the crypto exchange.",
   "says": [
     {
       "quote": "If you paid a scammer, your money might be gone already. But it’s always worth asking the company you used to send the money if there’s a way to get it back.",
@@ -37,7 +38,7 @@
       "source": "Federal Trade Commission, crypto"
     }
   ],
-  "gives": "Hours matter. First whoever moved the money: your bank, the card's issuer, the payment app, the wire company or the crypto exchange. Keep a gift card and its receipt. Cash in the post: the Postal Inspection Service, 1-877-876-2455. Then ReportFraud.ftc.gov",
+  "gives": "Hours matter. Keep a gift card and its receipt. Cash in the post: the Postal Inspection Service, 1-877-876-2455. Then ReportFraud.ftc.gov.",
   "ask": [
     "Your bank, or whoever moved the money",
     "The campus police",

@@ -5,7 +5,7 @@ description: "Officers at your door, what to carry, what to say after an arrest,
 order: 2
 worry:
   part: status
-  say: ["ICE", "immigration officers", "at my door", "raid", "police", "arrested", "detained", "warrant", "drunk driving", "DUI", "court", "polis", "visa check", "deported", "imigresen", "weed", "cannabis", "marijuana", "ganja", "drugs", "took my housemate", "ICE took", "deport", "lawyer"]
+  say: ["ICE", "immigration officers", "at my door", "raid", "police", "arrested", "detained", "warrant", "drunk driving", "DUI", "court", "polis", "visa check", "deported", "imigresen", "weed", "cannabis", "marijuana", "ganja", "drugs", "took my housemate", "ICE took", "deport", "lawyer", "polis datang"]
   messages:
     - to: "Your international office"
       subject: "Officers contacted me"

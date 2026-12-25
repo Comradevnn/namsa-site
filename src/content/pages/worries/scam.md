@@ -5,7 +5,7 @@ description: "How to tell a scam call from immigration, the police or an embassy
 order: 2
 worry:
   part: safety
-  say: ["scam", "phone call", "police called", "embassy called", "arrest warrant", "gift cards", "crypto", "IRS", "paid a scammer", "fake job", "tuition discount", "rental scam", "Macau scam", "penipu", "scammed", "visa scam", "polis telefon", "officer called me", "officer called", "someone from embassy called", "pos laju scam", "fake apartment", "parcel scam"]
+  say: ["scam", "phone call", "police called", "embassy called", "arrest warrant", "gift cards", "crypto", "IRS", "paid a scammer", "fake job", "tuition discount", "rental scam", "Macau scam", "penipu", "scammed", "visa scam", "polis telefon", "officer called me", "officer called", "someone from embassy called", "pos laju scam", "fake apartment", "parcel scam", "hacked", "password", "phishing", "clicked a link", "identity theft", "social security number", "kena tipu", "tipu", "fake cheque"]
   messages:
     - to: "Your bank"
       subject: "I was scammed"

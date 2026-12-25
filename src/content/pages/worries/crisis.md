@@ -6,7 +6,7 @@ order: 1
 worry:
   part: health
   danger: true
-  say: ["suicide", "kill myself", "self-harm", "want to die", "hopeless", "friend in danger", "bunuh diri", "crisis", "suicidal", "ending my life", "tak nak hidup", "die", "dying", "mati", "nak mati", "not okay", "pills", "overdose", "took too many pills", "cut myself", "cutting", "said goodbye", "end it", "end it all", "no reason to live", "hurt myself", "telan ubat", "kelar tangan", "friend wants to die"]
+  say: ["suicide", "kill myself", "self-harm", "want to die", "hopeless", "friend in danger", "bunuh diri", "crisis", "suicidal", "ending my life", "tak nak hidup", "die", "dying", "mati", "nak mati", "not okay", "pills", "overdose", "took too many pills", "cut myself", "cutting", "said goodbye", "end it", "end it all", "no reason to live", "hurt myself", "telan ubat", "kelar tangan", "friend wants to die", "don't want to live", "want to disappear", "better off dead", "no point living"]
   messages:
     - to: "A friend, a roommate or family"
       text: "I'm not okay tonight. Can you come over, or stay on the phone with me? I'm at [where you are]."

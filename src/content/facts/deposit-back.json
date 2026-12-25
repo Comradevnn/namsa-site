@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Renters in Pennsylvania. Other states have rules of their own",
+  "rule": "In Pennsylvania the landlord may keep the deposit only for unpaid rent and real damage, and has 30 days from your new address to send you the list and the rest.",
   "says": [
     {
       "quote": "The landlord can only keep your security deposit for unpaid rent and actual damages.",
@@ -31,7 +32,7 @@
       "source": "USAGov"
     }
   ],
-  "gives": "The thirty days count from your new address. If you disagree with the list, Penn State says: a letter by certified mail, with the charges you mean and the sum you want back",
+  "gives": "If you disagree with the list, Penn State says: a letter by certified mail, with the charges you mean and the sum you want back",
   "first": "Hand in your new address in writing on the day you move out.",
   "ask": [
     "Your campus's student legal service"

@@ -41,14 +41,7 @@ const campus = others.find((q) => q.key === "campus")!;
           </div>
         </fieldset>
       ))}
-      <div class="field" data-question={state.key} hidden>
-        <label for="q-state">{state.ask}</label>
-        <select id="q-state" name={state.key}>
-          <option value="">Skip</option>
-          {Object.entries(state.options).map(([value, text]) => <option value={value}>{text}</option>)}
-        </select>
-      </div>
-      {/* Asked only in a state where we have read a campus; the script leaves that state's names. */}
+      {/* Before the state: a campus settles it, and nobody has to choose a state to learn that we have read theirs. */}
       <fieldset data-question={campus.key} hidden>
         <legend>{campus.ask}</legend>
         <div class="pills">
@@ -58,7 +51,7 @@ const campus = others.find((q) => q.key === "campus")!;
             Skip
           </label>
           {CAMPUS_IDS.map((id) => (
-            <label class="pill" data-in={CAMPUSES[id].state}>
+            <label class="pill">
               <input class="visually-hidden" type="radio" name={campus.key} value={id} />
               <Icon name="check" size={16} />
               {CAMPUSES[id].name}
@@ -66,6 +59,13 @@ const campus = others.find((q) => q.key === "campus")!;
           ))}
         </div>
       </fieldset>
+      <div class="field" data-question={state.key} hidden>
+        <label for="q-state">{state.ask}</label>
+        <select id="q-state" name={state.key}>
+          <option value="">Skip</option>
+          {Object.entries(state.options).map(([value, text]) => <option value={value}>{text}</option>)}
+        </select>
+      </div>
     </div>
   </details>
 </form>

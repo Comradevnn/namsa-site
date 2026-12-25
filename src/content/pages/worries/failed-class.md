@@ -5,7 +5,7 @@ description: "What a failed class, a warning or a suspension means for your F-1 
 order: 2
 worry:
   part: school
-  say: ["fail", "bad grades", "low GPA", "academic probation", "academic warning", "suspended", "dismissed", "kicked out", "cut off point", "JPA grades", "MARA grades", "gagal", "exam", "results", "accused of cheating", "cheating", "plagiarism", "ChatGPT", "academic misconduct", "hearing", "failing"]
+  say: ["fail", "bad grades", "low GPA", "academic probation", "academic warning", "suspended", "dismissed", "kicked out", "cut off point", "JPA grades", "MARA grades", "gagal", "exam", "results", "accused of cheating", "cheating", "plagiarism", "ChatGPT", "academic misconduct", "hearing", "failing", "kena buang", "expelled", "failed exam"]
   list: sponsor
   messages:
     - to: "Your international office"
@@ -21,7 +21,9 @@ sources: []
 
 # I failed a class. Does my sponsor find out, and can they send me home?
 
-Your status hangs on staying enrolled full-time, not on one grade. **But bad grades can end the enrolment,** and a sponsor counts them too. Let it hear from you first, with a plan.
+**Does it find out? Most likely yes.** JPA, for one, has its scholars abroad send in their results. **Can it send you home? Not for one bad result, by JPA's rules:** first comes a warning, and after two misses in a row the sponsorship ends. If the university dismisses you, JPA wants you back in Malaysia within a month. Other sponsors: read your agreement.
+
+Your status in the US hangs on staying enrolled full-time, not on one grade. **So let your sponsor hear it from you first, with a plan.**
 
 ## Right now
 

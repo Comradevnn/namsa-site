@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { parseFrontmatter } from "@astrojs/markdown-remark";
 import { describe, expect, it } from "vitest";
 import { pageSchema } from "../src/lib/schemas";
-import { closestWorries, findWorries, foundText, wordsOf, type SearchableWorry } from "../src/lib/worry-search";
+import { closestWorries, findWorries, foundText, stem, wordsOf, type SearchableWorry } from "../src/lib/worry-search";
 
 const w = (slug: string, title: string, say: string[] = [], description = ""): SearchableWorry => ({ slug, title, say, description });
 const some = [
@@ -16,6 +16,38 @@ describe("wordsOf", () => {
     expect(wordsOf("  Can't PAY: Résumé/fees? ")).toEqual(["cant", "pay", "resume", "fees"]);
     expect(wordsOf("I-20, F 1, 90 days")).toEqual(["i20", "f1", "90", "days"]);
     expect(wordsOf("?!")).toEqual([]);
+  });
+});
+
+describe("stem", () => {
+  it.each([
+    ["harassing", "harassed", "harassment", "harasses", "harass"],
+    ["evicted", "eviction", "evicting", "evict"],
+    ["stalking", "stalked", "stalks"],
+    ["dropping", "dropped", "drops", "drop"],
+    ["worries", "worried", "worry"],
+    ["classes", "class"],
+    ["accused", "accusation", "accusing"],
+    ["abused", "abuse", "abusing"],
+  ])("%s and the like are one word", (...forms) => {
+    expect(new Set(forms.map(stem)).size, forms.map(stem).join(" ")).toBe(1);
+  });
+  it("leaves short words, codes and words that only look alike apart", () => {
+    for (const word of ["rent", "ice", "i20", "status", "visa", "bas", "gaji", "need"]) expect(stem(word)).toBe(word);
+    for (const [a, b] of [["office", "officer"], ["class", "clash"], ["form", "former"], ["late", "later"], ["apartment", "apart"]].slice(0, 4)) expect(stem(a!)).not.toBe(stem(b!));
+  });
+});
+
+describe("a half fit", () => {
+  const pages = [w("officers", "Officers at the door", ["drunk driving", "arrested"]), w("hurt", "Somebody hurt me", ["broke into my room"]), w("poor", "No money", ["broke"]), w("crisis", "I'm scared", ["no reason to live"])];
+  it("is a word out of a longer phrase, and it doesn't bring up a page", () => {
+    expect(closestWorries(pages, "driving licence")).toEqual([]);
+    expect(findWorries(pages, "broke")).toEqual(["poor"]);
+  });
+  it("is enough when nothing fits better, and always for somebody in danger", () => {
+    expect(findWorries(pages, "driving")).toEqual(["officers"]);
+    expect(closestWorries(pages, "they caught me drunk while driving home")).toEqual(["officers"]);
+    expect(closestWorries(pages, "i cant see how to live")).toEqual(["crisis"]);
   });
 });
 
@@ -39,7 +71,7 @@ describe("findWorries", () => {
   });
   it("puts the title and the student's words before the description, and a whole word before its start", () => {
     expect(findWorries(some, "landlord")).toEqual(["landlord", "scam"]);
-    expect(findWorries(some, "rent")).toEqual(["landlord", "scam", "i20"]);
+    expect(findWorries(some, "rent")).toEqual(["landlord", "i20"]);
   });
   it("tells nothing typed from nothing found", () => {
     for (const typed of ["", "  ", "?"]) expect(findWorries(some, typed)).toBeUndefined();

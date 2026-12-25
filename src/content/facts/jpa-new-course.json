@@ -5,6 +5,7 @@
   "topic": "sponsor",
   "answer": "yes",
   "who": "JPA scholars who want another course",
+  "rule": "You may not change your course, except for a reason JPA finds good. If its committee says no, the sponsorship may end.",
   "for": {
     "sponsor": [
       "jpa"

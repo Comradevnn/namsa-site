@@ -6,7 +6,7 @@ order: 1
 worry:
   part: safety
   danger: true
-  say: ["rape", "sexual assault", "harassment", "stalking", "domestic violence", "abusive boyfriend", "hit me", "threatened", "racism", "hate crime", "tudung", "Islamophobia", "afraid", "boyfriend", "girlfriend", "husband", "assaulted", "forced me", "touched me", "following me", "won't let me leave", "racist", "robbed", "stolen", "mugged", "broke into my room", "groped", "kena raba", "rogol", "rompak", "curi", "beaten"]
+  say: ["rape", "sexual assault", "harassment", "stalking", "domestic violence", "abusive boyfriend", "hit me", "threatened", "racism", "hate crime", "tudung", "Islamophobia", "afraid", "boyfriend", "girlfriend", "husband", "assaulted", "forced me", "touched me", "following me", "won't let me leave", "racist", "robbed", "stolen", "mugged", "broke into my room", "groped", "kena raba", "rogol", "rompak", "curi", "beaten", "harassing me", "creepy", "stalker", "blackmail", "won't leave me alone", "kena pukul", "pukul", "ugut"]
   messages:
     - to: "Somebody you trust"
       text: "Something happened to me and I don't want to be alone. Can you meet me at [place]? Please don't tell anyone yet."

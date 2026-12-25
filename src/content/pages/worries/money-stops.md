@@ -5,7 +5,7 @@ description: "What to do when the money from home or from a sponsor stops: the s
 order: 1
 worry:
   part: money
-  say: ["can't pay tuition", "fees", "allowance late", "elaun lambat", "sponsor late", "parents lost job", "ringgit", "emergency fund", "loan", "hold on my account", "duit", "gaji", "tuition", "biasiswa lambat", "elaun tak masuk", "sponsor stopped", "scholarship cancelled", "lost my scholarship", "late fees", "yuran", "ptptn", "parents can't pay"]
+  say: ["can't pay tuition", "fees", "allowance late", "elaun lambat", "sponsor late", "parents lost job", "ringgit", "emergency fund", "loan", "hold on my account", "duit", "gaji", "tuition", "biasiswa lambat", "elaun tak masuk", "sponsor stopped", "scholarship cancelled", "lost my scholarship", "late fees", "yuran", "ptptn", "parents can't pay", "dad lost job", "father lost job", "mum lost job", "mother lost job", "parents bankrupt"]
   list: money
   messages:
     - to: "The office that sends your fee bill"
@@ -21,7 +21,7 @@ sources: []
 
 # My family can't pay for next term. Or: my allowance hasn't come.
 
-Tell the school **before the bill is late.** It can do most while you're still enrolled: more time to pay, paying in parts, sometimes money. If you simply don't enrol, your status is in danger too.
+Tell the school **before the bill is late.** It can do most while you're still enrolled: more time to pay, paying in parts, sometimes money. If you simply don't enrol, your status is in danger too. **Is it the allowance that is late?** Ask your sponsor's student office today what is missing. JPA, for one, wants your exam results first.
 
 ## Right now
 

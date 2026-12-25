@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Everyone in the US",
+  "rule": "In most US hospitals the emergency room must examine you, insured or not. If it is an emergency, it must treat you until you are stable.",
   "says": [
     {
       "quote": "The hospital must offer you this screening exam, even if you don't have insurance.",
@@ -19,7 +20,7 @@
       "source": "CMS"
     }
   ],
-  "gives": "It must look at you and treat an emergency. It can still send a bill afterwards",
+  "gives": "Go, even without insurance. It can still send a bill afterwards.",
   "ask": [
     "The hospital's billing office"
   ],

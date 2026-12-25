@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Everyone, whatever their papers. Written for Washington State; ask a lawyer about yours",
+  "rule": "Officers may not enter your home without your yes unless they have a warrant signed by a judge. For an arrest outside it, ICE says, they need no judge's warrant.",
   "says": [
     {
       "quote": "Immigration officers must have authorization from a judge in order to enter a private space without consent.",
@@ -61,7 +62,7 @@
       "source": "Washington State Attorney General"
     }
   ],
-  "gives": "To come into your home without your yes, they need a court's warrant: a federal judge's signature, the right name and address, a date that hasn't passed. A paper signed by an immigration officer or an immigration judge isn't one. An arrest outside your home is different: for that, ICE says, its officers need no judge's warrant",
+  "gives": "A real warrant has a federal judge's signature, the right name and address, and a date that hasn't passed. A paper signed by an immigration officer or an immigration judge isn't one.",
   "ask": [
     "A lawyer",
     "Your international office"

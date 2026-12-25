@@ -19,6 +19,13 @@ const offices = facts.filter((f) => f.slug.startsWith("office-"));
 /** An internal link as it reads on paper. */
 const address = (href: string) => new URL(withBase(href), Astro.site).href;
 const workGuide = "/resources/immigration/working-on-f1/";
+/** What work in the US there is, by who asks: each line leads to its part of the guide. */
+const workHere = [
+  { here: "student", anchor: "on-campus-jobs", name: "A job on campus", text: "Up to 20 hours a week while classes are on. Your school decides." },
+  { here: "student", anchor: "cpt", name: "CPT", text: "An internship that is part of your degree, usually after one full academic year. Your international office has to allow it." },
+  { here: "student graduated", anchor: "opt", name: "OPT", text: "Work in your field, up to 12 months for each level of degree. Your international office recommends it, then USCIS decides." },
+  { here: "graduated", anchor: "stem-opt", name: "STEM OPT", text: "24 months more after a STEM degree. Apply before your OPT ends." },
+];
 const officesPage = "/resources/malaysian-offices/";
 const help = "/resources/immigration/getting-help/";
 const emergencyLine = splitPhones(facts.find((f) => f.slug === "arrested")?.first ?? "")[1];
@@ -91,6 +98,20 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
               your own school (CPT or OPT). <a href={withBase(workGuide)} data-address={address(workGuide)}>How work permission works</a>
             </li>
           </ul>
+        </section>
+
+        {/* Work here comes before jobs in Malaysia for anybody who studies in the US. Lines, not facts: the guide has the rules and their sources. */}
+        <section id="s-here" aria-labelledby="h-here" hidden>
+          <h2 id="h-here">Work in the US</h2>
+          <ul class="lines people" role="list">
+            {workHere.map(({ here, anchor, name, text }) => (
+              <li data-here={here} hidden>
+                <strong><a href={withBase(`${workGuide}#${anchor}`)} data-address={address(`${workGuide}#${anchor}`)}>{name}</a></strong>
+                <span>{text}</span>
+              </li>
+            ))}
+          </ul>
+          <p class="more">Never start before the yes is there. Work without permission can end your studies in the US.</p>
         </section>
 
         <div id="nothing" class="empty" hidden>

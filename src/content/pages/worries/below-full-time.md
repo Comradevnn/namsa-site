@@ -5,7 +5,7 @@ description: "What to do before you drop a class on F-1, which reasons count for
 order: 1
 worry:
   part: school
-  say: ["drop a class", "below full-time", "part-time", "too many credits", "can't keep up", "reduced course load", "withdraw from a class", "12 credits", "credits", "classes"]
+  say: ["drop a class", "below full-time", "part-time", "too many credits", "can't keep up", "reduced course load", "withdraw from a class", "12 credits", "credits", "classes", "withdrew"]
   messages:
     - to: "Your international office"
       subject: "Before I drop a class"

@@ -49,10 +49,18 @@ describe("the answers in the address", () => {
     expect(askedOnly(facts, { after: "summer", stage: "graduate", year: "second" })).toEqual({ after: "summer", stage: "graduate" });
     expect(askedOnly(facts, { after: "money", stage: "malaysia", state: "CA" })).toEqual({ after: "money", stage: "malaysia" });
   });
-  it("drop a campus once another state, or none, is chosen", () => {
-    const at = (more: object) => askedOnly(facts, { after: "money", stage: "university", campus: "ucla", ...more }).campus;
-    expect(at({ state: "CA" })).toBe("ucla");
-    for (const more of [{ state: "OH" }, { state: "TX" }, {}, { state: "CA", stage: "malaysia" }, { state: "CA", stage: "community_college" }]) expect(at(more), JSON.stringify(more)).toBeUndefined();
+  it("let a campus settle the state, and the last answer win where the two disagree", () => {
+    const at = (more: object, changed?: string) => {
+      const { campus, state } = askedOnly(facts, { after: "money", stage: "university", campus: "ucla", ...more }, changed);
+      return [campus, state];
+    };
+    expect(at({})).toEqual(["ucla", "CA"]);
+    expect(at({ state: "CA" })).toEqual(["ucla", "CA"]);
+    expect(at({ state: "OH" }, "campus")).toEqual(["ucla", "CA"]);
+    expect(at({ state: "OH" }, "state")).toEqual([undefined, "OH"]);
+    expect(at({ state: "TX" })).toEqual([undefined, "TX"]);
+    expect(at({}, "state")).toEqual([undefined, undefined]); // "Skip" at the state, with a campus still chosen
+    for (const stage of ["malaysia", "community_college"]) expect(at({ state: "CA", stage })[0]).toBeUndefined();
   });
   it("read as words on paper", () => {
     expect(answersInWords({ after: "summer", stage: "university", state: "CA" })).toBe("Summer research · US university · California");

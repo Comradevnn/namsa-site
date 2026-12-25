@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "F-1 students who are ill, in body or mind",
+  "rule": "If you are ill, the office may allow you fewer classes or none, up to 12 months in all at one level of study. It needs a letter from a doctor, a psychiatrist or a psychologist.",
   "says": [
     {
       "quote": "A DSO may authorize a reduced course load, or, if necessary, no course load, one or more times for medical reasons, even if the DSO had previously authorized the student to drop below a full course of study for academic difficulties.",
@@ -19,7 +20,6 @@
       "source": "USCIS Policy Manual"
     }
   ],
-  "gives": "Up to 12 months in all at one level of study. A psychiatrist's or psychologist's letter counts too",
   "ask": [
     "Your international office"
   ],

@@ -8,6 +8,7 @@
   ],
   "answer": "yes",
   "who": "JPA scholars in the final year of a first degree",
+  "rule": "If JPA says yes, you may work abroad for up to three years after a first degree. It isn't given automatically: you apply in your final year.",
   "for": {
     "sponsor": [
       "jpa"
@@ -35,7 +36,6 @@
       "source": "JPA's statement, in Warta Oriental"
     }
   ],
-  "gives": "Up to three years of work abroad before you go home",
   "needs": [
     "JPA's approval, which isn't automatic",
     "Monthly repayments meanwhile, if it is a loan",

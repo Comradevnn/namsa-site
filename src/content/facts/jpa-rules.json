@@ -5,6 +5,7 @@
   "topic": "sponsor",
   "answer": "yes",
   "who": "JPA scholars abroad",
+  "rule": "Without JPA's approval you may not change your country, university, field or level, leave your studies, or take any job, paid or not.",
   "for": {
     "sponsor": [
       "jpa"

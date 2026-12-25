@@ -5,6 +5,7 @@
   "topic": "worry",
   "answer": "yes",
   "who": "Students at US universities",
+  "rule": "Unless you allow it, the university doesn't tell your family. A serious threat to health or safety is an exception. Under 21, so is breaking the rules on alcohol or drugs.",
   "says": [
     {
       "quote": "If you report a problem or issue to the university, IU won’t tell your family or community. The Family Educational Rights and Privacy Act (FERPA), a U.S. government law about your privacy, means that in general, we are not allowed to share any information with your family unless either of the following is true:",
@@ -19,7 +20,7 @@
       "source": "34 CFR 99.31(a)(15)"
     }
   ],
-  "gives": "Except when you allow it, or when there is a serious threat to health or safety. Under 21, it may also tell your parents that you broke the rules on alcohol or drugs. A sponsor may have your agreement to see your results",
+  "gives": "A sponsor may have your agreement to see your results",
   "ask": [
     "Your international office"
   ],

@@ -5,7 +5,7 @@ description: "Trouble with a landlord, a deposit, a roommate, a room you can't v
 order: 1
 worry:
   part: home
-  say: ["deposit", "eviction", "rent", "lease", "landlord", "roommate", "sublet", "dorm closes", "winter break housing", "nowhere to sleep", "homeless", "tuan rumah", "sewa", "rumah", "kicked out tonight", "kena halau", "evicted", "bilik", "roommate steals", "locked out", "no heating", "bilik sewa"]
+  say: ["deposit", "eviction", "rent", "lease", "landlord", "roommate", "sublet", "dorm closes", "winter break housing", "nowhere to sleep", "homeless", "tuan rumah", "sewa", "rumah", "kicked out tonight", "kena halau", "evicted", "bilik", "roommate steals", "locked out", "no heating", "bilik sewa", "mould", "mold", "bedbugs", "cockroaches", "room", "heater"]
   messages:
     - to: "Your landlord"
       subject: "My deposit for [address]"

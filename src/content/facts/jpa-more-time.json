@@ -5,6 +5,7 @@
   "topic": "sponsor",
   "answer": "yes",
   "who": "JPA scholars who won't finish on time, or must stop for a while",
+  "rule": "Late because of weak grades or missing credits: two more semesters at most, without the scholarship. Late because of illness or a leave the university allowed: a committee can let the scholarship go on, in full or in part.",
   "for": {
     "sponsor": [
       "jpa"
@@ -31,7 +32,6 @@
       "source": "BMIpedia 2022 (PDF)"
     }
   ],
-  "gives": "Why you are late decides who pays",
   "nextRound": "This handbook is from 2022. Your own agreement decides.",
   "first": "Send JPA the doctor's letter or the university's yes with your request.",
   "ask": [
