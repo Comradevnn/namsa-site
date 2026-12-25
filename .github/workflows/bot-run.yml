@@ -100,7 +100,9 @@ jobs:
         with:
           name: bot-run
           path: ${{ runner.temp }}/run
+      # The finder has nothing to remember there, so nothing from its run reaches main by itself.
       - name: Commit the state and digest to main
+        if: inputs.stream != 'finder'
         run: bash .github/scripts/commit-state.sh
       - name: Prepare the pull request
         id: prepare

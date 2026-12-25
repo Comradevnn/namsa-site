@@ -1,5 +1,5 @@
 # Reads the official sites in data/finder/sites.json and proposes new or changed facts on the branch bot/finder.
-# Started by hand only: it gets a timetable when a reviewer has tried to break it (HANDOFF §7.10).
+# Started by hand only: it gets a timetable when a fresh reviewer can no longer trick its rules (HANDOFF §7.10).
 name: Find facts
 
 on:

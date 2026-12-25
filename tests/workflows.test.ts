@@ -73,6 +73,9 @@ it("starts the finder by hand only, and sends on nothing but its proposal", () =
   expect(text("find-facts.yml")).toMatch(/^on:\n {2}workflow_dispatch:\n\n/m);
   // Its folder also holds the pages it read, and a `state` folder of its own that must never mix with the bot's.
   expect(text("bot-run.yml")).not.toContain('cp -R "data/proposals/$STREAM/."');
+  // It read untrusted pages and has no state of its own on main, so nothing of its run is pushed there.
+  expect(text("bot-run.yml")).toMatch(/- name: Commit the state and digest to main\n {8}if: inputs\.stream != 'finder'\n/);
+  expect(readFileSync(".github/scripts/prepare-proposal.sh", "utf8")).toContain("finder) dirs=(src/content/facts) ;;");
 });
 
 it("keeps every scheduled workflow switched on", () => {
