@@ -5,7 +5,11 @@ description: "What to do before you drop a class on F-1, which reasons count for
 order: 1
 worry:
   part: school
-  say: ["drop a class", "below full-time", "part-time", "too many credits", "can't keep up", "reduced course load", "withdraw from a class", "12 credits"]
+  say: ["drop a class", "below full-time", "part-time", "too many credits", "can't keep up", "reduced course load", "withdraw from a class", "12 credits", "credits", "classes"]
+  messages:
+    - to: "Your international office"
+      subject: "Before I drop a class"
+      text: "Hello,\n\nI'm an F-1 student and I'm struggling with [class]. If I drop it, I would have [number] credits left this term. The last day to drop is [last day to drop].\n\nMay I take fewer classes, and what do you need from me? I won't drop anything before I hear from you.\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { buildList, questionsFor } from "../src/lib/counsellor";
 import { feedFacts } from "../src/lib/list-calendar";
 import { FACT_TOPICS, factSchema, pageSchema, WORRY_PARTS } from "../src/lib/schemas";
-import { byPart, otherWorries, PART_LABELS, readWorry, toWorry, type Worry } from "../src/lib/worries";
+import { byPart, cutWorry, otherWorries, PART_LABELS, readWorry, toWorry, type Worry } from "../src/lib/worries";
 
 const DIR = "src/content/pages/worries";
 const files = readdirSync(DIR).map((file) => {
@@ -95,6 +95,15 @@ describe("readWorry", () => {
   ])("stops on %s, with the page's name", (_, text, why) => {
     expect(() => readWorry(text, "p.md")).toThrow(why);
     expect(() => readWorry(text, "p.md")).toThrow(/^p\.md: /);
+  });
+});
+
+describe("cutWorry", () => {
+  it("cuts before and after whom to ask, and loses nothing", () => {
+    const { upToWeek, whom, rules } = cutWorry(body().replaceAll("\n", "\r\n"));
+    expect(whom).toBe("## Whom to ask\n\n- The office.\n\n");
+    expect(rules).toMatch(/^## What the rule says\n[\s\S]+## What we don't know\n/);
+    expect(upToWeek + whom + rules).toBe(body());
   });
 });
 

@@ -6,7 +6,10 @@ order: 1
 worry:
   part: health
   danger: true
-  say: ["suicide", "kill myself", "self-harm", "want to die", "hopeless", "friend in danger", "bunuh diri", "crisis"]
+  say: ["suicide", "kill myself", "self-harm", "want to die", "hopeless", "friend in danger", "bunuh diri", "crisis", "suicidal", "ending my life", "tak nak hidup", "die", "dying", "mati", "nak mati", "not okay"]
+  messages:
+    - to: "A friend, a roommate or family"
+      text: "I'm not okay tonight. Can you come over, or stay on the phone with me? I'm at [where you are]."
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

@@ -5,7 +5,12 @@ description: "How the 90 and 150 days without a job on OPT are counted, what sto
 order: 2
 worry:
   part: work
-  say: ["OPT", "unemployed", "unemployment days", "90 days", "150 days", "STEM OPT", "laid off", "lost my job", "no job", "can't find a job"]
+  say: ["OPT", "unemployed", "unemployment days", "90 days", "150 days", "STEM OPT", "laid off", "lost my job", "no job", "can't find a job", "visa", "unemployment"]
+  list: work
+  messages:
+    - to: "Your international office"
+      subject: "My unemployment days on OPT"
+      text: "Hello,\n\nMy OPT started on [start date on your card]. How many days without a job does my record show? I'm looking at this work: [what it is, hours a week]. Would it count?\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

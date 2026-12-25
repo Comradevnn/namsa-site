@@ -5,7 +5,11 @@ description: "Telling your family about bad grades, money, a wrong degree or wan
 order: 3
 worry:
   part: heart
-  say: ["tell my parents", "disappoint", "family pressure", "ashamed", "stay or go home", "don't want to go back", "marry", "LGBT", "gay", "afraid to go home", "malu", "keluarga"]
+  say: ["tell my parents", "disappoint", "family pressure", "ashamed", "stay or go home", "don't want to go back", "marry", "LGBT", "gay", "afraid to go home", "malu", "keluarga", "ibu bapa", "mak ayah", "mother", "father"]
+  list: work
+  messages:
+    - to: "Someone in your family"
+      text: "I need to tell you something that isn't easy. Please listen first, I have a plan. When can you talk for [number] minutes without the others?"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

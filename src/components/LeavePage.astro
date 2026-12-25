@@ -1,0 +1,79 @@
+---
+// A quick way out of a worry page: a plain link to the weather that also takes this page's place in the history when
+// scripts run. Always in reach: in the right margin on a PC, in a bar of its own under the text on smaller screens. A window
+// lower than 680px gets the bar too, because there the footer would push the button out of the margin.
+const WEATHER = "https://www.weather.gov/";
+---
+
+<div class="leave" data-pagefind-ignore>
+  <div class="leave-in">
+    <a class="btn-quiet" href={WEATHER} rel="noreferrer" data-leave>Leave this page</a>
+    <p>It opens the weather. Your browser still remembers this page.</p>
+  </div>
+</div>
+
+<script>
+  import "../scripts/leave-page";
+</script>
+
+<style>
+  .leave a {
+    flex: none;
+    white-space: nowrap;
+  }
+  .leave p {
+    margin: 0;
+    color: var(--ink-2);
+    font-size: var(--fs-label);
+    line-height: 1.35;
+  }
+  @media (min-width: 1200px) and (min-height: 680px) {
+    /* The page gives it a column; it stays at the top of the window while that column passes. */
+    .leave-in {
+      position: sticky;
+      top: var(--s-4);
+    }
+    .leave a {
+      width: 100%;
+      padding: 0 var(--s-2);
+    }
+    .leave p {
+      margin-top: var(--s-2);
+    }
+  }
+  @media (max-width: 1199px), (max-height: 679px) {
+    .leave {
+      position: fixed;
+      inset: auto 0 0;
+      z-index: 5;
+      border-top: 1.5px solid var(--rule-strong);
+      background: var(--paper);
+    }
+    .leave-in {
+      display: flex;
+      align-items: center;
+      gap: var(--s-4);
+      max-width: var(--wrap);
+      min-height: 68px;
+      margin-inline: auto;
+      padding: var(--s-2) clamp(20px, 4vw, 60px) calc(var(--s-2) + env(safe-area-inset-bottom));
+    }
+  }
+  @media print {
+    .leave {
+      display: none;
+    }
+  }
+</style>
+
+<style is:global>
+  /* The bar has its own room: the page ends above it, and a focused link or field scrolls clear of it. */
+  @media screen and (max-width: 1199px), screen and (max-height: 679px) {
+    html:has(.leave) {
+      scroll-padding-bottom: 96px;
+    }
+    body:has(.leave) {
+      padding-bottom: calc(72px + env(safe-area-inset-bottom));
+    }
+  }
+</style>

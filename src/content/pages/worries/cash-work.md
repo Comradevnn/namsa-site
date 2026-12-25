@@ -5,7 +5,12 @@ description: "What work without permission can cost on F-1, what counts as work,
 order: 1
 worry:
   part: work
-  say: ["cash job", "off the books", "under the table", "illegal work", "Uber", "DoorDash", "freelance", "sell online", "remote job", "YouTube", "babysitting", "not paid", "unpaid wages", "boss threatens"]
+  say: ["cash job", "off the books", "under the table", "illegal work", "Uber", "DoorDash", "freelance", "sell online", "remote job", "YouTube", "babysitting", "not paid", "unpaid wages", "boss threatens", "gaji", "salary", "part-time job", "kerja"]
+  list: work
+  messages:
+    - to: "Your international office"
+      subject: "What work may I do?"
+      text: "Hello,\n\nI'm an F-1 student and I need to earn some money. Which work may I do, on campus or off campus, and what must be approved before I start?\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

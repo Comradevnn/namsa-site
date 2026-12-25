@@ -51,6 +51,7 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
         A question about your own visa or status? This list can't answer it, but your international office can.{" "}
         <a href={withBase(help)}>Getting help</a>
       </p>
+      <a class="worry-door" href={withBase("/resources/worries/")}>Something is worrying me <Icon name="arrow-right" size={18} /></a>
     </div>
 
     <div id="your-list" class="results" data-app data-today={today} data-facts={JSON.stringify(facts.map(toListFact))} data-pagefind-ignore hidden>
@@ -227,6 +228,20 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
     color: var(--ink-2);
     font-size: var(--fs-sm);
     line-height: 1.45;
+  }
+  .worry-door {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+    margin-top: var(--s-3);
+    padding: 0 var(--s-2);
+    border-block: 1px solid var(--rule-strong);
+    font-size: 1rem;
+    font-weight: 650;
+  }
+  .worry-door:hover {
+    background: var(--pen-tint);
   }
   .results {
     grid-area: results;

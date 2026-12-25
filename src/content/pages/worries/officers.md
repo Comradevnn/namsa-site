@@ -5,7 +5,11 @@ description: "Officers at your door, what to carry, what to say after an arrest,
 order: 2
 worry:
   part: status
-  say: ["ICE", "immigration officers", "at my door", "raid", "police", "arrested", "detained", "warrant", "drunk driving", "DUI", "court", "polis"]
+  say: ["ICE", "immigration officers", "at my door", "raid", "police", "arrested", "detained", "warrant", "drunk driving", "DUI", "court", "polis", "visa check", "deported", "imigresen"]
+  messages:
+    - to: "Your international office"
+      subject: "Officers contacted me"
+      text: "Hello,\n\nOn [date] I was contacted by [who it was] at [place]. They asked about [what they asked]. Could I speak to an adviser as soon as possible, and is there a legal service for students? My phone: [phone].\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

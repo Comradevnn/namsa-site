@@ -6,6 +6,7 @@ import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, writeAnsw
 import { formatDate, localDay, relativeDays } from "../lib/dates";
 import { comingDates, factRead, factWhen } from "../lib/facts";
 import { buildListCalendar } from "../lib/list-calendar";
+import { openForPrint } from "./print-open";
 
 const NOT_SHOWN = 5;
 const SPONSOR_NAMES: Partial<Record<NonNullable<Answers["sponsor"]>, string>> = { jpa: "JPA", mara: "MARA", other: "Your sponsor" };
@@ -217,15 +218,7 @@ function start(root: HTMLElement) {
   });
 
   el("do-print").addEventListener("click", () => window.print());
-  let opened: HTMLDetailsElement[] = [];
-  window.addEventListener("beforeprint", () => {
-    opened = [...root.querySelectorAll<HTMLDetailsElement>("details:not([open])")];
-    for (const d of opened) d.open = true;
-  });
-  window.addEventListener("afterprint", () => {
-    for (const d of opened) d.open = false;
-    opened = [];
-  });
+  openForPrint(root);
 
   el("do-calendar").addEventListener("click", () => {
     const url = URL.createObjectURL(new Blob([buildListCalendar(coming, today)], { type: "text/calendar;charset=utf-8" }));

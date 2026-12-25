@@ -6,7 +6,14 @@ order: 3
 worry:
   part: health
   danger: true
-  say: ["sick", "doctor", "hospital", "health insurance", "medical bill", "hospital bill", "emergency room", "urgent care", "ambulance", "deductible", "dentist", "sakit"]
+  say: ["sick", "doctor", "hospital", "health insurance", "medical bill", "hospital bill", "emergency room", "urgent care", "ambulance", "deductible", "dentist", "sakit", "demam", "klinik", "clinic"]
+  messages:
+    - to: "The hospital's billing office"
+      subject: "Financial assistance for my bill"
+      text: "Hello,\n\nI received a bill of [amount of the bill] for my visit on [date of the visit]. The number on the bill is [bill number]. I'm a student and can't pay this. Please send me your financial assistance policy and the form, and wait with collection until you have decided.\n\nThank you,\n[your name]\n[student number]"
+    - to: "Your professor"
+      subject: "I'm ill and can't come to [class]"
+      text: "Dear Professor [name],\n\nI'm ill and can't come to [class] on [date]. How can I catch up? I can send a doctor's note if you need one.\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

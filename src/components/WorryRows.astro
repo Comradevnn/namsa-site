@@ -13,7 +13,7 @@ const { worries } = Astro.props;
 
 <ul class="worry-rows" role="list">
   {worries.map((w) => (
-    <li>
+    <li data-worry={w.slug}>
       <a href={withBase(worryRoute(w.slug))}>
         <span class="words"><Keep text={w.title} /></span>
         <Icon name="arrow-right" size={20} />

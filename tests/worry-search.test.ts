@@ -1,0 +1,86 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { parseFrontmatter } from "@astrojs/markdown-remark";
+import { describe, expect, it } from "vitest";
+import { pageSchema } from "../src/lib/schemas";
+import { findWorries, foundText, wordsOf, type SearchableWorry } from "../src/lib/worry-search";
+
+const w = (slug: string, title: string, say: string[] = [], description = ""): SearchableWorry => ({ slug, title, say, description });
+const some = [
+  w("scam", "Immigration called.", ["rental scam", "café"], "Traps for students, and a landlord who isn't one."),
+  w("landlord", "My landlord keeps the deposit", ["eviction", "rent"], "Trouble with a room."),
+  w("i20", "I won't finish before the date on my I-20.", ["hit me"], "Ask for more time. Rent goes on."),
+];
+
+describe("wordsOf", () => {
+  it("drops case, accents and punctuation, and keeps short codes in one word", () => {
+    expect(wordsOf("  Can't PAY: Résumé/fees? ")).toEqual(["cant", "pay", "resume", "fees"]);
+    expect(wordsOf("I-20, F 1, 90 days")).toEqual(["i20", "f1", "90", "days"]);
+    expect(wordsOf("?!")).toEqual([]);
+  });
+});
+
+describe("findWorries", () => {
+  it.each([
+    ["evict", ["landlord"]],
+    ["CAFE", ["scam"]],
+    ["wont finish", ["i20"]],
+    ["won’t finish", ["i20"]],
+    ["i-20", ["i20"]],
+    ["i20", ["i20"]],
+    ["deposit landlord", ["landlord"]],
+    ["landlord deposit", ["landlord"]],
+    ["my deposit is with the landlord", ["landlord"]],
+    ["he hits me", []],
+    ["hits", ["i20"]],
+    ["deposit scam", []],
+    ["cat", []],
+  ])("%s", (typed, slugs) => {
+    expect(findWorries(some, typed)).toEqual(slugs);
+  });
+  it("puts the title and the student's words before the description, and a whole word before its start", () => {
+    expect(findWorries(some, "landlord")).toEqual(["landlord", "scam"]);
+    expect(findWorries(some, "rent")).toEqual(["landlord", "scam", "i20"]);
+  });
+  it("tells nothing typed from nothing found", () => {
+    for (const typed of ["", "  ", "?"]) expect(findWorries(some, typed)).toBeUndefined();
+    expect(findWorries(some, "zzz")).toEqual([]);
+  });
+  it("still looks up a filler word that stands alone", () => {
+    expect(findWorries(some, "my")).toEqual(["landlord", "i20"]);
+  });
+  it("counts in words", () => {
+    expect([0, 1, 3].map(foundText)).toEqual(["We have no page for that yet.", "1 page found", "3 pages found"]);
+  });
+});
+
+describe("the real pages", () => {
+  const dir = "src/content/pages/worries";
+  const pages = readdirSync(dir).map((file) => {
+    const { slug, title, description, worry } = pageSchema.parse(parseFrontmatter(readFileSync(`${dir}/${file}`, "utf8")).frontmatter);
+    return { slug, title, description, say: worry!.say };
+  });
+  it.each([
+    ["evict", "landlord"],
+    ["want to die", "crisis"],
+    ["bunuh diri", "crisis"],
+    ["suicidal", "crisis"],
+    ["mati", "crisis"],
+    ["I want to die", "crisis"],
+    ["I'm not okay", "crisis"],
+    ["sad", "low"],
+    ["my dad is sick", "family-ill"],
+    ["sewa", "landlord"],
+    ["lapar", "running-out"],
+    ["cant sleep", "low"],
+    ["drop class", "below-full-time"],
+  ])("%s finds %s first", (typed, slug) => {
+    expect(findWorries(pages, typed)?.[0]).toBe(slug);
+  });
+  it("finds something for every word the field's hint offers", () => {
+    const hint = /A word is enough: ([^<]+)</.exec(readFileSync("src/components/WorrySearch.astro", "utf8"))![1]!.split(", ");
+    expect(hint.filter((word) => findWorries(pages, word)!.length === 0)).toEqual([]);
+  });
+  it("finds every page by each of its own words", () => {
+    for (const { slug, say } of pages) for (const words of say) expect(findWorries(pages, words), words).toContain(slug);
+  });
+});

@@ -5,7 +5,15 @@ description: "What a failed class, a warning or a suspension means for your F-1 
 order: 2
 worry:
   part: school
-  say: ["fail", "bad grades", "low GPA", "academic probation", "academic warning", "suspended", "dismissed", "kicked out", "cut off point", "JPA grades", "MARA grades", "gagal"]
+  say: ["fail", "bad grades", "low GPA", "academic probation", "academic warning", "suspended", "dismissed", "kicked out", "cut off point", "JPA grades", "MARA grades", "gagal", "exam", "results"]
+  list: sponsor
+  messages:
+    - to: "Your international office"
+      subject: "My grades this term"
+      text: "Hello,\n\nI'm an F-1 student and I failed [class] this term. Could you tell me what this means for my status, and which dates I must not miss? I can come in on [day].\n\nThank you,\n[your name]\n[student number]"
+    - to: "Your sponsor"
+      subject: "My results for [term]"
+      text: "Dear officer,\n\nI want you to hear this from me first: I failed [class] this term. The reason was [reason]. My plan: [what you will change]. My academic adviser has seen it.\n\nPlease tell me what my agreement asks of me now.\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

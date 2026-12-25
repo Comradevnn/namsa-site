@@ -5,7 +5,11 @@ description: "What to do on the day you learn that your SEVIS record is terminat
 order: 1
 worry:
   part: status
-  say: ["SEVIS terminated", "out of status", "lost my status", "visa revoked", "reinstatement", "forgot to report my address", "moved and didn't tell", "illegal", "overstay"]
+  say: ["SEVIS terminated", "out of status", "lost my status", "visa revoked", "reinstatement", "forgot to report my address", "moved and didn't tell", "illegal", "overstay", "visa", "deported", "visa problem"]
+  messages:
+    - to: "Your international office"
+      subject: "Urgent: my SEVIS record"
+      text: "Hello,\n\nI received a message that my SEVIS record was terminated. My SEVIS number is on my I-20. Could you tell me today whether this is real, what the reason is, since when, and whether it can be corrected? I'm not working and not travelling until I hear from you. My phone: [phone].\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

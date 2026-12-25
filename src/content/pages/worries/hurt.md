@@ -6,7 +6,10 @@ order: 1
 worry:
   part: safety
   danger: true
-  say: ["rape", "sexual assault", "harassment", "stalking", "domestic violence", "abusive boyfriend", "hit me", "threatened", "racism", "hate crime", "tudung", "Islamophobia"]
+  say: ["rape", "sexual assault", "harassment", "stalking", "domestic violence", "abusive boyfriend", "hit me", "threatened", "racism", "hate crime", "tudung", "Islamophobia", "afraid", "boyfriend", "girlfriend", "husband", "assaulted"]
+  messages:
+    - to: "Somebody you trust"
+      text: "Something happened to me and I don't want to be alone. Can you meet me at [place]? Please don't tell anyone yet."
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

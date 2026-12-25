@@ -47,3 +47,63 @@
     font-size: 1.25rem;
   }
 }
+
+/* Only a page for someone in danger has something above its title. */
+.doc:not(:has(> .help-top)) {
+  padding-top: var(--s-6);
+}
+
+/* The way out stands in the right margin under the checked date (DocLayout), and on smaller screens in its own bar. */
+.doc-flow > .leave {
+  margin: 0;
+}
+@media (min-width: 1200px) and (min-height: 680px) {
+  .doc-flow > .leave {
+    position: absolute;
+    top: 7rem;
+    bottom: calc(-1 * (var(--s-8) + var(--s-9))); /* down to the footer */
+    left: calc(100% + var(--s-6));
+    width: 190px;
+  }
+}
+
+/* On paper: the steps, whom to ask, the message as filled in, the rules with their addresses and the two numbers. */
+@media print {
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .contents,
+  .doc-flow > :is(.other-worries, .to-list, .report) {
+    display: none !important;
+  }
+  html {
+    font-size: 12px;
+  }
+  .doc-grid {
+    display: block;
+  }
+  .reading {
+    max-width: none;
+    padding-left: 0;
+  }
+  .reading::before {
+    display: none;
+  }
+  .doc-flow > :is(h2, section) {
+    margin-top: var(--s-5);
+  }
+  .doc-flow :is(h2, h3) {
+    break-after: avoid;
+  }
+  .help-now,
+  .messages .paper,
+  .doc-flow > :is(ol, ul:not(.facts)) > li {
+    break-inside: avoid;
+  }
+  .doc-flow a[href^="https:"]:not(.same)::after {
+    content: " (" attr(href) ")";
+    font-size: 0.875rem;
+    font-weight: 400;
+    overflow-wrap: anywhere;
+  }
+}

@@ -5,7 +5,14 @@ description: "How to tell a scam call from immigration, the police or an embassy
 order: 2
 worry:
   part: safety
-  say: ["scam", "phone call", "police called", "embassy called", "arrest warrant", "gift cards", "crypto", "IRS", "paid a scammer", "fake job", "tuition discount", "rental scam", "Macau scam", "penipu"]
+  say: ["scam", "phone call", "police called", "embassy called", "arrest warrant", "gift cards", "crypto", "IRS", "paid a scammer", "fake job", "tuition discount", "rental scam", "Macau scam", "penipu", "scammed", "visa scam", "polis telefon"]
+  messages:
+    - to: "Your bank"
+      subject: "I was scammed"
+      text: "Hello,\n\nOn [date and time] I sent [amount] to [account or name] because of a scam. Please try to stop or reverse the payment, and tell me what else I should do to protect my account.\n\nThank you,\n[your name]"
+    - to: "Your international office"
+      subject: "Is this message real?"
+      text: "Hello,\n\nOn [date] somebody who said they were from [office they named] contacted me and asked for [what they asked for]. Can you tell me whether it's real?\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

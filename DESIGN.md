@@ -223,6 +223,13 @@ Gently rounded and consistent: 4px for inline code and table cells, 8px for butt
 - The last line is quiet: the source, "Read on 24 Dec 2026" and "In the page's own words", which opens the quotes. Our English of a Malay quote says "(our words)".
 - Marks only for the exceptions: "Ask first" in the Depends pair, "Not for us" in the US-citizens pair. A plain yes has none.
 
+### Worry pages
+- One order for all: title in the student's words, a lead of two or three sentences, then "Right now" as the only filled panel (Cover Wash, 1.5px Cover Green, 12px corners, steps at Medium size). Everything after it is quiet prose and ruled rows.
+- **Help now** (911, 988): a Cover Green outlined panel, above the title where somebody may be in danger, after the last section elsewhere. The numbers are the largest thing in it.
+- **A message you can copy:** closed ruled rows named after whom they are for; open, the blanks as fields in two columns and the message on a sheet with a Strong Rule border.
+- **Leave this page:** a quiet button in the right margin from 1200px, a bar at the bottom below that. It never covers a focused field.
+- **The second door** on the hub home has the same heading size and ruled row as "What are you after?": equal in rank, not louder.
+
 ### Tables in guides
 - Ruled cells with a sunk header row. Under 600px a table that doesn't fit stacks: each row is a block between strong rules, its name first, the column names in Label size beside the values. Nothing scrolls sideways.
 - Codes with a hyphen (F-1, I-983, E-Verify) never break across lines.

@@ -5,7 +5,10 @@ description: "Homesick and alone at a US university: small steps, Malaysian grou
 order: 2
 worry:
   part: heart
-  say: ["homesick", "no friends", "alone", "culture shock", "miss home", "rindu", "Raya", "halal food", "prayer room", "Malaysian friends", "break-up"]
+  say: ["homesick", "no friends", "alone", "culture shock", "miss home", "rindu", "Raya", "halal food", "prayer room", "Malaysian friends", "break-up", "lonely", "kawan", "sunyi"]
+  messages:
+    - to: "The Malaysian group on your campus"
+      text: "Hi! I'm [your name], a Malaysian student at [university]. I don't know many people here yet. Are you meeting soon, and may I come along?"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

@@ -5,7 +5,12 @@ description: "Free food on campus, cheaper weeks, and help for students who run 
 order: 2
 worry:
   part: money
-  say: ["hungry", "no money for food", "food pantry", "skip meals", "broke", "expensive", "cost of living", "rent", "groceries", "lapar", "tak cukup duit"]
+  say: ["hungry", "no money for food", "food pantry", "skip meals", "broke", "expensive", "cost of living", "rent", "groceries", "lapar", "tak cukup duit", "food", "makan", "makanan"]
+  list: money
+  messages:
+    - to: "The dean of students"
+      subject: "I'm short of money for food"
+      text: "Hello,\n\nI'm an international student at [university] and I don't have enough money for food this month. Is there a food pantry or emergency money that I may use?\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

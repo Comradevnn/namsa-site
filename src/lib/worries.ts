@@ -76,6 +76,12 @@ export function readWorry(body: string, page: string): WorryBody {
   return { lead, sections };
 }
 
+/** The page body cut where something of ours comes in: before "Whom to ask" the messages, after it the link to the list. */
+export function cutWorry(body: string): { upToWeek: string; whom: string; rules: string } {
+  const [upToWeek = "", whom = "", ...rules] = body.replace(/\r\n/g, "\n").split(/^(?=##[ \t]+(?:Whom to ask|What the rule says)[ \t]*$)/m);
+  return { upToWeek, whom, rules: rules.join("") };
+}
+
 export interface Worry {
   slug: string;
   title: string;

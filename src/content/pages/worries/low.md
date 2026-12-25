@@ -6,7 +6,14 @@ order: 2
 worry:
   part: health
   danger: true
-  say: ["depressed", "anxiety", "stress", "burnout", "can't sleep", "crying", "panic", "counselling", "therapy", "will my parents know", "murung", "tertekan"]
+  say: ["depressed", "anxiety", "stress", "burnout", "can't sleep", "crying", "panic", "counselling", "therapy", "will my parents know", "murung", "tertekan", "sad", "lonely at night", "homesick and tired", "sedih", "tekanan"]
+  messages:
+    - to: "The counselling centre"
+      subject: "A first talk"
+      text: "Hello,\n\nI'm an international student and I haven't been doing well for [how long]. I would like a first talk. What does it cost, how long is the wait, and who hears that I came? I'm free on [days].\n\nThank you,\n[your name]\n[student number]"
+    - to: "Your professor"
+      subject: "I have fallen behind in [class]"
+      text: "Dear Professor [name],\n\nI've been unwell and have fallen behind in [class]. I'm getting help. Could we talk about what I can still hand in, and by when?\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

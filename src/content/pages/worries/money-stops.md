@@ -5,7 +5,15 @@ description: "What to do when the money from home or from a sponsor stops: the s
 order: 1
 worry:
   part: money
-  say: ["can't pay tuition", "fees", "allowance late", "elaun lambat", "sponsor late", "parents lost job", "ringgit", "emergency fund", "loan", "hold on my account", "duit"]
+  say: ["can't pay tuition", "fees", "allowance late", "elaun lambat", "sponsor late", "parents lost job", "ringgit", "emergency fund", "loan", "hold on my account", "duit", "gaji", "tuition", "biasiswa lambat"]
+  list: money
+  messages:
+    - to: "The office that sends your fee bill"
+      subject: "More time to pay"
+      text: "Hello,\n\nI can't pay my bill of [amount of the bill] by [due date], because [what happened]. I expect the money by [date you expect it]. Could I have more time, or pay in parts? I would like to stay enrolled.\n\nThank you,\n[your name]\n[student number]"
+    - to: "Your sponsor"
+      subject: "My allowance for [month]"
+      text: "Dear officer,\n\nMy allowance for [month] hasn't arrived. The last payment came on [date of the last payment]. My rent of [rent] is due on [date the rent is due]. Could you tell me when it will be paid, and whether you need anything from me?\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

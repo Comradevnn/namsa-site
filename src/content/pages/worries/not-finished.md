@@ -5,7 +5,15 @@ description: "Why more time must be asked for before the I-20's end date, which 
 order: 4
 worry:
   part: school
-  say: ["extension", "program end date", "I-20 expires", "need another semester", "late", "extra term", "lanjut"]
+  say: ["extension", "program end date", "I-20 expires", "need another semester", "late", "extra term", "lanjut", "visa end date", "graduate late"]
+  list: sponsor
+  messages:
+    - to: "Your international office"
+      subject: "More time on my I-20"
+      text: "Hello,\n\nMy I-20 ends on [end date on your I-20], and I will finish in [month and year]. The reason is [reason]. My academic adviser is [adviser's name].\n\nWhat do you need for an extension, and by when?\n\nThank you,\n[your name]\n[student number]"
+    - to: "Your academic adviser"
+      subject: "A letter for my I-20"
+      text: "Dear [adviser's name],\n\nI need more time on my I-20. Could you write a short letter that says why I need longer and when I will finish? My international office needs it by [date they need it].\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

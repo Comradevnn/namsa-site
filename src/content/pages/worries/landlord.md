@@ -5,7 +5,14 @@ description: "Trouble with a landlord, a deposit, a roommate, a room you can't v
 order: 1
 worry:
   part: home
-  say: ["deposit", "eviction", "rent", "lease", "landlord", "roommate", "sublet", "dorm closes", "winter break housing", "nowhere to sleep", "homeless", "tuan rumah"]
+  say: ["deposit", "eviction", "rent", "lease", "landlord", "roommate", "sublet", "dorm closes", "winter break housing", "nowhere to sleep", "homeless", "tuan rumah", "sewa", "rumah"]
+  messages:
+    - to: "Your landlord"
+      subject: "My deposit for [address]"
+      text: "Hello,\n\nI moved out of [address] on [date you moved out]. My new address is [new address]. Please send me my deposit of [amount], or a list of what you are keeping and why.\n\nThank you,\n[your name]"
+    - to: "Your landlord"
+      subject: "Rent for [month]"
+      text: "Hello,\n\nMy rent for [month] will be late, because [what happened]. I can pay [part you can pay] on [first date] and the rest on [second date]. Please tell me in writing whether you agree.\n\nThank you,\n[your name]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

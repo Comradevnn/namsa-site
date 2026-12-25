@@ -81,7 +81,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M9.1 Which worries: 48 collected from the public pages of 68 organisations (international offices, counselling centres, sponsors, the Embassy, student groups, surveys, news), weighed by what hangs on them, and 20 chosen
 - [x] M9.2 Answers, first half: eleven pages on school, status, sponsor, money and work under `/resources/worries/`, with 23 new facts in the shared list
 - [x] M9.3 Answers, second half: nine pages on health, safety, home, family and friends, with 20 new facts
-- [ ] M9.4 The second door on the counsellor: tap or find a worry, messages ready to copy, a quick way to leave the page (claimed 2026-12-25)
+- [x] M9.4 The second door: "Something is worrying me" on the hub home and beside the counsellor's questions, a search that runs in the page, 28 messages ready to copy, a quick way to leave, and paper that keeps what helps
 - [ ] M9.5 Twenty students with a worry, as tests, and a second reading of every rule
 - [ ] M9.6 A cheaper crawler: compare, build, and let somebody else try to break it
 
@@ -196,6 +196,10 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-25: **Where somebody may be in danger, the numbers come first:** 911 and 988 stand above the title on the pages about a crisis, feeling low, being ill and being hurt, and at the end of all others. The hotlines for assault and partner violence are quoted from the US Office for Victims of Crime, because RAINN's own site refuses our reader.
 - 2026-12-25: **Counselling: "ask your own centre".** Three universities' centres say who hears of a visit (nobody without the student's written consent, home government included, except when a life is in danger) and one says a psychiatrist's visit shows on the insurance statement. The old line that campus counselling "is free" had no source and is gone.
 - 2026-12-25: **State rules are named as such:** the door rules are Washington State's, the deposit rules Pennsylvania's, each said to be an example.
+- 2026-12-25: **The second door is a list with a search, not a chat.** Typed words are matched in the page against each worry's own words (Malay ones too) and never leave it, not even into the address.
+- 2026-12-25: **Messages are copied, never sent.** The student fills the blanks in the page and pastes the text into their own email. No address or phone number may stand in one; a test refuses it.
+- 2026-12-25: **"Leave this page" opens the weather** and takes the page out of Back, on every worry page, always in reach. It says that the browser still remembers the page, because a promise of secrecy would be false.
+- 2026-12-25: **Our own crawler stays.** Measured on 164 pages behind the facts: on a second visit 80 answer "not modified" and 80 more have the same text, so a weekly look needs a memory, not another tool. The one text reader tried (trafilatura) kept 211 of 254 quotes, ours 250.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

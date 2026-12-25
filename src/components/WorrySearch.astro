@@ -1,0 +1,81 @@
+---
+// Finds a worry by typing, on the index. Only there with scripts; without them the full list is. Nothing typed is sent,
+// stored or put in the address: the field stands in no form and has no name.
+import { withBase } from "../lib/paths";
+import type { SearchableWorry } from "../lib/worry-search";
+
+interface Props {
+  worries: SearchableWorry[];
+}
+const { worries } = Astro.props;
+---
+
+<div id="worry-search" class="find" role="search" aria-label="Find a worry" data-worries={JSON.stringify(worries)} data-pagefind-ignore hidden>
+  <label for="worry-words">What is it about?</label>
+  <p id="worry-hint" class="hint">A word is enough: rent, visa, sad, gaji</p>
+  <input id="worry-words" type="search" autocomplete="off" spellcheck="false" aria-describedby="worry-hint" />
+  <p id="worry-count" class="count" role="status"></p>
+  <ul id="worry-none" class="none" role="list" hidden>
+    <li><a href={withBase("/resources/immigration/getting-help/#for-anything-about-your-own-status-your-dso")}>Ask your international office</a></li>
+    <li><a id="worry-all" href={withBase("/resources/worries/")}>See all worries</a></li>
+  </ul>
+</div>
+
+<script>
+  import "../scripts/worry-search";
+</script>
+
+<style>
+  .find {
+    max-width: 62ch;
+    margin-bottom: var(--s-6);
+  }
+  [hidden] {
+    display: none !important;
+  }
+  label {
+    display: block;
+    font-size: var(--fs-md);
+    font-weight: 750;
+    line-height: 1.3;
+  }
+  .hint {
+    margin: 0 0 var(--s-2);
+    color: var(--ink-2);
+    font-size: 1rem;
+  }
+  input {
+    width: 100%;
+    min-height: 52px;
+    padding: 0 var(--s-4);
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+  }
+  .count {
+    margin: var(--s-3) 0 0;
+    font-weight: 650;
+  }
+  .count:empty {
+    margin: 0;
+  }
+  .none {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 var(--s-5);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .none a {
+    display: inline-block;
+    line-height: 44px;
+  }
+  @media print {
+    .find {
+      display: none;
+    }
+  }
+</style>

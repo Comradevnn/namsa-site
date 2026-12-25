@@ -5,7 +5,15 @@ description: "Flying home for an illness or a death in the family: what to check
 order: 1
 worry:
   part: heart
-  say: ["parent sick", "death in the family", "funeral", "go home urgently", "emergency flight", "kampung", "meninggal", "sakit tenat", "travel signature", "leave in the middle of the semester"]
+  say: ["parent sick", "death in the family", "funeral", "go home urgently", "emergency flight", "kampung", "meninggal", "sakit tenat", "travel signature", "leave in the middle of the semester", "ayah", "ibu", "mak", "mother", "father", "grandmother", "died", "dad is sick", "mum is sick", "mom", "someone died at home"]
+  list: papers
+  messages:
+    - to: "Your international office"
+      subject: "I must fly home"
+      text: "Hello,\n\nMy [family member] is seriously ill and I must fly to Malaysia on [date you fly]. I hope to be back on [return date]. Could you sign my I-20 for travel, and tell me what I must do about my classes?\n\nThank you,\n[your name]\n[student number]"
+    - to: "Your professor"
+      subject: "A family emergency"
+      text: "Dear Professor [name],\n\nMy [family member] is seriously ill and I'm flying home on [date you fly]. I will miss [class] until about [return date]. How can I finish the class?\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []

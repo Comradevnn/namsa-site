@@ -3,10 +3,19 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import HelpNow from "../../../components/HelpNow.astro";
+import LeavePage from "../../../components/LeavePage.astro";
+import WorrySearch from "../../../components/WorrySearch.astro";
 import WorryRows from "../../../components/WorryRows.astro";
 import { byPart, isWorryFile, toWorry } from "../../../lib/worries";
 
-const groups = byPart((await getCollection("pages")).filter((e) => isWorryFile(e.filePath)).map((e) => toWorry(e.data)));
+const pages = (await getCollection("pages")).filter((e) => isWorryFile(e.filePath)).map((e) => e.data);
+const groups = byPart(pages.map(toWorry));
+const searchable = groups
+  .flatMap((g) => g.worries)
+  .map(({ slug, title }) => {
+    const page = pages.find((p) => p.slug === slug)!;
+    return { slug, title, say: page.worry!.say, description: page.description };
+  });
 ---
 
 <BaseLayout
@@ -15,10 +24,12 @@ const groups = byPart((await getCollection("pages")).filter((e) => isWorryFile(e
   current="/resources/worries/"
 >
   <div class="wrap worries">
+    <LeavePage />
     <HelpNow />
     <h1>Something is worrying me</h1>
     <p class="lede">Each page starts with what to do right now, then says whom to ask and what the rule is.</p>
-    <div class="parts">
+    <WorrySearch worries={searchable} />
+    <div id="worry-parts" class="parts">
       {groups.map((g) => (
         <section aria-labelledby={`part-${g.part}`}>
           <h2 id={`part-${g.part}`}>{g.label}</h2>
@@ -33,6 +44,23 @@ const groups = byPart((await getCollection("pages")).filter((e) => isWorryFile(e
   .worries {
     padding-top: var(--s-5);
     padding-bottom: var(--s-7);
+  }
+  [hidden] {
+    display: none;
+  }
+  /* The way out has the right margin to itself, as on a worry page. */
+  @media (min-width: 1200px) and (min-height: 680px) {
+    .worries {
+      position: relative;
+      padding-right: calc(clamp(20px, 4vw, 60px) + 190px + var(--s-6));
+    }
+    .worries > :global(.leave) {
+      position: absolute;
+      top: var(--s-5);
+      right: clamp(20px, 4vw, 60px);
+      bottom: calc(-1 * var(--s-9)); /* down to the footer */
+      width: 190px;
+    }
   }
   h1 {
     margin: var(--s-6) 0 var(--s-3);

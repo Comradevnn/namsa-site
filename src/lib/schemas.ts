@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { messageProblems } from "./worry-messages";
 
 export const PILLARS = ["transfer", "summer", "term_abroad"] as const;
 export const PROGRAM_KINDS = ["program", "program_family", "scholarship", "deadline_page"] as const;
@@ -47,6 +48,12 @@ const yamlDate = z.union([
 const url = z.url({ protocol: /^https?$/ });
 const labelledLink = z.strictObject({ label: z.string().min(1), url });
 
+const worryMessageSchema = z
+  .strictObject({ to: z.string().trim().min(1), subject: z.string().trim().min(1).optional(), text: z.string().trim().min(1).max(700) })
+  .superRefine((m, ctx) => {
+    for (const message of messageProblems(m)) ctx.addIssue({ code: "custom", message });
+  });
+
 export const pageSchema = z.strictObject({
   slug: z.string().min(1),
   title: z.string().min(1),
@@ -59,7 +66,17 @@ export const pageSchema = z.strictObject({
   reviewEveryDays: z.number().int().positive(),
   contact: z.string().optional(),
   /** Only on the pages in `worries/`: its part, the words a student would use for it, and whether someone may be in danger. */
-  worry: z.strictObject({ part: z.enum(WORRY_PARTS), say: z.array(z.string().min(1)).min(1), danger: z.boolean().default(false) }).optional(),
+  worry: z
+    .strictObject({
+      part: z.enum(WORRY_PARTS),
+      say: z.array(z.string().min(1)).min(1),
+      danger: z.boolean().default(false),
+      /** Messages to copy, with their blanks in square brackets: "[your name]". */
+      messages: z.array(worryMessageSchema).min(1).optional(),
+      /** The counsellor's wish whose list helps with this worry. */
+      list: z.enum(FACT_TOPICS).optional(),
+    })
+    .optional(),
   sources: z.array(labelledLink),
   verify: z.array(z.string()).default([]),
   placeholder: z.string().optional(),

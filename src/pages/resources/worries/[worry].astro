@@ -4,12 +4,15 @@ import { getCollection } from "astro:content";
 import "../../../styles/worry.css";
 import DocLayout from "../../../layouts/DocLayout.astro";
 import HelpNow from "../../../components/HelpNow.astro";
+import LeavePage from "../../../components/LeavePage.astro";
 import PageBody from "../../../components/PageBody.astro";
+import WorryMessages from "../../../components/WorryMessages.astro";
 import WorryRows from "../../../components/WorryRows.astro";
+import { AFTER, writeAnswers } from "../../../lib/counsellor-page";
 import { loadLive } from "../../../lib/live-data";
 import { renderBody } from "../../../lib/markdown-sections";
 import { withBase } from "../../../lib/paths";
-import { isWorryFile, otherWorries, readWorry, toWorry } from "../../../lib/worries";
+import { cutWorry, isWorryFile, otherWorries, readWorry, toWorry } from "../../../lib/worries";
 
 export async function getStaticPaths() {
   const entries = (await getCollection("pages")).filter((e) => isWorryFile(e.filePath));
@@ -24,19 +27,33 @@ const { entry, danger, others } = Astro.props;
 const { facts, today } = await loadLive();
 const body = entry.body ?? "";
 readWorry(body, entry.id);
-const { parts, headings } = await renderBody(body, entry.id, facts);
+const cut = cutWorry(body);
+const [upToWeek, whom, rules] = await Promise.all([cut.upToWeek, cut.whom, cut.rules].map((text) => renderBody(text, entry.id, facts)));
+const { messages, list } = entry.data.worry!;
+const message = { slug: "message", text: "A message you can copy" };
+const headings = [...upToWeek!.headings, ...(messages ? [{ depth: 2, ...message }] : []), ...whom!.headings, ...rules!.headings];
 ---
 
 <DocLayout {...entry.data} headings={headings} current="/resources/worries/">
   {danger && <div slot="banner" class="help-top"><HelpNow /></div>}
-  <PageBody parts={parts} today={today} asWritten />
+  <LeavePage />
+  <PageBody parts={upToWeek!.parts} today={today} asWritten />
+  {messages && <WorryMessages id={message.slug} heading={message.text} messages={messages} />}
+  <PageBody parts={whom!.parts} today={today} asWritten />
+  {list && <p class="to-list"><a href={withBase(`/resources/counsellor/${writeAnswers({ after: list })}`)}>See what there is: {AFTER[list]}</a></p>}
+  <PageBody parts={rules!.parts} today={today} asWritten />
   {!danger && <div class="help-end"><HelpNow /></div>}
-  <section slot="after" aria-labelledby="other-worries">
+  <section slot="after" class="other-worries" aria-labelledby="other-worries">
     <h2 id="other-worries">Other worries</h2>
     {others.length > 0 && <WorryRows worries={others} />}
     <p class="all"><a href={withBase("/resources/worries/")}>All worries</a></p>
   </section>
 </DocLayout>
+
+<script>
+  import { openForPrint } from "../../../scripts/print-open";
+  openForPrint(document.querySelector(".doc-flow")!);
+</script>
 
 <style>
   .help-top {

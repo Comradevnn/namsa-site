@@ -1,0 +1,149 @@
+---
+// Messages a student can copy from a worry page, each a closed row, so the people to ask stay near. The page itself holds the plain message; the script adds a field for
+// each blank and the button. Everything is set as text, never as HTML.
+import { blanksOf, splitBlanks, type WorryMessage } from "../lib/worry-messages";
+
+interface Props {
+  id: string;
+  heading: string;
+  messages: WorryMessage[];
+}
+const { id, heading, messages } = Astro.props;
+---
+
+<section class="messages" aria-labelledby={id}>
+  <h2 id={id}>{heading}</h2>
+  <p>Nothing here is sent or saved. Paste it into your own email.</p>
+  {messages.map((m, i) => (
+    <details class="message" aria-labelledby={`${id}-${i}`} data-message>
+      <summary><h3 id={`${id}-${i}`}>{m.to}</h3>{m.subject && <span class="about">{m.subject}</span>}</summary>
+      <div class="fields" data-pagefind-ignore data-needs-script hidden>
+        {blanksOf(m).map((blank, n) => (
+          <div>
+            <label for={`${id}-${i}-${n}`}>{blank}</label>
+            <input id={`${id}-${i}-${n}`} type="text" autocomplete="off" data-fills={blank} />
+          </div>
+        ))}
+      </div>
+      <div class="paper">
+        {m.subject && <p class="subject"><span class="k">Subject:</span> {splitBlanks(m.subject).map((p) => (p.kind === "text" ? p.text : <span class="blank" data-blank={p.blank}>[{p.blank}]</span>))}</p>}
+        <p class="text" data-text>{splitBlanks(m.text).map((p) => (p.kind === "text" ? p.text : <span class="blank" data-blank={p.blank}>[{p.blank}]</span>))}</p>
+      </div>
+      <div class="do" data-pagefind-ignore data-needs-script hidden>
+        <button type="button" class="btn">Copy the message</button>
+        <p role="status"></p>
+      </div>
+    </details>
+  ))}
+</section>
+
+<script>
+  import "../scripts/worry-messages";
+</script>
+
+<style>
+  [hidden] {
+    display: none !important;
+  }
+  .message {
+    border-top: 1px solid var(--rule-strong);
+  }
+  .message:last-of-type {
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  .message[open] {
+    padding-bottom: var(--s-5);
+  }
+  summary {
+    padding: var(--s-3) 0;
+    cursor: pointer;
+  }
+  h3 {
+    display: inline;
+    margin: 0;
+    font-size: 1.125rem;
+    color: var(--pen);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .about {
+    margin-left: var(--s-3);
+    color: var(--ink-2);
+  }
+  .fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: end;
+    gap: var(--s-3) var(--s-4);
+    margin-bottom: var(--s-4);
+  }
+  label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 1rem;
+    font-weight: 650;
+    line-height: 1.3;
+  }
+  label::first-letter {
+    text-transform: uppercase;
+  }
+  input {
+    width: 100%;
+    min-height: 44px;
+    padding: 0 var(--s-3);
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+  }
+  .paper {
+    padding: var(--s-4) var(--s-5);
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .paper p {
+    margin: 0;
+  }
+  .paper .subject {
+    margin-bottom: var(--s-3);
+    padding-bottom: var(--s-3);
+    border-bottom: 1px solid var(--rule);
+  }
+  .text {
+    white-space: pre-wrap;
+  }
+  .k,
+  .blank {
+    font-weight: 650;
+  }
+  .do {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-2) var(--s-4);
+    margin-top: var(--s-4);
+  }
+  .do p {
+    margin: 0;
+    font-weight: 650;
+  }
+  @media (max-width: 599px) {
+    .fields {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .paper {
+      padding: var(--s-4);
+    }
+  }
+  @media print {
+    .fields,
+    .do,
+    .messages > p {
+      display: none;
+    }
+  }
+</style>

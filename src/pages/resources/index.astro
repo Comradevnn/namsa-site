@@ -5,6 +5,7 @@ import PageMeta from "../../components/PageMeta.astro";
 import { freshness } from "../../lib/freshness";
 import Icon from "../../components/Icon.astro";
 import AfterIndex from "../../components/AfterIndex.astro";
+import WorryDoor from "../../components/WorryDoor.astro";
 import PathwayIndex from "../../components/PathwayIndex.astro";
 import PolicyTeaser from "../../components/PolicyTeaser.astro";
 import ClosingNext from "../../components/ClosingNext.astro";
@@ -43,6 +44,7 @@ const fresh = freshness(
         <PageMeta freshness={fresh} />
         <div class="prose intro" set:html={introHtml} />
         <AfterIndex />
+        <WorryDoor />
       </div>
       <aside class="side" aria-label="Upcoming deadlines">
         <ClosingNext items={closingNext(facts, programs, factPages, today)} today={today} />

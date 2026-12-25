@@ -5,7 +5,12 @@ description: "Changing your major or your school on F-1, and what to ask JPA or 
 order: 5
 worry:
   part: school
-  say: ["change major", "wrong major", "switch course", "hate my course", "change school", "transfer", "tukar kursus", "quit"]
+  say: ["change major", "wrong major", "switch course", "hate my course", "change school", "transfer", "tukar kursus", "quit", "drop out", "course"]
+  list: transfer
+  messages:
+    - to: "Your sponsor"
+      subject: "I would like to change my course"
+      text: "Dear officer,\n\nI am studying [present course] at [university] and would like to change to [new course]. My reasons: [your reasons]. I would finish in [month and year].\n\nI haven't changed anything. Please tell me how to ask for your approval.\n\nThank you,\n[your name]\n[student number]"
 lastVerified: 2026-12-25
 reviewEveryDays: 60
 sources: []
