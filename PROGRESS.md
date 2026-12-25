@@ -85,7 +85,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M9.5 Twenty students with a worry, as tests, and a second reading of every rule: the search now understands whole sentences, 4 new facts, and the rules that were too soft or incomplete corrected
 - [x] M9.6 A cheaper crawler: compared on paper and in a trial, then built as the weekly look (`npm run look`), read by a second session and measured on all 58 sites
 - [x] M9.7 Somebody who didn't build the weekly look tries to break it; then its timetable: 51 attacks, 44 got through and were repaired, and it runs on Wednesdays (`weekly-look.yml`), first on 30 December
-- [x] M9.8 "On your campus": which universities have Malaysian students, by their own reports, then what is different for a Malaysian student at six of them (Harvard, Iowa State, Ohio State, Purdue, UC Berkeley, UCLA): 55 facts at `/resources/campus/` and in the counsellor
+- [x] M9.8 "On your campus": which universities have Malaysian students, by their own reports, then what is different for a Malaysian student at six of them (Harvard, Iowa State, Ohio State, Purdue, UC Berkeley, UCLA): 55 facts at `/resources/campus/` and in the counsellor (053076b)
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
