@@ -1,6 +1,6 @@
 {
   "slug": "insurance-words",
-  "title": "Four words on your insurance card",
+  "title": "Five words on your insurance card",
   "org": "HealthCare.gov",
   "topic": "worry",
   "answer": "yes",
@@ -19,6 +19,12 @@
       "source": "HealthCare.gov, copayment"
     },
     {
+      "quote": "The percentage of costs of a covered health care service you pay (20%, for example) after you've paid your deductible.",
+      "lang": "en",
+      "url": "https://www.healthcare.gov/glossary/co-insurance/",
+      "source": "HealthCare.gov, coinsurance"
+    },
+    {
       "quote": "The most you have to pay for covered services in a plan year.",
       "lang": "en",
       "url": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/",
@@ -31,7 +37,8 @@
       "source": "HealthCare.gov, network"
     }
   ],
-  "gives": "Before any visit ask: \"Is this doctor in my network, and what will I pay?\"",
+  "gives": "In hospital you may pay two of them. HealthCare.gov's example: a bill of US$12,000, first the US$3,000 deductible, then 20% of the other US$9,000. That makes US$4,800",
+  "first": "Before any visit ask: \"Is this doctor in my network, and what will I pay?\"",
   "ask": [
     "The number on your insurance card",
     "Your campus's insurance office"

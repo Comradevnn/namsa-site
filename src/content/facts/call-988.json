@@ -25,13 +25,19 @@
       "source": "988 Lifeline"
     },
     {
+      "quote": "For people who speak other languages, call 988 and you will be provided translation in more than 240 additional languages through Language Line Solutions. This is available 24/7 through voice calling only.",
+      "lang": "en",
+      "url": "https://988lifeline.org/faq/calling-the-988-lifeline/faq-is-the-988-lifeline-available-in-other-languages-for-non-english-speakers/",
+      "source": "988 Lifeline, languages"
+    },
+    {
       "quote": "Engage emergency services involuntarily only as a last resort and when a voluntary intervention is not possible.",
       "lang": "en",
       "url": "https://988lifeline.org/professionals/best-practices/",
       "source": "988 Lifeline, rules for its centres"
     }
   ],
-  "gives": "First a short menu and some music, then a person who listens. In English or Spanish",
+  "gives": "First a short menu and some music, then a person who listens. In English or Spanish; when you call, also through an interpreter: say the name of your language. More than 240 are offered, but the page doesn't say whether Malay is one. They look for a way together with you: only as a last resort do they send emergency services without your yes",
   "ask": [
     "988"
   ],

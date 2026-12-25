@@ -20,7 +20,7 @@ sources: []
 
 # My landlord keeps the deposit, or wants me out.
 
-Don't sign, pay or move out tonight. **Your lease and your state's law decide, not a message from the landlord.** Many campuses have a legal service that helps students with this.
+Don't sign anything, pay anything extra or move out tonight. Your normal rent is still due. **Your lease and your state's law decide, not a message from the landlord.** Many campuses have a legal service that helps students with this.
 
 ## Right now
 
@@ -30,7 +30,7 @@ Don't sign, pay or move out tonight. **Your lease and your state's law decide, n
 
 ## This week
 
-- **The deposit:** send your new address in writing and ask for a list of what they keep it for. Say in writing what you don't agree with.
+- **The deposit:** give the landlord your new address in writing, on the day you move out if you can, and ask for a list of what they keep it for. Say in writing what you don't agree with.
 - **Late with the rent?** Write before it's due. Say what you can pay and when.
 - **Nowhere to sleep?** Call the dean of students today, or 211 at any hour.
 - **Do the halls close in the break?** Ask the housing office now about staying. Some colleges keep rooms open for international students.

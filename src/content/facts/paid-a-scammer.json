@@ -17,11 +17,29 @@
       "lang": "en",
       "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
       "source": "Federal Trade Commission"
+    },
+    {
+      "quote": "Report it to the wire transfer company immediately.",
+      "lang": "en",
+      "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "source": "Federal Trade Commission, wire transfers"
+    },
+    {
+      "quote": "Contact the gift card issuer immediately. Use the number on the back of the card.",
+      "lang": "en",
+      "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "source": "Federal Trade Commission, gift cards"
+    },
+    {
+      "quote": "Contact the cryptocurrency exchange or ATM operator immediately.",
+      "lang": "en",
+      "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+      "source": "Federal Trade Commission, crypto"
     }
   ],
-  "gives": "Hours matter: the bank or the payment app first, then ReportFraud.ftc.gov",
+  "gives": "Hours matter. First whoever moved the money: your bank, the card's issuer, the payment app, the wire company or the crypto exchange. Keep a gift card and its receipt. Cash in the post: the Postal Inspection Service, 1-877-876-2455. Then ReportFraud.ftc.gov",
   "ask": [
-    "Your bank",
+    "Your bank, or whoever moved the money",
     "The campus police",
     "Your international office"
   ],

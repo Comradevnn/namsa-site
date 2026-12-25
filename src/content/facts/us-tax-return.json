@@ -19,9 +19,15 @@
       "lang": "en",
       "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-students-and-scholars",
       "source": "IRS"
+    },
+    {
+      "quote": "You will not be an exempt individual as a student if you have been exempt as a teacher, trainee, student, Exchange Visitor, or Cultural Exchange Visitor on an \"F, \" \"J, \" \"M, \" or \"Q \" visa for any part of more than 5 calendar years, unless you establish to the satisfaction of the IRS that you do not intend to reside permanently in the United States, and you have substantially complied with the requirements of your nonimmigrant status.",
+      "lang": "en",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/exempt-individual-who-is-a-student",
+      "source": "IRS, the five-year rule"
     }
   ],
-  "gives": "Not needed for income only from abroad, US bank interest, or a scholarship that is fully tax-free",
+  "gives": "Not needed for income only from abroad, US bank interest, or a scholarship that is fully tax-free. Form 8843 you send even then. In the US as a student in more than five calendar years? Then another form may be yours: ask before you file",
   "dates": [
     {
       "label": "With wages",

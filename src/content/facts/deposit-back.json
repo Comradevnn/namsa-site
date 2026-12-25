@@ -13,6 +13,12 @@
       "source": "Penn State"
     },
     {
+      "quote": "When you move out, be sure to turn in your written forwarding address to your landlord.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/support-safety/off-campus-student",
+      "source": "Penn State"
+    },
+    {
       "quote": "The landlord then has thirty days to provide you with an itemized list of any damages for which they are withholding money, and any balance due to you from your security deposit.",
       "lang": "en",
       "url": "https://studentaffairs.psu.edu/support-safety/off-campus-student",
@@ -25,7 +31,8 @@
       "source": "USAGov"
     }
   ],
-  "gives": "In writing: your new address, and a list of what you disagree with",
+  "gives": "The thirty days count from your new address. If you disagree with the list, Penn State says: a letter by certified mail, with the charges you mean and the sum you want back",
+  "first": "Hand in your new address in writing on the day you move out.",
   "ask": [
     "Your campus's student legal service"
   ],

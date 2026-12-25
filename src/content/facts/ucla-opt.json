@@ -26,6 +26,24 @@
       "source": "UCLA Dashew Center"
     },
     {
+      "quote": "Students may request the Post-Completion OPT I-20 from the Dashew Center as early as 90 days before their program completion date (as confirmed on their Verification of Degree Completion Form).",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/OPT__Workshop",
+      "source": "UCLA Dashew Center"
+    },
+    {
+      "quote": "Applications received by USCIS later than 30 days from the issuance date on page 1 of the Post-Completion OPT I-20 will be denied.",
+      "lang": "en",
+      "url": "https://internationalcenter.ucla.edu/OPT__Workshop",
+      "source": "UCLA Dashew Center"
+    },
+    {
+      "quote": "Submit the Form I-765, Application for Employment Authorization, up to 90 days before your current OPT employment authorization expires, and within 60 days of the date your designated school official (DSO) enters the recommendation for OPT into your Student and Exchange Visitor Information System (SEVIS) record.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt",
+      "source": "USCIS, STEM extension"
+    },
+    {
       "quote": "All fees are non-refundable because service has already been rendered.",
       "lang": "en",
       "url": "https://internationalcenter.ucla.edu/DashewCenterFeeStructure26",
@@ -35,9 +53,11 @@
   "gives": "The I-20 you need for OPT, within 10 working days",
   "needs": [
     "US$423 until June 30, 2027, and a yearly SEVIS fee on top. The government's own fee comes after that",
-    "The Verification of Degree Completion form, filled in by your adviser"
+    "The Verification of Degree Completion form, filled in by your adviser",
+    "First OPT: at USCIS within 30 days of the new I-20's date, and before the 60 days after your completion date are over",
+    "STEM extension: at USCIS before your OPT card ends, and within 60 days of the new I-20"
   ],
-  "first": "Get the adviser's form first: without it the request isn't complete.",
+  "first": "Ask 90 days before your completion date, as Dashew recommends. Get the adviser's form first: without it the request isn't complete.",
   "ask": [
     "UCLA Dashew Center"
   ],

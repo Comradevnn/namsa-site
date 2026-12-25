@@ -4,7 +4,7 @@
   "org": "JPA",
   "topic": "money",
   "answer": "ask",
-  "who": "School leavers only, under 19 in their SPM year",
+  "who": "School leavers only, under 19 at the end of their SPM year (under 20 after a transition year)",
   "for": {
     "stage": [
       "malaysia"
@@ -15,6 +15,20 @@
   },
   "says": [
     {
+      "quote": "Memperoleh keputusan sekurang-kurangnya 8A+ atau 9A+ bagi mata pelajaran yang disenaraikan dan memperoleh sekurang-kurangnya A- bagi mata pelajaran selebihnya (jika ada), berdasarkan bidang pengajian yang ingin diikuti di peringkat Ijazah Pertama",
+      "lang": "ms",
+      "english": "At least 8A+ or 9A+ in the subjects listed, and at least A- in all others, depending on the field of the first degree",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-penajaan-nasional-ppn.html",
+      "source": "JPA"
+    },
+    {
+      "quote": "Menduduki peperiksaan SPM buat kali pertama di mana-mana sekolah menengah atau calon-calon persendirian;",
+      "lang": "ms",
+      "english": "Sitting the SPM for the first time, at any secondary school or as a private candidate",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-penajaan-nasional-ppn.html",
+      "source": "JPA"
+    },
+    {
       "quote": "Umur belum mencapai 19 tahun (20 tahun bagi pelajar peralihan) pada 31 Disember tahun peperiksaan SPM diduduki",
       "lang": "ms",
       "english": "Under 19 on December 31 of the SPM year (20 for students who did a transition year)",
@@ -22,7 +36,10 @@
       "source": "JPA"
     }
   ],
+  "gives": "A loan that shrinks with your grades, from the preparatory year to the first degree",
   "needs": [
+    "SPM at the first sitting: 9A+ for engineering, science and technology, 8A+ for other fields, in the subjects JPA lists, and A- in the rest",
+    "Later a degree at one of the world's top 20 universities, or top 10 in your field (QS 2026)",
     "B40 and M40 families come first"
   ],
   "nextRound": "2027: not announced.",

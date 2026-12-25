@@ -31,7 +31,7 @@ sources: []
 
 ## This week
 
-- **Your insurance in five sentences.** You pay for the plan every term, ill or not. At first you pay for care yourself, up to the *deductible*. After that you pay a small part of each visit, the *copayment*. It's cheapest with doctors in the plan's *network*. In one year you never pay more than the *out-of-pocket maximum*, but only for care the plan covers, inside its network.
+- **Your insurance in five sentences.** You pay for the plan every term, ill or not. At first you pay for care yourself, up to the *deductible*. After that you pay a fixed amount per visit, the *copayment*, or a percentage, the *coinsurance*, which is a lot of money for a hospital stay. It's cheapest with doctors in the plan's *network*. In one year you never pay more than the *out-of-pocket maximum*, but only for care the plan covers, inside its network.
 - **Got a bill you can't pay?** Don't leave it. Check first that your insurance has seen it. Then ask the hospital for its "financial assistance policy", before you pay.
 - Look up what your plan leaves out. [Arizona's](https://international.arizona.edu/international-students/success-guide/healthcare), for example, doesn't cover the dentist or glasses.
 - **Pregnant, or afraid you are?** Go to the campus clinic. Ask first who can see your record and what your insurance pays. You decide whom you tell.
@@ -42,7 +42,7 @@ sources: []
 - **Your campus clinic.** Bring your insurance card.
 - **Your campus's insurance office:** what a visit will cost, and what a bill means. Bring the bill.
 - **The hospital's billing office:** a smaller bill, or paying in parts.
-- **The government's help desk on medical bills:** 1-800-985-3059, free, in over 350 languages.
+- **The government's help desk for surprise bills:** 1-800-985-3059, in over 350 languages. It explains the rules, takes complaints and names others who can help. It has no money to give.
 
 ## What the rule says
 

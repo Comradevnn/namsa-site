@@ -29,13 +29,13 @@ You don't have to know whether it's bad enough. **Call or text 988 now.** It's f
 
 - Call your campus's counselling centre and say that it's urgent.
 - Tell one more person how bad it has been, here or at home.
-- Classes can wait. Your international office can allow fewer of them, or none, while you're ill. Ask before you stop going.
+- Classes can wait. Your international office can allow fewer of them, or none, while you're ill, with a letter from a doctor or a psychologist. Ask before you stop going.
 
 **If it's a friend:** ask straight out whether they are thinking of suicide. You don't have to solve it, and you mustn't keep it secret.
 
 ## Whom to ask
 
-- **988,** day or night. For yourself or for somebody else.
+- **988,** day or night. For yourself or for somebody else. They look for a way together with you. Only as a last resort, to save a life, do they send emergency services without your yes.
 - **Your campus's counselling centre.** Look on its page for a number at night.
 - **The campus police,** if you can't find your friend or they don't open the door.
 

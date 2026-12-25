@@ -88,7 +88,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M9.8 "On your campus": which universities have Malaysian students, by their own reports, then what is different for a Malaysian student at six of them (Harvard, Iowa State, Ohio State, Purdue, UC Berkeley, UCLA): 55 facts at `/resources/campus/` and in the counsellor (053076b)
 
 ### M10: Repairs after an independent review (fourth round, from 2026-12-25)
-- [~] claimed: Claude Code 2026-12-25. M10.1 The rules a reviewer found wrong or incomplete, each corrected from its official page and read again by a second reader. First the six that can cost a status, a deadline or a flight, then thirteen smaller ones
+- [x] M10.1 (10e7779 and the commit after it) The rules a reviewer found wrong or incomplete, each corrected from its official page and read again by a second reader. First the six that can cost a status, a deadline or a flight, then thirteen smaller ones
 - [ ] M10.2 How it works for a student: titles that get an answer in the first lines, the rule itself on every card, a worry search that knows forms of a word, "Work" that starts with work in the US, the campus question without a state
 - [ ] M10.3 Fresh eyes: all twenty worry pages and the campus page held against the official pages by a session that did neither
 
@@ -221,6 +221,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-25: **Five months decide how a student comes back after a break.** Study in the States and UC Berkeley: back in less than five months, the school can ask for the old record again, and the time towards CPT and OPT goes on; after that it is a new record. The page had only the second half, from Iowa State's page, as if it held for everybody.
 - 2026-12-25: **Not through Turkey on an Emergency Certificate,** although New York allows it: the Embassy and Los Angeles both list Turkey among the countries that don't recognise the paper. Where our offices contradict each other, the page takes the careful side and sends the student to their own office for the route in writing.
 - 2026-12-25: **The right to be silent and the F-1 duty to give full and truthful information (8 CFR 214.1(f)) stand side by side,** each with its source, and the page says that only a lawyer can say how they fit. It no longer gives a sentence to say about staying silent. ICE's own page is the source for arrests outside the home without a judge's warrant.
+- 2026-12-25: **988 and a visit without a yes:** one line, under "Whom to ask" and on the card, never in the first steps: only as a last resort, to save a life, does it send emergency services without the caller's yes. Its own rules say so. Leaving it out would have been untrue; putting it first could keep somebody from calling.
+- 2026-12-25: **Malaysian tax on money from abroad:** the leaflet says tax-free until 2036, HASiL's notes for the return of 2025 add that it must have been taxed abroad, or not been taxable there. Both stand on the card now; the condition was called "older" before, which was wrong.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

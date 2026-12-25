@@ -23,9 +23,16 @@
       "lang": "en",
       "url": "https://mytax.hasil.gov.my/assets/pdf/Navigasi%20HASiL%202026%20(updated%20as%2028.04.2026)(latest18.5.26).pdf",
       "source": "HASiL leaflet 2026 (PDF)"
+    },
+    {
+      "quote": "In determining whether foreign incomes that received in Malaysia have been subjected to tax in the country of origin, the conditions are as follows: (i) Tax paid or payable in the country of origin is income tax or withholding tax; or (ii) Tax is not imposed in the country of origin due to certain reasons as follows: (a) Foreign income received in Malaysia is not subject to tax in the country of origin due to the country's taxation system. (b) Foreign income received in Malaysia is not subject to tax in the country of origin because the individual's income does not reach the taxability amount in the country of origin.",
+      "lang": "en",
+      "url": "https://ef.hasil.gov.my/eBE2026/Pdf/Nota_BE_e.pdf",
+      "source": "HASiL, notes for the return of 2025 (PDF)"
     }
   ],
-  "first": "Ask HASiL: its older guideline adds a condition about tax paid where you earned it.",
+  "gives": "Tax-free until the end of 2036, except from a partnership business. HASiL's notes for the return add a condition: it was taxed where you earned it, or no tax was due there, for example because you earned too little",
+  "first": "Keep your US tax return and your W-2: they show it. Then ask HASiL.",
   "ask": [
     "HASiL"
   ],

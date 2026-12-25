@@ -34,7 +34,7 @@ More of us are here than anyone says. In [a study of 44,560 international studen
 - Ask the centre three things: what does it cost, how long do I wait, and who hears that I was here?
 - Ask whether somebody speaks your language, if that's easier.
 - See the campus clinic about the sleep. It can have many reasons.
-- Falling behind? Write to your academic adviser. **Before you drop a class, ask your international office:** for an illness it can allow fewer classes, or none.
+- Falling behind? Write to your academic adviser. **Before you drop a class, ask your international office:** for an illness it can allow fewer classes, or none, with a letter from a doctor or a psychologist.
 
 ## Whom to ask
 

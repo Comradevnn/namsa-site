@@ -108,6 +108,18 @@ describe("what they read first", () => {
   it("sends nobody home through Turkey on an Emergency Certificate", () => {
     expect(page("family-ill").sections["Right now"]).toMatch(/route, in writing, before you buy the ticket.*Not through Japan, China, Taiwan or Turkey/);
   });
+  it("says once, and gently, when 988 sends help without a yes", () => {
+    const { lead, sections } = page("crisis");
+    expect(sections["Whom to ask"]).toMatch(/Only as a last resort, to save a life, do they send emergency services without your yes/);
+    expect(`${lead} ${sections["Right now"]}`).not.toMatch(/without your yes/);
+  });
+  it("names everybody who may get the money back from a scammer", () => {
+    expect(first("scam")).toMatch(/Hang up/);
+    expect(page("scam").sections["Right now"]).toMatch(/your bank, the card's issuer, the payment app, the wire company or the crypto exchange.*gift card/);
+  });
+  it("doesn't tell a tenant to stop paying the rent", () => {
+    expect(page("landlord").lead).toMatch(/normal rent is still due/);
+  });
   it("promises nobody anything about their status", () => {
     for (const { slug, body } of pages) {
       const text = [body.lead, ...Object.values(body.sections)].join("\n");

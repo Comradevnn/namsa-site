@@ -20,12 +20,12 @@ sources: []
 
 # Immigration called. They say I'll be arrested if I don't pay today.
 
-**Hang up. It's a scam.** US government offices don't call, text or message you to ask for money, and the Malaysian consulate says it doesn't either.
+**Hang up. It's a scam.** US government offices don't call, text or message you to ask for money or personal details, and the Malaysian consulate says it doesn't either.
 
 ## Right now
 
 1. **Hang up.** Don't call back, don't press a number, and don't stay on a video call "for the investigation".
-2. **Already paid?** Call your bank or the payment app this minute. Say "I was scammed" and ask them to reverse it.
+2. **Already paid?** Call whoever moved the money, this minute: your bank, the card's issuer, the payment app, the wire company or the crypto exchange. For a gift card, call the number on its back. Say "I was scammed" and ask them to reverse it.
 3. **Tell one person now,** however hard they told you to keep it secret.
 
 ## This week
@@ -37,7 +37,7 @@ sources: []
 
 ## Whom to ask
 
-- **Your bank:** to stop or reverse the payment. Have the time and the amount ready.
+- **Your bank, or whoever moved the money:** to stop or reverse the payment. Have the time and the amount ready.
 - **Your international office:** whether a call or an email is real. Show it to them.
 - **The campus police:** a report, which your bank may ask for.
 
