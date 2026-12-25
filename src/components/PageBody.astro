@@ -7,8 +7,10 @@ interface Props {
   parts: RenderedPart[];
   /** The build day, "YYYY-MM-DD". */
   today: string;
+  /** Keep the order the page names its facts in. */
+  asWritten?: boolean;
 }
-const { parts, today } = Astro.props;
+const { parts, today, asWritten = false } = Astro.props;
 ---
 
-{parts.map((p) => (p.kind === "html" ? <Fragment set:html={p.html} /> : <FactList facts={p.facts} today={today} />))}
+{parts.map((p) => (p.kind === "html" ? <Fragment set:html={p.html} /> : <FactList facts={p.facts} today={today} asWritten={asWritten} />))}

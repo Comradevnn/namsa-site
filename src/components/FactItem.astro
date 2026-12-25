@@ -3,6 +3,7 @@
 // was read and the page's own words. Every text here is data, so it is only ever printed as text.
 import Icon from "./Icon.astro";
 import Keep from "./Keep.astro";
+import PhoneText from "./PhoneText.astro";
 import { formatDate, relativeDays } from "../lib/dates";
 import { comingDates, factRead, factWhen, firstStep } from "../lib/facts";
 import type { Fact } from "../lib/schemas";
@@ -54,7 +55,7 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
       {fact.answer === "no" && <span class="mark no"><Icon name="lock" size={16} /> Not for us</span>}
     </div>
     <p class="who"><Keep text={fact.who} /></p>
-    {fact.gives && <p><Keep text={fact.gives} /></p>}
+    {fact.gives && <p><PhoneText text={fact.gives} /></p>}
     {fact.needs.length > 0 && <p><span class="k">You need:</span> <Keep text={fact.needs.join(" · ")} /></p>}
     {later.length > 0 && (
       <p>
@@ -64,7 +65,7 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
     )}
     {when.kind === "date" && fact.rolling && <p class="after">After that date, for as long as there are places</p>}
     {note && <p><Keep text={note} /></p>}
-    {first && <p class="first">First: <Keep text={first} /></p>}
+    {first && <p class="first">First: <PhoneText text={first} /></p>}
     <div class="origin">
       <p class="source">
         {page.source} ·{" "}

@@ -116,6 +116,7 @@ describe("routes", () => {
     expect(pageRoute("immigration\\travel-and-visas.md", "travel-and-visas")).toBe("/resources/immigration/travel-and-visas/");
     expect(pageRoute("topics/sponsors.md", "sponsors")).toBe("/resources/sponsors/");
     expect(pageRoute("pathways/term-abroad.md", "term-abroad")).toBe("/resources/pathways/term-abroad/");
+    expect(pageRoute("worries\\below-full-time.md", "below-full-time")).toBe("/resources/worries/below-full-time/");
   });
 
   it("builds full addresses with and without a base path", () => {

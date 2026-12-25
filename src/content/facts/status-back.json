@@ -1,0 +1,48 @@
+{
+  "slug": "status-back",
+  "title": "A way back into status, with a limit of five months",
+  "org": "USCIS",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students who are out of status",
+  "says": [
+    {
+      "quote": "The student filed the application no more than 5 months after being out of status, or exceptional circumstances resulted in the student’s failure to file within 5 months and the request for reinstatement was filed as soon as possible under the circumstances;",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "The violation of status resulted from circumstances beyond the student’s control;",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "The violation relates to a reduction in the student’s course load that would have been within a DSO’s power to authorize, and that failure to approve reinstatement would result in extreme hardship to the student.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "Note: A student who has worked without authorization is not eligible for reinstatement.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/maintain-your-legal-status/losing-and-regaining",
+      "source": "University of Minnesota"
+    },
+    {
+      "quote": "Depart and re-enter the United States with a new I-20 (issued by either the school where you lost your status or a new school).",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/maintain-your-legal-status/losing-and-regaining",
+      "source": "University of Minnesota"
+    }
+  ],
+  "gives": "Either an application to USCIS (Form I-539) with your school's recommendation, or leaving and coming back on a new I-20. Both carry risks, and nobody can promise the result",
+  "first": "See your international office, then an immigration lawyer, before you choose.",
+  "ask": [
+    "Your international office",
+    "An immigration lawyer"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

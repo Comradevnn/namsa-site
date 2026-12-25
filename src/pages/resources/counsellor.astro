@@ -11,7 +11,9 @@ import { loadLive } from "../../lib/live-data";
 import { withBase } from "../../lib/paths";
 import { splitPhones, telHref } from "../../lib/rehype-phones";
 
-const { facts, today, index, titles } = await loadLive();
+const { facts: all, today, index, titles } = await loadLive();
+/** The facts for a worry answer no wish, so they stay on their own pages. */
+const facts = all.filter((f) => f.topic !== "worry");
 const offices = facts.filter((f) => f.slug.startsWith("office-"));
 /** An internal link as it reads on paper. */
 const address = (href: string) => new URL(withBase(href), Astro.site).href;

@@ -38,7 +38,7 @@ verify: []
 You normally have a 60-day grace period after you complete your program (or your OPT) to leave the US, transfer, start a new program or change status. See [After graduation](/resources/immigration/after-graduation/).
 
 ## If something goes wrong
-If you get an email about your SEVIS record, miss an enrollment deadline, or are told your status has a problem, contact your DSO the same day. See [Getting help](/resources/immigration/getting-help/).
+If you get an email about your SEVIS record, miss an enrollment deadline, or are told your status has a problem, contact your DSO the same day. What to do then: [below full-time](/resources/worries/below-full-time/), [the I-20's end date](/resources/worries/not-finished/), [a terminated record](/resources/worries/out-of-status/), and [other worries](/resources/worries/).
 
 > [!IMPORTANT]
 > These are general rules from official sources, and schools apply them in their own ways. Your DSO has the final word on your record.

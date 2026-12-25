@@ -1,5 +1,5 @@
 ---
-// A ruled list of research facts (HANDOFF §8), the soonest date on top. The date column goes when no fact here
+// A ruled list of research facts (HANDOFF §8), the soonest date on top, or in the page's own order. The date column goes when no fact here
 // has a date to come or takes people all year.
 import FactItem from "./FactItem.astro";
 import { byWhen, factWhen } from "../lib/facts";
@@ -9,9 +9,11 @@ interface Props {
   facts: Fact[];
   /** The build day, "YYYY-MM-DD". */
   today: string;
+  /** Keep the order the page names them in. */
+  asWritten?: boolean;
 }
-const { facts, today } = Astro.props;
-const items = [...facts].sort(byWhen(today));
+const { facts, today, asWritten = false } = Astro.props;
+const items = asWritten ? facts : [...facts].sort(byWhen(today));
 const dated = items.some((f) => factWhen(f, today).kind !== "none");
 ---
 

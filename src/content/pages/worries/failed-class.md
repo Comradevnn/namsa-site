@@ -1,0 +1,45 @@
+---
+slug: failed-class
+title: "I failed a class. Does my sponsor find out, and can they send me home?"
+description: "What a failed class, a warning or a suspension means for your F-1 status and for a JPA scholar, and whom to write to first."
+order: 2
+worry:
+  part: school
+  say: ["fail", "bad grades", "low GPA", "academic probation", "academic warning", "suspended", "dismissed", "kicked out", "cut off point", "JPA grades", "MARA grades", "gagal"]
+lastVerified: 2026-12-25
+reviewEveryDays: 60
+sources: []
+---
+
+# I failed a class. Does my sponsor find out, and can they send me home?
+
+Your status hangs on staying enrolled full-time, not on one grade. **But bad grades can end the enrolment,** and a sponsor counts them too. Let it hear from you first, with a plan.
+
+## Right now
+
+1. **Read the letter or email again** and write down every date in it. The time to appeal can be short.
+2. **Write to your academic adviser and your international office today.** Ask two things: am I still enrolled for next term, and what do I have to reach?
+
+## This week
+
+- Before you repeat or drop anything, check that you stay full-time.
+- Make a plan on half a page: what went wrong, what you change, which classes come next. Your adviser and your sponsor both want to see it.
+- If JPA or MARA pays, write to them now. JPA's handbook starts with a warning letter, and ends the sponsorship after two misses in a row.
+
+**Suspended or dismissed?** Ask your international office today by which date you must appeal, move your record to another school or leave. If you're outside the US, don't fly back before you have asked.
+
+## Whom to ask
+
+- **Your academic adviser:** what you have to reach, and how to appeal. Bring your transcript and the letter.
+- **Your international office:** what it means for your status, and the dates.
+- **Your sponsor:** what your agreement says about grades. Send your plan with your results.
+- **The counselling centre,** if there is a reason behind the grades.
+
+## What the rule says
+
+<!-- facts: bad-grades, jpa-grades-abroad, jpa-more-time -->
+
+## What we don't know
+
+- The grade your own agreement asks for. It's written there.
+- What MARA does after bad grades abroad. We found no page that says. Khazanah writes that scholars must satisfy all coursework and examinations, not what happens if they don't.

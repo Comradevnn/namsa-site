@@ -1,0 +1,11 @@
+---
+// Plain text from a fact whose US phone numbers can be tapped. Everything else is printed as `Keep` prints it.
+import Keep from "./Keep.astro";
+import { splitPhones, telHref } from "../lib/rehype-phones";
+
+interface Props {
+  text: string;
+}
+---
+
+{splitPhones(Astro.props.text).map((part, i) => (i % 2 === 1 ? <a href={telHref(part)}><span class="keep">{part}</span></a> : <Keep text={part} />))}

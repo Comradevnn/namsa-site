@@ -1,0 +1,34 @@
+{
+  "slug": "work-without-permission",
+  "title": "Work without permission: what it can cost",
+  "org": "Study in the States",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students offered work the school or USCIS hasn't allowed",
+  "says": [
+    {
+      "quote": "If you choose to work without authorization, you will be forced to leave the United States immediately, and you may not be able to re-enter the United States at a later date.",
+      "lang": "en",
+      "url": "https://studyinthestates.dhs.gov/students/maintaining-status",
+      "source": "Study in the States"
+    },
+    {
+      "quote": "DSOs should terminate the student's SEVIS record for unauthorized employment if the student engages in any unauthorized employment or works hours in excess of those allowed.",
+      "lang": "en",
+      "url": "https://www.ice.gov/sevis/employment",
+      "source": "ICE, for school officials"
+    },
+    {
+      "quote": "Note: A student who has worked without authorization is not eligible for reinstatement.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/maintain-your-legal-status/losing-and-regaining",
+      "source": "University of Minnesota"
+    }
+  ],
+  "gives": "It also counts when you work more hours than you are allowed",
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

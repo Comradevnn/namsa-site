@@ -1,0 +1,51 @@
+---
+// One worry, one page: what to do right now first, then the rest (src/content/pages/worries/).
+import { getCollection } from "astro:content";
+import "../../../styles/worry.css";
+import DocLayout from "../../../layouts/DocLayout.astro";
+import HelpNow from "../../../components/HelpNow.astro";
+import PageBody from "../../../components/PageBody.astro";
+import WorryRows from "../../../components/WorryRows.astro";
+import { loadLive } from "../../../lib/live-data";
+import { renderBody } from "../../../lib/markdown-sections";
+import { withBase } from "../../../lib/paths";
+import { isWorryFile, otherWorries, readWorry, toWorry } from "../../../lib/worries";
+
+export async function getStaticPaths() {
+  const entries = (await getCollection("pages")).filter((e) => isWorryFile(e.filePath));
+  const worries = entries.map((e) => toWorry(e.data));
+  return entries.map((entry) => ({
+    params: { worry: entry.data.slug },
+    props: { entry, danger: toWorry(entry.data).danger, others: otherWorries(worries, entry.data.slug) },
+  }));
+}
+
+const { entry, danger, others } = Astro.props;
+const { facts, today } = await loadLive();
+const body = entry.body ?? "";
+readWorry(body, entry.id);
+const { parts, headings } = await renderBody(body, entry.id, facts);
+---
+
+<DocLayout {...entry.data} headings={headings} current="/resources/worries/">
+  {danger && <div slot="banner" class="help-top"><HelpNow /></div>}
+  <PageBody parts={parts} today={today} asWritten />
+  {!danger && <div class="help-end"><HelpNow /></div>}
+  <section slot="after" aria-labelledby="other-worries">
+    <h2 id="other-worries">Other worries</h2>
+    {others.length > 0 && <WorryRows worries={others} />}
+    <p class="all"><a href={withBase("/resources/worries/")}>All worries</a></p>
+  </section>
+</DocLayout>
+
+<style>
+  .help-top {
+    margin: var(--s-5) 0 var(--s-6);
+  }
+  .doc-flow > .help-end {
+    margin-top: var(--s-7);
+  }
+  .all {
+    margin: var(--s-4) 0 0;
+  }
+</style>

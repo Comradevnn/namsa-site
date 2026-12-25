@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import FactList from "../src/components/FactList.astro";
 import { closingNext } from "../src/lib/closing-next";
-import { factsOn, splitFacts } from "../src/lib/fact-sections";
+import { factHomes, factsOn, splitFacts } from "../src/lib/fact-sections";
 import { renderBody, renderMarkdown } from "../src/lib/markdown-sections";
 import { selectPublished } from "../src/lib/program-directory";
 import { loadFixturePrograms } from "../src/lib/program-fixtures";
@@ -25,8 +25,8 @@ const base = {
 };
 const fact = (more: Record<string, unknown> = {}): Fact => factSchema.parse({ ...base, ...more });
 const date = (day: string, label = "Closes") => ({ label, date: day, url: "https://example.org/dates" });
-const list = async (facts: Fact[], today = TODAY) => {
-  const html = await (await AstroContainer.create()).renderToString(FactList, { props: { facts, today } });
+const list = async (facts: Fact[], today = TODAY, asWritten = false) => {
+  const html = await (await AstroContainer.create()).renderToString(FactList, { props: { facts, today, asWritten } });
   return html.replace(/ data-astro-cid-\w+/g, "").replace(/<!--.*?-->/g, "").replace(/\s+/g, " ");
 };
 
@@ -53,6 +53,17 @@ describe("splitFacts", () => {
   });
 });
 
+describe("factHomes", () => {
+  it("keeps a topic page as a fact's home, and takes the first worry page for the others", () => {
+    const homes = factHomes([
+      { file: "worries/b.md", route: "/b/", facts: ["shared", "both"] },
+      { file: "worries/a.md", route: "/a/", facts: ["both"] },
+      { file: "topics/z.md", route: "/z/", facts: ["shared"] },
+    ]);
+    expect(Object.fromEntries(homes)).toEqual({ shared: "/z/", both: "/a/" });
+  });
+});
+
 describe("renderBody", () => {
   it("keeps headings, base links and tables around a list, and drops editor notes", async () => {
     const { parts, headings } = await renderBody("# T\n\n[x](/resources/)\n\n## One\n\n<!-- facts: a -->\n\n## Two\n\n<!-- note -->\n\n| | A | B |\n|---|---|---|\n| Phone | +1 202 572 9700 | x |", "p.md", [fact()], "/base/");
@@ -70,6 +81,16 @@ describe("renderBody", () => {
   it("leaves phone numbers in plain text alone", async () => {
     expect(await renderMarkdown("Call +1 202 572 9700.")).not.toContain("tel:");
   });
+  it("links them in a list, with the country in front, and 911, 988 and 211 in bold", async () => {
+    const html = (await renderMarkdown("1. **911**, or text **988.** Not 911.\n2. Call 1-866-487-9243 or **800-656-4673.**\n- The Embassy, +1 202 375 4396.")).replace(/<\/?span[^>]*>/g, "");
+    for (const [href, text] of [["911", "911"], ["988", "988"], ["+18664879243", "1-866-487-9243"], ["+18006564673", "800-656-4673"], ["+12023754396", "+1 202 375 4396"]])
+      expect(html).toContain(`<a href="tel:${href}">${text}</a>`);
+    expect(html).toContain("Not 911.");
+    expect(html.match(/tel:/g)).toHaveLength(5);
+  });
+  it("leaves dates, amounts and longer numbers alone", async () => {
+    expect(await renderMarkdown("- 2026-12-25, I-94, 1-800-985-30599, 123-456-7890-1, US$800")).not.toContain("tel:");
+  });
 });
 
 describe("the pages", () => {
@@ -83,9 +104,15 @@ describe("the pages", () => {
     ...["taylors-adtp", "sunway-adtp", "inti-american-program", "mckl-adtp", "ucsi-adtp"],
     "spm-to-us",
   ];
-  it("show every published fact once, as a fact or in a table", () => {
-    const shown = ["src/content/pages/pathways", "src/content/pages/topics"].flatMap(read).flatMap(([f, text]) => factsOn(splitFacts(text, f, published)));
-    expect([...shown, ...IN_TABLES].sort()).toEqual([...published].sort());
+  const shownIn = (...dirs: string[]) => dirs.flatMap((d) => read(`src/content/pages/${d}`)).flatMap(([f, text]) => factsOn(splitFacts(text, f, published)));
+  const onTopics = [...shownIn("pathways", "topics"), ...IN_TABLES];
+  it("show every published fact, as a fact or in a table", () => {
+    expect([...new Set([...onTopics, ...shownIn("worries")])].sort()).toEqual([...published].sort());
+  });
+  it("show no fact on two topic or pathway pages, and a worry's facts on none", () => {
+    expect(new Set(onTopics).size).toBe(onTopics.length);
+    const worries = read("src/content/facts").map(([, t]) => JSON.parse(t) as Fact).filter((f) => f.topic === "worry").map((f) => f.slug);
+    expect(onTopics.filter((slug) => worries.includes(slug))).toEqual([]);
   });
 });
 
@@ -106,6 +133,11 @@ describe("FactList", () => {
     expect(html).toContain("Any time");
     expect(html).toContain("No date yet");
     expect(html).toContain("In June, yearly.");
+  });
+  it("keeps the page's own order when the page asks for it", async () => {
+    const facts = [fact({ slug: "z", title: "Z last by name" }), fact({ slug: "a", title: "A dated", dates: [date("2027-01-15")] })];
+    expect((await list(facts, TODAY, true)).match(/id="f-\w+"/g)).toEqual(['id="f-z"', 'id="f-a"']);
+    expect((await list(facts)).match(/id="f-\w+"/g)).toEqual(['id="f-a"', 'id="f-z"']);
   });
   it("has no date column when nothing is dated, or every date is over", async () => {
     const html = await list([fact({ dates: [date("2026-12-01")] })]);
@@ -131,6 +163,11 @@ describe("FactList", () => {
   });
   it("warns with a sign and words once the reading is old", async () => {
     expect(await list([fact()], "2027-06-01")).toMatch(/class="read stale"> ?<svg.*check the page first/);
+  });
+  it("makes a phone number in a fact one you can tap", async () => {
+    const html = await list([fact({ gives: "Call 1-866-487-9243 today", first: "Or the Embassy: +1 202 375 4396." })]);
+    expect(html).toContain('Call <a href="tel:+18664879243"><span class="keep">1-866-487-9243</span></a> today');
+    expect(html).toContain('<a href="tel:+12023754396">');
   });
   it("prints text from the research as text", async () => {
     const html = await list([fact({ who: "<b>x</b>", says: [{ ...base.says[0], quote: "<script>1</script>" }] })]);
@@ -164,7 +201,7 @@ describe("closingNext", () => {
   });
   it("leaves out what isn't for us, tax forms, facts without a page, and dates that are over", () => {
     const soon = { dates: [date("2027-01-10")] };
-    const facts = [fact({ slug: "no", answer: "no", ...soon }), fact({ slug: "tax", topic: "papers", ...soon }), fact({ slug: "nowhere", ...soon }), fact({ dates: [date("2026-12-23")] })];
+    const facts = [fact({ slug: "no", answer: "no", ...soon }), fact({ slug: "tax", topic: "papers", ...soon }), fact({ slug: "nowhere", ...soon }), fact({ slug: "b", topic: "worry", ...soon }), fact({ dates: [date("2026-12-23")] })];
     const restricted = make("r", { f1: { label: "restricted", quote: "US citizens only.", sourceUrl: "https://example.org/" } });
     expect(closingNext(facts, selectPublished([restricted, make("draft", { status: "draft" })], {}), pages, TODAY)).toEqual([]);
   });

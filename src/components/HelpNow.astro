@@ -1,0 +1,43 @@
+---
+// The two numbers for someone in danger, on every worry page. Exact wording.
+---
+
+<div class="help-now" role="note" aria-label="Help now">
+  <p><strong>In danger now?</strong> Call <a class="number" href="tel:911">911</a>.</p>
+  <p>
+    <strong>Thinking of ending your life, or scared for a friend?</strong> Call or <a href="sms:988">text</a>{" "}
+    <a class="number" href="tel:988">988</a>, day or night. It's free and confidential.
+  </p>
+  <p class="more"><a href="https://988lifeline.org/get-help/what-to-expect/" rel="noopener">What happens when you call 988</a></p>
+</div>
+
+<style>
+  .help-now {
+    padding: var(--s-4) var(--s-5);
+    border: 1.5px solid var(--cover);
+    border-radius: 12px;
+    background: var(--paper);
+    font-size: var(--fs-base);
+    line-height: 1.5;
+  }
+  p {
+    max-width: 80ch;
+    margin: 0;
+  }
+  p + p {
+    margin-top: var(--s-2);
+  }
+  .number {
+    font-size: var(--fs-md);
+    font-weight: 750;
+    line-height: 1.2;
+  }
+  .more {
+    font-size: 1rem;
+  }
+  @media (max-width: 599px) {
+    .help-now {
+      padding: var(--s-4);
+    }
+  }
+</style>

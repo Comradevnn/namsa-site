@@ -40,5 +40,17 @@ export function splitFacts(body: string, page: string, published: ReadonlySet<st
   return parts;
 }
 
+/**
+ * Fact slug → the route of its home page. A fact may stand on several pages: a topic or pathway page is its home before
+ * any worry page, and among worry pages the first one is.
+ */
+export function factHomes(pages: { file: string; route: string; facts: string[] }[]): Map<string, string> {
+  const isWorry = (file: string) => file.startsWith("worries/");
+  const homes = new Map<string, string>();
+  for (const { route, facts } of [...pages].sort((a, b) => Number(isWorry(a.file)) - Number(isWorry(b.file)) || a.file.localeCompare(b.file, "en")))
+    for (const fact of facts) if (!homes.has(fact)) homes.set(fact, route);
+  return homes;
+}
+
 /** The slugs a page shows as facts, in the order it names them. */
 export const factsOn = (parts: BodyPart[]): string[] => parts.flatMap((p) => (p.kind === "facts" ? p.slugs : []));

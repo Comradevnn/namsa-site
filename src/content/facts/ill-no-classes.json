@@ -1,0 +1,28 @@
+{
+  "slug": "ill-no-classes",
+  "title": "Too ill to study: fewer classes, or none, with the office's yes",
+  "org": "USCIS",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students who are ill, in body or mind",
+  "says": [
+    {
+      "quote": "A DSO may authorize a reduced course load, or, if necessary, no course load, one or more times for medical reasons, even if the DSO had previously authorized the student to drop below a full course of study for academic difficulties.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "The student must provide documentation of the illness or medical condition from a licensed medical doctor, psychiatrist, doctor of osteopathy, licensed psychologist, or clinical psychologist.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
+    }
+  ],
+  "gives": "Up to 12 months in all at one level of study. A psychiatrist's or psychologist's letter counts too",
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

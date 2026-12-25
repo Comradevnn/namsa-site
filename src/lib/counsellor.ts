@@ -66,7 +66,7 @@ const inTheUs = (stage: Answers["stage"]) => stage !== "malaysia";
 export function buildList<F extends Sortable>(facts: F[], answers: Answers, today: string): StudentList<F> {
   const { after, stage, sponsor } = answers;
   const wanted = facts.filter((f) => {
-    if (after === undefined) return false;
+    if (after === undefined || f.topic === "worry") return false;
     if (after === "closing") return f.answer !== "no" && comingDates(f, today).length > 0;
     return f.topic === after || f.also.includes(after);
   });
@@ -109,7 +109,7 @@ export type Question = "stage" | "year" | "field" | "sponsor" | "state";
 export function questionsFor(facts: Pick<Fact, "topic" | "also" | "for" | "answer">[], answers: Pick<Answers, "after" | "stage">): Question[] {
   const { after, stage } = answers;
   if (after === undefined) return [];
-  const about = after === "closing" ? facts : facts.filter((f) => f.topic === after || f.also.includes(after));
+  const about = facts.filter((f) => f.topic !== "worry" && (after === "closing" || f.topic === after || f.also.includes(after)));
   // Once we know where they are, a fact for someone elsewhere asks nothing more.
   const asks = (key: "stage" | "year" | "field") => about.some((f) => f.answer !== "no" && f.for[key] !== undefined && (key === "stage" || mismatch(f, { stage }) === undefined));
   const pastDegree = stage === "graduate" || stage === "graduated";

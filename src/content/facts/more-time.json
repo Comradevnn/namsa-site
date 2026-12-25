@@ -1,0 +1,40 @@
+{
+  "slug": "more-time",
+  "title": "More time on your I-20: ask before its end date",
+  "org": "USCIS",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students who won't finish by the date on the I-20",
+  "says": [
+    {
+      "quote": "An F-1 student who is maintaining status and making normal progress toward completing their educational objective, but is unable to complete their course of study by the program end date on the Form I-20, must request a program extension from their DSO before the program end date.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "The F-1 student may be granted an extension if the DSO certifies that the student has continually maintained status and that the delay is caused by compelling academic or medical reasons, such as a change of major or research topics, unexpected research problems, or documented illnesses.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "Delays due to academic probation or suspension are not acceptable reasons for program extensions.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "Failure to receive timely authorization for extension of stay results in the loss of student status.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    }
+  ],
+  "gives": "Reasons that count: a change of major or research topic, unexpected research problems, a documented illness",
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

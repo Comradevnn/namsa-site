@@ -1,0 +1,44 @@
+{
+  "slug": "jpa-more-time",
+  "title": "JPA: more time, with or without the money",
+  "org": "JPA",
+  "topic": "sponsor",
+  "answer": "yes",
+  "who": "JPA scholars who won't finish on time, or must stop for a while",
+  "for": {
+    "sponsor": [
+      "jpa"
+    ],
+    "stage": [
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Bermula pada tahun 2014, pelajar yang gagal menamatkan pengajian dalam tempoh kerana kelemahan akademik atau gagal memenuhi keperluan jam kredit, pelanjutan yang dibenarkan adalah tanpa biasiswa dan diberi penangguhan lapor diri tidak lebih dua (2) semester sahaja.",
+      "lang": "ms",
+      "english": "Late because of weak grades: at most two more semesters, without the scholarship",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Bagi kes pelanjutan disebabkan penangguhan akibat sakit atau cuti yang dibenarkan oleh pihak Universiti, perlanjutan boleh dipertimbangkan dengan biasiswa penuh atau potongan bersesuaian tertakluk kepada keputusan Jawatankuasa Biasiswa.",
+      "lang": "ms",
+      "english": "Late because of illness, or a leave the university allowed: the scholarship can go on in full or in part; a committee decides",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    }
+  ],
+  "gives": "Why you are late decides who pays",
+  "nextRound": "This handbook is from 2022. Your own agreement decides.",
+  "first": "Send JPA the doctor's letter or the university's yes with your request.",
+  "ask": [
+    "JPA",
+    "Your international office"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

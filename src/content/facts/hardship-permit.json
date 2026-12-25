@@ -1,0 +1,45 @@
+{
+  "slug": "hardship-permit",
+  "title": "A work permit when the money breaks down",
+  "org": "USCIS",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students, after one academic year, whose money changed through no fault of theirs",
+  "says": [
+    {
+      "quote": "Severe economic hardship may include a loss of financial aid or on-campus employment through no fault of the student; substantial fluctuations in the value of currency or exchange rate; inordinate increases in tuition or living costs; or unexpected changes in the financial condition of the student’s source of support, medical bills, or other substantial and unexpected expenses.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-6",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "Severe Economic Hardship (SEH) is a type of employment authorization available to F-1 international students who have been enrolled full-time for one academic year.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "University of Wisconsin-Madison"
+    },
+    {
+      "quote": "Authorization allows a student to work up to 20 hours per week on or off the campus and full-time during the semester breaks and the summer vacation period.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/off-campus/financial-change",
+      "source": "University of Minnesota"
+    },
+    {
+      "quote": "The application process for SEH takes time. It is not a quick solution to support financial need. You cannot begin working until the Employment Authorization Document (EAD) is received.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "University of Wisconsin-Madison"
+    }
+  ],
+  "gives": "Work off campus, up to 20 hours a week in term. A fall of the ringgit or a parent's lost income can be a reason",
+  "needs": [
+    "Your office's recommendation on a new I-20",
+    "USCIS's yes and the card (EAD) in your hand before you start: up to 120 days, Minnesota writes",
+    "A fee"
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

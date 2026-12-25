@@ -26,6 +26,9 @@ verify: []
 ## For anything about your own status: your DSO
 Your school's international student office (its staff are your DSOs, Designated School Officials) keeps your SEVIS record and is the authority on your case. Email from your school account, keep copies of their answers, and bring your passport, I-20 and I-94 to appointments.
 
+## If something is worrying you
+Below full-time, a failed class, no money for next term, a job that pays cash, officers at the door: [each worry has its own page](/resources/worries/), with what to do right now, whom to ask and what the rule says.
+
 ## If something urgent happens
 If you get a notice that your **SEVIS record was terminated** or your **visa was revoked**, are **contacted by immigration officers**, or are **detained**:
 1. **Contact your DSO immediately.**
@@ -47,4 +50,4 @@ If you get a notice that your **SEVIS record was terminated** or your **visa was
 NAMSA's Welfare & Advocacy team can help you find the right office and won't leave you to figure it out alone. Email namsaofficial@gmail.com. <!-- PLACEHOLDER: welfare-contact --> NAMSA can't give legal advice, but we can help you get to people who can.
 
 ## Looking after yourself
-Status worries are stressful. Your campus counseling center is free for enrolled students. If you're in crisis in the US, call or text **988** (the Suicide & Crisis Lifeline), any time.
+Status worries are stressful. Many campuses have a counseling center for students; ask yours what it costs. If you're in crisis in the US, call or text **988** (the Suicide & Crisis Lifeline), any time.

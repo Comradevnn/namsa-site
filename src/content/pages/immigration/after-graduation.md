@@ -26,6 +26,9 @@ When you finish your program, or your OPT, you normally have **60 days** to do o
 
 Plan this with your DSO a full term before you graduate, because OPT has filing windows you can miss.
 
+> [!NOTE]
+> **Read 30 days somewhere?** Some school pages still say so. It was part of a rule that a court struck down on November 16, 2026; [ICE's page](https://www.ice.gov/sevis/students) says 60. The government can appeal, so ask your DSO which holds when you graduate.
+
 ## From OPT to H-1B: how it works
 - An **employer** files for H-1B on your behalf; you can't apply for it yourself.
 - Most private employers are **"cap-subject"**: they register you in an annual lottery each March. **Since the March 2026 registration, the lottery is weighted by wage level,** so higher offered wages get more entries.

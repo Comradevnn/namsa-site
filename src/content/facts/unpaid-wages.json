@@ -1,0 +1,29 @@
+{
+  "slug": "unpaid-wages",
+  "title": "Your boss doesn't pay you",
+  "org": "US Department of Labor",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "People who worked and weren't paid",
+  "says": [
+    {
+      "quote": "Many investigations are initiated by complaints, which are confidential. The name of the complainant, the nature of the complaint, and whether a complaint exists may not be disclosed.",
+      "lang": "en",
+      "url": "https://www.dol.gov/agencies/whd/contact/complaints",
+      "source": "US Department of Labor"
+    },
+    {
+      "quote": "An employer cannot retaliate against a worker for exercising their rights, filing a complaint or cooperating with an investigation.",
+      "lang": "en",
+      "url": "https://www.dol.gov/agencies/whd/contact/complaints",
+      "source": "US Department of Labor"
+    }
+  ],
+  "gives": "The Wage and Hour Division, 1-866-487-9243, tells you what to do",
+  "ask": [
+    "Your campus's student legal service",
+    "The Wage and Hour Division"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

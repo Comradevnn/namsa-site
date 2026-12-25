@@ -1,0 +1,40 @@
+{
+  "slug": "leave-mid-term",
+  "title": "Leaving in the middle of a term: 15 days, if the office agreed first",
+  "org": "Study in the States",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students who stop studying for a while",
+  "says": [
+    {
+      "quote": "F-1 students must leave the United States within 15 days of the termination date.",
+      "lang": "en",
+      "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/completions-and-terminations/termination-reasons",
+      "source": "Study in the States"
+    },
+    {
+      "quote": "Students who do not appropriately notify ISSO of their leave of absence have no grace period, and must depart the United States immediately after termination of your immigration record.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/students/absence-from-isu",
+      "source": "Iowa State University"
+    },
+    {
+      "quote": "Authorized withdrawal carries no negative impact on future immigration status.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/current/withdrawal",
+      "source": "UC Berkeley"
+    },
+    {
+      "quote": "F-1 students must regain their active F-1 status for one academic year before becoming eligible for CPT or OPT",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/students/absence-from-isu",
+      "source": "Iowa State University"
+    }
+  ],
+  "gives": "Without the office's yes there are no days at all. Coming back takes a new I-20, and the year you need for CPT or OPT starts again",
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

@@ -4,8 +4,8 @@ title: "Money and sponsors"
 hook: "What still takes someone already in the US, and what JPA and MARA ask of you."
 description: "Scholarships and grants for Malaysian students in the US, with each page's own words and dates, and the JPA and MARA rules to know before you change anything."
 order: 2
-lastVerified: 2026-12-24
-updated: 2026-12-24
+lastVerified: 2026-12-25
+updated: 2026-12-25
 reviewEveryDays: 60
 contact: "To be announced"
 sources: []
@@ -38,7 +38,7 @@ Pass these on to friends at home. Fulbright opens to you too once you are back.
 
 Your own agreement decides. These are the rules to know before you say yes to anything.
 
-<!-- facts: jpa-rules, jpa-work-abroad, jpa-finish, jpa-loan-grades -->
+<!-- facts: jpa-rules, jpa-grades-abroad, jpa-new-course, jpa-more-time, jpa-work-abroad, jpa-finish, jpa-loan-grades -->
 
 ## If MARA pays for you
 

@@ -77,6 +77,14 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M8.6 The counsellor (HANDOFF §8): "What are you after?" on the hub home, and "Your list" at `/resources/counsellor/`
 - [x] M8.7 Twenty invented students as tests (`tests/counsellor-students.test.ts`), by a session that didn't build the counsellor, with a fresh reviewer over the new pages. What they found is fixed
 
+### M9: "Something is worrying me" (third round, from 2026-12-25)
+- [x] M9.1 Which worries: 48 collected from the public pages of 68 organisations (international offices, counselling centres, sponsors, the Embassy, student groups, surveys, news), weighed by what hangs on them, and 20 chosen
+- [x] M9.2 Answers, first half: eleven pages on school, status, sponsor, money and work under `/resources/worries/`, with 23 new facts in the shared list
+- [ ] M9.3 Answers, second half: health, safety, home and heart
+- [ ] M9.4 The second door on the counsellor: tap or find a worry, messages ready to copy, a quick way to leave the page
+- [ ] M9.5 Twenty students with a worry, as tests, and a second reading of every rule
+- [ ] M9.6 A cheaper crawler: compare, build, and let somebody else try to break it
+
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
 - [ ] Review and merge the first `bot/programs` and `bot/policy` PRs. Until then, the trackers show empty states
@@ -179,6 +187,12 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-25: **The finder no longer says "yes".** A fresh reviewer wrote 85 trap pages and 78 got a wrong "may apply". The rules were turned round so that every line about who may apply must be of a kind they know; the old traps then all failed, and 8 of 10 new ones still passed. On 412 real pages the strict rules give no yes at all, so a yes was only a risk. It now lists pages for a person to read and makes no draft. It also no longer re-dates a fact whose page says the program is closed or has a new limit.
 - 2026-12-25: **"Closing next" on the home page is for students in the US.** What only someone still in Malaysia can use stands on the pages and in their own list.
 - 2026-12-25: **On paper a page's address is printed once,** beside the title, and again only for a second page.
+- 2026-12-25: **Worry pages** (Revnn: "try to address concerns that people might have"). One page per worry in a student's own words, always in the same order: right now, this week, whom to ask, what the rule says, what we don't know. They are general pages, not answers about anybody's own case, so the "no Q&A" rule holds. A page that breaks the order or has no quoted rule stops the build.
+- 2026-12-25: **Which worries:** those that can cost a life, the degree or the right to stay come first, then those most pages raise. A count of pages says who writes about a worry, not how many students have it, and nobody asked students themselves.
+- 2026-12-25: **Facts for a worry have a topic of their own** and never enter the counsellor's lists, the calendars or "Closing next". Sponsor rules found on the way (JPA on grades, a new course and more time) are sponsor facts and stand on both.
+- 2026-12-25: **JPA's notice about two semesters below 3.00 is for scholars in Malaysia.** For scholars abroad its handbook of 2022 says: a warning, then the end after two misses in a row. Only the second is on the site.
+- 2026-12-25: **60 days after graduating, not 30.** Some school pages still give 30, from the rule a court vacated on November 16, 2026; ICE's page says 60. The guide says so and links it.
+- 2026-12-25: **Phone numbers in lists can be tapped too,** and 911, 988 and 211 in bold: somebody on a phone at night shouldn't have to copy a number.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

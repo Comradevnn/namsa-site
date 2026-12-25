@@ -42,7 +42,7 @@ Campus jobs (library, dining, research assistant paid by your school) don't need
 ## OPT
 - Your DSO recommends you in SEVIS, then you file Form I-765 with USCIS within the window they give you. Post-completion OPT can be filed up to 90 days before your program end date and up to 60 days after.
 - You can't start work until USCIS approves it, you have your EAD card, and the start date has arrived.
-- Keep track of unemployment days and report your employer as your school instructs (often through the SEVP Portal).
+- You may be without a job for 90 days in all, or 150 with STEM OPT ([how the days count](/resources/worries/no-job-on-opt/)). Report your employer as your school instructs (often through the SEVP Portal).
 
 > [!NOTE]
 > **Proposed OPT fees, not in effect.** On Oct 8, 2026, DHS proposed charging schools $70,000 the first time they recommend a student for OPT and $30,000 for each later recommendation, including STEM OPT. As of Dec 21, 2026 it's only a proposal: no final rule has been published, and current OPT rules and fees still apply. As proposed, it wouldn't cover DSO recommendations dated before a final rule takes effect. Follow it on the [tracker](/resources/immigration/).

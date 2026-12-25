@@ -1,0 +1,59 @@
+{
+  "slug": "officers-at-the-door",
+  "title": "Officers at your door",
+  "org": "Washington State Attorney General",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Everyone, whatever their papers. Written for Washington State; ask a lawyer about yours",
+  "says": [
+    {
+      "quote": "Immigration officers must have authorization from a judge in order to enter a private space without consent.",
+      "lang": "en",
+      "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
+      "source": "Washington State Attorney General"
+    },
+    {
+      "quote": "If they only have an administrative warrant, they cannot legally come inside unless given permission/consent to enter.",
+      "lang": "en",
+      "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
+      "source": "Washington State Attorney General"
+    },
+    {
+      "quote": "You may ask them to slip the document under a door or hold it up to a window so you can read it.",
+      "lang": "en",
+      "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
+      "source": "Washington State Attorney General"
+    },
+    {
+      "quote": "You have the right to be silent. You do not have to speak, answer any questions, sign any document, or share any personal information.",
+      "lang": "en",
+      "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
+      "source": "Washington State Attorney General"
+    },
+    {
+      "quote": "You should not lie or show false documents.",
+      "lang": "en",
+      "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
+      "source": "Washington State Attorney General"
+    },
+    {
+      "quote": "You can ask if you are free to leave. Running or otherwise fleeing before determining whether you are free to go, could give an immigration officer probable cause to detain you, even without a valid judicial warrant.",
+      "lang": "en",
+      "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
+      "source": "Washington State Attorney General"
+    },
+    {
+      "quote": "At schools, they may not access areas that are not open to the general public, such as classrooms, private offices, and residence halls without permission.",
+      "lang": "en",
+      "url": "https://www.atg.wa.gov/know-your-rights-civil-immigration-enforcement-washington",
+      "source": "Washington State Attorney General"
+    }
+  ],
+  "gives": "A judge's warrant has a judge's signature, your right name and address, and a date that hasn't passed",
+  "ask": [
+    "A lawyer",
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

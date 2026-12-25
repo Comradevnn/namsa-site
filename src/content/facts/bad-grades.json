@@ -1,0 +1,41 @@
+{
+  "slug": "bad-grades",
+  "title": "A warning for grades, and what a suspension does",
+  "org": "University of Minnesota",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Every school has its own rules: these two show how fast it goes",
+  "says": [
+    {
+      "quote": "Academic warning does not directly affect a student’s visa status.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/academic-counseling/academic-warning",
+      "source": "University of Minnesota"
+    },
+    {
+      "quote": "However, if an international student is academically suspended, their visa status will be terminated after 21 days of their college suspension appeal deadline unless their appeal is approved by the college.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/academic-counseling/academic-warning",
+      "source": "University of Minnesota"
+    },
+    {
+      "quote": "Students who have been dismissed may have only a short period of time to appeal the decision or pursue other options in the United States.",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/students/academic-dismissal",
+      "source": "Iowa State University"
+    },
+    {
+      "quote": "If you are suspended, disqualified or dismissed while you are outside of the U.S., you are not allowed to return to the U.S. using your I-20 issued by ASU.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/withdrawal-disqualified",
+      "source": "Arizona State University"
+    }
+  ],
+  "gives": "After a dismissal: an appeal, another school that takes you and your record, or leaving. The letter has the dates",
+  "ask": [
+    "Your international office",
+    "Your academic adviser"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

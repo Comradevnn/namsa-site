@@ -17,6 +17,8 @@ export const POLICY_STATUSES = [
   "unclear",
 ] as const;
 export const FACT_TOPICS = ["summer", "money", "term_abroad", "transfer", "work", "sponsor", "papers"] as const;
+/** The parts of student life the worry pages are sorted by, in the order they are shown. */
+export const WORRY_PARTS = ["school", "status", "work", "money", "health", "safety", "home", "heart"] as const;
 export const FACT_ANSWERS = ["yes", "ask", "no"] as const;
 export const FACT_STAGES = ["malaysia", "community_college", "university", "graduate", "graduated"] as const;
 export const FACT_YEARS = ["first", "second", "third", "final"] as const;
@@ -56,6 +58,8 @@ export const pageSchema = z.strictObject({
   updated: yamlDate.optional(),
   reviewEveryDays: z.number().int().positive(),
   contact: z.string().optional(),
+  /** Only on the pages in `worries/`: its part, the words a student would use for it, and whether someone may be in danger. */
+  worry: z.strictObject({ part: z.enum(WORRY_PARTS), say: z.array(z.string().min(1)).min(1), danger: z.boolean().default(false) }).optional(),
   sources: z.array(labelledLink),
   verify: z.array(z.string()).default([]),
   placeholder: z.string().optional(),
@@ -164,7 +168,8 @@ export const factSchema = z
     slug: z.string().min(1),
     title: z.string().min(1).max(90),
     org: z.string().min(1),
-    topic: z.enum(FACT_TOPICS),
+    /** The wish it answers in the counsellor. "worry" is no wish: such a fact stands only on worry pages. */
+    topic: z.enum([...FACT_TOPICS, "worry"]),
     /** Other wishes it also answers. */
     also: z.array(z.enum(FACT_TOPICS)).default([]),
     /** yes: the page says someone like us may. ask: the page doesn't settle it. no: not for us, and `who` says why. */
@@ -207,7 +212,9 @@ export const factSchema = z
       if (s.lang === "ms" && !s.english) ctx.addIssue({ code: "custom", path: ["says", i, "english"], message: "a Malay quote needs a short English gloss" });
       if (!s.url.startsWith("https:")) ctx.addIssue({ code: "custom", path: ["says", i, "url"], message: "an https address is required" });
     });
-    if (f.also.includes(f.topic)) ctx.addIssue({ code: "custom", path: ["also"], message: "repeats the topic" });
+    if (f.topic === "worry") {
+      if (f.also.length > 0) ctx.addIssue({ code: "custom", path: ["also"], message: "a worry fact answers no wish" });
+    } else if (f.also.includes(f.topic)) ctx.addIssue({ code: "custom", path: ["also"], message: "repeats the topic" });
   });
 export type Fact = z.infer<typeof factSchema>;
 

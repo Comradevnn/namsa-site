@@ -1,0 +1,70 @@
+---
+// Every worry page, by part, in the words a student would use.
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import HelpNow from "../../../components/HelpNow.astro";
+import WorryRows from "../../../components/WorryRows.astro";
+import { byPart, isWorryFile, toWorry } from "../../../lib/worries";
+
+const groups = byPart((await getCollection("pages")).filter((e) => isWorryFile(e.filePath)).map((e) => toWorry(e.data)));
+---
+
+<BaseLayout
+  title="Something is worrying me"
+  description="For Malaysian students in the US: what to do right now, whom to ask and what the rule says, one page for each worry."
+  current="/resources/worries/"
+>
+  <div class="wrap worries">
+    <HelpNow />
+    <h1>Something is worrying me</h1>
+    <p class="lede">Each page starts with what to do right now, then says whom to ask and what the rule is.</p>
+    <div class="parts">
+      {groups.map((g) => (
+        <section aria-labelledby={`part-${g.part}`}>
+          <h2 id={`part-${g.part}`}>{g.label}</h2>
+          <WorryRows worries={g.worries} />
+        </section>
+      ))}
+    </div>
+  </div>
+</BaseLayout>
+
+<style>
+  .worries {
+    padding-top: var(--s-5);
+    padding-bottom: var(--s-7);
+  }
+  h1 {
+    margin: var(--s-6) 0 var(--s-3);
+    font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+  }
+  .lede {
+    max-width: 62ch;
+    margin: 0 0 var(--s-6);
+    font-size: var(--fs-md);
+    line-height: 1.5;
+  }
+  /* Two columns filled one after the other, so parts of different length leave no holes. */
+  .parts {
+    columns: 2;
+    column-gap: var(--s-7);
+  }
+  section {
+    padding-bottom: var(--s-6);
+    break-inside: avoid;
+  }
+  h2 {
+    margin: 0;
+    font-size: var(--fs-lg);
+  }
+  @media (max-width: 959px) {
+    .parts {
+      columns: 1;
+    }
+  }
+  @media (max-width: 599px) {
+    .lede {
+      font-size: var(--fs-base);
+    }
+  }
+</style>

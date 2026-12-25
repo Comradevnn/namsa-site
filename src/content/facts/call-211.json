@@ -1,0 +1,28 @@
+{
+  "slug": "call-211",
+  "title": "211: food, a room or help near you, day or night",
+  "org": "United Way 211",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Anyone in the US",
+  "says": [
+    {
+      "quote": "Call 211 to find agencies and community organizations that can assist you with finding food in an emergency.",
+      "lang": "en",
+      "url": "https://www.usa.gov/emergency-food-assistance",
+      "source": "USAGov"
+    },
+    {
+      "quote": "Thousands of caring, local experts are available to help, 24/7. Calls to 211 are confidential and can be anonymous.",
+      "lang": "en",
+      "url": "https://www.211.org/about-us",
+      "source": "United Way 211"
+    }
+  ],
+  "gives": "One phone number that knows what is open near you",
+  "ask": [
+    "211"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

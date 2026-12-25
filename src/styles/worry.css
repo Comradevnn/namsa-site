@@ -1,0 +1,49 @@
+/* A worry page: "Right now" is the panel the eye lands on, the rest stays quiet prose. The heading and its list are
+   neighbours in the flow (`readWorry` sees to that), so together they draw one panel. */
+.doc-flow > h2#right-now {
+  margin-top: var(--s-5);
+  padding: var(--s-5) var(--s-6) 0;
+  border: 1.5px solid var(--cover);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  background: var(--cover-tint);
+}
+.doc-flow > h2#right-now + ol {
+  margin-top: 0;
+  padding: var(--s-3) var(--s-6) var(--s-5) calc(var(--s-6) + 1.4em);
+  border: 1.5px solid var(--cover);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  background: var(--cover-tint);
+  font-size: var(--fs-md);
+  line-height: 1.45;
+}
+.doc-flow > h2#right-now + ol > li + li {
+  margin-top: var(--s-4);
+}
+.doc-flow > h2#right-now + ol > li::marker {
+  color: var(--cover);
+  font-weight: 750;
+}
+
+/* "Whom to ask": one ruled row for each person. */
+.doc-flow > h2#whom-to-ask + ul {
+  padding: 0;
+  border-bottom: 1px solid var(--rule-strong);
+  list-style: none;
+}
+.doc-flow > h2#whom-to-ask + ul > li {
+  margin: 0;
+  padding: var(--s-3) 0;
+  border-top: 1px solid var(--rule-strong);
+}
+
+@media (max-width: 599px) {
+  .doc-flow > h2#right-now {
+    padding: var(--s-4) var(--s-4) 0;
+  }
+  .doc-flow > h2#right-now + ol {
+    padding: var(--s-3) var(--s-4) var(--s-4) calc(var(--s-4) + 1.3em);
+    font-size: 1.25rem;
+  }
+}

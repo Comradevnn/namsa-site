@@ -1,0 +1,35 @@
+{
+  "slug": "carry-your-i94",
+  "title": "From 18 on, carry proof that you are registered: your I-94 counts",
+  "org": "USCIS",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students of 18 and over",
+  "says": [
+    {
+      "quote": "All aliens 18 years of age and over present in the United States and required to register under INA 262, including but not limited to those who register using the G-325R process, must carry and have in their personal possession evidence of their registration at all times.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/alienregistration",
+      "source": "USCIS"
+    },
+    {
+      "quote": "Aliens may satisfy this requirement by carrying a mobile electronic device that can display evidence of their registration, which generally includes Form I-94, I-94W, I-94A, and USCIS Proof of Alien G-325R Registration, or by printing out and carrying a copy of the evidence of registration issued to them electronically by DHS.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/alienregistration",
+      "source": "USCIS"
+    },
+    {
+      "quote": "Any alien required to register who is 18 years of age and older and who fails to comply with the requirement that they carry evidence of registration, and have in their personal possession evidence of registration, will be guilty of a misdemeanor and will upon conviction for each offense be fined not to exceed $5,000 or be imprisoned not more than 30 days, or both.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/alienregistration",
+      "source": "USCIS"
+    }
+  ],
+  "gives": "On your phone or on paper. Not carrying it can be fined",
+  "first": "Save your I-94 on your phone, from i94.cbp.dhs.gov.",
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

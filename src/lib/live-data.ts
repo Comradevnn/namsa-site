@@ -3,7 +3,7 @@
 // rule (HANDOFF §6), so nothing a volunteer hasn't approved can reach a page, a feed or a calendar.
 import { getCollection } from "astro:content";
 import { lastUsDay } from "./dates";
-import { factsOn, splitFacts } from "./fact-sections";
+import { factHomes, factsOn, splitFacts } from "./fact-sections";
 import { selectFacts, withApprovedDates } from "./facts";
 import { selectPolicies, type PublishedPolicy } from "./policy";
 import { selectPublished, type PublishedProgram } from "./program-directory";
@@ -35,7 +35,7 @@ export interface LiveData {
   updates: VisibleUpdate[];
   /** The published research facts, with the dates of approved programs where those are newer. */
   facts: Fact[];
-  /** Fact slug → the route of the page that shows it. */
+  /** Fact slug → the route of the page that shows it (see `factHomes`). */
   factPages: ReadonlyMap<string, string>;
   /** The pathway pages, in their order. */
   pathways: Pathway[];
@@ -76,14 +76,16 @@ export async function loadLive(): Promise<LiveData> {
   const pageRoutes = new Map(pages.map((p) => [p.data.slug, pageRoute(inPages(p.filePath), p.data.slug)]));
   const pathways: Pathway[] = [];
   const index: IndexPage[] = [];
-  const factPages = new Map<string, string>();
+  const factsOnPages: Parameters<typeof factHomes>[0] = [];
   const published = new Set(facts.map((f) => f.slug));
   for (const { data, filePath, body } of pages) {
     const file = inPages(filePath);
-    if (!/^(pathways|topics)\//.test(file)) continue;
+    if (!/^(pathways|topics|worries)\//.test(file)) continue;
     const { slug, title, hook, order, pillar } = data;
     const route = pageRoute(file, slug);
-    for (const fact of factsOn(splitFacts(body ?? "", file, published))) factPages.set(fact, route);
+    factsOnPages.push({ file, route, facts: factsOn(splitFacts(body ?? "", file, published)) });
+    // The worry pages have an index of their own.
+    if (file.startsWith("worries/")) continue;
     if (hook === undefined || order === undefined) throw new Error(`${file}: the hub home needs its hook and order`);
     index.push({ title, hook, order, route });
     if (pillar !== undefined) pathways.push({ slug, title, hook, order, route, pillar });
@@ -101,7 +103,7 @@ export async function loadLive(): Promise<LiveData> {
       pages: pageRoutes,
     }),
     facts,
-    factPages,
+    factPages: factHomes(factsOnPages),
     pathways,
     index,
     titles: new Map(pages.map((p) => [pageRoutes.get(p.data.slug)!, p.data.title])),

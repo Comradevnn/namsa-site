@@ -1,0 +1,51 @@
+{
+  "slug": "jpa-grades-abroad",
+  "title": "JPA: a warning first, then the sponsorship ends",
+  "org": "JPA",
+  "topic": "sponsor",
+  "answer": "yes",
+  "who": "JPA scholars abroad whose grades fall",
+  "for": {
+    "sponsor": [
+      "jpa"
+    ],
+    "stage": [
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Bagi pelajar yang telah mengikuti pengajian di luar negara, surat amaran juga akan dikeluarkan kepada pelajar yang tidak melepasi cut off point yang ditetapkan.",
+      "lang": "ms",
+      "english": "Scholars abroad who miss the required grade get a warning letter too",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Sekiranya pelajar masih gagal mencapai cut off point yang ditetapkan sebanyak dua kali berturut-turut, pelajar akan ditamatkan penajaan.",
+      "lang": "ms",
+      "english": "Miss it twice in a row and the sponsorship ends",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Pelajar yang telah ditamatkan oleh pihak Universiti kerana kelemahan akademik hendaklah kembali ke Malaysia dalam tempoh sebulan dan melapor diri di JPA.",
+      "lang": "ms",
+      "english": "Dismissed by the university for weak grades: be back in Malaysia within a month and report to JPA",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    }
+  ],
+  "gives": "The grade you must keep is in your own agreement",
+  "nextRound": "This handbook is from 2022. Your own agreement decides.",
+  "first": "Write to JPA before it writes to you.",
+  "ask": [
+    "JPA",
+    "Your international office"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

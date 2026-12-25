@@ -1,0 +1,28 @@
+{
+  "slug": "terminated-travel",
+  "title": "A terminated record: ask before you leave the US",
+  "org": "ICE",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students whose SEVIS record is terminated",
+  "says": [
+    {
+      "quote": "There is no guarantee that Customs and Border Protection (CBP) will readmit you to the United States if you travel on a terminated record.",
+      "lang": "en",
+      "url": "https://www.ice.gov/sevis/travel",
+      "source": "ICE, travel questions"
+    },
+    {
+      "quote": "If you have an expired visa and a terminated record, SEVP advises you not to travel outside the United States until your SEVIS record shows that you are in Active status.",
+      "lang": "en",
+      "url": "https://www.ice.gov/sevis/travel",
+      "source": "ICE, travel questions"
+    }
+  ],
+  "gives": "If the record is wrong, the school can ask for it to be corrected",
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

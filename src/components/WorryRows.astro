@@ -1,0 +1,65 @@
+---
+// Worries as a ruled index: the worry's own words are the link, and nothing else stands in the row.
+import Icon from "./Icon.astro";
+import Keep from "./Keep.astro";
+import { withBase } from "../lib/paths";
+import { worryRoute, type Worry } from "../lib/worries";
+
+interface Props {
+  worries: Worry[];
+}
+const { worries } = Astro.props;
+---
+
+<ul class="worry-rows" role="list">
+  {worries.map((w) => (
+    <li>
+      <a href={withBase(worryRoute(w.slug))}>
+        <span class="words"><Keep text={w.title} /></span>
+        <Icon name="arrow-right" size={20} />
+      </a>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .worry-rows {
+    list-style: none;
+    margin: var(--s-3) 0 0;
+    padding: 0;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+  li {
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--rule-strong);
+  }
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-4);
+    min-height: 44px;
+    padding: 10px var(--s-2);
+    line-height: 1.35;
+    text-decoration: none;
+  }
+  a :global(svg) {
+    flex: none;
+  }
+  .words {
+    font-weight: 750;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  a:hover {
+    background: var(--pen-tint);
+  }
+  a:hover .words {
+    text-decoration-thickness: 2px;
+  }
+  a:focus-visible {
+    outline-offset: -3px;
+  }
+</style>

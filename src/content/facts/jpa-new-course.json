@@ -1,0 +1,44 @@
+{
+  "slug": "jpa-new-course",
+  "title": "JPA: a new course needs its yes, and a good reason",
+  "org": "JPA",
+  "topic": "sponsor",
+  "answer": "yes",
+  "who": "JPA scholars who want another course",
+  "for": {
+    "sponsor": [
+      "jpa"
+    ],
+    "stage": [
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Tiada sebarang pertukaran kursus dibenarkan melainkan atas sebab-sebab yang difikirkan munasabah.",
+      "lang": "ms",
+      "english": "No change of course, except for reasons JPA finds reasonable",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Namun, jika sebaliknya, penajaan ke atas pelajar mungkin akan ditamatkan.",
+      "lang": "ms",
+      "english": "If the committee says no, the sponsorship may end",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    }
+  ],
+  "needs": [
+    "An official letter to JPA with your reasons"
+  ],
+  "nextRound": "This handbook is from 2022. Your own agreement decides.",
+  "ask": [
+    "JPA"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-25",
+  "status": "published"
+}

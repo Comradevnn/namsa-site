@@ -1,0 +1,50 @@
+{
+  "slug": "fewer-classes",
+  "title": "Fewer classes: only with a yes first",
+  "org": "USCIS",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students who can't carry a full load",
+  "says": [
+    {
+      "quote": "A student who drops below a full course of study without the prior approval of the DSO is considered out of status.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "A DSO may authorize a reduced course load due to academic difficulties once while the student is pursuing a course of study at that program level.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "The DSO may authorize a reduced course load due to a student’s initial difficulty with the English language or reading requirements, unfamiliarity with U.S. teaching methods, or improper course level placement.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "The period of time cannot exceed an aggregate of 12 months while the student is pursuing a course of study at a particular program level.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "A DSO may authorize a reduced course load when a student needs fewer courses than a full course load in the student’s last term to complete the program of study.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
+    }
+  ],
+  "gives": "Three reasons count: a hard start (English, reading, US teaching, or a class at the wrong level), once; illness, up to 12 months in all; and your last term",
+  "needs": [
+    "For a hard start: at least half the credits, 6 or more",
+    "For illness: a letter from a doctor or psychologist"
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

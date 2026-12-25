@@ -1,0 +1,43 @@
+---
+slug: officers
+title: "What do I do if immigration officers or the police want to talk to me?"
+description: "Officers at your door, what to carry, what to say after an arrest, and what drinking and driving can do to a visa."
+order: 2
+worry:
+  part: status
+  say: ["ICE", "immigration officers", "at my door", "raid", "police", "arrested", "detained", "warrant", "drunk driving", "DUI", "court", "polis"]
+lastVerified: 2026-12-25
+reviewEveryDays: 60
+sources: []
+---
+
+# What do I do if immigration officers or the police want to talk to me?
+
+Stay calm, stay polite, and **don't lie, run or sign anything.** You may say that you want to speak to a lawyer first.
+
+## Right now
+
+1. **At your door:** you don't have to open it unless they have a warrant signed by a judge. Ask them to slide it under the door or hold it to the window.
+2. **In the street or in custody:** ask "Am I free to go?" If not, say: "I choose to remain silent. I want to speak to a lawyer."
+3. **As soon as you can,** call your international office. If you're arrested or detained, ask the officers to inform the Embassy of Malaysia: **+1 202 375 4396.**
+
+## This week
+
+- Save your I-94 and your I-20 on your phone. From 18 on, you must carry proof of registration.
+- Write two numbers on paper: your international office and a lawyer. Your phone may be taken.
+- **After any arrest, also for drinking and driving,** see a lawyer who knows immigration before you go to court, and before you travel. It counts even if the charge is dropped.
+
+## Whom to ask
+
+- **A lawyer:** your campus's student legal service first. For an arrest you need criminal and immigration advice.
+- **Your international office:** what the school has to report, and your papers.
+- **The Embassy of Malaysia:** it tells your family if you wish. It doesn't give legal advice or pay for a lawyer.
+
+## What the rule says
+
+<!-- facts: officers-at-the-door, carry-your-i94, arrest-and-visa, arrested -->
+
+## What we don't know
+
+- The rules in your state. The door rules here are Washington State's own summary; a lawyer knows yours.
+- What an officer will do. You can keep to your rights and still be detained. Then don't resist, and ask for a lawyer.

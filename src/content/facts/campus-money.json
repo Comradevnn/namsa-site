@@ -1,0 +1,43 @@
+{
+  "slug": "campus-money",
+  "title": "Emergency money and food from your own campus",
+  "org": "Wisconsin and Western Michigan",
+  "topic": "worry",
+  "answer": "ask",
+  "who": "Many campuses have this. Who may use it differs, so ask",
+  "says": [
+    {
+      "quote": "The International Student Emergency Fund (ISEF) supports students who find themselves in unexpected and temporary financial hardship in order to help them continue to make progress on their degrees.",
+      "lang": "en",
+      "url": "https://wmich.edu/immigration/hbmaintaining",
+      "source": "Western Michigan University"
+    },
+    {
+      "quote": "Bronco Food Pantry offers a free, on-campus food pantry for registered WMU students.",
+      "lang": "en",
+      "url": "https://wmich.edu/immigration/hbmaintaining",
+      "source": "Western Michigan University"
+    },
+    {
+      "quote": "International students on a U.S. student visa are eligible for most resources; however, certain state and federal financial assistance programs may only be available to eligible U.S. citizens and permanent residents.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "University of Wisconsin-Madison"
+    },
+    {
+      "quote": "The Bursar’s office offers BadgerPay as a payment plan option for students to pay down their student account balance through smaller, scheduled payments.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "University of Wisconsin-Madison"
+    }
+  ],
+  "gives": "A grant or a loan, free food, or paying your fees in parts",
+  "first": "Ask before the bill is late.",
+  "ask": [
+    "The dean of students",
+    "Your international office",
+    "The office that sends your fee bill (bursar)"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

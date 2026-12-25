@@ -1,0 +1,35 @@
+{
+  "slug": "new-major",
+  "title": "A new major: tell the office, and get a new I-20",
+  "org": "Stony Brook University",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "F-1 students who change or add a major",
+  "says": [
+    {
+      "quote": "You do not need U.S. government approval to change your major or academic program. However, your Form I-20 must always reflect your current program.",
+      "lang": "en",
+      "url": "https://www.stonybrook.edu/visa/f-1-students/academics/other-academic-topics/major-program-updates.html",
+      "source": "Stony Brook University"
+    },
+    {
+      "quote": "If you add or change your major or academic focus, you must update your SEVIS record within 21 days of the change being approved.",
+      "lang": "en",
+      "url": "https://www.stonybrook.edu/visa/f-1-students/academics/other-academic-topics/major-program-updates.html",
+      "source": "Stony Brook University"
+    },
+    {
+      "quote": "If the change or addition of major will require you to study beyond the end date currently listed on your I-20, you will need to submit evidence of funding for the additional time needed to complete the new academic program, up to one academic year.",
+      "lang": "en",
+      "url": "https://ois.uic.edu/immigration/f-1-student/f-1-change-of-major/",
+      "source": "University of Illinois Chicago"
+    }
+  ],
+  "gives": "If it takes longer than your I-20 says, the office wants to see the money for the extra time",
+  "ask": [
+    "Your academic adviser",
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

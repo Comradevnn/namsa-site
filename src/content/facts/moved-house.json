@@ -1,0 +1,28 @@
+{
+  "slug": "moved-house",
+  "title": "A new address: ten days",
+  "org": "USCIS",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Everyone who moves",
+  "says": [
+    {
+      "quote": "Additionally, all aliens in the United States must report a change of address to USCIS within 10 days of moving.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/addresschange",
+      "source": "USCIS"
+    },
+    {
+      "quote": "Students who fail to correctly report/update their mailing (residential) address in MyU. This prevents ISSS from submitting a required report to SEVIS that you are registered each fall/spring, and eventually leads to automated termination of your SEVIS record.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/maintain-your-legal-status/unlawful-presence",
+      "source": "University of Minnesota"
+    }
+  ],
+  "gives": "F-1 students usually do it through their school. Ask yours whether that is enough",
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}
