@@ -9,6 +9,10 @@ describe("splitCodes", () => {
     expect(kept("From F-1 to H-1B: Form I-983, DS-2019, the I-20 and E-Verify.")).toEqual(["F-1", "H-1B", "I-983", "DS-2019", "I-20", "E-Verify"]);
   });
 
+  it("finds US phone numbers", () => {
+    expect(kept("Call +1 202 375 4396.")).toEqual(["+1 202 375 4396"]);
+  });
+
   it("leaves ordinary hyphens, years and ranges alone", () => {
     expect(kept("A full-time, 24-month co-op in 2026-27, 2-3 programs, pre-1999")).toEqual([]);
   });

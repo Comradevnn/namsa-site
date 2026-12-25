@@ -1,0 +1,36 @@
+{
+  "slug": "no-fica",
+  "title": "No Social Security or Medicare tax on student work",
+  "org": "IRS",
+  "topic": "papers",
+  "also": [
+    "work"
+  ],
+  "answer": "yes",
+  "who": "F-1 students, generally in their first five calendar years",
+  "for": {
+    "stage": [
+      "community_college",
+      "university",
+      "graduate",
+      "graduated"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Foreign students temporarily present in the U.S. in F-1, J-1, or M-1 status for less than 5 calendar years are generally nonresident aliens (NRA) under residency rules of Internal Revenue Code (IRC) 7701(b). These nonresident alien students are exempt from Social Security Tax and Medicare Tax on wages paid to them for services performed within the U.S.",
+      "lang": "en",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-student-liability-for-social-security-and-medicare-taxes",
+      "source": "IRS"
+    }
+  ],
+  "gives": "It covers campus jobs, work USCIS has allowed, and practical training",
+  "first": "Check your payslip.",
+  "ask": [
+    "Your employer's payroll office",
+    "Your university's tax help"
+  ],
+  "rank": 11,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

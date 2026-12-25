@@ -1,0 +1,45 @@
+{
+  "slug": "terengganu-zakat-grant",
+  "title": "Terengganu zakat: a start grant",
+  "org": "MAIDAM",
+  "topic": "money",
+  "answer": "ask",
+  "who": "Muslims from Terengganu, or living there long, newly registered at a university",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Beragama Islam, baligh, dan berakal.",
+      "lang": "ms",
+      "english": "Muslim, of age and of sound mind",
+      "url": "https://yp.maidam.gov.my/iptonline/guideline/garispanduanawalipt.pdf",
+      "source": "MAIDAM guideline (PDF)"
+    },
+    {
+      "quote": "di dalam negara atau luar negara",
+      "lang": "ms",
+      "english": "In Malaysia or abroad",
+      "url": "https://yp.maidam.gov.my/iptonline/guideline/garispanduanawalipt.pdf",
+      "source": "MAIDAM guideline (PDF)"
+    }
+  ],
+  "gives": "A one-off grant; amount not stated",
+  "needs": [
+    "Apply within three months of registering",
+    "A copy of your flight ticket",
+    "Parents who work in Terengganu pay their zakat there"
+  ],
+  "nextRound": "Dates: not stated. Ask MAIDAM.",
+  "ask": [
+    "MAIDAM"
+  ],
+  "rank": 9,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

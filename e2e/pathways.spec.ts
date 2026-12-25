@@ -57,12 +57,12 @@ for (const size of sizes) {
   }
 }
 
-test("the hub home links to every pathway page that exists", async ({ page }) => {
+test("the hub home links only to pages that exist", async ({ page }) => {
   await page.goto("/namsa-site/resources/");
   const hrefs = await page
     .locator("#pathways a")
     .evaluateAll((as) => as.map((a) => a.getAttribute("href")!));
-  expect(hrefs).toHaveLength(3);
+  expect(hrefs).toHaveLength(6);
   for (const href of hrefs) {
     const res = await page.request.get(href);
     expect(res.status(), href).toBe(200);

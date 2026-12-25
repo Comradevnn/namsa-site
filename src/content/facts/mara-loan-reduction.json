@@ -1,0 +1,49 @@
+{
+  "slug": "mara-loan-reduction",
+  "title": "MARA: ask in time, or repay the whole loan",
+  "org": "MARA",
+  "topic": "sponsor",
+  "answer": "yes",
+  "who": "MARA students who passed on time",
+  "for": {
+    "sponsor": [
+      "mara"
+    ],
+    "stage": [
+      "university",
+      "graduate",
+      "graduated"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Tuan/puan dikehendaki membayar balik keseluruhan pinjaman yang telah dikeluarkan oleh pihak MARA sekiranya gagal membuat permohonan pengurangan",
+      "lang": "ms",
+      "english": "If you don't apply for the reduction, you repay the whole loan",
+      "url": "https://econversion.mara.gov.my/doc/syarateconv.pdf",
+      "source": "MARA (PDF)"
+    },
+    {
+      "quote": "Tidak bertukar kursus/program atau tempat pengajian kecuali mendapat kebenaran bertulis dari Bahagian Penganjuran Pelajaran MARA.",
+      "lang": "ms",
+      "english": "No change of course or place without MARA's written permission",
+      "url": "https://econversion.mara.gov.my/doc/syarateconv.pdf",
+      "source": "MARA (PDF)"
+    }
+  ],
+  "gives": "A smaller loan to repay; how much isn't stated",
+  "needs": [
+    "No aid from another sponsor",
+    "No arrears with MARA"
+  ],
+  "nextRound": "The time limit is in your own offer letter. Approval takes 3 to 6 months.",
+  "ask": [
+    "MARA"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

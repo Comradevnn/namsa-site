@@ -106,6 +106,9 @@
     padding: var(--s-1) 0;
     border: 0;
   }
+  .prose .stacks td:first-child {
+    font-weight: 700;
+  }
   .prose .stacks td[data-label] {
     position: relative;
     padding-left: 7.25rem;

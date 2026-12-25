@@ -1,0 +1,29 @@
+{
+  "slug": "injury-or-death",
+  "title": "An injury or a death",
+  "org": "Embassy of Malaysia",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Any Malaysian in the US",
+  "says": [
+    {
+      "quote": "In the event of injury, arrest or detention, the Embassy of Malaysia in Washington, D.C. will assist in notifying your next-of-kin accordingly.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/travel_advisory",
+      "source": "Embassy of Malaysia"
+    },
+    {
+      "quote": "However, any cost incurred has to be borne by the relative/next of kin.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/travel_advisory",
+      "source": "Embassy of Malaysia"
+    }
+  ],
+  "gives": "Word to your family; after a death, help with bringing the body home",
+  "ask": [
+    "The Embassy's emergency line"
+  ],
+  "rank": 8,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

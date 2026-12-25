@@ -4,6 +4,7 @@ import { pathToFileURL } from "node:url";
 import type { ZodType } from "zod";
 import {
   checksFileSchema,
+  factSchema,
   linkCategorySchema,
   policySchema,
   programSchema,
@@ -50,6 +51,7 @@ export function validateContent(root: string = process.cwd()): ValidationResult 
   const dirCollections: [string, ZodType, (file: string, data: unknown) => string | null][] = [
     ["programs", programSchema, (f, d) => slugCheck(f, d)],
     ["policy", policySchema, (f, d) => slugCheck(f, d)],
+    ["facts", factSchema, (f, d) => slugCheck(f, d)],
     ["updates", updateSchema, (f, d) => updateNameCheck(f, d)],
   ];
   for (const [name, schema, nameCheck] of dirCollections) {

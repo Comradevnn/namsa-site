@@ -1,0 +1,44 @@
+{
+  "slug": "teach-for-malaysia",
+  "title": "Teach For Malaysia Fellowship",
+  "org": "Teach For Malaysia",
+  "topic": "work",
+  "answer": "yes",
+  "who": "Malaysians under 40 finishing or holding a degree, any subject",
+  "for": {
+    "stage": [
+      "university",
+      "graduate",
+      "graduated"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Holds (or is completing) an accredited Bachelor's degree in any discipline from a local or overseas university, with a minimum CGPA of 3.00 (or equivalent).",
+      "lang": "en",
+      "url": "https://teachformalaysia.org/apply-fellowship/",
+      "source": "Teach For Malaysia"
+    },
+    {
+      "quote": "a competitive remuneration equivalent to a graduate teacher's salary in the public school",
+      "lang": "en",
+      "url": "https://teachformalaysia.org/fellowship-faq/",
+      "source": "Teach For Malaysia"
+    }
+  ],
+  "gives": "Two years of teaching, paid like a graduate teacher",
+  "needs": [
+    "CGPA 3.00",
+    "Back in Malaysia for the training"
+  ],
+  "rolling": true,
+  "ask": [
+    "Teach For Malaysia"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

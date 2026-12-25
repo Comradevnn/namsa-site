@@ -2,14 +2,12 @@
 import { describe, expect, it } from "vitest";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import ChangeList from "../src/components/ChangeList.astro";
-import DeadlineList from "../src/components/DeadlineList.astro";
 import PathwayPrograms from "../src/components/PathwayPrograms.astro";
 import { pathwayPrograms, selectPublished, splitByAccess, upcomingDeadlines } from "../src/lib/program-directory";
-import { loadFixtureChecks, loadFixturePrograms, withCurrentDeadlines } from "../src/lib/program-fixtures";
+import { loadFixturePrograms, withCurrentDeadlines } from "../src/lib/program-fixtures";
 import type { Program } from "../src/lib/schemas";
 
 const TODAY = "2027-01-20";
-const checks = loadFixtureChecks();
 const base = loadFixturePrograms().find((p) => p.slug === "example-research-internship")!;
 const deadline = (date: string | null, label = "Application deadline") => ({
   label,
@@ -72,52 +70,6 @@ describe("pathwayPrograms and splitByAccess", () => {
     const { possible, restricted: only } = splitByAccess(list);
     expect(possible.map((p) => p.program.slug)).toEqual(["b"]);
     expect(only.map((p) => p.program.slug)).toEqual(["a"]);
-  });
-});
-
-describe("DeadlineList", () => {
-  const list = (programs: Program[], props = {}) =>
-    render(DeadlineList, { programs: selectPublished(programs, checks), today: TODAY, ...props });
-
-  it("shows each label with its source link and checked state", async () => {
-    const html = await list([make("sooner"), make("later", { deadlines: [deadline("2027-03-01", "Final")] })]);
-    expect(html).toContain('datetime="2027-02-01"');
-    expect(html).toContain("1 Feb 2027");
-    expect(html).toContain("in 12 days");
-    expect(html.indexOf(">sooner<")).toBeLessThan(html.indexOf(">later<"));
-    expect(html).toContain("/resources/programs/?p=sooner#p-sooner");
-    expect(html).toContain("/resources/calendar/programs/sooner.ics");
-    expect(html).toContain("Open to F-1 students");
-    expect(html).toContain('class="elig-source" href="https://www.example.org/research/internship/apply/"');
-    expect(html).toContain("Reviewed ");
-    expect(html).not.toContain("No deadlines to show yet");
-  });
-
-  it("escapes program names", async () => {
-    const html = await list([make("x", { name: "Sooner <b>Program</b>" })]);
-    expect(html).not.toContain("<b>");
-    expect(html).toContain("&lt;b&gt;");
-  });
-
-  it("counts what it leaves out instead of hiding it", async () => {
-    const html = await list([make("a"), make("b"), make("c"), make("only", { f1: restricted })], { max: 2 });
-    expect(html).not.toContain(">only<");
-    expect(html).toContain("1 more in the next 60 days.");
-    expect(html).toMatch(/1 other deadline is for US citizens or permanent residents only\./);
-    expect(html).toContain("See all programs");
-  });
-
-  it("says so when only restricted programs are due", async () => {
-    const html = await list([make("only", { f1: restricted })]);
-    expect(html).toContain("No program that international students may apply to has a deadline in the next 60 days.");
-    expect(html).toMatch(/1 other deadline is for US citizens/);
-  });
-
-  it("says so plainly when nothing is approved yet and keeps the calendar links", async () => {
-    const html = await list([make("d", { status: "draft" })]);
-    expect(html).toContain("No deadlines to show yet. Deadlines appear here once NAMSA volunteers approve the first program checks.");
-    expect(html).toContain("Add all deadlines to your calendar");
-    expect(html).toContain("/resources/subscribe/");
   });
 });
 

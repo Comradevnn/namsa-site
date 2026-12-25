@@ -3,7 +3,7 @@ slug: term-abroad
 title: "A term abroad"
 hook: "Yes, you can study in a third country on an F-1. What a Malaysian passport changes, and the aid that is open to us."
 description: "Study abroad and exchange for Malaysian F-1 students: keeping your status, the host country's visa, renewing your US visa in Kuala Lumpur, and aid open to international students."
-order: 3
+order: 4
 pillar: term_abroad
 lastVerified: 2026-12-24
 updated: 2026-12-24
@@ -50,11 +50,13 @@ F-1 students can study in a third country for a term and keep their US status. Y
 
 ## Aid that is open to us
 
-- **[IES Abroad](https://www.iesabroad.org/financial-aid-faqs):** "Yes, international students who receive need-based aid from their U.S. College or University are eligible to receive IES Abroad scholarships and aid." For its own programs only. Aid deadlines: March 15 for summer internships, April 1 for other summer programs, May 1 for the fall, November 1 for the spring.
-- **[ISEP Exchange](https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange):** "Students around the world are eligible for ISEP Exchange, and your participation opens a spot on your campus for an international student to study at your university." Your school has to take part, so ask your study abroad office. Deadlines: March 1 for the fall or a full year, September 15 for the second semester.
-- **Your own university's aid.** Some schools let their scholarships travel with you to an approved program. Ask your financial aid office.
+<!-- facts: ies-abroad-aid, isep-exchange -->
 
-**Closed to us:** the big national scholarships ([Gilman](https://www.gilmanscholarship.org/applicants/eligibility/), [Freeman-ASIA](https://www.iie.org/programs/freeman-asia/eligibility) and the [Fund for Education Abroad](https://fundforeducationabroad.org/apply/)) are for US citizens and permanent residents. F-1 students can't use US federal financial aid.
+**Your own university's aid.** Some schools let their scholarships travel with you to an approved program. Ask your financial aid office.
+
+<!-- facts: closed-abroad-awards -->
+
+F-1 students can't use US federal financial aid.
 
 ## When to do what
 

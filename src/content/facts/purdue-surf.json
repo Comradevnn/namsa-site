@@ -1,0 +1,56 @@
+{
+  "slug": "purdue-surf",
+  "title": "Purdue SURF: summer research",
+  "org": "Purdue University",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "One semester done and one left, at any US college; engineering, science and technology",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "life",
+      "engineering",
+      "science"
+    ]
+  },
+  "says": [
+    {
+      "quote": "If you are in F-1 status at another U.S. institution and are selected for SURF, you will need authorization from your institution's international student office before participating.",
+      "lang": "en",
+      "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/faq",
+      "source": "Purdue, FAQ"
+    },
+    {
+      "quote": "Eligible applicants include undergraduate students enrolled at Purdue University, other U.S. institutions, and international institutions.",
+      "lang": "en",
+      "url": "https://engineering.purdue.edu/Engr/Research/EURO/programs/students/about-SURF",
+      "source": "Purdue"
+    }
+  ],
+  "gives": "US$6,500, and US$2,500 for housing, for 10 weeks",
+  "needs": [
+    "GPA 2.8",
+    "Work permission through your own school (CPT or OPT)"
+  ],
+  "dates": [
+    {
+      "label": "Priority deadline",
+      "date": "2027-01-15",
+      "url": "https://engineering.purdue.edu/Engr/Research/EURO/programs/students/about-SURF"
+    }
+  ],
+  "rolling": true,
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-24",
+  "status": "published"
+}

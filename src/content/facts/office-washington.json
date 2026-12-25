@@ -1,0 +1,47 @@
+{
+  "slug": "office-washington",
+  "title": "Your office: the Embassy in Washington, DC",
+  "org": "Embassy of Malaysia",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Students in AL, DC, FL, GA, IL, IN, KY, LA, MD, MS, NC, OH, SC, TN, TX, VA, WV",
+  "for": {
+    "state": [
+      "AL",
+      "FL",
+      "GA",
+      "IL",
+      "IN",
+      "KY",
+      "LA",
+      "MD",
+      "MS",
+      "NC",
+      "SC",
+      "OH",
+      "TN",
+      "TX",
+      "VA",
+      "WV",
+      "DC"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Please contact the Embassy/Consulate office depending on the state you live in:",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/passport_renewal",
+      "source": "Embassy of Malaysia"
+    }
+  ],
+  "gives": "+1 202 572 9700. In an emergency: +1 202 375 4396",
+  "needs": [
+    "An appointment before you visit"
+  ],
+  "ask": [
+    "Embassy of Malaysia, Washington"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

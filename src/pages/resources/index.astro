@@ -6,9 +6,10 @@ import { freshness } from "../../lib/freshness";
 import Icon from "../../components/Icon.astro";
 import PathwayIndex from "../../components/PathwayIndex.astro";
 import PolicyTeaser from "../../components/PolicyTeaser.astro";
-import DeadlineList from "../../components/DeadlineList.astro";
+import ClosingNext from "../../components/ClosingNext.astro";
 import ChangeList from "../../components/ChangeList.astro";
 import FixtureNote from "../../components/FixtureNote.astro";
+import { closingNext } from "../../lib/closing-next";
 import { withBase } from "../../lib/paths";
 import { loadLive } from "../../lib/live-data";
 import { renderMarkdown, splitSections } from "../../lib/markdown-sections";
@@ -25,9 +26,7 @@ const section = async (heading: string) => {
 const current = await section("Kept current, checked by people");
 const visa = await section("Your visa status comes first");
 
-const { today, programs, policies, updates, pathways, fixtureMode } = await loadLive();
-if (pathways.length === 0)
-  throw new Error("No pathway pages found: check src/content/pages/pathways/");
+const { today, programs, policies, updates, facts, factPages, index, fixtureMode } = await loadLive();
 
 const fresh = freshness(
   { lastVerified: home.data.lastVerified, updated: home.data.updated, reviewEveryDays: home.data.reviewEveryDays },
@@ -42,15 +41,10 @@ const fresh = freshness(
         <h1>{home.data.title}</h1>
         <PageMeta freshness={fresh} />
         <div class="prose intro" set:html={introHtml} />
-        <p class="action">
-          <a class="btn" href={withBase("/resources/programs/")}>
-            Find a program <Icon name="arrow-right" size={20} />
-          </a>
-        </p>
-        <PathwayIndex pathways={pathways} />
+        <PathwayIndex pages={index} heading="What is here" />
       </div>
       <aside class="side" aria-label="Upcoming deadlines">
-        <DeadlineList programs={programs} today={today} />
+        <ClosingNext items={closingNext(facts, programs, factPages, today)} today={today} />
         {fixtureMode && <FixtureNote what="programs, policy items and updates" />}
       </aside>
     </div>
@@ -127,9 +121,6 @@ const fresh = freshness(
   }
   .intro :global(p) {
     margin-bottom: var(--s-5);
-  }
-  .action {
-    margin: 0;
   }
   .side {
     position: sticky;

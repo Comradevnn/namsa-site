@@ -1,10 +1,12 @@
 ---
 // The pathway pages (HANDOFF §8): the pillar copy on the shared reading layout, then "Programs in
 // this pathway" (left out while none is published), the last-verified line, sources and point of contact.
-import { getCollection, render } from "astro:content";
+import { getCollection } from "astro:content";
 import DocLayout from "../../../layouts/DocLayout.astro";
+import PageBody from "../../../components/PageBody.astro";
 import PathwayPrograms from "../../../components/PathwayPrograms.astro";
 import { loadLive } from "../../../lib/live-data";
+import { renderBody } from "../../../lib/markdown-sections";
 import { pathwayPrograms } from "../../../lib/program-directory";
 
 export async function getStaticPaths() {
@@ -15,14 +17,14 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
-const { Content, headings } = await render(entry);
-const { programs: published, today, fixtureMode } = await loadLive();
+const { programs: published, facts, today, fixtureMode } = await loadLive();
+const { parts, headings } = await renderBody(entry.body ?? "", entry.id, facts);
 const programs = entry.data.pillar ? pathwayPrograms(published, entry.data.pillar, today) : [];
 const listId = "programs-in-this-pathway";
 const extraHeadings = programs.length > 0 ? [{ slug: listId, text: "Programs in this pathway" }] : [];
 ---
 
 <DocLayout {...entry.data} headings={headings} extraHeadings={extraHeadings} current="/resources/pathways/">
-  <Content />
+  <PageBody parts={parts} today={today} />
   {programs.length > 0 && <PathwayPrograms slot="after" id={listId} programs={programs} today={today} fixtureMode={fixtureMode} />}
 </DocLayout>

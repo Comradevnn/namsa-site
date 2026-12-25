@@ -1,0 +1,131 @@
+---
+// The hub home's panel (HANDOFF §8): the soonest coming dates, one line each, leading to the item on its page.
+import Icon from "./Icon.astro";
+import Keep from "./Keep.astro";
+import { withBase } from "../lib/paths";
+import { formatDate, relativeDays } from "../lib/dates";
+import type { ClosingItem } from "../lib/closing-next";
+
+interface Props {
+  items: ClosingItem[];
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+}
+const { items, today } = Astro.props;
+---
+
+<section class="closing" aria-labelledby="closing-title">
+  <h2 id="closing-title">Closing next</h2>
+  {items.length === 0 ? (
+    <p class="empty">No closing date is coming up. Each page says what we know about the next round.</p>
+  ) : (
+    <ul class="rows" role="list">
+      {items.map((d) => (
+        <li>
+          <p class="when">
+            <time class="mono date" datetime={d.date}>{formatDate(d.date)}</time>
+            <span class="rel" data-rel={d.date}>{relativeDays(d.date, today)}</span>
+          </p>
+          <p class="what">
+            <a href={withBase(d.route)}><Keep text={d.title} /></a>
+            {d.gives && <span class="gives"><Keep text={d.gives} /></span>}
+          </p>
+        </li>
+      ))}
+    </ul>
+  )}
+  <p class="feeds">
+    {/* The Subscribe page, not the file: importing a file once would miss every later change of date. */}
+    <a href={withBase("/resources/subscribe/#feed-addresses")}>
+      <Icon name="calendar" size={18} /> Add all deadlines to your calendar
+    </a>
+  </p>
+</section>
+
+<style>
+  .closing {
+    border: 1.5px solid var(--cover);
+    border-radius: 12px;
+    padding: var(--s-5) var(--s-5) var(--s-4);
+  }
+  h2 {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-lg);
+  }
+  .empty {
+    margin: 0 0 var(--s-4);
+    padding: var(--s-4) 0;
+    border-block: 1.5px dotted var(--rule-strong);
+  }
+  .rows {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .rows li {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    column-gap: var(--s-4);
+    padding: var(--s-2) 0;
+    border-top: 1px solid var(--rule);
+    line-height: 1.4;
+  }
+  .rows p {
+    margin: 0;
+  }
+  .when {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+  }
+  .date {
+    font-size: 1rem;
+    font-weight: 650;
+    color: var(--pen);
+  }
+  .rel {
+    font-size: var(--fs-label);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .what a {
+    font-size: 1rem;
+    font-weight: 750;
+  }
+  .gives {
+    display: block;
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+  }
+  .feeds {
+    margin: 0;
+    padding-top: var(--s-3);
+    border-top: 1px solid var(--rule);
+    font-weight: 600;
+  }
+  .empty + .feeds {
+    padding-top: 0;
+    border-top: 0;
+  }
+  .feeds a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+  }
+  @media (max-width: 479px) {
+    .closing {
+      padding-inline: var(--s-4);
+    }
+    .rows li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .when {
+      flex-direction: row;
+      align-items: baseline;
+      gap: var(--s-3);
+      text-align: left;
+    }
+  }
+</style>

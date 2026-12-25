@@ -1,0 +1,46 @@
+{
+  "slug": "stanford-summer-session",
+  "title": "Stanford Summer Session",
+  "org": "Stanford University",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Anyone at a US school with an I-20",
+  "for": {
+    "stage": [
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "You may not require a new I-20 from Stanford.",
+      "lang": "en",
+      "url": "https://summer.stanford.edu/applying/international-students",
+      "source": "Stanford"
+    }
+  ],
+  "gives": "Courses for credit",
+  "needs": [
+    "Fees",
+    "Your own school's yes in writing that the credit counts"
+  ],
+  "dates": [
+    {
+      "label": "Regular round",
+      "date": "2027-01-20",
+      "url": "https://summer.stanford.edu/applying/dates-and-deadlines"
+    },
+    {
+      "label": "Last day to apply",
+      "date": "2027-05-21",
+      "url": "https://summer.stanford.edu/applying/dates-and-deadlines"
+    }
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "program": "stanford-summer-session",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "postal-vote",
+  "title": "Vote by post",
+  "org": "Election Commission (SPR)",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Registered voters abroad",
+  "says": [
+    {
+      "quote": "Starting April 2025, the Overseas Absentee Voter (PTH) Category HAS BEEN ABOLISHED. All Civil Servants and spouses as well as students abroad and spouses who have registered as Overseas PTH must apply for postal votes online via the MySPR portal under Category 1B (Overseas).",
+      "lang": "en",
+      "url": "https://spr.gov.my/wp-content/uploads/2025/10/7.-PANDUAN-PERMOHONAN-UNDI-POS-KATEGORI-1B-LUAR-NEGARA-BAHASA-INGGERIS.pdf",
+      "source": "SPR guide (PDF)"
+    }
+  ],
+  "gives": "A ballot sent to your US address",
+  "needs": [
+    "A MySPR account: a photo of your MyKad and a selfie",
+    "A new application for every election"
+  ],
+  "nextRound": "Only in the window SPR opens for each election.",
+  "ask": [
+    "SPR"
+  ],
+  "rank": 9,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

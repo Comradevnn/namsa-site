@@ -1,0 +1,50 @@
+{
+  "slug": "kaust-vsrp",
+  "title": "KAUST research visits in Saudi Arabia",
+  "org": "King Abdullah University of Science and Technology",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Third and fourth years and Master's students in science and engineering",
+  "for": {
+    "stage": [
+      "university",
+      "graduate"
+    ],
+    "year": [
+      "third",
+      "final"
+    ],
+    "field": [
+      "life",
+      "engineering",
+      "science"
+    ]
+  },
+  "says": [
+    {
+      "quote": "offers internships for 3rd and 4th-year bachelor's and master's students in science, technology, engineering, and mathematics (STEM)",
+      "lang": "en",
+      "url": "https://admissions.kaust.edu.sa/study/internships",
+      "source": "KAUST"
+    },
+    {
+      "quote": "KAUST covers tuition fees, housing, return flights, and provides a monthly stipend for living expenses.",
+      "lang": "en",
+      "url": "https://admissions.kaust.edu.sa/study/internships",
+      "source": "KAUST"
+    }
+  ],
+  "gives": "Housing, return flights and a monthly stipend, for 2 to 6 months",
+  "needs": [
+    "GPA 3.5",
+    "A project you pick yourself"
+  ],
+  "rolling": true,
+  "first": "Leaving the US for a summer needs a plan for the way back: see your international office before you book.",
+  "ask": [
+    "Your international office"
+  ],
+  "rank": 60,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

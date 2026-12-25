@@ -1,0 +1,38 @@
+{
+  "slug": "doctors-mmc",
+  "title": "Doctors: check the medical school by name",
+  "org": "Malaysian Medical Council",
+  "topic": "work",
+  "answer": "yes",
+  "who": "Anyone who wants to work as a doctor in Malaysia",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "life"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Medical practitioners who wish to register to practice in Malaysia must have qualifications from recognized medical institutions as listed in the Second Schedule of the Medical Act.",
+      "lang": "en",
+      "url": "https://mmc.gov.my/recognition-maintenance-and-derecognition-medical-schools-in-the-second-schedule/",
+      "source": "Medical Council"
+    }
+  ],
+  "gives": "Its list names US medical schools one by one",
+  "ask": [
+    "Malaysian Medical Council"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

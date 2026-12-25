@@ -1,0 +1,52 @@
+{
+  "slug": "mqa-degree-check",
+  "title": "MQA confirms your US degree",
+  "org": "MQA",
+  "topic": "work",
+  "answer": "yes",
+  "who": "Malaysians who have finished a degree abroad",
+  "for": {
+    "stage": [
+      "university",
+      "graduate",
+      "graduated"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Permohonan adalah individu (warganegara Malaysia) yang telah tamat pengajian sama ada mendapat tajaan atau pembiayaan sendiri.",
+      "lang": "ms",
+      "english": "Malaysian citizens who have finished, sponsored or not",
+      "url": "https://www4.mqa.gov.my/myrq/permohonanpkln.cfm",
+      "source": "MQA"
+    },
+    {
+      "quote": "Semua permohonan adalah tertakluk kepada bayaran pemprosesan sebanyak RM100 dan wang pos RM15.",
+      "lang": "ms",
+      "english": "The fee is RM100, plus RM15 for postage",
+      "url": "https://www4.mqa.gov.my/myrq/permohonanpkln.cfm",
+      "source": "MQA"
+    },
+    {
+      "quote": "Permohonan hendaklah dibuat mengikut tarikh permohonan (takwim) yang disediakan oleh pihak MQA.",
+      "lang": "ms",
+      "english": "Apply only in the windows MQA sets",
+      "url": "https://www4.mqa.gov.my/myrq/permohonanpkln.cfm",
+      "source": "MQA"
+    }
+  ],
+  "gives": "A statement that your degree is recognised, and its Malaysian level",
+  "needs": [
+    "A university that was accredited when it gave the degree"
+  ],
+  "nextRound": "2027 windows: not announced. The last of 2026 was November 9 to 27.",
+  "ask": [
+    "MQA"
+  ],
+  "rank": 10,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

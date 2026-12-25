@@ -1,0 +1,49 @@
+{
+  "slug": "gamuda-scholarship",
+  "title": "Gamuda Scholarship",
+  "org": "Yayasan Gamuda",
+  "topic": "money",
+  "answer": "ask",
+  "who": "First-degree students in engineering and the other courses on its list, with financial need",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Commencing or currently undergoing full-time first-degree programme.",
+      "lang": "en",
+      "url": "https://gamuda.com/yayasan-gamuda/scholarship/",
+      "source": "Gamuda"
+    },
+    {
+      "quote": "Non-recipient of other scholarship, loan or financial assistance.",
+      "lang": "en",
+      "url": "https://gamuda.com/yayasan-gamuda/scholarship/",
+      "source": "Gamuda"
+    },
+    {
+      "quote": "Willing to serve the Gamuda Group for a specified term upon graduation.",
+      "lang": "en",
+      "url": "https://gamuda.com/yayasan-gamuda/scholarship/",
+      "source": "Gamuda"
+    }
+  ],
+  "gives": "Tuition, living costs, books, a laptop, and flights if you study abroad",
+  "needs": [
+    "CGPA 3.40 in STPM or the same",
+    "Proof of financial need",
+    "Work for Gamuda afterwards; how long isn't stated"
+  ],
+  "nextRound": "Dates: not stated. Its page still shows older rounds.",
+  "first": "Ask whether it pays for study in the US: its page doesn't name the US, for or against.",
+  "ask": [
+    "Yayasan Gamuda"
+  ],
+  "rank": 12,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

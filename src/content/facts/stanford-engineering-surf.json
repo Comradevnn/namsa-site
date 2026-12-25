@@ -1,0 +1,48 @@
+{
+  "slug": "stanford-engineering-surf",
+  "title": "Stanford Engineering SURF",
+  "org": "Stanford University",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Second year done, a term left, and aiming at an engineering PhD",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "second",
+      "third"
+    ],
+    "field": [
+      "engineering",
+      "science"
+    ]
+  },
+  "says": [
+    {
+      "quote": "CPT- or Pre-Completion-OPT-approved international applicants who are matriculated full-time in a college or university in the United States are eligible for the 2027 SURF Program.",
+      "lang": "en",
+      "url": "https://engineering.stanford.edu/SURF",
+      "source": "Stanford Engineering"
+    }
+  ],
+  "gives": "US$6,000, travel, housing and meals",
+  "needs": [
+    "GPA 3.0, exceptions looked at",
+    "Proof of CPT or OPT after you are admitted"
+  ],
+  "dates": [
+    {
+      "label": "Applications close",
+      "date": "2027-02-01",
+      "quote": "Application dates: Nov 1, 2026 - Feb 1, 2027",
+      "url": "https://engineering.stanford.edu/SURF"
+    }
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-24",
+  "status": "published"
+}

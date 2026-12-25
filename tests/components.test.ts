@@ -40,11 +40,11 @@ describe("EligibilityMark", () => {
 });
 
 describe("PathwayIndex", () => {
-  it("lists pathways by order with their hooks and links", async () => {
+  it("lists pages by order with their hooks and links", async () => {
     const html = await render(PathwayIndex, {
-      pathways: [
-        { slug: "b", title: "Second", hook: "Hook two.", order: 2 },
-        { slug: "a", title: "First", hook: "Hook one.", order: 1 },
+      pages: [
+        { route: "/resources/b/", title: "Second", hook: "Hook two.", order: 2 },
+        { route: "/resources/pathways/a/", title: "First", hook: "Hook one.", order: 1 },
       ],
     });
     expect(html).toContain('id="pathways"');
@@ -78,7 +78,8 @@ describe("Header", () => {
     expect(html.match(/aria-label="Main"/g)).toHaveLength(2);
     expect(html).toContain('<details class="menu');
     expect(html).toContain('aria-current="page"');
-    expect(html).toContain("/resources/#pathways");
+    expect(html).toContain("/resources/sponsors/");
+    expect(html).not.toContain("/resources/subscribe/");
     expect(html).toContain("mynamsa.org");
   });
 });

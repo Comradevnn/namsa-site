@@ -1,0 +1,71 @@
+{
+  "slug": "kings-scholarship",
+  "title": "King's Scholarship (BYDPA)",
+  "org": "JPA",
+  "topic": "money",
+  "answer": "yes",
+  "who": "Malaysians, 35 or under, starting or just started on a Master's by research or a PhD",
+  "for": {
+    "stage": [
+      "malaysia",
+      "university",
+      "graduate",
+      "graduated"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Warganegara Malaysia",
+      "lang": "ms",
+      "english": "Malaysian citizen",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-dalam-perkhidmatan-ldp/program-penjawat-awam/biasiswa-yang-di-pertuan-agong-bydpa.html",
+      "source": "JPA"
+    },
+    {
+      "quote": "Telah memulakan pengajian secara sepenuh masa pada tahun 2026 di institusi pengajian tinggi tempatan atau universiti terkemuka dunia yang disenaraikan oleh JPA",
+      "lang": "ms",
+      "english": "Already started full-time in 2026, at home or at a leading world university on JPA's list",
+      "url": "https://www.jdn.gov.my/wp-content/uploads/2026/02/LAMPIRAN-A_SYARAT-DAN-TATACARA-PERMOHONAN-BYDPA-2026_pindaan-KPPIS-v1.pdf",
+      "source": "2026 terms (PDF)"
+    },
+    {
+      "quote": "Penerima BYDPA juga tidak terikat untuk berkhidmat dengan Kerajaan tetapi dikehendaki berkhidmat di Malaysia dalam sebarang sektor setelah menamatkan pengajian.",
+      "lang": "ms",
+      "english": "No bond to the government, but you must work in Malaysia afterwards, in any sector",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-dalam-perkhidmatan-ldp/program-penjawat-awam/biasiswa-yang-di-pertuan-agong-bydpa.html",
+      "source": "JPA"
+    },
+    {
+      "quote": "mulai 9 Februari hingga 9 Mac 2026",
+      "lang": "ms",
+      "english": "The 2026 round: from February 9 to March 9, 2026",
+      "url": "https://www.jdn.gov.my/wp-content/uploads/2026/02/LAMPIRAN-A_SYARAT-DAN-TATACARA-PERMOHONAN-BYDPA-2026_pindaan-KPPIS-v1.pdf",
+      "source": "2026 terms (PDF)"
+    }
+  ],
+  "gives": "A scholarship; amount not stated",
+  "needs": [
+    "CGPA 3.75 or first class",
+    "Creative or research work, a must for a PhD",
+    "STEM, economics, law, Islamic finance or artificial intelligence",
+    "Work in Malaysia afterwards"
+  ],
+  "dates": [
+    {
+      "label": "2026 round closed",
+      "date": "2026-03-09",
+      "quote": "mulai 9 Februari hingga 9 Mac 2026",
+      "url": "https://www.jdn.gov.my/wp-content/uploads/2026/02/LAMPIRAN-A_SYARAT-DAN-TATACARA-PERMOHONAN-BYDPA-2026_pindaan-KPPIS-v1.pdf"
+    }
+  ],
+  "nextRound": "2027: not announced. The 2026 round ran from February 9 to March 9.",
+  "ask": [
+    "JPA"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

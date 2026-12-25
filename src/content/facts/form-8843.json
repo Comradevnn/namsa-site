@@ -1,0 +1,46 @@
+{
+  "slug": "form-8843",
+  "title": "Form 8843: file it even with no income",
+  "org": "IRS",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "F-1 students, generally in their first five years",
+  "for": {
+    "stage": [
+      "community_college",
+      "university",
+      "graduate",
+      "graduated"
+    ]
+  },
+  "says": [
+    {
+      "quote": "If you are an alien individual (other than a foreign governmentrelated individual), you must file Form 8843 to explain the basis of your claim that you can exclude days of presence in the United States for purposes of the substantial presence test because you:",
+      "lang": "en",
+      "url": "https://www.irs.gov/pub/irs-pdf/f8843.pdf",
+      "source": "Form 8843 (PDF)"
+    },
+    {
+      "quote": "Were an exempt individual",
+      "lang": "en",
+      "url": "https://www.irs.gov/pub/irs-pdf/f8843.pdf",
+      "source": "Form 8843 (PDF)"
+    }
+  ],
+  "gives": "A short form about your days in the US, sent by post",
+  "dates": [
+    {
+      "label": "For 2026, if you have no tax return to file",
+      "date": "2027-06-15",
+      "quote": "Form 8843 only by June 15th of the year following the close of the tax year.",
+      "url": "https://www.irs.gov/pub/irs-pdf/p4756.pdf"
+    }
+  ],
+  "ask": [
+    "Your university's tax help",
+    "Your international office"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,39 @@
+{
+  "slug": "lawyers-lpqb",
+  "title": "Lawyers: US law degrees aren't named",
+  "org": "Legal Profession Qualifying Board",
+  "topic": "work",
+  "answer": "ask",
+  "who": "Anyone who wants to practise law in Malaysia",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "other"
+    ]
+  },
+  "says": [
+    {
+      "quote": "holders of Bachelor of Laws (LL.B) conferred by universities in the United Kingdom, Australia and New Zealand as recognized by the Qualifying Board; and",
+      "lang": "en",
+      "url": "https://www.lpqb.org.my/clp/introduction",
+      "source": "Qualifying Board"
+    }
+  ],
+  "gives": "The bar course takes law degrees from the UK, Australia and New Zealand, and five Malaysian ones",
+  "first": "Ask the board before you study law in the US.",
+  "ask": [
+    "Legal Profession Qualifying Board"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

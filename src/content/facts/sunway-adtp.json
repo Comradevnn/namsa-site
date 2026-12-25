@@ -1,0 +1,36 @@
+{
+  "slug": "sunway-adtp",
+  "title": "Sunway American Degree Transfer Program",
+  "org": "Sunway University",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "School leavers in Malaysia who want to finish in the US",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Students will spend approximately 12 - 24 months (full-time) in Sunway University and another 24 - 36 months (full-time) in the university they will complete their degree at, whether in the USA, Canada or other locations.",
+      "lang": "en",
+      "url": "https://sunwayuniversity.edu.my/school-of-global-futures-and-sustainable-innovation/courses/american-degree-transfer-program",
+      "source": "Sunway"
+    },
+    {
+      "quote": "students can transfer up to 60 credits for all programs and up to 90 credits for specific programs, ensuring a seamless transition to ASU.",
+      "lang": "en",
+      "url": "https://sunwayuniversity.edu.my/school-of-american-education/courses/asu-pathway-program",
+      "source": "Sunway, Arizona State"
+    }
+  ],
+  "gives": "One to two years in Malaysia, about RM31,000 a year, then a US university; an agreement with Arizona State",
+  "nextRound": "Intakes in February, May and September.",
+  "ask": [
+    "Sunway"
+  ],
+  "program": "sunway-asu-pathway",
+  "rank": 11,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "cshl-urp",
+  "title": "Cold Spring Harbor: summer research in biology",
+  "org": "Cold Spring Harbor Laboratory",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Second and third years, full-time at a US college, in biology",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "second",
+      "third"
+    ],
+    "field": [
+      "life"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Students of any nationality are eligible for the program.",
+      "lang": "en",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+      "source": "Cold Spring Harbor"
+    },
+    {
+      "quote": "Foreign students are eligible only if they are currently enrolled full-time at a U.S. college or university on a student visa, or, in limited cases, if they attend a foreign university that has a pre-existing agreement with CSHL.",
+      "lang": "en",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+      "source": "Cold Spring Harbor"
+    },
+    {
+      "quote": "Current sophomores and juniors are eligible.",
+      "lang": "en",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+      "source": "Cold Spring Harbor"
+    }
+  ],
+  "gives": "US$7,000, room and board, June 7 to August 7, 2027",
+  "needs": [
+    "Letters of recommendation, in by the same date"
+  ],
+  "dates": [
+    {
+      "label": "Applications and letters close",
+      "date": "2027-01-15",
+      "quote": "Applications must be submitted online by January 15.",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/"
+    }
+  ],
+  "first": "Ask your professors for letters this week.",
+  "ask": [
+    "Your international office"
+  ],
+  "program": "cshl-urp",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

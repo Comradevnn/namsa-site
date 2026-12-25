@@ -1,0 +1,32 @@
+{
+  "slug": "myheart",
+  "title": "MyHeart, TalentCorp's network for Malaysians abroad",
+  "org": "TalentCorp",
+  "topic": "work",
+  "answer": "yes",
+  "who": "Malaysians studying or working abroad",
+  "for": {
+    "stage": [
+      "community_college",
+      "university",
+      "graduate",
+      "graduated"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Whether you are studying or working overseas, would like to broaden your career opportunities, or simply expand your global network, then MyHeart is the place for you.",
+      "lang": "en",
+      "url": "https://myheart.my/",
+      "source": "MyHeart"
+    }
+  ],
+  "gives": "A network; few dated events",
+  "nextRound": "No closing date on its page.",
+  "ask": [
+    "TalentCorp"
+  ],
+  "rank": 12,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

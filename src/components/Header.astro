@@ -8,11 +8,12 @@ interface Props {
 }
 const { current } = Astro.props;
 const links = [
-  { label: "Pathways", href: "/resources/#pathways" },
+  { label: "Money", href: "/resources/sponsors/" },
+  { label: "Work at home", href: "/resources/work-at-home/" },
+  { label: "Offices & papers", href: "/resources/malaysian-offices/" },
   { label: "Programs", href: "/resources/programs/" },
   { label: "Immigration", href: "/resources/immigration/" },
   { label: "Updates", href: "/resources/updates/" },
-  { label: "Subscribe", href: "/resources/subscribe/" },
   { label: "About", href: "/resources/about/" },
 ];
 const norm = (p: string) => (p.endsWith("/") ? p : p + "/");

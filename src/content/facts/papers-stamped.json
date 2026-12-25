@@ -1,0 +1,26 @@
+{
+  "slug": "papers-stamped",
+  "title": "US papers stamped for use in Malaysia",
+  "org": "Consulate General of Malaysia, New York",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Students in the New York consulate's 17 states; elsewhere, ask your office",
+  "says": [
+    {
+      "quote": "The US documents to be legalized have to be certified by a local notary public and further legalized by the city's relevant authorities.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_new-york/post/certification-attestation-of-documents-verification-letter-of-lost-malaysian-identity-card-and-lost-of-malaysian-passport",
+      "source": "Consulate, New York"
+    }
+  ],
+  "gives": "A stamp, US$5 a signature, in about 5 working days by post",
+  "needs": [
+    "A notary first, then the city, then the consulate"
+  ],
+  "ask": [
+    "Your Malaysian office"
+  ],
+  "rank": 12,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

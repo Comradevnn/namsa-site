@@ -1,0 +1,47 @@
+{
+  "slug": "office-los-angeles",
+  "title": "Your office: the Consulate General in Los Angeles",
+  "org": "Consulate General of Malaysia, Los Angeles",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Students in AK, AZ, CA, CO, HI, ID, KS, MT, ND, NE, NM, NV, OR, SD, UT, WA, WY",
+  "for": {
+    "state": [
+      "AK",
+      "AZ",
+      "CA",
+      "CO",
+      "HI",
+      "ID",
+      "KS",
+      "MT",
+      "NV",
+      "NE",
+      "NM",
+      "ND",
+      "SD",
+      "OR",
+      "UT",
+      "WA",
+      "WY"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Please contact the Embassy/Consulate office depending on the state you live in:",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/passport_renewal",
+      "source": "Embassy of Malaysia"
+    }
+  ],
+  "gives": "+1 213 892 1238. We found no after-hours number",
+  "needs": [
+    "An appointment before you visit"
+  ],
+  "ask": [
+    "Consulate General of Malaysia, Los Angeles"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

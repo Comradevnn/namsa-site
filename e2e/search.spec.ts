@@ -28,6 +28,11 @@ test("the header search box lands on the search page with results", async ({ pag
   await expect(page.locator("#search a[href^='/namsa-site/resources/']").first()).toBeVisible();
 });
 
+test("a word from a fact finds its page", async ({ page }) => {
+  await page.goto(`${SEARCH}?q=zakat`);
+  await expect(page.locator('#search a[href^="/namsa-site/resources/sponsors/"]').first()).toBeVisible();
+});
+
 for (const size of sizes) {
   test(`search page at ${size.width}x${size.height}: no overflow, axe clean`, async ({ page }) => {
     await page.setViewportSize(size);

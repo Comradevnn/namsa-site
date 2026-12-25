@@ -1,0 +1,39 @@
+{
+  "slug": "ucla-tap",
+  "title": "UCLA Transfer Alliance Program",
+  "org": "UCLA",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "Community college students with more than one year in the honors program",
+  "for": {
+    "stage": [
+      "community_college"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students are reviewed separately. They can participate in TAP and be certified.",
+      "lang": "en",
+      "url": "https://tap.ucla.edu/faq/",
+      "source": "UCLA"
+    },
+    {
+      "quote": "Significantly fewer international students are admitted overall than domestic students.",
+      "lang": "en",
+      "url": "https://tap.ucla.edu/faq/",
+      "source": "UCLA"
+    }
+  ],
+  "gives": "It counts when UCLA decides",
+  "needs": [
+    "A college that takes part",
+    "More than one year there"
+  ],
+  "ask": [
+    "Your college's honors program"
+  ],
+  "program": "ucla-tap",
+  "rank": 5,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

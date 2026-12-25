@@ -114,6 +114,7 @@ describe("routes", () => {
     expect(pageRoute("about.md", "about")).toBe("/resources/about/");
     expect(pageRoute("immigration/index.md", "immigration")).toBe("/resources/immigration/");
     expect(pageRoute("immigration\\travel-and-visas.md", "travel-and-visas")).toBe("/resources/immigration/travel-and-visas/");
+    expect(pageRoute("topics/sponsors.md", "sponsors")).toBe("/resources/sponsors/");
     expect(pageRoute("pathways/term-abroad.md", "term-abroad")).toBe("/resources/pathways/term-abroad/");
   });
 

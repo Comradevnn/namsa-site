@@ -3,7 +3,7 @@ slug: transfer
 title: "Transfer to a US university"
 hook: "Start at a Malaysian college and finish in the US: who still runs it in 2027, what it costs, and the award that comes by itself."
 description: "American degree transfer programmes in Malaysia, the award for their transfers, what US universities say about SPM, STPM, A-Level and UEC, and moving between US schools on F-1."
-order: 1
+order: 5
 pillar: transfer
 lastVerified: 2026-12-24
 updated: 2026-12-24
@@ -47,12 +47,9 @@ HELP University's 2026 fee list no longer has an American programme. We couldn't
 
 ## Money for these transfers
 
-**Iowa State University** gives an award without an application: "International students transferring from INTI University College, Methodist College Kuala Lumpur, Sunway University, and Taylor's University College who have been offered admission will automatically receive a $4,000/year stackable award." [Iowa State's page](https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program)
+<!-- facts: iowa-state-adtp -->
 
-- **You need** a transfer GPA of 3.00. It lasts up to three years.
-- **To keep it:** a GPA of 2.5 and at least 12 credits every semester.
-- **More for some:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
-- **Date:** accept the offer by May 1 for the fall, or December 15 for the spring.
+**More for some:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
 
 **Sunway to Arizona State:** "students can transfer up to 60 credits for all programs and up to 90 credits for specific programs, ensuring a seamless transition to ASU." [Sunway's page](https://sunwayuniversity.edu.my/school-of-american-education/courses/asu-pathway-program)
 
@@ -75,8 +72,9 @@ SPM alone isn't enough for these four. What each one says:
 
 ## Already in the US
 
-- **At a community college, aiming for UCLA?** Its Transfer Alliance Program takes international students: "They can participate in TAP and be certified." The same page warns that "Significantly fewer international students are admitted overall than domestic students." You need more than one year at a college with the honours programme. [TAP's page](https://tap.ucla.edu/faq/)
-- **Changing schools on F-1:** your SEVIS record moves with you and you choose the date with your international office. See [Transferring schools on F-1](/resources/immigration/transferring-schools/) before you set it.
+<!-- facts: ucla-tap -->
+
+**Changing schools on F-1:** your SEVIS record moves with you and you choose the date with your international office. See [Transferring schools on F-1](/resources/immigration/transferring-schools/) before you set it.
 
 ## Your first F-1 visa
 

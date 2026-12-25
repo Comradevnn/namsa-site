@@ -1,0 +1,39 @@
+{
+  "slug": "accountants-mia",
+  "title": "Accountants: a US CPA isn't on the list",
+  "org": "Malaysian Institute of Accountants",
+  "topic": "work",
+  "answer": "ask",
+  "who": "Anyone who wants to work as an accountant in Malaysia",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "business"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Part II of the First Schedule of the Accountants Act, 1967",
+      "lang": "en",
+      "url": "https://mia.org.my/how-to-become-a-c-a-m/entry-routes/",
+      "source": "Institute of Accountants"
+    }
+  ],
+  "gives": "The bodies named are British, Australian, Irish, Canadian, Indian and Malaysian",
+  "first": "Ask the institute before you rely on a US CPA.",
+  "ask": [
+    "Malaysian Institute of Accountants"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

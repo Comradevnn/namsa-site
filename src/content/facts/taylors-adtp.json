@@ -1,0 +1,35 @@
+{
+  "slug": "taylors-adtp",
+  "title": "Taylor's American Degree Transfer Program",
+  "org": "Taylor's University",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "School leavers in Malaysia who want to finish in the US",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Programme Information for 2027",
+      "lang": "en",
+      "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/general-studies-and-languages/undergraduate/american-degree-transfer-program.html",
+      "source": "Taylor's"
+    },
+    {
+      "quote": "Over two years in the program, you will immerse yourself in the same education system practiced in U.S. universities, ensuring a seamless transition to higher education institutions abroad.",
+      "lang": "en",
+      "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/general-studies-and-languages/undergraduate/american-degree-transfer-program.html",
+      "source": "Taylor's"
+    }
+  ],
+  "gives": "Two years in Malaysia, then a US university. About RM60,000 to RM71,000, by field",
+  "nextRound": "Intakes in February, June and September.",
+  "ask": [
+    "Taylor's"
+  ],
+  "rank": 10,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

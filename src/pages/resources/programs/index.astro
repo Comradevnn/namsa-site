@@ -42,7 +42,7 @@ const pathwayByPillar = new Map(pathways.map((p) => [p.pillar, { slug: p.slug, t
           official page and approved it. Until then, the pathways below explain each route.
         </p>
       </section>
-      <PathwayIndex pathways={pathways} />
+      <PathwayIndex pages={pathways} />
     ) : (
       <>
         <aside class="filter-col" aria-label="Filter programs">

@@ -1,9 +1,13 @@
 import { createMarkdownProcessor } from "@astrojs/markdown-remark";
+import { splitFacts } from "./fact-sections";
 import rehypeBaseLinks from "./rehype-base-links";
 import rehypeCallouts from "./rehype-callouts";
 import rehypeHeadingIds from "./rehype-heading-ids";
 import rehypeKeepCodes from "./keep-codes";
+import rehypePhones from "./rehype-phones";
+import rehypeStripComments from "./rehype-strip-comments";
 import rehypeTables from "./rehype-tables";
+import type { Fact } from "./schemas";
 
 export interface MarkdownSection {
   heading: string;
@@ -59,9 +63,40 @@ export async function renderMarkdown(
   markdown: string,
   base: string = import.meta.env.BASE_URL ?? "/",
 ): Promise<string> {
-  const processor = await createMarkdownProcessor({
-    rehypePlugins: [[rehypeBaseLinks, { base }], rehypeTables, rehypeCallouts, rehypeHeadingIds, rehypeKeepCodes],
+  return (await (await processorFor(base)).render(markdown)).code;
+}
+
+/** The same plugins as `astro.config.ts`, and phone links in tables. */
+const processorFor = (base: string) =>
+  createMarkdownProcessor({
+    rehypePlugins: [[rehypeBaseLinks, { base }], rehypeTables, rehypeCallouts, rehypeHeadingIds, rehypeStripComments, rehypePhones, rehypeKeepCodes],
   });
-  const { code } = await processor.render(markdown);
-  return code;
+
+export type RenderedPart = { kind: "html"; html: string } | { kind: "facts"; facts: Fact[] };
+
+export interface RenderedBody {
+  parts: RenderedPart[];
+  /** Every heading on the page, for "On this page". */
+  headings: { depth: number; slug: string; text: string }[];
+}
+
+/** A page body with its fact lists (see `splitFacts`). `facts` holds the published facts. */
+export async function renderBody(body: string, page: string, facts: Fact[], base: string = import.meta.env.BASE_URL ?? "/"): Promise<RenderedBody> {
+  const bySlug = new Map(facts.map((f) => [f.slug, f]));
+  const processor = await processorFor(base);
+  const out: RenderedBody = { parts: [], headings: [] };
+  for (const part of splitFacts(body, page, new Set(bySlug.keys()))) {
+    if (part.kind === "facts") {
+      out.parts.push({ kind: "facts", facts: part.slugs.map((s) => bySlug.get(s)!) });
+      continue;
+    }
+    const { code, metadata } = await processor.render(part.markdown);
+    out.parts.push({ kind: "html", html: code });
+    out.headings.push(...metadata.headings);
+  }
+  // Each part is rendered alone, so two equal headings would get the same id.
+  const ids = out.headings.map((h) => h.slug);
+  const twice = ids.find((id, i) => ids.indexOf(id) !== i);
+  if (twice !== undefined) throw new Error(`${page}: two headings share the id "${twice}"`);
+  return out;
 }

@@ -1,0 +1,28 @@
+---
+// A ruled list of research facts (HANDOFF §8), the soonest date on top. The date column goes when no fact here
+// has a date to come or takes people all year.
+import FactItem from "./FactItem.astro";
+import { byWhen, factWhen } from "../lib/facts";
+import type { Fact } from "../lib/schemas";
+
+interface Props {
+  facts: Fact[];
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+}
+const { facts, today } = Astro.props;
+const items = [...facts].sort(byWhen(today));
+const dated = items.some((f) => factWhen(f, today).kind !== "none");
+---
+
+<ul class="facts" role="list">
+  {items.map((fact) => <FactItem fact={fact} today={today} dated={dated} />)}
+</ul>
+
+<style>
+  .facts {
+    list-style: none;
+    padding: 0;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+</style>

@@ -29,6 +29,8 @@ export function pageRoute(pathInPages: string, slug: string): string {
   if (p === "root.md") return "/";
   if (p === "home.md") return "/resources/";
   if (p === "immigration/index.md") return "/resources/immigration/";
+  // The topic pages sit right under the hub: "topics" is only their folder.
+  if (p.startsWith("topics/")) return `/resources/${slug}/`;
   const folder = p.includes("/") ? `${p.slice(0, p.lastIndexOf("/"))}/` : "";
   return `/resources/${folder}${slug}/`;
 }

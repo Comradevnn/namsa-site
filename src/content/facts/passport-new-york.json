@@ -1,0 +1,50 @@
+{
+  "slug": "passport-new-york",
+  "title": "Renew your passport in person",
+  "org": "Consulate General of Malaysia, New York",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Students in the New York consulate's 17 states",
+  "for": {
+    "state": [
+      "AR",
+      "CT",
+      "DE",
+      "IA",
+      "ME",
+      "MA",
+      "MI",
+      "MN",
+      "MO",
+      "NH",
+      "NJ",
+      "OK",
+      "PA",
+      "RI",
+      "VT",
+      "WI",
+      "NY"
+    ]
+  },
+  "says": [
+    {
+      "quote": "All applicants living in the 17 states under the jurisdiction of the Consulate General of Malaysia in New York as below MUST submit their application IN PERSON:",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_new-york/passport_renewal",
+      "source": "Consulate, passports"
+    }
+  ],
+  "gives": "A passport for 5 or 10 years",
+  "needs": [
+    "An appointment, by email to newyork@imi.gov.my",
+    "Passport, MyKad and proof of status",
+    "US$70 for 5 years, US$123 for 10"
+  ],
+  "first": "Start six months before it runs out.",
+  "ask": [
+    "Consulate General of Malaysia, New York"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

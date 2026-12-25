@@ -1,0 +1,35 @@
+{
+  "slug": "fulbright-malaysia",
+  "title": "Fulbright for Malaysians",
+  "org": "MACEE",
+  "topic": "money",
+  "answer": "no",
+  "who": "For a Master's or PhD only, and not while you study or work outside Malaysia",
+  "for": {
+    "stage": [
+      "malaysia",
+      "graduate",
+      "graduated",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Working or currently studying anywhere outside Malaysia.",
+      "lang": "en",
+      "url": "https://www.macee.org.my/awards-to-the-us/fulbright-malaysian-graduate-study-research-program/",
+      "source": "MACEE, on who can't apply"
+    },
+    {
+      "quote": "USD 35,000 per year for a maximum of 2 years of study regardless of degree or curriculum sought.",
+      "lang": "en",
+      "url": "https://www.macee.org.my/awards-to-the-us/fulbright-malaysian-graduate-study-research-program/",
+      "source": "MACEE"
+    }
+  ],
+  "ask": [
+    "MACEE"
+  ],
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "closed-abroad-awards",
+  "title": "Gilman, Freeman-ASIA and the Fund for Education Abroad",
+  "org": "Several",
+  "topic": "term_abroad",
+  "also": [
+    "money"
+  ],
+  "answer": "no",
+  "who": "US citizens and permanent residents only",
+  "says": [
+    {
+      "quote": "A citizen or national of the United States;",
+      "lang": "en",
+      "url": "https://www.gilmanscholarship.org/applicants/eligibility/",
+      "source": "Gilman"
+    },
+    {
+      "quote": "Must be a U.S. citizen or permanent resident at the time of application.",
+      "lang": "en",
+      "url": "https://www.iie.org/programs/freeman-asia/eligibility",
+      "source": "Freeman-ASIA"
+    },
+    {
+      "quote": "Be a U.S. citizen, permanent resident, or DACA recipient at the time of application",
+      "lang": "en",
+      "url": "https://fundforeducationabroad.org/apply/",
+      "source": "Fund for Education Abroad"
+    }
+  ],
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "ies-abroad-aid",
+  "title": "IES Abroad: aid for a term or summer abroad",
+  "org": "IES Abroad",
+  "topic": "term_abroad",
+  "also": [
+    "money"
+  ],
+  "answer": "yes",
+  "who": "Students who get need-based aid from their own US college",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Yes, international students who receive need-based aid from their U.S. College or University are eligible to receive IES Abroad scholarships and aid.",
+      "lang": "en",
+      "url": "https://www.iesabroad.org/financial-aid-faqs",
+      "source": "IES Abroad"
+    },
+    {
+      "quote": "only students enrolled in IES Abroad signature or IES Internship programs are eligible",
+      "lang": "en",
+      "url": "https://www.iesabroad.org/financial-aid-faqs",
+      "source": "IES Abroad"
+    }
+  ],
+  "gives": "Aid towards one of its own programs",
+  "needs": [
+    "Need-based aid at home",
+    "A place on an IES Abroad program"
+  ],
+  "dates": [
+    {
+      "label": "Summer internships",
+      "date": "2027-03-15",
+      "url": "https://www.iesabroad.org/financial-aid-faqs"
+    },
+    {
+      "label": "Other summer programs",
+      "date": "2027-04-01",
+      "url": "https://www.iesabroad.org/financial-aid-faqs"
+    },
+    {
+      "label": "Fall",
+      "date": "2027-05-01",
+      "url": "https://www.iesabroad.org/financial-aid-faqs"
+    },
+    {
+      "label": "Spring 2028",
+      "date": "2027-11-01",
+      "url": "https://www.iesabroad.org/financial-aid-faqs"
+    }
+  ],
+  "ask": [
+    "Your study abroad office",
+    "Your international office"
+  ],
+  "program": "ies-scholarships",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

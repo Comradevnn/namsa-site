@@ -1,0 +1,48 @@
+{
+  "slug": "mara-change-course",
+  "title": "MARA: a transfer costs six months' allowance",
+  "org": "MARA",
+  "topic": "sponsor",
+  "also": [
+    "transfer"
+  ],
+  "answer": "yes",
+  "who": "MARA students who want another course or university",
+  "for": {
+    "sponsor": [
+      "mara"
+    ],
+    "stage": [
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Pelajar perlu membuat permohonan tukar kursus dan isi borang yang berkenaan daripada pegawai Bhg Penganjuran Pelajaran (Unit Pengurusan Bakat).",
+      "lang": "ms",
+      "english": "Apply first, on the form from MARA's education sponsorship division",
+      "url": "https://apps.mara.gov.my/ebakiv2/FAQebaki.pdf",
+      "source": "MARA, FAQ (PDF)"
+    },
+    {
+      "quote": "Pelajar akan dikenakan penalti elaun sara hidup selama 6 bulan setiap kali membuat pertukaran kursus / institusi pengajian.",
+      "lang": "ms",
+      "english": "Six months' living allowance is lost each time",
+      "url": "https://apps.mara.gov.my/ebakiv2/FAQebaki.pdf",
+      "source": "MARA, FAQ (PDF)"
+    }
+  ],
+  "needs": [
+    "Only a course and university registered with MARA",
+    "Any extra cost is yours"
+  ],
+  "first": "Get MARA's written permission before you apply anywhere.",
+  "ask": [
+    "MARA"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

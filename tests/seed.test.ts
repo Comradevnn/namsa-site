@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { linkCategorySchema, policySchema, programSchema, sourceSchema } from "../src/lib/schemas";
 import { isApproved, mapLinks, mapPolicy, mapProgram, mapSources, replacedLinkUrls, serialize, type SeedProgram } from "../scripts/seed";
@@ -105,5 +106,16 @@ describe("serialize", () => {
     expect(a).toBe(b);
     expect(a.endsWith("}\n")).toBe(true);
     expect(a).toContain('\n  "slug"');
+  });
+});
+
+describe("the policy seed", () => {
+  it("says what the policy files say, so a second import never brings back older words", () => {
+    const { items } = JSON.parse(readFileSync("data/seed/policy-items.seed.json", "utf8")) as { items: Record<string, unknown>[] };
+    for (const item of items) {
+      const file = JSON.parse(readFileSync(`src/content/policy/${String(item.slug)}.json`, "utf8")) as Record<string, unknown>;
+      if (file.published === true) continue; // approved by a volunteer: the import leaves it alone
+      for (const key of Object.keys(item)) expect(file[key], `${String(item.slug)}: ${key}`).toEqual(item[key]);
+    }
   });
 });

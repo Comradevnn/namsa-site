@@ -1,0 +1,51 @@
+{
+  "slug": "jpa-work-abroad",
+  "title": "JPA: work abroad for up to three years first",
+  "org": "JPA",
+  "topic": "sponsor",
+  "also": [
+    "work"
+  ],
+  "answer": "yes",
+  "who": "JPA scholars in the final year of a first degree",
+  "for": {
+    "sponsor": [
+      "jpa"
+    ],
+    "stage": [
+      "university"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Kebenaran bekerja adalah berdasarkan permohonan yang dikemukakan oleh pelajar tahun akhir di peringkat ijazah pertama dan tidak diberikan secara automatik.",
+      "lang": "ms",
+      "english": "Final-year students of a first degree apply; it isn't given automatically",
+      "url": "https://wartaoriental.com/2024/02/07/pelajar-jpa-luar-negara-boleh-mohon-tangguh-pulang-berkhidmat/",
+      "source": "JPA's statement, in Warta Oriental"
+    },
+    {
+      "quote": "Tempoh penangguhan yang dibenarkan untuk bekerja di luar negara adalah tidak melebihi tiga tahun.",
+      "lang": "ms",
+      "english": "Up to three years",
+      "url": "https://wartaoriental.com/2024/02/07/pelajar-jpa-luar-negara-boleh-mohon-tangguh-pulang-berkhidmat/",
+      "source": "JPA's statement, in Warta Oriental"
+    }
+  ],
+  "gives": "Up to three years of work abroad before you go home",
+  "needs": [
+    "Loan students pay back monthly meanwhile",
+    "Come back in time, or repay everything"
+  ],
+  "nextRound": "Apply during your final year.",
+  "first": "Ask JPA what your own agreement says, then apply in MySELF.",
+  "ask": [
+    "JPA"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "mckl-adtp",
+  "title": "Methodist College Kuala Lumpur (MCKL), ADTP",
+  "org": "MCKL",
+  "topic": "transfer",
+  "answer": "ask",
+  "who": "School leavers in Malaysia who want to finish in the US",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Students will complete up to 60 credit hours in MCKL, and the remaining credits in the U.S. university.",
+      "lang": "en",
+      "url": "https://mckl.edu.my/?p=11920",
+      "source": "MCKL, 2024"
+    },
+    {
+      "quote": "Tuition fees: RM34,450 (65 credit hours)",
+      "lang": "en",
+      "url": "https://mckl.edu.my/programme/american-degree-transfer-program/",
+      "source": "MCKL"
+    }
+  ],
+  "nextRound": "Its page shows no year: ask for the next intake.",
+  "ask": [
+    "MCKL"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

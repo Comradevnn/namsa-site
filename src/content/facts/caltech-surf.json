@@ -1,0 +1,59 @@
+{
+  "slug": "caltech-surf",
+  "title": "Caltech SURF: summer research",
+  "org": "California Institute of Technology",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Two semesters done and not graduating; science and engineering",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "life",
+      "engineering",
+      "science"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students are eligible to participate in SURF on the Caltech campus. Only U.S. citizens and U.S. permanent residents are eligible for SURF placements at JPL.",
+      "lang": "en",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
+      "source": "Caltech"
+    },
+    {
+      "quote": "International students currently attending a U.S. school must obtain appropriate off-campus employment authorization before beginning SURF.",
+      "lang": "en",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
+      "source": "Caltech"
+    }
+  ],
+  "gives": "US$8,354 for ten weeks",
+  "needs": [
+    "A Caltech mentor, found before you apply, who pays part of the award",
+    "GPA 2.5",
+    "A place on the Caltech campus: JPL takes US citizens and permanent residents only"
+  ],
+  "dates": [
+    {
+      "label": "Applications close",
+      "date": "2027-02-22",
+      "quote": "SURF applications are due on February 22.",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information"
+    }
+  ],
+  "first": "Write to Caltech professors now: you need a mentor before you can apply.",
+  "ask": [
+    "Your international office"
+  ],
+  "program": "caltech-surf",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

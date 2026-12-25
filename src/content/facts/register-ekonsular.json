@@ -1,0 +1,27 @@
+{
+  "slug": "register-ekonsular",
+  "title": "Tell Malaysia you are here (e-Konsular)",
+  "org": "Malaysian Foreign Ministry",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Any Malaysian living in the US",
+  "says": [
+    {
+      "quote": "Rakyat Malaysia yang berada di luar negara adalah disarankan untuk mendaftar keberadaan mereka dengan Pejabat Perwakilan Malaysia di luar negara yang berhampiran.",
+      "lang": "ms",
+      "english": "Malaysians abroad are advised to register with the nearest Malaysian office",
+      "url": "https://ekonsular.kln.gov.my/login",
+      "source": "e-Konsular"
+    }
+  ],
+  "gives": "Your office can find you in a disaster or an emergency",
+  "needs": [
+    "An account, updated every year"
+  ],
+  "ask": [
+    "Your Malaysian office"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

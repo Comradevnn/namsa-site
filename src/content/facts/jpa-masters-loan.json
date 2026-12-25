@@ -1,0 +1,57 @@
+{
+  "slug": "jpa-masters-loan",
+  "title": "JPA's loan for a Master's (PIL)",
+  "org": "JPA",
+  "topic": "money",
+  "answer": "yes",
+  "who": "Malaysians, 30 or under, going into a Master's or with nine months of one left",
+  "for": {
+    "stage": [
+      "malaysia",
+      "university",
+      "graduate",
+      "graduated"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Pelajar yang telah memulakan pengajian perlu mempunyai baki tempoh pengajian sekurang-kurangnya 9 bulan",
+      "lang": "ms",
+      "english": "If you have started, at least nine months must be left",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-ijazah-lanjutan-pil.html",
+      "source": "JPA"
+    },
+    {
+      "quote": "Penajaan ke Amerika Syarikat adalah tertakluk kepada dasar semasa yang berkuatkuasa.",
+      "lang": "ms",
+      "english": "Sponsorship to the US depends on the policy in force",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-ijazah-lanjutan-pil.html",
+      "source": "JPA"
+    },
+    {
+      "quote": "Pinjaman Boleh Ubah (PBU) Berasaskan Merit Akademik",
+      "lang": "ms",
+      "english": "A loan that shrinks with your grades",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-ijazah-lanjutan-pil.html",
+      "source": "JPA"
+    }
+  ],
+  "gives": "A loan for up to 24 months; the better your grades, the less you repay",
+  "needs": [
+    "CGPA 3.50 from a US first degree",
+    "A top-100 university on JPA's list (26 are in the US)",
+    "A field on its list; not medicine, dentistry, pharmacy, education or nursing",
+    "No work until the sponsorship ends"
+  ],
+  "nextRound": "2027 terms: not announced. Today's page covers study that starts by December 31, 2026.",
+  "first": "Ask JPA whether it sends anyone to the US this year before you prepare papers.",
+  "ask": [
+    "JPA"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

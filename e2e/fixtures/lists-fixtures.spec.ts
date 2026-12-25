@@ -1,9 +1,8 @@
-// Runs against the dev server with made-up programs: the filled hub home and a filled pathway page.
+// Runs against the dev server with made-up programs: a filled pathway page, and the hub home's "Closing next".
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
 for (const [name, path, anchor] of [
-  ["hub home", "/namsa-site/resources/", ".deadlines .program-line"],
   ["pathway page", "/namsa-site/resources/pathways/summer/", "#programs-in-this-pathway"],
 ] as const) {
   for (const width of [1440, 375]) {
@@ -23,9 +22,14 @@ for (const [name, path, anchor] of [
   }
 }
 
+test("an approved program without a fact stands in Closing next", async ({ page }) => {
+  await page.goto("/namsa-site/resources/");
+  await expect(page.locator('.closing a[href*="/resources/programs/?p=example-"]').first()).toBeVisible();
+});
+
 test("hints follow the visitor's own day, not the build's", async ({ page }) => {
   await page.goto("/namsa-site/resources/");
-  const hint = page.locator(".program-line [data-rel]").first();
+  const hint = page.locator(".closing [data-rel]").first();
   const date = (await hint.getAttribute("data-rel"))!;
   await page.clock.setFixedTime(new Date(`${date}T12:00:00`));
   await page.reload();

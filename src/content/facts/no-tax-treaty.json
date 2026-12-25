@@ -1,0 +1,21 @@
+{
+  "slug": "no-tax-treaty",
+  "title": "There is no US-Malaysia tax treaty",
+  "org": "IRS",
+  "topic": "papers",
+  "answer": "no",
+  "who": "Treaty exemptions that classmates claim don't exist for Malaysians",
+  "says": [
+    {
+      "quote": "If the treaty does not cover a particular kind of income, or if there is no treaty between your country and the United States, you must pay tax on the income in the same way and at the same rates shown in the instructions for the applicable U.S. tax return.",
+      "lang": "en",
+      "url": "https://www.irs.gov/businesses/international-businesses/united-states-income-tax-treaties-a-to-z",
+      "source": "IRS"
+    }
+  ],
+  "ask": [
+    "Your university's tax help"
+  ],
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -122,7 +122,7 @@ components:
 
 The hub reads like a Malaysian exercise book (buku latihan) that someone has kept carefully on the student's behalf. The page is cool paper with pale ruled-blue hairlines; facts are written in ballpoint blue; the NAMSA logo's deep green is the cover, which owns the footer, the primary actions and the calm call-out panels. A guide has a soft red margin line down its left edge, and its checked date sits in the margin beside the title, the way a teacher's tick and date would.
 
-It is a working tool more than a brochure. Density is moderate and even: rows, ruled lists and plates rather than a grid of same-size cards, and a first screen at 1440 wide that shows the pathways and the next deadlines side by side. Empty states are honest and specific ("Deadlines appear here once NAMSA volunteers approve the first program checks"), never filler. The only image is the logo.
+It is a working tool more than a brochure. Density is moderate and even: rows, ruled lists and plates rather than a grid of same-size cards, and a first screen at 1440 wide that shows the pages and the next dates side by side. Empty states are honest and specific ("Deadlines appear here once NAMSA volunteers approve the first program checks"), never filler. The only image is the logo.
 
 The system rejects the category default for student-resource sites: a photo hero over a wall of equal cards, stock smiles, gradients and shadows.
 
@@ -181,7 +181,7 @@ Four fixed pairs, always with their icon and words (HANDOFF §6): **Open** (#0b6
 ## Layout
 
 A centred wrap up to 1320px with fluid side padding (clamp(20px, 4vw, 60px)). The width is used, not centred into a narrow column:
-- **Hub home at 1440:** a 7:5 grid; the H1, one sentence, "Find a program" and the three pathways as a ruled index on the left; the deadlines panel sticky on the right. Below, two equal columns (what changed and how the hub is checked; the visa section and tracker teaser), then a full-width subscribe band.
+- **Hub home at 1440:** a 7:5 grid; the H1, one sentence and the six pages as a ruled index on the left; "Closing next", the six soonest dates, sticky on the right. Below, two equal columns (what changed and how the hub is checked; the visa section and tracker teaser), then a full-width subscribe band.
 - **Guides, pathways, About, Subscribe (from 1200):** three columns: a 200px "On this page" contents column, the text column (70ch plus the margin rule) and a 190px right margin holding the checked state beside the title. From 960 to 1199 the margin column folds under the title; below 960 the contents become a closed "On this page" disclosure above the text.
 - **Header:** two tiers from 768 up (logo, hub name and search; then the nav). Under 768 the nav sits in a no-JS "Menu" disclosure that shares a row with the search box; opened, it takes the full width and the search box moves below it.
 - **Breakpoints in use:** 1200, 1100, 1024, 960, 768, 480.
@@ -211,11 +211,16 @@ Gently rounded and consistent: 4px for inline code and table cells, 8px for butt
 - **Rule:** it never appears without its words, and on program pages (M2.3) never without its source link and checked state.
 
 ### Panels (call-outs)
-- **Deadlines panel, subscribe band, immigration banner:** 1.5px Cover Green border, paper or Cover Wash fill, 10 to 12px corners, 24px padding.
+- **"Closing next" on the hub home, subscribe band, immigration banner:** 1.5px Cover Green border, paper or Cover Wash fill, 10 to 12px corners, 24px padding.
 - **Empty states:** text between dotted Strong Rule borders, saying what will appear and when.
 
 ### Ruled index (pathways, guides, sources)
 - Rows divided by hairlines; the name in Ballpoint Blue 750 with an underline, the hook in Faded Ink at 0.875rem, a trailing arrow. Hover tints the row Blotting Blue.
+
+### Fact row (FactItem, FactList)
+- What the pages say about one thing a student can use: a ruled row at 1rem, with the next date and its label in a 7rem mono column on the left (left out when nothing in the list has a date), then the title as a link to the official page, whom it is for in Faded Ink, what it gives, "You need:", and "First:" in 650 when something comes before applying.
+- The last line is quiet: the source, "Read on 24 Dec 2026" and "In the page's own words", which opens the quotes. Our English of a Malay quote says "(our words)".
+- Marks only for the exceptions: "Ask first" in the Depends pair, "Not for us" in the US-citizens pair. A plain yes has none.
 
 ### Tables in guides
 - Ruled cells with a sunk header row. Under 600px a table that doesn't fit stacks: each row is a block between strong rules, its name first, the column names in Label size beside the values. Nothing scrolls sideways.

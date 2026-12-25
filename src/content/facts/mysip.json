@@ -1,0 +1,44 @@
+{
+  "slug": "mysip",
+  "title": "MySIP: a paid internship in Malaysia",
+  "org": "TalentCorp",
+  "topic": "work",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "Malaysians studying full-time, at home or abroad",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Malaysian Citizen currently studying on full-time basis at a recognised institution in Malaysia or abroad",
+      "lang": "en",
+      "url": "https://www.talentcorp.com.my/our-initiatives/for-students-graduates/mysip/",
+      "source": "TalentCorp"
+    },
+    {
+      "quote": "a minimum monthly allowance of RM600 for Master's Degree, Bachelor's degree and Professional Certificate or equivalent",
+      "lang": "en",
+      "url": "https://www.talentcorp.com.my/our-initiatives/for-students-graduates/mysip/",
+      "source": "TalentCorp"
+    }
+  ],
+  "gives": "At least RM600 a month",
+  "needs": [
+    "Finish it before your degree ends"
+  ],
+  "nextRound": "No closing date on its page.",
+  "ask": [
+    "TalentCorp"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "ucsi-adtp",
+  "title": "UCSI College, American degree transfer",
+  "org": "UCSI College",
+  "topic": "transfer",
+  "answer": "ask",
+  "who": "School leavers in Malaysia who want to finish in the US",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Students can opt to transfer to any of UCSI College's American partner universities after their one to two years' study at the College via this credit transfer program.",
+      "lang": "en",
+      "url": "https://www.ucsicollege.edu.my/american-degree-transfer-program",
+      "source": "UCSI College"
+    }
+  ],
+  "gives": "Up to two years in Malaysia; about RM45,945 for science, RM45,315 for arts",
+  "nextRound": "Intakes in January, May and September. Its page shows no year: ask for the next one.",
+  "ask": [
+    "UCSI College"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

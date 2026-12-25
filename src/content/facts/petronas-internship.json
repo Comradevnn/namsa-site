@@ -1,0 +1,37 @@
+{
+  "slug": "petronas-internship",
+  "title": "PETRONAS internship",
+  "org": "PETRONAS",
+  "topic": "work",
+  "also": [
+    "summer"
+  ],
+  "answer": "ask",
+  "who": "Only if your degree requires an internship, and most US degrees don't",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Undergraduate degree from accredited local or overseas higher learning institutions where internship is a mandatory part of course completion in disciplines relevant to PETRONAS' business needs.",
+      "lang": "en",
+      "url": "https://www.petronas.com/join-us/students-graduates",
+      "source": "PETRONAS"
+    }
+  ],
+  "needs": [
+    "CGPA 3.00",
+    "A letter from your university"
+  ],
+  "nextRound": "Apply three months before you start: by February for a May start.",
+  "ask": [
+    "PETRONAS",
+    "Your academic adviser"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

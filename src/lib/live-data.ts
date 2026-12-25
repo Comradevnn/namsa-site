@@ -1,21 +1,29 @@
-// The live parts of the site (programs, policy items, the change log) for every page and feed.
+// The live parts of the site (programs, facts, policy items, the change log) for every page and feed.
 // This is the only place pages and feeds get them from: each list has already been through the display
 // rule (HANDOFF §6), so nothing a volunteer hasn't approved can reach a page, a feed or a calendar.
 import { getCollection } from "astro:content";
 import { lastUsDay } from "./dates";
+import { factsOn, splitFacts } from "./fact-sections";
+import { selectFacts, withApprovedDates } from "./facts";
 import { selectPolicies, type PublishedPolicy } from "./policy";
 import { selectPublished, type PublishedProgram } from "./program-directory";
-import type { PILLARS } from "./schemas";
+import type { Fact, PILLARS } from "./schemas";
 import { loadChecks } from "./state";
 import { pageRoute, selectUpdates, type VisibleUpdate } from "./updates";
 
 export type Pillar = (typeof PILLARS)[number];
 
-export interface Pathway {
-  slug: string;
+/** A page as the ruled index names it. */
+export interface IndexPage {
   title: string;
   hook: string;
   order: number;
+  /** Root-relative (run it through `withBase`). */
+  route: string;
+}
+
+export interface Pathway extends IndexPage {
+  slug: string;
   pillar: Pillar;
 }
 
@@ -25,8 +33,14 @@ export interface LiveData {
   programs: PublishedProgram[];
   policies: PublishedPolicy[];
   updates: VisibleUpdate[];
+  /** The published research facts, with the dates of approved programs where those are newer. */
+  facts: Fact[];
+  /** Fact slug → the route of the page that shows it. */
+  factPages: ReadonlyMap<string, string>;
   /** The pathway pages, in their order. */
   pathways: Pathway[];
+  /** The pathway and topic pages together, in their order: the hub home's index. */
+  index: IndexPage[];
   /** True only on the dev server started with `npm run dev:fixtures`: the data is made up. */
   fixtureMode: boolean;
 }
@@ -55,15 +69,25 @@ export async function loadLive(): Promise<LiveData> {
 
   const shownPrograms = selectPublished(programs, checks);
   const shownPolicies = selectPolicies(policies, sources, checks);
-  const pageRoutes = new Map(
-    pages.map((p) => [p.data.slug, pageRoute((p.filePath ?? "").replaceAll("\\", "/").replace(/^.*?content\/pages\//, ""), p.data.slug)]),
-  );
-  const pathways = pages
-    .filter((p) => (p.filePath ?? "").replaceAll("\\", "/").includes("/pathways/"))
-    .flatMap(({ data: { slug, title, hook, order, pillar } }) =>
-      hook !== undefined && order !== undefined && pillar !== undefined ? [{ slug, title, hook, order, pillar }] : [],
-    )
-    .sort((a, b) => a.order - b.order);
+  const facts = selectFacts((await getCollection("facts")).map((e) => e.data)).map((f) => withApprovedDates(f, shownPrograms.map((p) => p.program)));
+  const inPages = (filePath = "") => filePath.replaceAll("\\", "/").replace(/^.*?content\/pages\//, "");
+  const pageRoutes = new Map(pages.map((p) => [p.data.slug, pageRoute(inPages(p.filePath), p.data.slug)]));
+  const pathways: Pathway[] = [];
+  const index: IndexPage[] = [];
+  const factPages = new Map<string, string>();
+  const published = new Set(facts.map((f) => f.slug));
+  for (const { data, filePath, body } of pages) {
+    const file = inPages(filePath);
+    if (!/^(pathways|topics)\//.test(file)) continue;
+    const { slug, title, hook, order, pillar } = data;
+    const route = pageRoute(file, slug);
+    for (const fact of factsOn(splitFacts(body ?? "", file, published))) factPages.set(fact, route);
+    if (hook === undefined || order === undefined) throw new Error(`${file}: the hub home needs its hook and order`);
+    index.push({ title, hook, order, route });
+    if (pillar !== undefined) pathways.push({ slug, title, hook, order, route, pillar });
+  }
+  index.sort((a, b) => a.order - b.order);
+  pathways.sort((a, b) => a.order - b.order);
 
   return {
     today,
@@ -74,7 +98,10 @@ export async function loadLive(): Promise<LiveData> {
       policies: new Set(shownPolicies.map((p) => p.item.slug)),
       pages: pageRoutes,
     }),
+    facts,
+    factPages,
     pathways,
+    index,
     fixtureMode,
   };
 }

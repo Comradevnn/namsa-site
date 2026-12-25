@@ -185,6 +185,8 @@ Policy display: show **"Reviewed <verifiedAt>"**. If any watched source related 
 
 **Research facts** (second round, 2026-12-24). The rows of the research passes (sponsors, services, routes, work at home, programs) were each read at their official page and read again by a second reader. They are page copy, like the guides: each keeps its word-for-word quote, its link and the day it was read, and shows **"Read on <date>"**. They never say "checked" or "approved" until a volunteer's merge says so. A fact whose date has passed shows its next round as "not announced"; one not read again for 120 days says "check the page first". The pages and the counsellor read the same files, so they can't disagree. What the finder proposes later goes through the bot's pull request like everything else it extracts.
 
+One file per fact in `src/content/facts/<slug>.json` (`factSchema`): what it is, `answer` (`yes`, `ask` when the page doesn't settle it, `no` with the reason), whom it is `for`, the quotes with their pages (a Malay quote has a short English gloss, marked as ours), what it gives and needs, its dates, what to do first and whom to ask. In a page's Markdown, `<!-- facts: slug-a, slug-b -->` puts those facts there. A fact that the bot also watches as a program names it, and once a volunteer has approved that program its dates win.
+
 **F-1 label meanings.** Apply them strictly:
 
 | Label | When the source page… | Badge text |
@@ -201,6 +203,7 @@ Policy display: show **"Reviewed <verifiedAt>"**. If any watched source related 
 ### 7.1 Workflows (UTC, best-effort)
 - **`check-programs.yml`** runs weekly (Mon 15:00) and on dispatch. It checks program pages and guide sources, writes state, drafts the digest, and updates the PR.
 - **`watch-policy.yml`** runs daily (14:00) and on dispatch. It covers the Federal Register and tracker pages, and runs the monthly keepalive.
+- **`find-facts.yml`** runs on dispatch only, until a reviewer has tried to break the finder (§7.10). It proposes facts on `bot/finder`.
 - **`links.yml`** runs weekly (Thu 09:00) and on dispatch. It runs lychee over the built site and data, then updates the issue.
 - **`deploy.yml`** runs on push to `main`, on dispatch, and daily at 07:00 as a backstop.
 - **`ci.yml`** runs on pull requests from humans.
@@ -261,6 +264,13 @@ lychee runs over the built `dist/` and the data files. It excludes `mailto:` and
 ### 7.9 Health
 Each run writes a summary (fetched, changed, failures, manual checks) to the Actions job summary and to `data/state/runs.json`. The site footer shows "Last automatic check: <date>".
 
+### 7.10 The finder (second round, 2026-12-24)
+- `npm run find` starts at the front pages in `data/finder/sites.json` and follows links **inside those official sites**, best link first (words in the link's text and address, English and Malay). The rules of §7.2 hold: named bot, robots.txt at every hop, one request a second per host, four at once, never a login or a form. Caps: 40 pages, 8 PDFs and 5 browser loads per site, 30 minutes per run. It resumes after a stop.
+- It keeps only plain text, in `data/proposals/finder/` (never committed). What it can't read (robots, blocked, a scan, a broken certificate) goes on an open-by-hand list. A certificate is never ignored.
+- The facts step proposes whole sentences by kind (who, gives, asks, date). A "may apply" needs positive proof in the sentence and nothing on the page that takes it back, and it carries the page's limits (age, grade, year, Bumiputera status) with it. When in doubt it says "unclear".
+- `npm run find:measure` compares it with an answer key read by hand. A wrong "may apply" counts ten times a missed one. Rules are tuned on half of the sites and judged on the other half.
+- It proposes; a volunteer approves. It has no schedule until a reviewer has tried to break it.
+
 ---
 
 ## 8. Public site
@@ -271,6 +281,7 @@ All routes go through a base-path helper, because the site is served from `/<rep
 |---|---|
 | `/` | **Placeholder** NAMSA landing: "NAMSA's new home is being built. Visit mynamsa.org", with a big link to the Resource Hub |
 | `/resources/` | Hub home from `pages/home.md`; the counsellor; pathway cards (from each pillar's `hook`); "Deadlines in the next 60 days"; "What changed recently"; tracker teaser; subscribe call-to-action |
+| `/resources/sponsors/`, `/resources/work-at-home/`, `/resources/malaysian-offices/` | Pages built from the research facts (§6): money and sponsors' rules; internships, first jobs and degree recognition; offices by state, passports, emergencies, voting and tax |
 | `/resources/pathways/<slug>/` | Pillar copy, then "Programs in this pathway" (left out when empty), the last-verified line, sources, and point of contact |
 | `/resources/programs/` | Server-rendered list plus a filter island: search, pillar, F-1 label (with an "Open to F-1 only" toggle), CC-friendly, paid, deadline window, application status; sorted by next deadline. A detail drawer opens at `?p=<slug>` |
 | `/resources/immigration/` and `/resources/immigration/<guide>/` | Status banner, live tracker, six guides, official-links directory |

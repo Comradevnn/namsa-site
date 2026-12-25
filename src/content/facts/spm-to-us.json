@@ -1,0 +1,41 @@
+{
+  "slug": "spm-to-us",
+  "title": "SPM alone isn't enough for these US universities",
+  "org": "University of California, Illinois, Purdue",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "School leavers applying from Malaysia as first-years",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "You must complete either the SPM and STPM or the SPM and at least 3 academic GCE A-Level exams to be considered for admission.",
+      "lang": "en",
+      "url": "https://admission.universityofcalifornia.edu/admission-requirements/international-applicants/applying-for-admission/freshman-requirements-country.html",
+      "source": "University of California"
+    },
+    {
+      "quote": "Malaysian applicants must complete additional study following the SPM exam in order to be eligible for first-year admission. This may be completed in a high school recognized by the Malaysian government, a STPM program or in an American Degree Transfer Program; however, students who spend two years in an ADTP should apply as transfer students.",
+      "lang": "en",
+      "url": "https://www.admissions.illinois.edu/?p=739",
+      "source": "Illinois"
+    },
+    {
+      "quote": "Students from Malaysia who completed the Sijil Pelajaran Malaysian (SPM) exam will need to complete an additional year of high school study prior to applying to Purdue as a first-year student.",
+      "lang": "en",
+      "url": "https://admissions.purdue.edu/become-student/international/",
+      "source": "Purdue"
+    }
+  ],
+  "gives": "What each one wants on top: STPM, A-Level, or a year of ADTP. The lists differ",
+  "nextRound": "Check it before you choose a course after SPM.",
+  "ask": [
+    "The university's admissions office"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

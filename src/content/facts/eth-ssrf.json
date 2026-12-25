@@ -1,0 +1,34 @@
+{
+  "slug": "eth-ssrf",
+  "title": "ETH Zurich summer fellowship in computer science",
+  "org": "ETH Zurich",
+  "topic": "summer",
+  "answer": "ask",
+  "who": "Students of computer science, anywhere in the world",
+  "for": {
+    "stage": [
+      "university",
+      "graduate"
+    ],
+    "field": [
+      "engineering"
+    ]
+  },
+  "says": [
+    {
+      "quote": "is open to all students worldwide, except for students enrolled at ETH Zurich",
+      "lang": "en",
+      "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
+      "source": "ETH Zurich"
+    }
+  ],
+  "gives": "Two months of research in Switzerland; amount not read yet",
+  "nextRound": "Dates: we haven't read them yet. Look on its page.",
+  "ask": [
+    "ETH Zurich",
+    "Your international office"
+  ],
+  "rank": 65,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

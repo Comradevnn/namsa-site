@@ -73,7 +73,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M8.2 The trim written into the spec: `PRODUCT.md`, `HANDOFF.md` §1, §2, §3, §6, §8 and §17, `CLAUDE.md` (fedf526)
 - [x] M8.3 The trim on the site: three pathway pages instead of six, with redirects; 12 programs and 32 links stay; the bot's lists follow (commit in the log below)
 - [ ] M8.4 The finder: the pipeline follows links inside official sites, proposes facts with quotes, and is measured against M8.1
-- [ ] M8.5 New pages from the research: sponsors and money, work and going home, Malaysian offices and papers; the hub home says at a glance whom it is for
+- [x] M8.5 New pages from the research: sponsors and money, work and going home, Malaysian offices and papers; the hub home says at a glance whom it is for. 77 facts in one list that the pages share
 - [ ] M8.6 The counsellor (HANDOFF §8)
 - [ ] M8.7 Twenty invented students as tests, by a session that didn't build the counsellor
 
@@ -157,6 +157,15 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-24: **Three pathways:** Transfer to a US university, Summer research and courses, A term abroad. The six old addresses are redirect pages (`src/lib/moved-pathways.ts`), so they work on any host; the old calendar feeds redirect in `vercel.json`. General advice that every college gives (course lists, essays, provider lists, price ranges) is gone.
 - 2026-12-24: **The summer page names eight research programs with each page's own sentence.** The program entries themselves stay drafts until a volunteer merges the bot's pull request. SIT Study Abroad left the site: its page no longer says its awards are open "regardless of citizenship".
 - 2026-12-24: **Words in a table never break mid-word.** The date column of the new summer table was squeezed until it read "Janu-ary 15"; tables now use `overflow-wrap: break-word`, and a browser test checks every table word at three widths.
+
+- 2026-12-24: **One file per fact** in `src/content/facts/`, read by the pages and the counsellor, so they can't disagree. Each has an answer: yes, "ask first" when the page doesn't settle it, or no with the reason. Every quote was copied by a script that stops when the sentence isn't on the saved page.
+- 2026-12-24: **A date that is over never shows as coming.** The fact then says what we know of its next round, or "Next round: not announced." A reading older than 120 days says "check the page first".
+- 2026-12-24: **When the bot also watches a fact's page as a program,** the program's dates replace the fact's once a volunteer has approved them, never before.
+- 2026-12-24: **Three new pages, not one long one:** Money and sponsors; Work at home; Malaysian offices and papers. They answer different questions and are looked up at different times. They reuse the reading layout with a ruled list of facts, so nothing new had to be designed.
+- 2026-12-24: **The menu names what students look for** (Money, Work at home, Offices & papers) instead of "Pathways" and "Subscribe", which stay on the home page.
+- 2026-12-24: **The counsellor asks only what changes the list,** and keeps the answers in the address after `#`, which a browser never sends to a server. Nothing is stored, and Back, reload and a bookmark still work.
+- 2026-12-24: **Another state's office or another sponsor's rules are left out** of a student's list; what is closed to them for their year, field or place is listed under "Not for you, and why".
+- 2026-12-24: **The finder only enters listed hosts.** A redirect to any other host is refused, and a site whose certificate can't be verified goes on the open-by-hand list.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

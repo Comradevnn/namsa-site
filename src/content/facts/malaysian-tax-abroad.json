@@ -1,0 +1,35 @@
+{
+  "slug": "malaysian-tax-abroad",
+  "title": "Malaysian tax on money you earned abroad",
+  "org": "HASiL",
+  "topic": "papers",
+  "answer": "ask",
+  "who": "People who earned money here and bring it to Malaysia",
+  "for": {
+    "stage": [
+      "graduate",
+      "graduated"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Tax exemption (1/1/2022 – 31/12/2036)",
+      "lang": "en",
+      "url": "https://mytax.hasil.gov.my/assets/pdf/Navigasi%20HASiL%202026%20(updated%20as%2028.04.2026)(latest18.5.26).pdf",
+      "source": "HASiL leaflet 2026 (PDF)"
+    },
+    {
+      "quote": "All types of income sourced outside Malaysia except income received from a partnership business in Malaysia.",
+      "lang": "en",
+      "url": "https://mytax.hasil.gov.my/assets/pdf/Navigasi%20HASiL%202026%20(updated%20as%2028.04.2026)(latest18.5.26).pdf",
+      "source": "HASiL leaflet 2026 (PDF)"
+    }
+  ],
+  "first": "Ask HASiL: its older guideline adds a condition about tax paid where you earned it.",
+  "ask": [
+    "HASiL"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "mcw-spur",
+  "title": "Medical College of Wisconsin: summer research",
+  "org": "Medical College of Wisconsin",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Students aiming at graduate study in science",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "field": [
+      "life"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students studying at US domestic institutions on a F-1 visa are eligible to apply and participate in the program.",
+      "lang": "en",
+      "url": "https://www.mcw.edu/education/graduate-school/prospective-students/summer-program-for-undergraduate-research",
+      "source": "Medical College of Wisconsin"
+    }
+  ],
+  "gives": "US$4,500, and housing if you live outside Milwaukee",
+  "needs": [
+    "Work permission through your own school (CPT or OPT)",
+    "Two letters of recommendation"
+  ],
+  "dates": [
+    {
+      "label": "Applications close",
+      "date": "2027-02-01",
+      "quote": "The application for SPUR '27 is now open and the deadline is February 1, 2027.",
+      "url": "https://www.mcw.edu/education/graduate-school/prospective-students/summer-program-for-undergraduate-research"
+    }
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "readOn": "2026-12-24",
+  "status": "published"
+}

@@ -16,6 +16,14 @@ export const POLICY_STATUSES = [
   "withdrawn",
   "unclear",
 ] as const;
+export const FACT_TOPICS = ["summer", "money", "term_abroad", "transfer", "work", "sponsor", "papers"] as const;
+export const FACT_ANSWERS = ["yes", "ask", "no"] as const;
+export const FACT_STAGES = ["malaysia", "community_college", "university", "graduate", "graduated"] as const;
+export const FACT_YEARS = ["first", "second", "third", "final"] as const;
+export const FACT_FIELDS = ["life", "engineering", "science", "business", "other"] as const;
+export const FACT_SPONSORS = ["jpa", "mara", "other", "self"] as const;
+export const US_STATES =
+  "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(" ");
 export const UPDATE_ENTITY_TYPES = ["program", "policy", "page"] as const;
 export const SOURCE_KINDS = ["federal_register_query", "policy_page", "guide_source"] as const;
 export const FETCHERS = ["fetch", "browser"] as const;
@@ -144,6 +152,64 @@ export const policySchema = z
     if (p.published && p.officialSources.length === 0) ctx.addIssue({ code: "custom", path: ["officialSources"], message: "an official source is required when published is true" });
   });
 export type PolicyItem = z.infer<typeof policySchema>;
+
+const some = <T extends readonly [string, ...string[]]>(values: T) => z.array(z.enum(values)).min(1).optional();
+
+/**
+ * A fact from the research (HANDOFF §6): one thing a Malaysian student can use, or can't, in the official page's
+ * own words. The pages and the counsellor read the same files, so they can't disagree.
+ */
+export const factSchema = z
+  .strictObject({
+    slug: z.string().min(1),
+    title: z.string().min(1).max(90),
+    org: z.string().min(1),
+    topic: z.enum(FACT_TOPICS),
+    /** Other wishes it also answers. */
+    also: z.array(z.enum(FACT_TOPICS)).default([]),
+    /** yes: the page says someone like us may. ask: the page doesn't settle it. no: not for us, and `who` says why. */
+    answer: z.enum(FACT_ANSWERS),
+    /** Whom it is for, in our plain words. Also the reason shown to someone it isn't for. */
+    who: z.string().min(1).max(160),
+    /** Left out means everyone. `year` says nothing about someone in a Master's or PhD, or who has graduated. */
+    for: z
+      .strictObject({
+        stage: some(FACT_STAGES),
+        year: some(FACT_YEARS),
+        field: some(FACT_FIELDS),
+        sponsor: some(FACT_SPONSORS),
+        state: z.array(z.string().refine((s) => US_STATES.includes(s), "Not a US state")).min(1).optional(),
+      })
+      .default({}),
+    /** The page's own words, each with its page. `english` is our short gloss of a Malay quote, shown as ours. */
+    says: z.array(z.strictObject({ quote: z.string().min(1), lang: z.enum(["en", "ms"]), english: z.string().min(1).optional(), url, source: z.string().min(1) })).min(1),
+    gives: z.string().min(1).optional(),
+    needs: z.array(z.string().min(1)).default([]),
+    dates: z.array(z.strictObject({ label: z.string().min(1), date: isoDateString, quote: z.string().min(1).optional(), url })).default([]),
+    /** Takes people all year, or after its date for as long as there are places. */
+    rolling: z.boolean().default(false),
+    /** Shown when no date is coming. */
+    nextRound: z.string().min(1).optional(),
+    /** What to do before anything else. */
+    first: z.string().min(1).optional(),
+    /** Whom to ask. */
+    ask: z.array(z.string().min(1)).default([]),
+    /** The program entry the bot keeps for the same thing: once a volunteer has approved it, its dates win. */
+    program: z.string().min(1).optional(),
+    /** Lower comes first among facts without a date. */
+    rank: z.number().int().min(1).max(99).default(50),
+    readOn: isoDateString,
+    status: z.enum(PROGRAM_STATUSES),
+    verifiedAt: isoDateString.optional(),
+  })
+  .superRefine((f, ctx) => {
+    f.says.forEach((s, i) => {
+      if (s.lang === "ms" && !s.english) ctx.addIssue({ code: "custom", path: ["says", i, "english"], message: "a Malay quote needs a short English gloss" });
+      if (!s.url.startsWith("https:")) ctx.addIssue({ code: "custom", path: ["says", i, "url"], message: "an https address is required" });
+    });
+    if (f.also.includes(f.topic)) ctx.addIssue({ code: "custom", path: ["also"], message: "repeats the topic" });
+  });
+export type Fact = z.infer<typeof factSchema>;
 
 export const updateSchema = z.strictObject({
   date: isoDateString,

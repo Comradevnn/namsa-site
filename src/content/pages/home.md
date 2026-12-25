@@ -1,7 +1,7 @@
 ---
 slug: home
-title: "Beyond the Application."
-description: "For Malaysian students in the US: summer research, transfers and terms abroad that are open to us, in each official page's own words, with the F-1 rules that matter."
+title: "For Malaysian students in the US"
+description: "For Malaysian students in the US: money, summer research, work at home, transfers and your passport. Only what someone like us can use, in the official page's own words."
 lastVerified: 2026-12-24
 updated: 2026-12-24
 reviewEveryDays: 180
@@ -9,11 +9,11 @@ sources: []
 verify: []
 ---
 
-# Beyond the Application.
+# For Malaysian students in the US
 
-For Malaysian students in the US. NAMSA lists only what someone like us can really use: made for Malaysians, or open to international students in the official page's own words.
+Money, summer research, work at home, your passport: only what someone like us can use, in the official page's own words.
 
-<!-- The pathway cards render here from each pillar's frontmatter `hook`, in `order`. -->
+<!-- The index of pages renders here, from the `hook` and `order` of each page in pathways/ and topics/. -->
 
 ## Kept current, checked by people
 

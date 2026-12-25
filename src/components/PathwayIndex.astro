@@ -2,26 +2,23 @@
 import Icon from "./Icon.astro";
 import Keep from "./Keep.astro";
 import { withBase } from "../lib/paths";
+import type { IndexPage } from "../lib/live-data";
 
-export interface PathwayItem {
-  slug: string;
-  title: string;
-  hook: string;
-  order: number;
-}
 interface Props {
-  pathways: PathwayItem[];
+  pages: IndexPage[];
+  /** For screen readers: the list needs no visible title. */
+  heading?: string;
 }
-const { pathways } = Astro.props;
-const items = [...pathways].sort((a, b) => a.order - b.order);
+const { pages, heading = "Pathways" } = Astro.props;
+const items = [...pages].sort((a, b) => a.order - b.order);
 ---
 
 <div id="pathways" class="pathways">
-  <h2 class="visually-hidden">Pathways</h2>
+  <h2 class="visually-hidden">{heading}</h2>
   <ul class="index">
     {items.map((p) => (
       <li>
-        <a class="pathway" href={withBase(`/resources/pathways/${p.slug}/`)}>
+        <a class="pathway" href={withBase(p.route)}>
           <span class="p-title">{p.title}</span>
           <span class="p-hook"><Keep text={p.hook} /></span>
           <span class="p-go">
@@ -35,7 +32,7 @@ const items = [...pathways].sort((a, b) => a.order - b.order);
 
 <style>
   .pathways {
-    margin-top: var(--s-6);
+    margin-top: var(--s-4);
     scroll-margin-top: var(--s-5);
   }
   .index {
@@ -52,7 +49,7 @@ const items = [...pathways].sort((a, b) => a.order - b.order);
     grid-template-columns: 15rem 1fr 24px;
     column-gap: var(--s-5);
     align-items: baseline;
-    padding: 10px var(--s-2);
+    padding: 7px var(--s-2);
     color: var(--ink);
     text-decoration: none;
   }

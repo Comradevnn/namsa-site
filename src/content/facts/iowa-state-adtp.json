@@ -1,0 +1,56 @@
+{
+  "slug": "iowa-state-adtp",
+  "title": "Iowa State: US$4,000 a year for ADTP transfers",
+  "org": "Iowa State University",
+  "topic": "transfer",
+  "also": [
+    "money"
+  ],
+  "answer": "yes",
+  "who": "Transfers from INTI, MCKL, Sunway and Taylor's",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students transferring from INTI University College, Methodist College Kuala Lumpur, Sunway University, and Taylor's University College who have been offered admission will automatically receive a $4,000/year stackable award.",
+      "lang": "en",
+      "url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program",
+      "source": "Iowa State"
+    },
+    {
+      "quote": "Maintain a minimum cumulative GPA of 2.5 while enrolled at Iowa State",
+      "lang": "en",
+      "url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program",
+      "source": "Iowa State"
+    }
+  ],
+  "gives": "US$4,000 a year for up to three years, with no application",
+  "needs": [
+    "Transfer GPA 3.00",
+    "Then GPA 2.5 and 12 credits a semester"
+  ],
+  "dates": [
+    {
+      "label": "Accept the offer, for the fall",
+      "date": "2027-05-01",
+      "quote": "Accept offer by May 1 (fall) or December 15 (spring)",
+      "url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program"
+    },
+    {
+      "label": "Accept the offer, for the spring",
+      "date": "2027-12-15",
+      "quote": "Accept offer by May 1 (fall) or December 15 (spring)",
+      "url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program"
+    }
+  ],
+  "ask": [
+    "Your college's transfer adviser"
+  ],
+  "program": "iowa-state-adtp",
+  "rank": 1,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

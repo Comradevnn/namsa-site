@@ -1,0 +1,14 @@
+---
+// A page body from `renderBody`: our own Markdown as HTML, and its fact lists as components.
+import FactList from "./FactList.astro";
+import type { RenderedPart } from "../lib/markdown-sections";
+
+interface Props {
+  parts: RenderedPart[];
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+}
+const { parts, today } = Astro.props;
+---
+
+{parts.map((p) => (p.kind === "html" ? <Fragment set:html={p.html} /> : <FactList facts={p.facts} today={today} />))}

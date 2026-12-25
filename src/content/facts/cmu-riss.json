@@ -1,0 +1,55 @@
+{
+  "slug": "cmu-riss",
+  "title": "Carnegie Mellon RISS: robotics in the summer",
+  "org": "Carnegie Mellon University",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Two semesters done and one left, at a US college; robotics and computing",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "engineering"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students currently enrolled full-time in undergraduate degree programs at colleges or universities physically located in one of the 50 U.S. states may apply, provided they meet the general RISS academic eligibility requirements and applicable immigration (i.e., per the time of this web publishing, applicants must be CPT eligible per US immigration regulations) and financial support requirements. Pre-completion OPT is NOT an option.",
+      "lang": "en",
+      "url": "https://riss.ri.cmu.edu/faq/",
+      "source": "Carnegie Mellon, FAQ"
+    },
+    {
+      "quote": "Have completed at least two full-time undergraduate semesters before the start of the RISS summer cohort.",
+      "lang": "en",
+      "url": "https://riss.ri.cmu.edu/faq/",
+      "source": "Carnegie Mellon"
+    }
+  ],
+  "gives": "A scholarship, amount not stated, June 1 to August 6, 2027",
+  "needs": [
+    "CPT through your own school; OPT isn't accepted",
+    "Your own housing"
+  ],
+  "dates": [
+    {
+      "label": "Applications close, 3 pm",
+      "date": "2027-01-20",
+      "quote": "2027 applications will be accepted through January 20 at 3:00 p.m.",
+      "url": "https://riss.ri.cmu.edu/apply/"
+    }
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "program": "cmu-riss",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

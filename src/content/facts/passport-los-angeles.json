@@ -1,0 +1,55 @@
+{
+  "slug": "passport-los-angeles",
+  "title": "Renew your passport in person or by post",
+  "org": "Consulate General of Malaysia, Los Angeles",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Students in the Los Angeles consulate's states",
+  "for": {
+    "state": [
+      "AK",
+      "AZ",
+      "CA",
+      "CO",
+      "HI",
+      "ID",
+      "KS",
+      "MT",
+      "NV",
+      "NE",
+      "NM",
+      "ND",
+      "SD",
+      "OR",
+      "UT",
+      "WA",
+      "WY"
+    ]
+  },
+  "says": [
+    {
+      "quote": "For in-person applications, appoinment is required and the applicant must be present during submission.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/passport_renewal",
+      "source": "Consulate, passports"
+    },
+    {
+      "quote": "Approximately 8–9 weeks",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/passport_renewal",
+      "source": "Consulate, passports"
+    }
+  ],
+  "gives": "A new passport in 6 to 9 weeks",
+  "needs": [
+    "US$70 and a return envelope",
+    "By post: a notarized thumbprint and signature"
+  ],
+  "first": "Start six months before it runs out.",
+  "ask": [
+    "Consulate General of Malaysia, Los Angeles"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

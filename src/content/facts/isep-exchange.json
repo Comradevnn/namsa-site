@@ -1,0 +1,46 @@
+{
+  "slug": "isep-exchange",
+  "title": "ISEP Exchange: a term abroad at your home price",
+  "org": "ISEP",
+  "topic": "term_abroad",
+  "answer": "yes",
+  "who": "Students whose own university takes part",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Students around the world are eligible for ISEP Exchange, and your participation opens a spot on your campus for an international student to study at your university.",
+      "lang": "en",
+      "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
+      "source": "ISEP"
+    }
+  ],
+  "gives": "A place abroad while you pay your own university's price",
+  "needs": [
+    "Your study abroad office nominates you"
+  ],
+  "dates": [
+    {
+      "label": "Fall or the full year",
+      "date": "2027-03-01",
+      "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange/isep-exchange-deadlines"
+    },
+    {
+      "label": "Second semester",
+      "date": "2027-09-15",
+      "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange/isep-exchange-deadlines"
+    }
+  ],
+  "first": "Ask your study abroad office whether your university is a member.",
+  "ask": [
+    "Your study abroad office",
+    "Your international office"
+  ],
+  "program": "isep-exchange",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

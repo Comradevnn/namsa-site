@@ -1,0 +1,55 @@
+{
+  "slug": "rockefeller-surf",
+  "title": "Rockefeller University: summer research",
+  "org": "The Rockefeller University",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Second and third years in the life or physical sciences",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "second",
+      "third"
+    ],
+    "field": [
+      "life",
+      "science"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students are eligible to apply.",
+      "lang": "en",
+      "url": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
+      "source": "Rockefeller"
+    },
+    {
+      "quote": "College sophomores and juniors are eligible to spend 10 weeks during the summer in a Rockefeller University laboratory.",
+      "lang": "en",
+      "url": "https://www.rockefeller.edu/education-and-training/surf/",
+      "source": "Rockefeller"
+    }
+  ],
+  "gives": "US$6,500, and free housing if you can't commute, June 7 to August 13, 2027",
+  "needs": [
+    "Two letters of recommendation"
+  ],
+  "dates": [
+    {
+      "label": "Applications close",
+      "date": "2027-02-01",
+      "quote": "Applications must be submitted no later than February 1, 2027.",
+      "url": "https://www.rockefeller.edu/education-and-training/surf/application-information/"
+    }
+  ],
+  "first": "Ask two professors for a letter now.",
+  "ask": [
+    "Your international office"
+  ],
+  "program": "rockefeller-surf",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

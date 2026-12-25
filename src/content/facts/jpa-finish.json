@@ -1,0 +1,37 @@
+{
+  "slug": "jpa-finish",
+  "title": "JPA: report within 30 days of finishing",
+  "org": "JPA",
+  "topic": "sponsor",
+  "answer": "yes",
+  "who": "JPA scholars who have finished, passed or not",
+  "for": {
+    "sponsor": [
+      "jpa"
+    ],
+    "stage": [
+      "university",
+      "graduate",
+      "graduated"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Hanya pelajar tajaan JPA sebelum perkhidmatan sahaja dikehendaki melaporkan diri melalui MYSELF dalam tempoh 30 hari selepas menamatkan pengajian sama ada dengan jayanya atau tidak.",
+      "lang": "ms",
+      "english": "Report in MySELF within 30 days of finishing, whether you passed or not",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    }
+  ],
+  "nextRound": "30 days after your studies end.",
+  "ask": [
+    "JPA"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

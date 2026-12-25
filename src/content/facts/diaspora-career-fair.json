@@ -1,0 +1,39 @@
+{
+  "slug": "diaspora-career-fair",
+  "title": "Malaysian Diaspora Virtual Career Fair",
+  "org": "Malaysian Diaspora Virtual Career Fair",
+  "topic": "work",
+  "answer": "yes",
+  "who": "Malaysian students abroad and recent graduates",
+  "for": {
+    "stage": [
+      "community_college",
+      "university",
+      "graduate",
+      "graduated"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The event is open to Malaysian students currently studying overseas, particularly those based in the United Kingdom, Europe, Korea, and partner networks, as well as recent graduates who are interested in exploring career opportunities in Malaysia.",
+      "lang": "en",
+      "url": "https://mdvcf.vfairs.com",
+      "source": "Career fair"
+    }
+  ],
+  "gives": "Free and online; CIMB, Bank Negara and others came in 2026",
+  "dates": [
+    {
+      "label": "The 2026 fair ended",
+      "date": "2026-04-26",
+      "url": "https://mdvcf.vfairs.com"
+    }
+  ],
+  "nextRound": "2027: not announced. The 2026 fair was on April 25 and 26.",
+  "ask": [
+    "The organisers"
+  ],
+  "rank": 9,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

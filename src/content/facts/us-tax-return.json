@@ -1,0 +1,46 @@
+{
+  "slug": "us-tax-return",
+  "title": "US tax return for students (Form 1040-NR)",
+  "org": "IRS",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Anyone with US wages or a taxable scholarship",
+  "for": {
+    "stage": [
+      "community_college",
+      "university",
+      "graduate",
+      "graduated"
+    ]
+  },
+  "says": [
+    {
+      "quote": "There is no minimum dollar amount of income that triggers a filing requirement for a nonresident alien, including a foreign student or a foreign scholar.",
+      "lang": "en",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/foreign-students-and-scholars",
+      "source": "IRS"
+    }
+  ],
+  "gives": "Not needed for income only from abroad, US bank interest, or a scholarship that is fully tax-free",
+  "dates": [
+    {
+      "label": "With wages",
+      "date": "2027-04-15",
+      "quote": "For a person filing using a calendar year this is generally April 15.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens"
+    },
+    {
+      "label": "Without wages",
+      "date": "2027-06-15",
+      "quote": "For a person filing using a calendar year this is generally June 15.",
+      "url": "https://www.irs.gov/individuals/international-taxpayers/taxation-of-nonresident-aliens"
+    }
+  ],
+  "ask": [
+    "Your university's tax help",
+    "A free tax clinic"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

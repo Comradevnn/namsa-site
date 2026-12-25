@@ -1,0 +1,54 @@
+{
+  "slug": "mayo-surf",
+  "title": "Mayo Clinic: summer research",
+  "org": "Mayo Clinic",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Second year done, full-time at a US college, aiming at a biomedical PhD",
+  "for": {
+    "stage": [
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "second",
+      "third"
+    ],
+    "field": [
+      "life"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students who are attending a U.S. college or university as full-time students are eligible to apply.",
+      "lang": "en",
+      "url": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process",
+      "source": "Mayo Clinic"
+    },
+    {
+      "quote": "Have completed their sophomore year of college prior to the start of the program.",
+      "lang": "en",
+      "url": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process",
+      "source": "Mayo Clinic"
+    }
+  ],
+  "gives": "US$7,000 for 10 weeks",
+  "needs": [
+    "GPA 3.0",
+    "Work permission (CPT or OPT) before the start"
+  ],
+  "dates": [
+    {
+      "label": "Applications close",
+      "date": "2027-02-03",
+      "quote": "Application window: Nov. 1, 2026 - Feb. 3, 2027",
+      "url": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/stipend-and-housing/"
+    }
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "program": "mayo-surf",
+  "readOn": "2026-12-24",
+  "status": "published"
+}

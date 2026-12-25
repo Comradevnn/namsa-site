@@ -1,0 +1,45 @@
+{
+  "slug": "engineers-bem",
+  "title": "Engineers: pick an ABET engineering degree",
+  "org": "Board of Engineers Malaysia",
+  "topic": "work",
+  "answer": "yes",
+  "who": "Anyone who wants to work as an engineer in Malaysia",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ],
+    "year": [
+      "first",
+      "second",
+      "third"
+    ],
+    "field": [
+      "engineering"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The recognition of engineering degree from overseas (full-time/twinning) will be based on the accreditation given by professional bodies who are signatories of the Washington Accord:",
+      "lang": "en",
+      "url": "https://bem.org.my/Landing/acc",
+      "source": "Board of Engineers"
+    },
+    {
+      "quote": "intending candidates are advised to check with BEM before proceeding for further studies.",
+      "lang": "en",
+      "url": "https://bem.org.my/Landing/acc",
+      "source": "Board of Engineers"
+    }
+  ],
+  "gives": "For the US the board names ABET. Engineering technology is handled apart",
+  "first": "Check your program by name with ABET, then with the board, before you choose a major.",
+  "ask": [
+    "Board of Engineers Malaysia"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

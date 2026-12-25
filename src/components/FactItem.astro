@@ -1,0 +1,258 @@
+---
+// One research fact as a ruled row: when, then what it is and gives, what to do first, and last its source, the day it
+// was read and the page's own words. Every text here is data, so it is only ever printed as text.
+import Icon from "./Icon.astro";
+import Keep from "./Keep.astro";
+import { formatDate, relativeDays } from "../lib/dates";
+import { comingDates, factRead, factWhen } from "../lib/facts";
+import type { Fact } from "../lib/schemas";
+
+interface Props {
+  fact: Fact;
+  /** The build day, "YYYY-MM-DD". */
+  today: string;
+  /** Whether the list has a date column. */
+  dated: boolean;
+}
+const { fact, today, dated } = Astro.props;
+const when = factWhen(fact, today);
+const read = factRead(fact, today);
+const coming = comingDates(fact, today);
+const later = coming.slice(1);
+const page = fact.says[0]!;
+// A date's own sentence belongs with the others, unless it is one of them.
+const quotes = [
+  ...fact.says,
+  ...coming.flatMap((d) => (d.quote && !fact.says.some((s) => s.quote.includes(d.quote!)) ? [{ quote: d.quote, lang: "en" as const, english: undefined, url: d.url, source: page.source }] : [])),
+];
+// "Any time" in the date column already says it.
+const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.length === 0) ? "" : when.text;
+---
+
+<li id={`f-${fact.slug}`} class:list={["fact", { dated }]}>
+  {dated && (
+    <p class="when">
+      {when.kind === "date" ? (
+        <>
+          <time class="mono date" datetime={when.date}>{formatDate(when.date)}</time>
+          <span class="rel" data-rel={when.date}>{relativeDays(when.date, today)}</span>
+          <span class="label">{when.label}</span>
+        </>
+      ) : when.kind === "rolling" ? (
+        <span class="no-date">Any time</span>
+      ) : (
+        /* A rule or an office has no date at all, so nothing is said to be missing. */
+        when.text && <span class="no-date">No date yet</span>
+      )}
+    </p>
+  )}
+  <div class="what">
+    <div class="head">
+      <h3><a href={page.url} rel="noopener"><Keep text={fact.title} /><Icon name="external" size={16} /></a></h3>
+      {fact.answer === "ask" && <span class="mark ask"><Icon name="info" size={16} /> Ask first</span>}
+      {fact.answer === "no" && <span class="mark no"><Icon name="lock" size={16} /> Not for us</span>}
+    </div>
+    <p class="who"><Keep text={fact.who} /></p>
+    {fact.gives && <p><Keep text={fact.gives} /></p>}
+    {fact.needs.length > 0 && <p><span class="k">You need:</span> <Keep text={fact.needs.join(" · ")} /></p>}
+    {later.length > 0 && (
+      <p>
+        <span class="k">Then:</span>{" "}
+        {later.map((d, i) => <>{i > 0 && " · "}<time class="mono later" datetime={d.date}>{formatDate(d.date)}</time> {d.label}</>)}
+      </p>
+    )}
+    {when.kind === "date" && fact.rolling && <p>After that date, for as long as there are places</p>}
+    {note && <p><Keep text={note} /></p>}
+    {fact.first && <p class="first">First: <Keep text={fact.first} /></p>}
+    <div class="origin">
+      <p class="source">
+        {page.source} ·{" "}
+        <span class:list={["read", { stale: read.stale }]}>{read.stale && <Icon name="alert" size={16} />}{read.text}</span>
+      </p>
+      <details>
+        <summary>In the page's own words<span class="visually-hidden">: {fact.title}</span></summary>
+        <ul class="quotes" role="list">
+          {quotes.map((q) => (
+            <li>
+              <p lang={q.lang === "ms" ? "ms" : undefined}>“{q.quote}”</p>
+              {q.english && <p class="english">In English: {q.english} <span class="ours">(our words)</span></p>}
+              <a href={q.url} rel="noopener">{q.source}<Icon name="external" size={14} /></a>
+            </li>
+          ))}
+        </ul>
+      </details>
+    </div>
+  </div>
+</li>
+
+<style>
+  .fact {
+    margin: 0;
+    padding: var(--s-3) 0;
+    border-top: 1px solid var(--rule-strong);
+    font-size: 1rem;
+    line-height: 1.45;
+    scroll-margin-top: var(--s-4);
+  }
+  .dated {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    column-gap: var(--s-5);
+  }
+  .fact:target {
+    background: var(--pen-tint);
+  }
+  .fact p {
+    margin: 0;
+  }
+  .when {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-top: 3px;
+    text-align: right;
+  }
+  .date {
+    font-weight: 650;
+    color: var(--pen);
+  }
+  .rel {
+    font-size: var(--fs-label);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .label {
+    margin-top: 2px;
+    font-size: var(--fs-sm);
+    line-height: 1.3;
+  }
+  .no-date {
+    font-size: var(--fs-sm);
+    font-weight: 650;
+    color: var(--ink-2);
+  }
+  .what {
+    min-width: 0;
+  }
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-1) var(--s-3);
+    margin-bottom: 2px;
+  }
+  .fact h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    letter-spacing: 0;
+    line-height: 1.3;
+  }
+  /* In the line of text, so on a wrapped link the icon follows the last word. */
+  .fact a :global(svg) {
+    display: inline;
+    margin-left: 5px;
+    vertical-align: -0.1em;
+  }
+  .who {
+    color: var(--ink-2);
+  }
+  .k,
+  .first {
+    font-weight: 650;
+  }
+  .later {
+    font-weight: 650;
+    color: var(--pen);
+  }
+  .mark {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 6px;
+    padding: 1px 8px 1px 6px;
+    border: 1.5px solid currentColor;
+    border-radius: 999px;
+    font-size: var(--fs-label);
+    font-weight: 650;
+    line-height: 1.3;
+  }
+  .ask {
+    color: var(--depends-fg);
+    background: var(--depends-bg);
+  }
+  .no {
+    color: var(--restricted-fg);
+    background: var(--restricted-bg);
+  }
+  .origin {
+    margin-top: 2px;
+    font-size: var(--fs-sm);
+    color: var(--ink-2);
+  }
+  /* The source floats beside the summary, so opening the quotes moves nothing. */
+  .source {
+    float: left;
+    margin-right: var(--s-4) !important;
+    line-height: 32px;
+  }
+  .stale {
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: var(--depends-bg);
+    color: var(--depends-fg);
+    font-weight: 650;
+  }
+  .stale :global(svg) {
+    display: inline;
+    margin-right: 4px;
+    vertical-align: -0.2em;
+  }
+  summary {
+    display: inline-block;
+    line-height: 32px;
+    color: var(--pen);
+    font-weight: 650;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .quotes {
+    clear: both;
+    display: grid;
+    gap: var(--s-3);
+    margin: var(--s-1) 0 var(--s-2);
+    padding: 0;
+    list-style: none;
+    font-size: 1rem;
+    color: var(--ink);
+  }
+  .quotes li {
+    margin: 0;
+    padding: 0;
+    overflow-wrap: break-word;
+  }
+  .quotes a {
+    font-size: var(--fs-sm);
+  }
+  .english,
+  .ours {
+    color: var(--ink-2);
+  }
+  @media (max-width: 599px) {
+    /* Lines wrap here, so a little air shows where each one starts. */
+    .what > p + p {
+      margin-top: var(--s-1);
+    }
+    .dated {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 2px;
+    }
+    .when {
+      flex-flow: row wrap;
+      align-items: baseline;
+      gap: 0 var(--s-3);
+      text-align: left;
+    }
+  }
+</style>

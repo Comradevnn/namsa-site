@@ -1,6 +1,6 @@
 import { defineCollection } from "astro:content";
 import { file, glob } from "astro/loaders";
-import { linkCategorySchema, pageSchema, policySchema, programSchema, sourceSchema, updateSchema } from "./lib/schemas";
+import { factSchema, linkCategorySchema, pageSchema, policySchema, programSchema, sourceSchema, updateSchema } from "./lib/schemas";
 
 const pages = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/pages" }),
@@ -13,6 +13,10 @@ const programs = defineCollection({
 const policy = defineCollection({
   loader: glob({ pattern: "*.json", base: "./src/content/policy" }),
   schema: policySchema,
+});
+const facts = defineCollection({
+  loader: glob({ pattern: "*.json", base: "./src/content/facts" }),
+  schema: factSchema,
 });
 const updates = defineCollection({
   loader: glob({ pattern: "*.json", base: "./src/content/updates" }),
@@ -27,4 +31,4 @@ const sources = defineCollection({
   schema: sourceSchema,
 });
 
-export const collections = { pages, programs, policy, updates, links, sources };
+export const collections = { pages, programs, policy, facts, updates, links, sources };

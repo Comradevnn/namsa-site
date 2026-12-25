@@ -1,0 +1,47 @@
+{
+  "slug": "office-new-york",
+  "title": "Your office: the Consulate General in New York",
+  "org": "Consulate General of Malaysia, New York",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Students in AR, CT, DE, IA, MA, ME, MI, MN, MO, NH, NJ, NY, OK, PA, RI, VT, WI",
+  "for": {
+    "state": [
+      "AR",
+      "CT",
+      "DE",
+      "IA",
+      "ME",
+      "MA",
+      "MI",
+      "MN",
+      "MO",
+      "NH",
+      "NJ",
+      "OK",
+      "PA",
+      "RI",
+      "VT",
+      "WI",
+      "NY"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Please contact the Embassy/Consulate office depending on the state you live in:",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/passport_renewal",
+      "source": "Embassy of Malaysia"
+    }
+  ],
+  "gives": "+1 212 490 2722. After hours: +1 929 428 0794",
+  "needs": [
+    "An appointment before you visit"
+  ],
+  "ask": [
+    "Consulate General of Malaysia, New York"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

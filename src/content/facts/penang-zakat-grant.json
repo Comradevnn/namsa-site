@@ -1,0 +1,65 @@
+{
+  "slug": "penang-zakat-grant",
+  "title": "Penang zakat: a start grant for study abroad",
+  "org": "Zakat MAINPP",
+  "topic": "money",
+  "answer": "yes",
+  "who": "Muslims who have lived in Penang for a year or more and registered in the last six months",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Beragama Islam dan warganegara Malaysia.",
+      "lang": "ms",
+      "english": "Muslim and a Malaysian citizen",
+      "url": "https://zakat.mainpp.gov.my/skim-permulaan-ipt/",
+      "source": "Zakat MAINPP"
+    },
+    {
+      "quote": "Bermastautin tetap di Pulau Pinang sekurang-kurangnya selama 12 bulan.",
+      "lang": "ms",
+      "english": "Living in Penang for at least 12 months",
+      "url": "https://zakat.mainpp.gov.my/skim-permulaan-ipt/",
+      "source": "Zakat MAINPP"
+    },
+    {
+      "quote": "Permohonan hendaklah dikemukakan dalam tempoh enam (6) bulan dari tarikh pendaftaran.",
+      "lang": "ms",
+      "english": "Apply within six months of registering at your university",
+      "url": "https://zakat.mainpp.gov.my/skim-permulaan-ipt/",
+      "source": "Zakat MAINPP"
+    },
+    {
+      "quote": "Permohonan Sehingga 31.12.2026",
+      "lang": "ms",
+      "english": "Applications until December 31, 2026",
+      "url": "https://zakat.mainpp.gov.my/skim-permulaan-ipt/",
+      "source": "Zakat MAINPP"
+    }
+  ],
+  "gives": "RM2,500, once for each level of study",
+  "needs": [
+    "No zakat from another state"
+  ],
+  "dates": [
+    {
+      "label": "Applications close",
+      "date": "2026-12-31",
+      "quote": "Permohonan Sehingga 31.12.2026",
+      "url": "https://zakat.mainpp.gov.my/skim-permulaan-ipt/"
+    }
+  ],
+  "nextRound": "Next round: not announced.",
+  "ask": [
+    "Zakat MAINPP"
+  ],
+  "rank": 8,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

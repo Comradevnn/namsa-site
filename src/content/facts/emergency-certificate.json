@@ -1,0 +1,36 @@
+{
+  "slug": "emergency-certificate",
+  "title": "Emergency Certificate: one trip home",
+  "org": "Embassy of Malaysia",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Any Malaysian in the US who must fly home without a valid passport",
+  "says": [
+    {
+      "quote": "Emergency Certificate is used for the purpose of travelling back to Malaysia (one way) due to an emergency/lost passport/expired passport.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/post/emergency-certificate-2",
+      "source": "Embassy of Malaysia"
+    },
+    {
+      "quote": "THESE COUNTRIES ONLY: HONG KONG / TURKEY OR UNITED KINGDOM",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_new-york/passport_renewal",
+      "source": "Consulate, New York"
+    }
+  ],
+  "gives": "One way to Malaysia. Coming back to the US needs a new passport",
+  "needs": [
+    "A flight ticket, MyKad and photos",
+    "US$16 to US$18",
+    "In person in New York; 3 to 5 working days in Los Angeles"
+  ],
+  "first": "Ask which countries you may change planes in before you buy the ticket. The offices' lists differ.",
+  "ask": [
+    "Your Malaysian office",
+    "Your international office"
+  ],
+  "rank": 6,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

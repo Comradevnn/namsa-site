@@ -1,0 +1,42 @@
+{
+  "slug": "closed-summer-programs",
+  "title": "NSF REU, the national laboratories, NIH, NIST and Amgen Scholars",
+  "org": "Several",
+  "topic": "summer",
+  "answer": "no",
+  "who": "US citizens and permanent residents only",
+  "says": [
+    {
+      "quote": "To apply for the NIH SIP and SIP subprograms in Summer 2027, you must be a U.S. citizen or permanent resident.",
+      "lang": "en",
+      "url": "https://www.training.nih.gov/research-training/pb/sip/",
+      "source": "NIH"
+    },
+    {
+      "quote": "Must be a United States Citizen or Lawful Permanent Resident at the time of application.",
+      "lang": "en",
+      "url": "https://science.osti.gov/wdts/suli/Eligibility",
+      "source": "National laboratories (SULI)"
+    },
+    {
+      "quote": "who are U.S. citizens, permanent residents or U.S. nationals are eligible to apply.",
+      "lang": "en",
+      "url": "https://www.nsf.gov/funding/initiatives/reu/students",
+      "source": "NSF REU"
+    },
+    {
+      "quote": "Students with student visas (F1 visas) are not eligible.",
+      "lang": "en",
+      "url": "https://www.nist.gov/iaao/surf-faqs",
+      "source": "NIST"
+    },
+    {
+      "quote": "U.S. citizenship or permanent residency in the United States is required, and you can apply to participate at as many host institutions as you are interested in.",
+      "lang": "en",
+      "url": "https://amgenscholars.com/us-program/",
+      "source": "Amgen Scholars"
+    }
+  ],
+  "readOn": "2026-12-24",
+  "status": "published"
+}

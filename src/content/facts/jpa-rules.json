@@ -1,0 +1,46 @@
+{
+  "slug": "jpa-rules",
+  "title": "JPA: ask before you change anything",
+  "org": "JPA",
+  "topic": "sponsor",
+  "answer": "yes",
+  "who": "JPA scholars abroad",
+  "for": {
+    "sponsor": [
+      "jpa"
+    ],
+    "stage": [
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Pertukaran negara/ institusi/ bidang/ peringkat atau penarikan diri daripada pengajian yang diikuti adalah dilarang tanpa mendapat kelulusan JPA",
+      "lang": "ms",
+      "english": "No change of country, university, field or level, and no leaving, without JPA's approval",
+      "url": "https://esilav2.jpa.gov.my/online_progs/epenawaran/dokumen/_lampiranA_20123924.pdf",
+      "source": "JPA terms (PDF)"
+    },
+    {
+      "quote": "Tidak boleh menerima apa-apa pekerjaan sama ada yang berpendapatan ataupun tidak kecuali dengan terlebih dahulu mendapat kebenaran JPA",
+      "lang": "ms",
+      "english": "No job, paid or unpaid, unless JPA has agreed first",
+      "url": "https://esilav2.jpa.gov.my/online_progs/epenawaran/dokumen/_lampiranA_20123924.pdf",
+      "source": "JPA terms (PDF)"
+    }
+  ],
+  "needs": [
+    "Send your results within a month of getting them",
+    "Approval to postpone or extend"
+  ],
+  "nextRound": "These are older terms, without a date. Your own agreement decides.",
+  "first": "Write to JPA before you accept a job, an internship or a transfer.",
+  "ask": [
+    "JPA"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

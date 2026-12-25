@@ -1,0 +1,36 @@
+{
+  "slug": "lost-passport",
+  "title": "You lost your passport",
+  "org": "Malaysian Immigration",
+  "topic": "papers",
+  "answer": "yes",
+  "who": "Any Malaysian in the US",
+  "says": [
+    {
+      "quote": "The loss of a passport overseas must be reported immediately to the nearest Malaysian Diplomatic Mission (Embassy/High Commission) to obtain a replacement.",
+      "lang": "en",
+      "url": "https://www.imi.gov.my/index.php/en/main-services/passport/malaysian-international-passport/",
+      "source": "Malaysian Immigration"
+    },
+    {
+      "quote": "You are required to come in person to submit your application.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/post/loss-passport-reports",
+      "source": "Embassy of Malaysia"
+    }
+  ],
+  "gives": "A replacement: up to two months or more in Washington, five working days in New York",
+  "needs": [
+    "A police report",
+    "A visit in person",
+    "A penalty is possible"
+  ],
+  "first": "Go to the police, then call your office.",
+  "ask": [
+    "Your Malaysian office",
+    "Your international office"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

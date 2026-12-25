@@ -1,0 +1,35 @@
+{
+  "slug": "ucla-summer-sessions",
+  "title": "UCLA Summer Sessions",
+  "org": "UCLA",
+  "topic": "summer",
+  "answer": "yes",
+  "who": "Anyone at a US school who goes back to it afterwards",
+  "for": {
+    "stage": [
+      "community_college",
+      "university",
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "A student currently studying in a school in the U.S. and returning to the same school after attending UCLA Summer Sessions",
+      "lang": "en",
+      "url": "https://summer.ucla.edu/international-student-info/",
+      "source": "UCLA"
+    }
+  ],
+  "gives": "Courses for credit; the main six weeks run June 21 to July 30, 2027",
+  "needs": [
+    "Fees",
+    "Your own school's yes in writing that the credit counts"
+  ],
+  "ask": [
+    "Your international office"
+  ],
+  "program": "ucla-summer-sessions",
+  "rank": 70,
+  "readOn": "2026-12-24",
+  "status": "published"
+}

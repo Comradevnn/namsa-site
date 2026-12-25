@@ -1,0 +1,57 @@
+{
+  "slug": "genting-scholarship",
+  "title": "Genting Malaysia Scholarship",
+  "org": "Genting Malaysia",
+  "topic": "money",
+  "answer": "ask",
+  "who": "Malaysians, 23 or under, in a first degree, with a family income up to RM10,000 a month",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Must be waiting for admission to pursue a full-time degree course or studying in a local university or overseas university.",
+      "lang": "en",
+      "url": "https://rwgenting.com/en/careers/scholarship/faq.html",
+      "source": "Genting, FAQ"
+    },
+    {
+      "quote": "Must be waiting for admission to pursue a full-time degree course in a local or overseas university.",
+      "lang": "en",
+      "url": "https://rwgenting.com/en/careers/scholarship/eligibility.html",
+      "source": "Genting, eligibility"
+    },
+    {
+      "quote": "Yes, you will need to serve a Compulsory Service Period (CSP) with Genting Malaysia Berhad upon graduation",
+      "lang": "en",
+      "url": "https://rwgenting.com/en/careers/scholarship/faq.html",
+      "source": "Genting, FAQ"
+    }
+  ],
+  "gives": "Tuition, living costs and one return flight, up to four years",
+  "needs": [
+    "A top-100 university for your subject (QS)",
+    "Work for Genting afterwards; how long isn't stated",
+    "Pay it all back if you don't finish"
+  ],
+  "dates": [
+    {
+      "label": "2026 round closed",
+      "date": "2026-08-15",
+      "quote": "Apply before 15.08.2026.",
+      "url": "https://rwgenting.com/en/careers/scholarship/introduction.html"
+    }
+  ],
+  "nextRound": "2027: not announced. The 2026 round closed on August 15.",
+  "first": "Its two pages disagree about students who have already started: ask before you prepare papers.",
+  "ask": [
+    "Genting Malaysia"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-24",
+  "status": "published"
+}
