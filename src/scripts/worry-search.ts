@@ -1,9 +1,11 @@
 // The field on the worry index: hides what doesn't match and puts the best match first, all in the browser.
-import { findWorries, foundText, type SearchableWorry } from "../lib/worry-search";
+import { closestWorries, findWorries, foundText, signsFor, type SearchableWorry, type Sign } from "../lib/worry-search";
 
 const root = document.getElementById("worry-search");
 if (root) {
   const worries = JSON.parse(root.dataset.worries!) as SearchableWorry[];
+  const signs = JSON.parse(root.dataset.signs!) as Sign[];
+  const signList = document.getElementById("worry-signs")!;
   const field = root.querySelector("input")!;
   const count = document.getElementById("worry-count")!;
   const none = document.getElementById("worry-none")!;
@@ -16,7 +18,10 @@ if (root) {
   }));
 
   const show = () => {
-    const found = findWorries(worries, field.value);
+    const exact = findWorries(worries, field.value);
+    const closest = exact?.length === 0;
+    const found = closest ? closestWorries(worries, field.value) : exact;
+    const pointed = signsFor(signs, field.value).map((s) => s.id);
     const place = (row: HTMLElement) => found?.indexOf(row.dataset.worry!) ?? 0;
     const sorted = sections.map((s) => {
       for (const row of s.rows) row.hidden = place(row) < 0;
@@ -27,8 +32,10 @@ if (root) {
       return { section: s.section, best: shown[0] ? place(shown[0]) : Infinity };
     });
     parts.append(...sorted.sort((a, b) => (a.best === b.best ? 0 : a.best - b.best)).map((s) => s.section));
-    count.textContent = found ? foundText(found.length) : "";
-    none.hidden = found?.length !== 0;
+    count.textContent = found && (found.length > 0 || pointed.length === 0) ? foundText(found.length, closest) : "";
+    for (const row of signList.querySelectorAll<HTMLElement>("[data-sign]")) row.hidden = !pointed.includes(row.dataset.sign!);
+    signList.hidden = pointed.length === 0;
+    none.hidden = !closest; // also under the closest ones: they may be the wrong ones
   };
 
   field.addEventListener("input", show);

@@ -5,7 +5,7 @@ description: "Flying home for an illness or a death in the family: what to check
 order: 1
 worry:
   part: heart
-  say: ["parent sick", "death in the family", "funeral", "go home urgently", "emergency flight", "kampung", "meninggal", "sakit tenat", "travel signature", "leave in the middle of the semester", "ayah", "ibu", "mak", "mother", "father", "grandmother", "died", "dad is sick", "mum is sick", "mom", "someone died at home"]
+  say: ["parent sick", "death in the family", "funeral", "go home urgently", "emergency flight", "kampung", "meninggal", "sakit tenat", "travel signature", "leave in the middle of the semester", "ayah", "ibu", "mak", "mother", "father", "grandmother", "died", "dad is sick", "mum is sick", "mom", "someone died at home", "atok", "nenek", "opah", "ayah masuk hospital", "grandfather", "sister", "brother", "accident at home", "fly home"]
   list: papers
   messages:
     - to: "Your international office"
@@ -27,13 +27,14 @@ Yes, you can go. **Speak to your international office before you fly,** or from 
 
 1. **Call your international office.** Say when you fly and when you hope to be back. Closed? Write, and fly: the travel signature is for coming back, not for leaving.
 2. **Look at three dates:** your passport, your visa, and the travel signature on your I-20.
-3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home.
+3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home, and not through every country: ask which route you may fly before you buy the ticket.
 
 ## This week
 
 - Ask the dean of students to tell your professors. Ask each of them how you can finish the class.
 - **Don't withdraw from your classes yourself.** If you'll be gone for long, let the office do it with you.
 - **Has your visa run out?** You need a new one from the US Embassy in Kuala Lumpur before you fly back. Ask for a date as soon as you land.
+- **Waiting for an answer from USCIS,** about OPT for example? Ask your office what leaving does to it, before you go.
 - No money for the ticket? Ask the dean of students about emergency money.
 - If a sponsor pays, tell it that you're travelling.
 

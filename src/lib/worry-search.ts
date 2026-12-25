@@ -56,6 +56,49 @@ export function findWorries(worries: SearchableWorry[], typed: string): string[]
     .map((w) => w.slug);
 }
 
-/** What the page says about a search. */
-export const foundText = (count: number): string =>
-  count === 0 ? "We have no page for that yet." : `${count} ${count === 1 ? "page" : "pages"} found`;
+/** Words that say little about a worry when a student types a whole sentence. */
+const LITTLE = new Set(
+  "about after again all already also any anymore ask asking because before but by can cant come could day days did didnt do does doesnt doing done dont down even ever every everyone feel find first get gets getting go goes going gone good got has have he help her here him his how if into just keep know last let like long look lose lost make me month more much need never new next no not now off ok one only or our out over please problem really said say says semester she should so some someone something still sure take tell term than their them then there they thing things think time today told tomorrow tonight too tried try trying two up us use very want wanted wants we week went were what when where which who why will without wont work would year yesterday abang akan apa awak bila boleh buat dah dan dekat dengan di dia ini itu jadi je ke kalau kami kena la lagi lah macam mana masuk masa ni nak pun sangat sudah tak takut tu untuk yang".split(" "),
+);
+const CLOSEST = 3;
+
+/**
+ * For a whole sentence that no page has every word of: the few closest pages, the best first. Two things count. One of the
+ * student's own phrases that is typed in full ("drop a class"), and single words, the rarer among our pages the more.
+ */
+export function closestWorries(worries: SearchableWorry[], typed: string): string[] {
+  const all = wordsOf(typed);
+  const telling = [...new Set(all)].filter((w) => !FILLERS.has(w) && !LITTLE.has(w) && (w.length > 2 || /\d/.test(w)));
+  const pages = worries.map((w) => ({
+    slug: w.slug,
+    own: wordsOf([w.title, ...w.say].join(" / ")),
+    phrases: w.say.map((p) => wordsOf(p).filter((word) => !FILLERS.has(word))).filter((p) => p.length > 0),
+  }));
+  const weight = new Map(telling.map((word) => [word, 1 / Math.max(1, pages.filter((p) => hit(word, p.own) === 2).length)]));
+  const scored = pages
+    .map(({ slug, own, phrases }) => {
+      const words = telling.reduce((sum, word) => sum + (hit(word, own) === 2 ? 2 * weight.get(word)! : 0), 0);
+      const typedIn = phrases.filter((p) => p.every((word) => hit(word, all) === 2) && p.some((word) => !LITTLE.has(word)));
+      return { slug, score: words + 2 * Math.max(0, ...typedIn.map((p) => p.length)) };
+    })
+    .filter((p) => p.score > 0)
+    .sort((a, b) => b.score - a.score);
+  return scored.filter((p) => p.score >= scored[0]!.score / 3).slice(0, CLOSEST).map((p) => p.slug);
+}
+
+/** Pages elsewhere on the hub that answer a word the worries don't. */
+export interface Sign {
+  id: string;
+  words: string[];
+}
+export function signsFor<T extends Sign>(signs: T[], typed: string): T[] {
+  const all = wordsOf(typed);
+  return signs.filter((s) => s.words.some((phrase) => wordsOf(phrase).every((word) => hit(word, all) === 2)));
+}
+
+/** What the page says about a search. `closest`: no page has every word, these come nearest. */
+export function foundText(count: number, closest = false): string {
+  if (count === 0) return "We have no page for that yet.";
+  if (closest) return count === 1 ? "This page comes closest." : `These ${count} pages come closest.`;
+  return `${count} ${count === 1 ? "page" : "pages"} found`;
+}

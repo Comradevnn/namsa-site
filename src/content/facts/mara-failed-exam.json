@@ -1,0 +1,31 @@
+{
+  "slug": "mara-failed-exam",
+  "title": "MARA: a failed exam and more time means one appeal",
+  "org": "MARA",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "MARA students who failed and need longer",
+  "says": [
+    {
+      "quote": "Pelajar perlu membuat surat rayuan tambahan tajaan dan isi borang yang berkenaan daripada pegawai Bhg Penganjuran Pelajaran (Unit Pengurusan Bakat).",
+      "lang": "ms",
+      "english": "Write an appeal for more funding, and fill in the form from MARA's education division",
+      "url": "https://apps.mara.gov.my/ebakiv2/FAQebaki.pdf",
+      "source": "MARA, questions and answers (PDF)"
+    },
+    {
+      "quote": "Keputusan Jawatankuasa adalah muktamad dan sebarang rayuan selanjutnya tidak akan dilayan.",
+      "lang": "ms",
+      "english": "The committee's decision is final",
+      "url": "https://apps.mara.gov.my/ebakiv2/FAQebaki.pdf",
+      "source": "MARA, questions and answers (PDF)"
+    }
+  ],
+  "gives": "A committee decides, once. So send a full plan the first time",
+  "nextRound": "The page has no year. Your own agreement decides.",
+  "ask": [
+    "MARA"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

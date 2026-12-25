@@ -5,7 +5,7 @@ description: "Why more time must be asked for before the I-20's end date, which 
 order: 4
 worry:
   part: school
-  say: ["extension", "program end date", "I-20 expires", "need another semester", "late", "extra term", "lanjut", "visa end date", "graduate late"]
+  say: ["extension", "program end date", "I-20 expires", "need another semester", "late", "extra term", "lanjut", "visa end date", "graduate late", "I-20 expired", "renew my I-20", "forgot to extend"]
   list: sponsor
   messages:
     - to: "Your international office"
@@ -21,7 +21,7 @@ sources: []
 
 # I won't finish before the date on my I-20.
 
-You can ask for more time, **as long as you ask before that date.** Once it has passed, you are out of status, and getting back is hard.
+You can get more time, **but the office must have said yes before that date.** Asking on the last day may be too late. Once it has passed, you are out of status, and getting back is hard.
 
 ## Right now
 
@@ -45,7 +45,7 @@ You can ask for more time, **as long as you ask before that date.** Once it has 
 
 ## What the rule says
 
-<!-- facts: more-time, status-back, jpa-more-time -->
+<!-- facts: more-time, status-back, jpa-more-time, mara-failed-exam -->
 
 ## What we don't know
 

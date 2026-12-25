@@ -105,6 +105,19 @@ test("typing a word leaves the pages about it, and nothing leaves the page", asy
   await expect(page.locator("#worry-parts h2").first()).toHaveText("School");
 });
 
+test("a whole sentence finds the closest pages, and says that they are only that", async ({ page }, info) => {
+  await page.goto(BASE);
+  await field(page).fill("will i lose my visa if i drop one class");
+  await expect(status(page)).toHaveText("These 3 pages come closest.");
+  await expect(rows(page).first().getByRole("link")).toHaveAttribute("href", `${BASE}below-full-time/`);
+  await expect(page.locator("#worry-none")).toBeVisible();
+  await fitsAndPassesAxe(page, info.project.name);
+  await field(page).fill("lost my passport");
+  await expect(status(page)).toHaveText("");
+  await page.getByRole("link", { name: /^A passport that is lost/ }).click();
+  await expect(page).toHaveURL(/\/resources\/malaysian-offices\/$/);
+});
+
 test("nothing found says so, and offers a person and the whole list", async ({ page }, info) => {
   await page.goto(BASE);
   await field(page).fill("zebra");
@@ -112,10 +125,10 @@ test("nothing found says so, and offers a person and the whole list", async ({ p
   await expect(rows(page)).toHaveCount(0);
   await fitsAndPassesAxe(page, info.project.name);
   const office = (await page.getByRole("link", { name: "Ask your international office" }).getAttribute("href"))!;
-  // By keyboard alone: past the two links, back to the full list, with the field ready again.
+  await expect(page.locator("#worry-none")).toContainText("In danger? Call 911.");
+  // By keyboard alone: past the two numbers and the office, back to the full list, with the field ready again.
   await field(page).focus();
-  await page.keyboard.press("Tab");
-  await page.keyboard.press("Tab");
+  for (let i = 0; i < 4; i++) await page.keyboard.press("Tab");
   await expect(page.getByRole("link", { name: "See all worries" })).toBeFocused();
   await page.keyboard.press("Enter");
   await expect(field(page)).toBeFocused();

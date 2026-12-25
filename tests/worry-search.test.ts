@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { parseFrontmatter } from "@astrojs/markdown-remark";
 import { describe, expect, it } from "vitest";
 import { pageSchema } from "../src/lib/schemas";
-import { findWorries, foundText, wordsOf, type SearchableWorry } from "../src/lib/worry-search";
+import { closestWorries, findWorries, foundText, wordsOf, type SearchableWorry } from "../src/lib/worry-search";
 
 const w = (slug: string, title: string, say: string[] = [], description = ""): SearchableWorry => ({ slug, title, say, description });
 const some = [
@@ -49,7 +49,21 @@ describe("findWorries", () => {
     expect(findWorries(some, "my")).toEqual(["landlord", "i20"]);
   });
   it("counts in words", () => {
-    expect([0, 1, 3].map(foundText)).toEqual(["We have no page for that yet.", "1 page found", "3 pages found"]);
+    expect([0, 1, 3].map((n) => foundText(n))).toEqual(["We have no page for that yet.", "1 page found", "3 pages found"]);
+    expect([0, 1, 3].map((n) => foundText(n, true))).toEqual(["We have no page for that yet.", "This page comes closest.", "These 3 pages come closest."]);
+  });
+});
+
+describe("closestWorries", () => {
+  it("finds a page for a sentence nobody foresaw", () => {
+    expect(findWorries(some, "he wants an eviction by friday")).toEqual([]);
+    expect(closestWorries(some, "he wants an eviction by friday")).toEqual(["landlord"]);
+  });
+  it("counts a phrase of the student's own before a single word", () => {
+    expect(closestWorries(some, "he hit me and the landlord heard")).toEqual(["i20", "landlord"]);
+  });
+  it("makes nothing out of words that say little", () => {
+    for (const typed of ["what should i do now", "", "zzz"]) expect(closestWorries(some, typed)).toEqual([]);
   });
 });
 

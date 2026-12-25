@@ -1,0 +1,32 @@
+{
+  "slug": "jpa-late-allowance",
+  "title": "JPA: no allowance? Look at your results first",
+  "org": "JPA",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "JPA scholars abroad whose allowance hasn't come",
+  "says": [
+    {
+      "quote": "Tajaan luar negara - Pelajar perlu mengemukakan keputusan peperiksaan kepada Pejabat Penasihat dan Latihan (PPL).",
+      "lang": "ms",
+      "english": "Scholars abroad must hand their exam results to JPA's student office (PPL)",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Pembayaran Elaun adalah berdasarkan pengesahan yang diberikan melalui Sijil Layak Elaun (SLE) oleh pejabat PPL.",
+      "lang": "ms",
+      "english": "The allowance is paid when that office confirms you, on a form called SLE",
+      "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
+      "source": "BMIpedia 2022 (PDF)"
+    }
+  ],
+  "gives": "Results that JPA hasn't got can hold up the money",
+  "nextRound": "This handbook is from 2022. Your own agreement decides.",
+  "first": "Ask the student office whether it has your results and your SLE.",
+  "ask": [
+    "JPA's student office, through the Embassy"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

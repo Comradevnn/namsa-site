@@ -6,7 +6,7 @@ order: 2
 worry:
   part: health
   danger: true
-  say: ["depressed", "anxiety", "stress", "burnout", "can't sleep", "crying", "panic", "counselling", "therapy", "will my parents know", "murung", "tertekan", "sad", "lonely at night", "homesick and tired", "sedih", "tekanan"]
+  say: ["depressed", "anxiety", "stress", "burnout", "can't sleep", "crying", "panic", "counselling", "therapy", "will my parents know", "murung", "tertekan", "sad", "lonely at night", "homesick and tired", "sedih", "tekanan", "penat", "letih", "tired", "exhausted", "tak larat", "stress giler", "panic attack", "can't get up", "tak boleh tidur"]
   messages:
     - to: "The counselling centre"
       subject: "A first talk"

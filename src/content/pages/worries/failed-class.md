@@ -5,7 +5,7 @@ description: "What a failed class, a warning or a suspension means for your F-1 
 order: 2
 worry:
   part: school
-  say: ["fail", "bad grades", "low GPA", "academic probation", "academic warning", "suspended", "dismissed", "kicked out", "cut off point", "JPA grades", "MARA grades", "gagal", "exam", "results"]
+  say: ["fail", "bad grades", "low GPA", "academic probation", "academic warning", "suspended", "dismissed", "kicked out", "cut off point", "JPA grades", "MARA grades", "gagal", "exam", "results", "accused of cheating", "cheating", "plagiarism", "ChatGPT", "academic misconduct", "hearing", "failing"]
   list: sponsor
   messages:
     - to: "Your international office"
@@ -34,6 +34,8 @@ Your status hangs on staying enrolled full-time, not on one grade. **But bad gra
 - Make a plan on half a page: what went wrong, what you change, which classes come next. Your adviser and your sponsor both want to see it.
 - If JPA or MARA pays, write to them now. JPA's handbook starts with a warning letter, and ends the sponsorship after two misses in a row.
 
+**Accused of cheating?** Go to every meeting, and don't answer in a hurry. Ask the dean of students who may come with you, and your international office what a suspension would do to your status.
+
 **Suspended or dismissed?** Ask your international office today by which date you must appeal, move your record to another school or leave. If you're outside the US, don't fly back before you have asked.
 
 ## Whom to ask
@@ -45,9 +47,9 @@ Your status hangs on staying enrolled full-time, not on one grade. **But bad gra
 
 ## What the rule says
 
-<!-- facts: bad-grades, jpa-grades-abroad, jpa-more-time -->
+<!-- facts: bad-grades, accused-of-cheating, jpa-grades-abroad, jpa-more-time, mara-failed-exam -->
 
 ## What we don't know
 
 - The grade your own agreement asks for. It's written there.
-- What MARA does after bad grades abroad. We found no page that says. [Khazanah](https://www.yayasankhazanah.com.my/apply-now) writes that scholars must satisfy all coursework and examinations, not what happens if they don't.
+- When MARA ends a loan for bad grades. Its page only says how to appeal for more time after a failed exam. [Khazanah](https://www.yayasankhazanah.com.my/apply-now) writes that scholars must satisfy all coursework and examinations, not what happens if they don't.

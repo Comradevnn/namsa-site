@@ -39,7 +39,7 @@
   "needs": [
     "JPA's approval, which isn't automatic",
     "Monthly repayments meanwhile, if it is a loan",
-    "To come back in time, or repay everything"
+    "To come back when that time is over"
   ],
   "nextRound": "Apply during your final year.",
   "first": "Ask JPA what your own agreement says, then apply in MySELF.",

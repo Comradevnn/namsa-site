@@ -1,0 +1,34 @@
+{
+  "slug": "cannabis",
+  "title": "Cannabis: legal in the state, still a federal crime",
+  "org": "Yale and UC Berkeley",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Everyone without a US passport, in every state",
+  "says": [
+    {
+      "quote": "Also be aware that while marijuana use is legal in many U.S. states, it remains illegal at the federal level and use constitutes a violation of federal law.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/living/scams-safety",
+      "source": "UC Berkeley"
+    },
+    {
+      "quote": "Use of marijuana, or alcohol/drug-related DUI arrests or convictions due can lead to severe immigration consequences ranging from fines, visa cancellation to deportation.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/living/scams-safety",
+      "source": "UC Berkeley"
+    },
+    {
+      "quote": "At an airport or port of entry to the U.S. if a non-citizen admits to an immigration official that in the past they possessed marijuana, they can be denied entry into the U.S., and/or have a visa or green card application denied.",
+      "lang": "en",
+      "url": "https://oiss.yale.edu/campus-community-life/for-students/legal-considerations/us-laws",
+      "source": "Yale University"
+    }
+  ],
+  "gives": "Saying at the border that you had it can be enough to be turned away. Ask a lawyer before you travel or fill in a visa form",
+  "ask": [
+    "An immigration lawyer"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

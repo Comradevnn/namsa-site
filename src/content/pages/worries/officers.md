@@ -5,7 +5,7 @@ description: "Officers at your door, what to carry, what to say after an arrest,
 order: 2
 worry:
   part: status
-  say: ["ICE", "immigration officers", "at my door", "raid", "police", "arrested", "detained", "warrant", "drunk driving", "DUI", "court", "polis", "visa check", "deported", "imigresen"]
+  say: ["ICE", "immigration officers", "at my door", "raid", "police", "arrested", "detained", "warrant", "drunk driving", "DUI", "court", "polis", "visa check", "deported", "imigresen", "weed", "cannabis", "marijuana", "ganja", "drugs", "took my housemate", "ICE took", "deport", "lawyer"]
   messages:
     - to: "Your international office"
       subject: "Officers contacted me"
@@ -21,15 +21,16 @@ Stay calm, stay polite, and **don't lie, run or sign anything.** You may say tha
 
 ## Right now
 
-1. **At your door:** you don't have to open it unless they have a warrant signed by a judge. Ask them to slide it under the door or hold it to the window.
+1. **At your door:** you don't have to open it unless they have a warrant from a court, signed by a judge. A paper from the immigration office isn't one. Ask them to slide it under the door or hold it to the window.
 2. **In the street or in custody:** ask "Am I free to go?" If not, say: "I choose to remain silent. I want to speak to a lawyer."
-3. **As soon as you can,** call your international office. If you're arrested or detained, ask the officers to inform the Embassy of Malaysia: **+1 202 375 4396.**
+3. **As soon as you can,** call your international office. If you're arrested or detained, ask the officers to inform the Embassy of Malaysia, **+1 202 375 4396,** or your consulate.
 
 ## This week
 
 - Save your I-94 and your I-20 on your phone. From 18 on, you must carry proof of registration.
 - Write two numbers on paper: your international office and a lawyer. Your phone may be taken.
 - **After any arrest, also for drinking and driving,** see a lawyer who knows immigration before you go to court, and before you travel. It counts even if the charge is dropped.
+- **Cannabis** may be legal in your state and still cost you your visa. Don't buy it, carry it or work with it. Already asked about it? See a lawyer before you answer or travel.
 
 ## Whom to ask
 
@@ -39,7 +40,7 @@ Stay calm, stay polite, and **don't lie, run or sign anything.** You may say tha
 
 ## What the rule says
 
-<!-- facts: officers-at-the-door, carry-your-i94, arrest-and-visa, arrested -->
+<!-- facts: officers-at-the-door, carry-your-i94, arrest-and-visa, cannabis, arrested -->
 
 ## What we don't know
 

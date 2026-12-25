@@ -5,7 +5,7 @@ description: "What work without permission can cost on F-1, what counts as work,
 order: 1
 worry:
   part: work
-  say: ["cash job", "off the books", "under the table", "illegal work", "Uber", "DoorDash", "freelance", "sell online", "remote job", "YouTube", "babysitting", "not paid", "unpaid wages", "boss threatens", "gaji", "salary", "part-time job", "kerja"]
+  say: ["cash job", "off the books", "under the table", "illegal work", "Uber", "DoorDash", "freelance", "sell online", "remote job", "YouTube", "babysitting", "not paid", "unpaid wages", "boss threatens", "gaji", "salary", "part-time job", "kerja", "work remote", "work online for a Malaysian company", "side job", "extra money"]
   list: work
   messages:
     - to: "Your international office"
@@ -28,7 +28,7 @@ sources: []
 
 ## This week
 
-- Look for campus jobs: the library, the dining halls, your department. You may work there up to 20 hours a week in term.
+- Look for campus jobs: the library, the dining halls, your department. You may work up to 20 hours a week in term, all jobs together. Ask your international office before the first day.
 - Freelancing, driving for an app, selling things you make, or working online for a company at home: ask first, every time. Being abroad doesn't make the company's work allowed here.
 - **Not paid, or told "I'll report you"?** Write down your days, hours and what was promised, and keep the messages. A student legal service can tell you what is safe to do next.
 

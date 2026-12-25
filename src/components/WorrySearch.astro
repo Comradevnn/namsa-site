@@ -3,6 +3,7 @@
 // stored or put in the address: the field stands in no form and has no name.
 import { withBase } from "../lib/paths";
 import type { SearchableWorry } from "../lib/worry-search";
+import { WORRY_SIGNS } from "../lib/worry-signs";
 
 interface Props {
   worries: SearchableWorry[];
@@ -10,12 +11,20 @@ interface Props {
 const { worries } = Astro.props;
 ---
 
-<div id="worry-search" class="find" role="search" aria-label="Find a worry" data-worries={JSON.stringify(worries)} data-pagefind-ignore hidden>
+<div id="worry-search" class="find" role="search" aria-label="Find a worry" data-worries={JSON.stringify(worries)} data-signs={JSON.stringify(WORRY_SIGNS.map(({ id, words }) => ({ id, words })))} data-pagefind-ignore hidden>
   <label for="worry-words">What is it about?</label>
   <p id="worry-hint" class="hint">A word is enough: rent, visa, sad, gaji</p>
   <input id="worry-words" type="search" autocomplete="off" spellcheck="false" aria-describedby="worry-hint" />
+  <ul id="worry-signs" class="none" role="list" hidden>
+    {WORRY_SIGNS.map((s) => (
+      <li data-sign={s.id} hidden>
+        <a href={withBase(s.href)}>{s.label}</a>
+      </li>
+    ))}
+  </ul>
   <p id="worry-count" class="count" role="status"></p>
   <ul id="worry-none" class="none" role="list" hidden>
+    <li>In danger? Call <a href="tel:911">911</a>. Not okay? Call or text <a href="tel:988">988</a>.</li>
     <li><a href={withBase("/resources/immigration/getting-help/#for-anything-about-your-own-status-your-dso")}>Ask your international office</a></li>
     <li><a id="worry-all" href={withBase("/resources/worries/")}>See all worries</a></li>
   </ul>
@@ -71,7 +80,8 @@ const { worries } = Astro.props;
   }
   .none a {
     display: inline-block;
-    line-height: 44px;
+    padding: 10px 0; /* 44px high, and still one link when it wraps */
+    line-height: 1.4;
   }
   @media print {
     .find {

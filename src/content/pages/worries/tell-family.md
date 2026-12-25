@@ -5,7 +5,7 @@ description: "Telling your family about bad grades, money, a wrong degree or wan
 order: 3
 worry:
   part: heart
-  say: ["tell my parents", "disappoint", "family pressure", "ashamed", "stay or go home", "don't want to go back", "marry", "LGBT", "gay", "afraid to go home", "malu", "keluarga", "ibu bapa", "mak ayah", "mother", "father"]
+  say: ["tell my parents", "disappoint", "family pressure", "ashamed", "stay or go home", "don't want to go back", "marry", "LGBT", "gay", "afraid to go home", "malu", "keluarga", "ibu bapa", "mak ayah", "mother", "father", "nak balik", "go home", "balik Malaysia", "coming out", "lesbian", "parents angry"]
   list: work
   messages:
     - to: "Someone in your family"
@@ -33,7 +33,7 @@ sources: []
 
 **Stay in the US, or go home?** Nobody has to know this in one night. Write down what your first three months would look like in each place: the work, the money, the people. Then ask someone who did each. [Work at home](/resources/work-at-home/) has the jobs; your sponsor's rules are in [Money and sponsors](/resources/sponsors/).
 
-**Afraid of what would happen to you at home?** Talk to the counselling centre before you tell anybody there, and before you book a flight.
+**Afraid of what would happen to you at home?** Talk to the counselling centre before you tell anybody there, and before you book a flight. If it isn't safe for you there, see an immigration lawyer too, while your papers are still good.
 
 ## Whom to ask
 

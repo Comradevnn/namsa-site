@@ -6,7 +6,7 @@ order: 1
 worry:
   part: health
   danger: true
-  say: ["suicide", "kill myself", "self-harm", "want to die", "hopeless", "friend in danger", "bunuh diri", "crisis", "suicidal", "ending my life", "tak nak hidup", "die", "dying", "mati", "nak mati", "not okay"]
+  say: ["suicide", "kill myself", "self-harm", "want to die", "hopeless", "friend in danger", "bunuh diri", "crisis", "suicidal", "ending my life", "tak nak hidup", "die", "dying", "mati", "nak mati", "not okay", "pills", "overdose", "took too many pills", "cut myself", "cutting", "said goodbye", "end it", "end it all", "no reason to live", "hurt myself", "telan ubat", "kelar tangan", "friend wants to die"]
   messages:
     - to: "A friend, a roommate or family"
       text: "I'm not okay tonight. Can you come over, or stay on the phone with me? I'm at [where you are]."
@@ -21,7 +21,7 @@ You don't have to know whether it's bad enough. **Call or text 988 now.** It's f
 
 ## Right now
 
-1. **In danger tonight, or already hurt?** Call **911**, or go to the nearest emergency room. It has to see you, insured or not.
+1. **In danger tonight, already hurt, or taken something?** Call **911** now, even if you feel fine, or go to the nearest emergency room. It has to see you, insured or not.
 2. **Not sure?** Call or text **988**. You can start with just "I'm not okay."
 3. **Don't stay alone.** Knock on a door: a roommate, a friend, the assistant on your floor. For a friend: stay with them, and take away what they could use to hurt themselves.
 
@@ -46,4 +46,5 @@ You don't have to know whether it's bad enough. **Call or text 988 now.** It's f
 ## What we don't know
 
 - How long you wait on the line. If nobody answers, try again. If you're in danger, call 911 instead of waiting.
+- What it means for a later visa. We found no page that says. That question can wait, and tonight can't: call.
 - What an emergency room will cost. It can't turn you away for that, and a bill can often be made smaller afterwards: see [I'm ill](/resources/worries/ill/).

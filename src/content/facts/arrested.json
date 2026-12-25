@@ -20,7 +20,7 @@
     }
   ],
   "gives": "They contact you, tell your family if you wish, and help move emergency money from home",
-  "first": "Ask the officers to inform the Embassy: +1 202 375 4396.",
+  "first": "Ask the officers to inform the Embassy, +1 202 375 4396, or the consulate for your state.",
   "ask": [
     "The Embassy's emergency line",
     "A lawyer",

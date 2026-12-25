@@ -6,7 +6,7 @@ order: 3
 worry:
   part: health
   danger: true
-  say: ["sick", "doctor", "hospital", "health insurance", "medical bill", "hospital bill", "emergency room", "urgent care", "ambulance", "deductible", "dentist", "sakit", "demam", "klinik", "clinic"]
+  say: ["sick", "doctor", "hospital", "health insurance", "medical bill", "hospital bill", "emergency room", "urgent care", "ambulance", "deductible", "dentist", "sakit", "demam", "klinik", "clinic", "pregnant", "hamil", "mengandung", "toothache", "sakit gigi", "tooth", "pening", "covid", "flu", "passed out", "drank too much", "drunk", "pengsan", "won't wake up", "car accident", "kemalangan", "broken bone", "glasses"]
   messages:
     - to: "The hospital's billing office"
       subject: "Financial assistance for my bill"
@@ -21,7 +21,7 @@ sources: []
 
 # I'm ill. Where do I go, and what will it cost me?
 
-**Trouble breathing, a bad injury, alcohol poisoning, a very high fever: call 911 or go to the nearest emergency room.** For everything else, start with your campus clinic. It's usually the cheapest door.
+**Trouble breathing, a bad injury, a very high fever, a friend who drank and won't wake up: call 911 or go to the nearest emergency room.** For everything else, start with your campus clinic. It's usually the cheapest door.
 
 ## Right now
 
@@ -31,9 +31,10 @@ sources: []
 
 ## This week
 
-- **Your insurance in five sentences.** You pay for the plan every term, ill or not. At first you pay for care yourself, up to the *deductible*. After that you pay a small part of each visit, the *copayment*. It's cheapest with doctors in the plan's *network*. In one year you never pay more than the *out-of-pocket maximum* for what the plan covers.
+- **Your insurance in five sentences.** You pay for the plan every term, ill or not. At first you pay for care yourself, up to the *deductible*. After that you pay a small part of each visit, the *copayment*. It's cheapest with doctors in the plan's *network*. In one year you never pay more than the *out-of-pocket maximum*, but only for care the plan covers, inside its network.
 - **Got a bill you can't pay?** Don't leave it. Check first that your insurance has seen it. Then ask the hospital for its "financial assistance policy", before you pay.
 - Look up what your plan leaves out. [Arizona's](https://international.arizona.edu/international-students/success-guide/healthcare), for example, doesn't cover the dentist or glasses.
+- **Pregnant, or afraid you are?** Go to the campus clinic. Ask first who can see your record and what your insurance pays. You decide whom you tell.
 - Too ill for class? Tell your professors, and ask your international office before you drop anything.
 
 ## Whom to ask

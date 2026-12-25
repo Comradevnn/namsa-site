@@ -29,7 +29,7 @@ Many people change their minds in the US, and the government doesn't have to app
 
 - Sit in on one class of the major you're thinking of, and talk to someone who studies it.
 - Ask what the change costs: extra terms, extra fees, a later end date.
-- Once your school has approved the new major, tell your international office. You need a new I-20.
+- Tell your international office before the term in which the new major starts. It needs to change your record within 21 days, and you need a new I-20.
 - Is it the degree, or is it everything? If it's everything, talk to the counselling centre before you decide.
 
 ## Whom to ask

@@ -5,7 +5,7 @@ description: "Trouble with a landlord, a deposit, a roommate, a room you can't v
 order: 1
 worry:
   part: home
-  say: ["deposit", "eviction", "rent", "lease", "landlord", "roommate", "sublet", "dorm closes", "winter break housing", "nowhere to sleep", "homeless", "tuan rumah", "sewa", "rumah"]
+  say: ["deposit", "eviction", "rent", "lease", "landlord", "roommate", "sublet", "dorm closes", "winter break housing", "nowhere to sleep", "homeless", "tuan rumah", "sewa", "rumah", "kicked out tonight", "kena halau", "evicted", "bilik", "roommate steals", "locked out", "no heating", "bilik sewa"]
   messages:
     - to: "Your landlord"
       subject: "My deposit for [address]"
@@ -26,7 +26,7 @@ Don't sign, pay or move out tonight. **Your lease and your state's law decide, n
 
 1. **Take pictures:** every room, every message, the lease, the notice.
 2. **Answer in writing only:** "Please send me this in writing, with the reason."
-3. **A paper from a court?** It has a date. Take it to your campus's student legal service today.
+3. **A written notice, or a paper from a court?** It has a date. Take it to your campus's student legal service today.
 
 ## This week
 

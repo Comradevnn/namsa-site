@@ -5,7 +5,7 @@ description: "What to do on the day you learn that your SEVIS record is terminat
 order: 1
 worry:
   part: status
-  say: ["SEVIS terminated", "out of status", "lost my status", "visa revoked", "reinstatement", "forgot to report my address", "moved and didn't tell", "illegal", "overstay", "visa", "deported", "visa problem"]
+  say: ["SEVIS terminated", "out of status", "lost my status", "visa revoked", "reinstatement", "forgot to report my address", "moved and didn't tell", "illegal", "overstay", "visa", "deported", "visa problem", "lose my visa", "terminated", "lose my status"]
   messages:
     - to: "Your international office"
       subject: "Urgent: my SEVIS record"
@@ -28,7 +28,7 @@ This is serious, and **it can't wait until next week.** Sometimes it's a mistake
 ## This week
 
 - If the email asks for money, it's a scam. Show it to your office and don't answer it.
-- Find an immigration lawyer before you choose a way back. Many campuses have a free legal service for students.
+- Find an immigration lawyer before you choose a way back. If you apply to USCIS, you can't travel until it has answered. Many campuses have a free legal service for students.
 - Keep everything: the email, your I-20s, your I-94, your class schedule, proof of your address.
 - **Moved and never said so?** Report the new address today. Do it even if the ten days are long over.
 - If a sponsor pays, tell it once you know the reason.

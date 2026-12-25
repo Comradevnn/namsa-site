@@ -5,7 +5,7 @@ description: "What to do when the money from home or from a sponsor stops: the s
 order: 1
 worry:
   part: money
-  say: ["can't pay tuition", "fees", "allowance late", "elaun lambat", "sponsor late", "parents lost job", "ringgit", "emergency fund", "loan", "hold on my account", "duit", "gaji", "tuition", "biasiswa lambat"]
+  say: ["can't pay tuition", "fees", "allowance late", "elaun lambat", "sponsor late", "parents lost job", "ringgit", "emergency fund", "loan", "hold on my account", "duit", "gaji", "tuition", "biasiswa lambat", "elaun tak masuk", "sponsor stopped", "scholarship cancelled", "lost my scholarship", "late fees", "yuran", "ptptn", "parents can't pay"]
   list: money
   messages:
     - to: "The office that sends your fee bill"
@@ -32,7 +32,7 @@ Tell the school **before the bill is late.** It can do most while you're still e
 
 - Ask the dean of students about emergency money. It may be a grant or a small loan. Some funds, like Western Michigan's, are made for international students.
 - Ask your department about paid work on campus.
-- **Allowance late?** Write to your sponsor with your student number, the month that is missing and a copy of your bank page. Send your landlord a short message before the rent is due, not after.
+- **Allowance late?** With JPA, first ask its student office whether it has your exam results: without them the money can stop. Write to your sponsor with your student number, the month that is missing and a copy of your bank page. Send your landlord a short message before the rent is due, not after.
 - If your family's money has really changed, ask your international office about a hardship permit. It takes months, so it helps next term, not this one.
 - If it can't work out here for now: a cheaper school or a break is better planned than sudden. See [time off](/resources/worries/time-off/) before you withdraw.
 
@@ -45,9 +45,9 @@ Tell the school **before the bill is late.** It can do most while you're still e
 
 ## What the rule says
 
-<!-- facts: campus-money, hardship-permit, education-malaysia -->
+<!-- facts: campus-money, jpa-late-allowance, hardship-permit, education-malaysia -->
 
 ## What we don't know
 
-- When a late allowance will come. No sponsor's page we read says what to do in the US when it is late.
+- When a late allowance will come. JPA's handbook gives one reason, missing results. We found nothing from MARA.
 - Whether your school has emergency money for international students. Ask the dean of students; some funds are for all students, some aren't.

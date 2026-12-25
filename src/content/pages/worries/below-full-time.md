@@ -17,7 +17,7 @@ sources: []
 
 # I'm drowning. Can I just drop a class?
 
-Not on your own. **Ask your international office before you drop it.** If you fall below full-time without its yes, you are out of status. With its yes, fewer classes can be fine.
+Not on your own. **Ask your international office before you drop it.** If you fall below full-time without its yes, you are out of status. With its yes, fewer classes can be fine, often for one term only.
 
 ## Right now
 
