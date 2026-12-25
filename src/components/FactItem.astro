@@ -135,6 +135,10 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
   .what {
     min-width: 0;
   }
+  /* DESIGN.md holds prose to 70ch; on the wide "Your list" these lines ran past 100 characters. */
+  .what p {
+    max-width: 70ch;
+  }
   .head {
     display: flex;
     flex-wrap: wrap;

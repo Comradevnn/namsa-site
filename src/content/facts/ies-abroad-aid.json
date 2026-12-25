@@ -31,7 +31,7 @@
   ],
   "gives": "Aid towards one of its own programs",
   "needs": [
-    "Need-based aid at home",
+    "Need-based aid at home, with an SAI (its measure of need) under 40,000",
     "A place on an IES Abroad program"
   ],
   "dates": [

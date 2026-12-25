@@ -157,6 +157,11 @@ describe("closingNext", () => {
       ["Fact A", "2027-02-01", "/resources/sponsors/#f-a"],
     ]);
   });
+  it("leaves out what only someone still in Malaysia can use", () => {
+    const soon = { dates: [date("2027-01-10")] };
+    const facts = [fact({ for: { stage: ["malaysia"] }, ...soon }), fact({ slug: "b", title: "B", for: { stage: ["malaysia", "university"] }, ...soon })];
+    expect(closingNext(facts, [], pages, TODAY).map((i) => i.title)).toEqual(["B"]);
+  });
   it("leaves out what isn't for us, tax forms, facts without a page, and dates that are over", () => {
     const soon = { dates: [date("2027-01-10")] };
     const facts = [fact({ slug: "no", answer: "no", ...soon }), fact({ slug: "tax", topic: "papers", ...soon }), fact({ slug: "nowhere", ...soon }), fact({ dates: [date("2026-12-23")] })];
