@@ -30,11 +30,18 @@
       "lang": "en",
       "url": "https://www.kln.gov.my/web/usa_los-angeles/malaysian_reg",
       "source": "Consulate, Los Angeles"
+    },
+    {
+      "quote": "Note: e-Konsular must be completed, printed, and submitted together with the registration form.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/malaysian_reg",
+      "source": "Consulate, Los Angeles"
     }
   ],
   "gives": "Your office can help you in a disaster or an emergency",
   "needs": [
-    "An account, updated every year. The consulate in Los Angeles cites Article 25(2) of the Constitution, on losing citizenship, for whoever doesn't register: ask your office whom that concerns"
+    "An account, updated every year. Los Angeles also wants it printed and sent in, with its own form, a copy of your passport and a photo",
+    "The consulate in Los Angeles cites Article 25(2) of the Constitution, on losing citizenship, for whoever doesn't register: ask your office whom that concerns"
   ],
   "ask": [
     "Your Malaysian office"

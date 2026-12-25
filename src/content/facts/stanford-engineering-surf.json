@@ -4,7 +4,7 @@
   "org": "Stanford University",
   "topic": "summer",
   "answer": "yes",
-  "who": "Undergraduates with the second year done and a term left, aiming at an engineering PhD",
+  "who": "Undergraduates full-time at a US college, with the second year done and a term left, aiming at an engineering PhD",
   "for": {
     "stage": [
       "community_college",
@@ -31,11 +31,18 @@
       "lang": "en",
       "url": "https://engineering.stanford.edu/SURF",
       "source": "Stanford Engineering"
+    },
+    {
+      "quote": "Two Letters of Recommendation: We strongly recommend receiving letters from professors or academic/research supervisors who know you well and who can specifically discuss your academic potential and research preparation for the program.",
+      "lang": "en",
+      "url": "https://engineering.stanford.edu/SURF",
+      "source": "Stanford Engineering"
     }
   ],
-  "gives": "US$6,000, travel, housing and meals",
+  "gives": "US$6,000 at the end, and travel, housing and meals",
   "needs": [
     "GPA 3.0, exceptions looked at",
+    "A statement of purpose, and two letters from professors or research supervisors",
     "Proof of CPT or OPT after you are admitted",
     "At a community college: only in your transfer year, with an offer from a four-year college"
   ],

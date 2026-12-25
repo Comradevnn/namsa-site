@@ -4,7 +4,7 @@
   "org": "Purdue University",
   "topic": "summer",
   "answer": "yes",
-  "who": "Undergraduates, full-time in a first bachelor's degree at any US college, one semester done and one left; engineering, science and technology",
+  "who": "Undergraduates, full-time in a first bachelor's degree at any US college, one semester done and one left. Any major, if the research interests you",
   "for": {
     "stage": [
       "university"
@@ -13,11 +13,6 @@
       "first",
       "second",
       "third"
-    ],
-    "field": [
-      "life",
-      "engineering",
-      "science"
     ]
   },
   "says": [
@@ -50,11 +45,30 @@
       "lang": "en",
       "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/prospectiveSURFApplicants",
       "source": "Purdue, money"
+    },
+    {
+      "quote": "We do not have any major requirements, and students from all academic backgrounds are encouraged to apply.",
+      "lang": "en",
+      "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/faq",
+      "source": "Purdue, FAQ"
+    },
+    {
+      "quote": "Non-Purdue applicants are required to request one letter of recommendation from a professor or professional who can speak to their academic abilities, experience, and potential for research.",
+      "lang": "en",
+      "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/prospectiveSURFApplicants",
+      "source": "Purdue"
+    },
+    {
+      "quote": "Participants must be at least 18 years old by the start of in-person research activities.",
+      "lang": "en",
+      "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/prospectiveSURFApplicants",
+      "source": "Purdue"
     }
   ],
   "gives": "US$6,500, and US$2,500 for housing, for 10 weeks",
   "needs": [
-    "GPA 2.8",
+    "GPA 2.8, and 18 years old when it starts",
+    "From another college: one letter from a professor or a professional",
     "If you study outside the US and need a J-1 visa: this summer's deadline was December 15",
     "Work permission through your own school (CPT or OPT)"
   ],

@@ -30,11 +30,17 @@
       "lang": "en",
       "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
       "source": "ISEP, fees"
+    },
+    {
+      "quote": "A dedicated ISEP coordinator at your home university reviews your application and helps you prepare to go abroad on-campus.",
+      "lang": "en",
+      "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
+      "source": "ISEP"
     }
   ],
   "gives": "A place abroad while you pay your own university's price",
   "needs": [
-    "A nomination from your study abroad office",
+    "Your university's own ISEP coordinator reviews your application first",
     "ISEP's own fees, US$100 and US$495, and flights, visa and insurance"
   ],
   "dates": [

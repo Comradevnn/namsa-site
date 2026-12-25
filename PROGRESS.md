@@ -91,7 +91,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M10.1 (10e7779, ac02758) The rules a reviewer found wrong or incomplete, each corrected from its official page and read again by a second reader. First the six that can cost a status, a deadline or a flight, then thirteen smaller ones
 - [x] M10.2 (e32c6a1) How it works for a student: titles that get an answer in the first lines, the rule itself on every card, a worry search that knows forms of a word, "Work" that starts with work in the US, the campus question without a state
 - [x] M10.2b (0e1cca1) Revnn's answers: NAMSA's address is secretariat@mynamsa.org everywhere, with fewer promises beside it; the Malaysians at UCLA; links to NAMSA's own map of student groups
-- [x] M10.3 (this commit) Fresh eyes: all twenty worry pages and the campus page held against the official pages by a session that did neither
+- [x] M10.3 (e6a404a) Fresh eyes: all twenty worry pages and the campus page held against the official pages by a session that did neither
+- [x] M10.4 (this commit) A second reader for the lines M10.3 had written: 33 points on 39 cards, 28 of them used. The ones that matter most: leaving and coming back on a new I-20 needs a valid visa; STEM OPT needs an employer in E-Verify; JPA wants proof of five applications, not one; an Emergency Certificate is only valid for a limited time; the ministry has a number for closed hours; four summers want letters of recommendation
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21

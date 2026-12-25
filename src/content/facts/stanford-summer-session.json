@@ -20,6 +20,12 @@
       "source": "Stanford"
     },
     {
+      "quote": "The following score minimums are a strict program requirement. Exam scores below the minimum will not satisfy the English language proficiency requirement.",
+      "lang": "en",
+      "url": "https://summer.stanford.edu/applying/international-students",
+      "source": "Stanford"
+    },
+    {
       "quote": "Students who have completed a year or more of full-time coursework at an institution where English is the primary language of instruction can qualify for an English language waiver.",
       "lang": "en",
       "url": "https://summer.stanford.edu/applying/international-students",
@@ -30,7 +36,7 @@
   "needs": [
     "Fees",
     "Your own school's yes in writing that the credit counts",
-    "An English test, unless you've done a year of full-time courses taught in English by the December before"
+    "An English test, at least IELTS 7.0 or TOEFL iBT 5 (100 if taken before January 21, 2026), unless you've done a year of full-time courses taught in English by the December before"
   ],
   "dates": [
     {

@@ -3,7 +3,7 @@
   "title": "KAUST research visits in Saudi Arabia",
   "org": "King Abdullah University of Science and Technology",
   "topic": "summer",
-  "answer": "yes",
+  "answer": "ask",
   "who": "Third and fourth years, Master's students and those just finished, in science and engineering",
   "for": {
     "stage": [
@@ -42,6 +42,18 @@
       "source": "KAUST"
     },
     {
+      "quote": "KAUST’s vibrant and diverse community includes more than 100 nationalities, offering interns a unique opportunity to work in a globally diverse environment.",
+      "lang": "en",
+      "url": "https://admissions.kaust.edu.sa/study/internships",
+      "source": "KAUST"
+    },
+    {
+      "quote": "For internship applications, 1 letter of recommendation from a Faculty member at your current institution is required.",
+      "lang": "en",
+      "url": "https://admissions.kaust.edu.sa/study/internships",
+      "source": "KAUST"
+    },
+    {
       "quote": "An English test score is not required if you earned a degree through in-person study at an accredited institution in the United States, Canada, the United Kingdom, Ireland, Australia, New Zealand.",
       "lang": "en",
       "url": "https://admissions.kaust.edu.sa/study/internships",
@@ -51,12 +63,14 @@
   "gives": "Housing, return flights and a monthly stipend, for 2 to 6 months",
   "needs": [
     "GPA 3.5",
-    "A project you pick yourself",
+    "A project you pick yourself, and a letter from a professor at your university",
+    "Its page rules no nationality out and names none: ask KAUST before you prepare papers",
     "An English test before you start: only a finished degree from the US or another English-speaking country on its list frees you"
   ],
   "rolling": true,
   "first": "Leaving the US for a summer needs a plan for the way back: see your international office before you book.",
   "ask": [
+    "KAUST admissions",
     "Your international office"
   ],
   "rank": 60,

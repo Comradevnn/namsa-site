@@ -44,9 +44,15 @@
       "lang": "en",
       "url": "https://www.kln.gov.my/web/usa_los-angeles/post/consular-notice-earthquake",
       "source": "Consulate General, Los Angeles"
+    },
+    {
+      "quote": "After Office Hours [Duty Officer] Phone No : +603 8887 4570",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/",
+      "source": "Malaysian Foreign Ministry"
     }
   ],
-  "gives": "+1 213 892 1238. A notice after an earthquake names the same number for emergencies; we found none for closed hours.",
+  "gives": "+1 213 892 1238, in an emergency too. When it's closed: the ministry's duty officer in Malaysia, +603 8887 4570.",
   "needs": [
     "An appointment before you visit"
   ],

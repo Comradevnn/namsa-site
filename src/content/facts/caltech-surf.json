@@ -4,7 +4,7 @@
   "org": "California Institute of Technology",
   "topic": "summer",
   "answer": "yes",
-  "who": "Undergraduates with two semesters done, not graduating; science and engineering",
+  "who": "Undergraduates with two semesters done by the time it starts, not graduating; science and engineering",
   "for": {
     "stage": [
       "malaysia",
@@ -23,6 +23,18 @@
     ]
   },
   "says": [
+    {
+      "quote": "Complete the second semester or third quarter at your college or university prior to the beginning of SURF",
+      "lang": "en",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
+      "source": "Caltech"
+    },
+    {
+      "quote": "Two recommendation letters are required, one of which must be from a faculty member.",
+      "lang": "en",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/application_information",
+      "source": "Caltech, application"
+    },
     {
       "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf/eligibility_requirements",
       "lang": "en",
@@ -51,6 +63,7 @@
   "gives": "US$8,354 for ten weeks",
   "needs": [
     "A Caltech mentor, found before you apply, who pays part of the award",
+    "A research proposal you write, your transcript, and two letters, at least one from a faculty member",
     "GPA 2.5",
     "A place on the Caltech campus: JPL takes US citizens and permanent residents only",
     "If you study in the US: CPT or OPT from your own school before you start. OPT can take months"

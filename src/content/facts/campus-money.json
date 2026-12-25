@@ -32,13 +32,19 @@
       "source": "University of Wisconsin-Madison"
     },
     {
+      "quote": "Grant, which is taxed at approximately 14% but does not require repayment.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "University of Wisconsin-Madison"
+    },
+    {
       "quote": "The Bursar’s office offers BadgerPay as a payment plan option for students to pay down their student account balance through smaller, scheduled payments.",
       "lang": "en",
       "url": "https://iss.wisc.edu/financial-hardship/",
       "source": "University of Wisconsin-Madison"
     }
   ],
-  "gives": "Such money can be a loan. Some government aid is only for US citizens and permanent residents.",
+  "gives": "Such money can be a loan, or a grant that is taxed (about 14% at Wisconsin). Some government aid is only for US citizens and permanent residents.",
   "first": "Ask before the bill is late.",
   "ask": [
     "The dean of students",

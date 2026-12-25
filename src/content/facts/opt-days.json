@@ -36,9 +36,15 @@
       "lang": "en",
       "url": "https://internationaloffice.berkeley.edu/students/employment/stemopt",
       "source": "UC Berkeley, STEM OPT"
+    },
+    {
+      "quote": "You must be employed for at least 20 hours per week (or have a future job offer) directly related to your STEM field of study from an employer who is registered in the USCIS E-Verify Program.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/stemopt",
+      "source": "UC Berkeley, STEM OPT"
     }
   ],
-  "gives": "In all, not in a row. A job that nobody reported counts as a day without one. On STEM OPT, Berkeley writes, unpaid work and working for yourself aren't allowed.",
+  "gives": "In all, not in a row. A job that nobody reported counts as a day without one. On STEM OPT the employer must also be in the government's E-Verify program, Berkeley writes, and unpaid work and working for yourself aren't allowed.",
   "first": "Ask your international office how many days your record shows.",
   "ask": [
     "Your international office"

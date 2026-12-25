@@ -30,9 +30,15 @@
       "lang": "en",
       "url": "https://www.ice.gov/sevis/travel",
       "source": "ICE, travel questions"
+    },
+    {
+      "quote": "You should be aware that the CBP inspecting officer will determine whether or not to admit you to the United States with the new Form I-20.",
+      "lang": "en",
+      "url": "https://www.ice.gov/sevis/travel",
+      "source": "ICE, travel questions"
     }
   ],
-  "gives": "If the record is wrong, the school can ask for a correction and note that on your I-20. If it can't be corrected, coming back takes a new I-20 and a new SEVIS fee, and your time towards OPT starts again.",
+  "gives": "If the record is wrong, the school can ask for a correction and note that on your I-20. If it can't be corrected, coming back takes a new I-20 and a new SEVIS fee, your time towards OPT starts again, and the officer at the border can still say no.",
   "first": "See your international office before any trip.",
   "ask": [
     "Your international office"

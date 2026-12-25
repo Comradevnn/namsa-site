@@ -167,9 +167,9 @@ const students: Student[] = [
     who: "Balqis, first year in history, MARA pays, wants a summer",
     taps: { after: "summer", stage: "university", year: "first", field: "other", sponsor: "mara", state: "FL" },
     ask: "mara",
-    coming: ["stanford-summer-session"],
+    coming: ["purdue-surf", "stanford-summer-session"], // Purdue: "We do not have any major requirements"
     has: ["mysip", "ucla-summer-sessions"],
-    not: ["purdue-surf", "cshl-urp"],
+    not: ["cshl-urp"],
   },
   {
     who: "Ethan, just graduated, still hopes for a term abroad, and we know of none",
