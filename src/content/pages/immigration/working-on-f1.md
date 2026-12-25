@@ -4,12 +4,18 @@ title: "Working on F-1"
 description: "On-campus jobs, Curricular Practical Training (CPT), Optional Practical Training (OPT) and STEM OPT: what each is, who authorizes it, and what's changing."
 order: 3
 lastVerified: 2026-12-21
+updated: 2026-12-25
 reviewEveryDays: 90
 sources:
   - { label: "8 CFR 214.2(f): F-1 employment and practical training", url: "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2" }
   - { label: "USCIS: Optional Practical Training (OPT) for F-1 students", url: "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" }
   - { label: "Study in the States: STEM OPT Hub", url: "https://studyinthestates.dhs.gov/stem-opt-hub" }
   - { label: "Presidents' Alliance: CPT litigation", url: "https://www.presidentsalliance.org/cpt-litigation/" }
+  - { label: "Iowa State: CPT update of Dec 10, 2026", url: "https://isso.dso.iastate.edu/resources/cptpolicy" }
+  - { label: "Ohio State: immigration updates", url: "https://oia.osu.edu/international-students/immigration-information/immigration-updates" }
+  - { label: "UC Berkeley: CPT", url: "https://internationaloffice.berkeley.edu/node/27" }
+  - { label: "UCLA: OPT workshop (30 days from the I-20)", url: "https://internationalcenter.ucla.edu/OPT__Workshop" }
+  - { label: "UCLA: CPT workshop", url: "https://internationalcenter.ucla.edu/cptworkshop" }
   - { label: "Federal Register: proposed OPT fees (Oct 8, 2026)", url: "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees" }
   - { label: "Study in the States: CPT", url: "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/curricular-practical-training-cpt" }
   - { label: "Study in the States: F-1 OPT", url: "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/f-1-optional-practical-training-opt" }
@@ -37,10 +43,10 @@ Campus jobs (library, dining, research assistant paid by your school) don't need
 - A year or more of full-time CPT makes you ineligible for OPT.
 
 > [!CAUTION]
-> **CPT policy has been in flux.** As of Dec 21, 2026, we couldn't confirm the current federal guidance on when schools may approve CPT at an official source, and schools may be handling it differently. Ask your DSO what your school is doing now before you accept an offer that depends on CPT. The [tracker](/resources/immigration/) lists each policy change once it's confirmed at an official source.
+> **CPT policy has been in flux.** In August 2026 the government told schools to approve CPT only where the degree requires the training. As of Dec 25, 2026, Iowa State, Ohio State, UC Berkeley and UCLA say on their pages that a federal court has paused this guidance, that they handle CPT requests again, and that the case isn't over. We haven't read the order itself, and your school may handle it differently. Ask your DSO what your school is doing now before you accept an offer that depends on CPT. The [tracker](/resources/immigration/) lists each policy change once it's confirmed at an official source.
 
 ## OPT
-- Your DSO recommends you in SEVIS, then you file Form I-765 with USCIS within the window they give you. Post-completion OPT can be filed up to 90 days before your program end date and up to 60 days after.
+- Your DSO recommends you in SEVIS, then you file Form I-765 with USCIS within the window they give you. Post-completion OPT can be filed up to 90 days before your program end date and up to 60 days after. It also has to reach USCIS within 30 days of the date on your new OPT I-20, or it is denied.
 - You can't start work until USCIS approves it, you have your EAD card, and the start date has arrived.
 - You may be without a job for 90 days in all, or 150 with STEM OPT ([how the days count](/resources/worries/no-job-on-opt/)). Report your employer as your school instructs (often through the SEVP Portal).
 
