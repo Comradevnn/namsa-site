@@ -1,0 +1,28 @@
+{
+  "slug": "call-911",
+  "title": "911: police and ambulance",
+  "org": "Cornell University",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Anyone in danger, or who sees somebody in danger",
+  "says": [
+    {
+      "quote": "Call 911 if you need immediate assistance, and a dispatcher will connect you with the police and/or an ambulance.",
+      "lang": "en",
+      "url": "https://health.cornell.edu/resources/especially-for/international-students",
+      "source": "Cornell University"
+    },
+    {
+      "quote": "In life-threatening situations, call 911 or go to the nearest emergency room.",
+      "lang": "en",
+      "url": "https://www.nimh.nih.gov/health/find-help",
+      "source": "National Institute of Mental Health"
+    }
+  ],
+  "gives": "Say where you are first, then what happened. The police may come as well as the ambulance",
+  "ask": [
+    "911"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

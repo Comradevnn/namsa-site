@@ -1,0 +1,34 @@
+{
+  "slug": "call-988",
+  "title": "988: what happens when you call or text",
+  "org": "988 Lifeline",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Anyone in the US, for yourself or for a friend",
+  "says": [
+    {
+      "quote": "Using the 988 Lifeline is free. When you call, text, or chat the 988 Lifeline, your conversation is confidential.",
+      "lang": "en",
+      "url": "https://988lifeline.org/get-help/what-to-expect/",
+      "source": "988 Lifeline"
+    },
+    {
+      "quote": "Your skilled counselor will ask you if you are safe.",
+      "lang": "en",
+      "url": "https://988lifeline.org/get-help/what-to-expect/",
+      "source": "988 Lifeline"
+    },
+    {
+      "quote": "After they ask about your safety, your counselor will listen to you, understand how your problem is affecting you, provide support, and share any resources that may be helpful.",
+      "lang": "en",
+      "url": "https://988lifeline.org/get-help/what-to-expect/",
+      "source": "988 Lifeline"
+    }
+  ],
+  "gives": "First a short menu and some music, then a person who listens. In English or Spanish",
+  "ask": [
+    "988"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

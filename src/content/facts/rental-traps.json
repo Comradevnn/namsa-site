@@ -1,0 +1,29 @@
+{
+  "slug": "rental-traps",
+  "title": "A room that may not exist",
+  "org": "University of Illinois Chicago",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Anyone who rents from far away",
+  "says": [
+    {
+      "quote": "Scammers often pretend to be the owner of a property. They steal images from legitimate advertisements and post fake ads.",
+      "lang": "en",
+      "url": "https://life.uic.edu/news-stories/living-off-campus-your-rights-as-a-tenant",
+      "source": "University of Illinois Chicago"
+    },
+    {
+      "quote": "When possible, visit the property before renting and watch out for red flags like unusual payment requests.",
+      "lang": "en",
+      "url": "https://life.uic.edu/news-stories/living-off-campus-your-rights-as-a-tenant",
+      "source": "University of Illinois Chicago"
+    }
+  ],
+  "gives": "Warning signs: no visit, money before a lease, a price too good to be true",
+  "ask": [
+    "The off-campus housing office",
+    "NAMSA, or a senior in that town, who can look at it for you"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

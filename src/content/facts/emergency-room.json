@@ -1,0 +1,28 @@
+{
+  "slug": "emergency-room",
+  "title": "An emergency room has to see you, insured or not",
+  "org": "Centers for Medicare & Medicaid Services",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Everyone in the US",
+  "says": [
+    {
+      "quote": "The hospital must offer you this screening exam, even if you don't have insurance.",
+      "lang": "en",
+      "url": "https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights",
+      "source": "CMS"
+    },
+    {
+      "quote": "This law helps prevent any hospital emergency department that receives Medicare funds (which includes most U.S. hospitals) from refusing to treat patients.",
+      "lang": "en",
+      "url": "https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights",
+      "source": "CMS"
+    }
+  ],
+  "gives": "It must look at you and treat an emergency. It can still send a bill afterwards",
+  "ask": [
+    "The hospital's billing office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "insurance-words",
+  "title": "Four words on your insurance card",
+  "org": "HealthCare.gov",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Everyone with a US health plan",
+  "says": [
+    {
+      "quote": "The amount you pay for covered health care services before your insurance plan starts to pay.",
+      "lang": "en",
+      "url": "https://www.healthcare.gov/glossary/deductible/",
+      "source": "HealthCare.gov, deductible"
+    },
+    {
+      "quote": "A fixed amount ($20, for example) you pay for a covered health care service after you've paid your deductible.",
+      "lang": "en",
+      "url": "https://www.healthcare.gov/glossary/co-payment/",
+      "source": "HealthCare.gov, copayment"
+    },
+    {
+      "quote": "The most you have to pay for covered services in a plan year.",
+      "lang": "en",
+      "url": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/",
+      "source": "HealthCare.gov, out-of-pocket maximum"
+    },
+    {
+      "quote": "The facilities, providers and suppliers your health insurer or plan has contracted with to provide health care services.",
+      "lang": "en",
+      "url": "https://www.healthcare.gov/glossary/network/",
+      "source": "HealthCare.gov, network"
+    }
+  ],
+  "gives": "Before any visit ask: \"Is this doctor in my network, and what will I pay?\"",
+  "ask": [
+    "The number on your insurance card",
+    "Your campus's insurance office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

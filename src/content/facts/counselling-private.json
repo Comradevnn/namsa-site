@@ -1,0 +1,41 @@
+{
+  "slug": "counselling-private",
+  "title": "Counselling: who hears of it, and what it costs",
+  "org": "Three universities' centres",
+  "topic": "worry",
+  "answer": "ask",
+  "who": "Students there. Ask your own centre the same two questions",
+  "says": [
+    {
+      "quote": "In the United States, your counseling information is confidential and will not be disclosed to anyone outside the Counseling Center's professional staff without your written permission.",
+      "lang": "en",
+      "url": "https://www.usf.edu/student-affairs/counseling-center/what-we-do/international-student-confidentiality.aspx",
+      "source": "University of South Florida"
+    },
+    {
+      "quote": "This means that your counselor cannot provide any information about you or what you discuss with your counselor to any campus department, INTO USF staff, your home government, the U.S. government, your friends, or your parents without your written consent.",
+      "lang": "en",
+      "url": "https://www.usf.edu/student-affairs/counseling-center/what-we-do/international-student-confidentiality.aspx",
+      "source": "University of South Florida"
+    },
+    {
+      "quote": "Services are free to all students and all conversations are confidential. The Counseling Center does not release information about a student without that student's written permission, except in the case of imminent danger to self or others, child/dependent abuse, court order, or where otherwise required by law.",
+      "lang": "en",
+      "url": "https://www.wm.edu/offices/wellness/counselingcenter/resources/selfhelpmaterials/internationalstudents/",
+      "source": "William & Mary"
+    },
+    {
+      "quote": "For students who are covered through the UM student health insurance plan, psychiatry appointments with a Counseling Center psychiatrist DO appear on the insurance’s Explanation of Benefits (EOB) claim detail. Counseling appointments do not appear on any EOBs.",
+      "lang": "en",
+      "url": "https://counseling.studentaffairs.miami.edu/appointments/confidentiality/confidentiality-faq/index.html",
+      "source": "University of Miami"
+    }
+  ],
+  "gives": "Not your parents, not your sponsor, not the government, unless you agree in writing or a life is in danger. A psychiatrist's bill can show up on your insurance's statement",
+  "first": "Ask: \"Who hears that I was here? What does it cost?\"",
+  "ask": [
+    "Your campus's counselling centre"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

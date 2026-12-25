@@ -1,0 +1,28 @@
+{
+  "slug": "hurt-help",
+  "title": "Two national lines for violence",
+  "org": "Office for Victims of Crime",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Anyone in the US, whoever did it",
+  "says": [
+    {
+      "quote": "National Sexual Assault Hotline Call: 800-656-HOPE (800-656-4673)",
+      "lang": "en",
+      "url": "https://ovc.ojp.gov/help-for-victims/toll-free-and-online-hotlines",
+      "source": "Office for Victims of Crime"
+    },
+    {
+      "quote": "National Domestic Violence Hotline Call: 800-799-7233",
+      "lang": "en",
+      "url": "https://ovc.ojp.gov/help-for-victims/toll-free-and-online-hotlines",
+      "source": "Office for Victims of Crime"
+    }
+  ],
+  "gives": "Sexual assault: 800-656-4673. A partner who hurts or controls you: 800-799-7233, or text START to 88788",
+  "ask": [
+    "Your campus's confidential advocate"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "hospital-bill",
+  "title": "A hospital bill you can't pay: ask for financial assistance",
+  "org": "Centers for Medicare & Medicaid Services",
+  "topic": "worry",
+  "answer": "ask",
+  "who": "Patients who can't afford the bill. Each hospital sets who may have it",
+  "says": [
+    {
+      "quote": "Nonprofit hospitals must give financial assistance to eligible patients who can’t afford to pay.",
+      "lang": "en",
+      "url": "https://www.cms.gov/medical-bill-rights/help/guides/financial-assistance",
+      "source": "CMS"
+    },
+    {
+      "quote": "By law, the policy must be provided free of charge and must tell you how to apply for help.",
+      "lang": "en",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/is-there-financial-help-for-my-medical-bills-en-2124/",
+      "source": "Consumer Financial Protection Bureau"
+    }
+  ],
+  "gives": "A smaller bill or none. Free help: 1-800-985-3059, in over 350 languages",
+  "first": "Ask before you pay.",
+  "ask": [
+    "The hospital's billing office",
+    "Your campus's insurance office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

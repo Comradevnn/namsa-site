@@ -1,0 +1,42 @@
+{
+  "slug": "fake-officials",
+  "title": "No office calls you for money",
+  "org": "Federal Trade Commission",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Everyone, and students from abroad above all",
+  "says": [
+    {
+      "quote": "Government agencies will never call, email, text, or message you on social media to ask for money or personal information.",
+      "lang": "en",
+      "url": "https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam",
+      "source": "Federal Trade Commission"
+    },
+    {
+      "quote": "In addition, we will never ask you to pay fees to a person on the phone or by email.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/common-scams",
+      "source": "USCIS"
+    },
+    {
+      "quote": "An international student receives a phone call, message, or video call from someone claiming to be a police officer or government official from the student’s home country.",
+      "lang": "en",
+      "url": "https://studentlegal.osu.edu/international-students/scams",
+      "source": "Ohio State University"
+    },
+    {
+      "quote": "The Consulate General of Malaysia in New York, United States, says scammers have misused a former Immigration Section number, warning that the Consulate does not call to request payments or personal financial details.",
+      "lang": "en",
+      "url": "https://www.therakyatpost.com/news/malaysia/2026/08/24/former-malaysian-consulate-number-used-in-scam-calls-caller-id-may-be-falsified/",
+      "source": "Consulate in New York, in The Rakyat Post"
+    }
+  ],
+  "gives": "The number on your screen can be faked, and the caller may know your name, your school and your passport number",
+  "first": "Hang up. Call the office yourself, at a number from its own website.",
+  "ask": [
+    "Your international office",
+    "The campus police"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

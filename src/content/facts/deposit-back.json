@@ -1,0 +1,34 @@
+{
+  "slug": "deposit-back",
+  "title": "Your deposit: what a landlord may keep",
+  "org": "Penn State",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Renters in Pennsylvania. Other states have rules of their own",
+  "says": [
+    {
+      "quote": "The landlord can only keep your security deposit for unpaid rent and actual damages.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/support-safety/off-campus-student",
+      "source": "Penn State"
+    },
+    {
+      "quote": "The landlord then has thirty days to provide you with an itemized list of any damages for which they are withholding money, and any balance due to you from your security deposit.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/support-safety/off-campus-student",
+      "source": "Penn State"
+    },
+    {
+      "quote": "Find help from your state agency that addresses tenant rights.",
+      "lang": "en",
+      "url": "https://www.usa.gov/tenant-rights",
+      "source": "USAGov"
+    }
+  ],
+  "gives": "In writing: your new address, and a list of what you disagree with",
+  "ask": [
+    "Your campus's student legal service"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

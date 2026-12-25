@@ -46,7 +46,8 @@ for (const { slug, danger } of worries) {
     const plain = await page.locator(".doc-flow > ol > li, .doc-flow > ul > li").evaluateAll((all) =>
       all.flatMap((li) => {
         const copy = li.cloneNode(true) as HTMLElement;
-        copy.querySelectorAll("a[href^='tel:']").forEach((a) => a.remove());
+        // A quote stays as its page has it; the line above it has the number to tap.
+        copy.querySelectorAll("a[href^='tel:'], .quotes").forEach((a) => a.remove());
         return copy.textContent!.match(/\+1 \d{3} \d{3} \d{4}|\d{3}-\d{3}-\d{4}/g) ?? [];
       }),
     );

@@ -27,7 +27,7 @@ verify: []
 Your school's international student office (its staff are your DSOs, Designated School Officials) keeps your SEVIS record and is the authority on your case. Email from your school account, keep copies of their answers, and bring your passport, I-20 and I-94 to appointments.
 
 ## If something is worrying you
-Below full-time, a failed class, no money for next term, a job that pays cash, officers at the door: [each worry has its own page](/resources/worries/), with what to do right now, whom to ask and what the rule says.
+Below full-time, no money for next term, a hospital bill, a landlord, a parent ill at home, being alone: [each worry has its own page](/resources/worries/), with what to do right now, whom to ask and what the rule says.
 
 ## If something urgent happens
 If you get a notice that your **SEVIS record was terminated** or your **visa was revoked**, are **contacted by immigration officers**, or are **detained**:
@@ -39,7 +39,7 @@ If you get a notice that your **SEVIS record was terminated** or your **visa was
 3. **Tell the Malaysian Embassy or your consulate.** If you're arrested or detained, Malaysia's Embassy asks that you request the authorities to inform it.
 
 > [!CAUTION]
-> **Watch for scams.** Calls or messages claiming to be from immigration agencies and demanding payment, gift cards or personal details are a common scam aimed at international students. Hang up, and check with your DSO.
+> **Watch for scams.** Calls or messages claiming to be from immigration agencies and demanding payment, gift cards or personal details are a common scam aimed at international students. Hang up, and check with your DSO. Already paid? [What to do in the first hour](/resources/worries/scam/).
 
 ## Malaysian government support
 - **Embassy of Malaysia, Washington DC** and the **Consulates General in Los Angeles and New York** help Malaysians with consular matters: lost or expiring passports (including emergency travel documents), emergencies, and arrests. Each covers particular states; see the [Embassy's site](https://www.kln.gov.my/web/usa_washington/home) for which office serves you.
@@ -50,4 +50,4 @@ If you get a notice that your **SEVIS record was terminated** or your **visa was
 NAMSA's Welfare & Advocacy team can help you find the right office and won't leave you to figure it out alone. Email namsaofficial@gmail.com. <!-- PLACEHOLDER: welfare-contact --> NAMSA can't give legal advice, but we can help you get to people who can.
 
 ## Looking after yourself
-Status worries are stressful. Many campuses have a counseling center for students; ask yours what it costs. If you're in crisis in the US, call or text **988** (the Suicide & Crisis Lifeline), any time.
+Status worries are stressful. What counselling is, what it costs and who hears of it: [I can't tell anybody](/resources/worries/low/). A friend in danger, or you: [where to call now](/resources/worries/crisis/). If you're in crisis in the US, call or text **988** (the Suicide & Crisis Lifeline), any time.

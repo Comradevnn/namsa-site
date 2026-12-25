@@ -24,7 +24,7 @@ You can ask for more time, **as long as you ask before that date.** Once it has 
 
 - Ask your academic adviser for a short letter: why you need longer, and the new date.
 - Match your reason to the rule below. A change of major, a research problem or an illness counts. Time lost to probation or a suspension doesn't.
-- Have your proof of money ready for the extra time. Many offices ask for it.
+- Have your proof of money ready for the extra time. An office may ask for it.
 - If a sponsor pays, ask for its extension at the same time. It's a separate request.
 
 **Has the date already passed?** Go to the office today. There is a way back into status, with a limit of five months.

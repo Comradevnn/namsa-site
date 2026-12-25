@@ -42,4 +42,4 @@ Your status hangs on staying enrolled full-time, not on one grade. **But bad gra
 ## What we don't know
 
 - The grade your own agreement asks for. It's written there.
-- What MARA does after bad grades abroad. We found no page that says. Khazanah writes that scholars must satisfy all coursework and examinations, not what happens if they don't.
+- What MARA does after bad grades abroad. We found no page that says. [Khazanah](https://www.yayasankhazanah.com.my/apply-now) writes that scholars must satisfy all coursework and examinations, not what happens if they don't.

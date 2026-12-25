@@ -80,8 +80,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 ### M9: "Something is worrying me" (third round, from 2026-12-25)
 - [x] M9.1 Which worries: 48 collected from the public pages of 68 organisations (international offices, counselling centres, sponsors, the Embassy, student groups, surveys, news), weighed by what hangs on them, and 20 chosen
 - [x] M9.2 Answers, first half: eleven pages on school, status, sponsor, money and work under `/resources/worries/`, with 23 new facts in the shared list
-- [ ] M9.3 Answers, second half: health, safety, home and heart
-- [ ] M9.4 The second door on the counsellor: tap or find a worry, messages ready to copy, a quick way to leave the page
+- [x] M9.3 Answers, second half: nine pages on health, safety, home, family and friends, with 20 new facts
+- [ ] M9.4 The second door on the counsellor: tap or find a worry, messages ready to copy, a quick way to leave the page (claimed 2026-12-25)
 - [ ] M9.5 Twenty students with a worry, as tests, and a second reading of every rule
 - [ ] M9.6 A cheaper crawler: compare, build, and let somebody else try to break it
 
@@ -193,6 +193,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-25: **JPA's notice about two semesters below 3.00 is for scholars in Malaysia.** For scholars abroad its handbook of 2022 says: a warning, then the end after two misses in a row. Only the second is on the site.
 - 2026-12-25: **60 days after graduating, not 30.** Some school pages still give 30, from the rule a court vacated on November 16, 2026; ICE's page says 60. The guide says so and links it.
 - 2026-12-25: **Phone numbers in lists can be tapped too,** and 911, 988 and 211 in bold: somebody on a phone at night shouldn't have to copy a number.
+- 2026-12-25: **Where somebody may be in danger, the numbers come first:** 911 and 988 stand above the title on the pages about a crisis, feeling low, being ill and being hurt, and at the end of all others. The hotlines for assault and partner violence are quoted from the US Office for Victims of Crime, because RAINN's own site refuses our reader.
+- 2026-12-25: **Counselling: "ask your own centre".** Three universities' centres say who hears of a visit (nobody without the student's written consent, home government included, except when a life is in danger) and one says a psychiatrist's visit shows on the insurance statement. The old line that campus counselling "is free" had no source and is gone.
+- 2026-12-25: **State rules are named as such:** the door rules are Washington State's, the deposit rules Pennsylvania's, each said to be an example.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

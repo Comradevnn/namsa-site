@@ -1,0 +1,24 @@
+{
+  "slug": "break-housing",
+  "title": "Halls close in the break: ask about staying",
+  "org": "Smith College",
+  "topic": "worry",
+  "answer": "ask",
+  "who": "Students who can't go home in December. Each college decides",
+  "says": [
+    {
+      "quote": "winter break housing will only be available to international students and other students with special exemptions",
+      "lang": "en",
+      "url": "https://www.smith.edu/your-campus/offices-services/international-students-scholars/current-students/break-information",
+      "source": "Smith College"
+    }
+  ],
+  "gives": "Some colleges keep rooms open for international students",
+  "first": "Ask in October: there is often a form with a date.",
+  "ask": [
+    "The housing office",
+    "Your international office"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

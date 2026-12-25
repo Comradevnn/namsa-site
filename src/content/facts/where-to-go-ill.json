@@ -1,0 +1,35 @@
+{
+  "slug": "where-to-go-ill",
+  "title": "Ill: the campus clinic first, the emergency room for real danger",
+  "org": "Cornell University",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Students with a campus clinic",
+  "says": [
+    {
+      "quote": "The cost of health care tends to rise with the level of care provided – with “Primary Care” being the least expensive, and “Emergency Care” and “Hospitalization” being the most expensive",
+      "lang": "en",
+      "url": "https://health.cornell.edu/resources/especially-for/international-students",
+      "source": "Cornell University"
+    },
+    {
+      "quote": "The fee charged for an ambulance may be several hundred dollars, and will be covered by health insurance only for a serious health problem.",
+      "lang": "en",
+      "url": "https://health.cornell.edu/resources/especially-for/international-students",
+      "source": "Cornell University"
+    },
+    {
+      "quote": "In the event of a life-threatening emergency, you should call 911 or go directly to the nearest emergency room.",
+      "lang": "en",
+      "url": "https://international.arizona.edu/international-students/success-guide/healthcare",
+      "source": "University of Arizona"
+    }
+  ],
+  "gives": "From cheap to dear: campus clinic, urgent care, emergency room, hospital",
+  "ask": [
+    "Your campus clinic",
+    "The number on your insurance card"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

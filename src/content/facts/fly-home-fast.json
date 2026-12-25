@@ -1,0 +1,47 @@
+{
+  "slug": "fly-home-fast",
+  "title": "Flying home in the middle of a term",
+  "org": "Wisconsin and Texas",
+  "topic": "worry",
+  "answer": "ask",
+  "who": "Students who must go home at once. Ask what your own school does",
+  "says": [
+    {
+      "quote": "A family crisis requiring your unexpected round-trip airfare home",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "University of Wisconsin-Madison"
+    },
+    {
+      "quote": "We can notify faculty of a student's absence and provide referrals to campus and community resources.",
+      "lang": "en",
+      "url": "https://deanofstudents.utexas.edu/sos/how-we-can-help.php",
+      "source": "University of Texas at Austin"
+    },
+    {
+      "quote": "The travel signature is needed to reenter the U.S., not for leaving the country.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/about/emergency",
+      "source": "University of Texas at Austin"
+    },
+    {
+      "quote": "You must have a valid travel signature on your I-20/DS-2019 before you can re-enter the U.S.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/students/current-students/travel/",
+      "source": "University of Wisconsin-Madison"
+    },
+    {
+      "quote": "If you have an expired visa, you will need a new visa to return to the U.S.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/students/current-students/leave-of-absence/",
+      "source": "University of Wisconsin-Madison"
+    }
+  ],
+  "gives": "Some schools help with the ticket, and tell your professors for you",
+  "ask": [
+    "Your international office",
+    "The dean of students"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

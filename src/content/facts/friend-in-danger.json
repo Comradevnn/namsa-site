@@ -1,0 +1,35 @@
+{
+  "slug": "friend-in-danger",
+  "title": "Scared for a friend: don't keep it a secret",
+  "org": "988 Lifeline",
+  "topic": "worry",
+  "answer": "yes",
+  "who": "Friends, roommates, seniors",
+  "says": [
+    {
+      "quote": "Never keep it a secret if a friend tells you about a plan to hurt themselves.",
+      "lang": "en",
+      "url": "https://988lifeline.org/help-someone-else/",
+      "source": "988 Lifeline"
+    },
+    {
+      "quote": "Be direct. Talk openly and matter-of-factly about suicide.",
+      "lang": "en",
+      "url": "https://988lifeline.org/help-someone-else/",
+      "source": "988 Lifeline"
+    },
+    {
+      "quote": "Take action. Remove means, like weapons or pills.",
+      "lang": "en",
+      "url": "https://988lifeline.org/help-someone-else/",
+      "source": "988 Lifeline"
+    }
+  ],
+  "gives": "You can call 988 about somebody else",
+  "ask": [
+    "988",
+    "Your campus's counselling centre"
+  ],
+  "readOn": "2026-12-25",
+  "status": "published"
+}

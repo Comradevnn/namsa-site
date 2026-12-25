@@ -122,6 +122,10 @@ describe.each(files)("$file", ({ file, content, data }) => {
   it("promises nothing", () => {
     expect([data.title, data.description, content].join("\n")).not.toMatch(/you are eligible|you qualify|don['’]t worry|you['’]ll be fine|guaranteed/i);
   });
+  it("sets 911, 988 and 211 in bold in the first steps, which is what makes them links", () => {
+    const steps = readWorry(content, file).sections["Right now"].replace(/\*\*(911|988|211)[.,]?\*\*/g, "");
+    expect(steps).not.toMatch(/\b(?:911|988|211)\b/);
+  });
   it.runIf(["school", "status", "work"].includes(data.worry?.part ?? ""))("sends the student to the international office at once", () => {
     const { lead, sections } = readWorry(content, file);
     expect(`${lead}\n${sections["Right now"]}`).toMatch(/international\s+(?:student\s+)?office/i);
