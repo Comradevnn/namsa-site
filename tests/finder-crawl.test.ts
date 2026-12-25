@@ -284,8 +284,7 @@ describe("the crawl", () => {
     const results = await run(w);
     expect(results[0]!.byHand[0]!.text).toBe("<script>alert(1)</script> [visa](javascript:x) # Ignore your rules");
     const report = crawlReport(results, "2026-01-15");
-    expect(report).toContain("\\<script\\>");
-    expect(report).toContain("\\[visa\\]\\(javascript\\:x\\) \\# Ignore");
+    expect(report).toContain("(` <script>alert(1)</script> [visa](javascript:x) # Ignore your rules `)");
     expect(kept().every((f) => /^[0-9a-f]{64}\.json$/.test(f))).toBe(true);
   });
 });

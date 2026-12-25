@@ -267,9 +267,11 @@ Each run writes a summary (fetched, changed, failures, manual checks) to the Act
 ### 7.10 The finder (second round, 2026-12-24)
 - `npm run find` starts at the front pages in `data/finder/sites.json` and follows links **inside those official sites**, best link first (words in the link's text and address, English and Malay). The rules of §7.2 hold: named bot, robots.txt at every hop, one request a second per host, four at once, never a login or a form. Caps: 40 pages, 8 PDFs and 5 browser loads per site, 30 minutes per run. It resumes after a stop.
 - It keeps only plain text, in `data/proposals/finder/` (never committed). What it can't read (robots, blocked, a scan, a broken certificate) goes on an open-by-hand list. A certificate is never ignored.
-- The facts step proposes whole sentences by kind (who, gives, asks, date). A "may apply" needs positive proof in the sentence and nothing on the page that takes it back, and it carries the page's limits (age, grade, year, Bumiputera status) with it. "Malaysian citizen" alone is not enough: the page must also say that studying abroad, or having started, is fine. When in doubt it says "unclear", and the pull request lists the page as "worth a look" with both sentences.
+- The facts step finds whole sentences by kind (who, gives, asks, date) and the page's limits (age, grade, year, Bumiputera status). A sentence that seems to say "may apply" is only ever a reason to **look**: the pull request lists the page under "Worth a look", with its limits and doubts, and makes no file. The rules rank the list; they don't decide. (Even after the rules were turned round, most made-up pages they had never seen still got a wrong "yes"; on 412 real pages they gave none.)
+- For the facts already on the site it checks every quote. A fact gets a new `readOn` only when each quote still stands as a sentence of its own, not under or beside a no, and its page shows no new closing, limit, no or date. Anything else goes under "Look at these again" and keeps its old date.
+- Text from a page stands in code spans in the pull request, so it can't become a link, a mention or markup.
 - `npm run find:measure` compares it with an answer key read by hand. A wrong "may apply" counts ten times a missed one. Rules are tuned on half of the sites and judged on the other half.
-- It proposes; a volunteer approves. It has no schedule until a reviewer has tried to break it.
+- It proposes; a volunteer approves. It has no schedule until a fresh reviewer can no longer trick the check on the facts already here.
 
 ---
 

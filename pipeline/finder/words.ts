@@ -135,6 +135,8 @@ export const PROGRAMME_OFF = [
   re(String.raw`\b(?:no|tiada)\s+(?:new\s+|further\s+)?(?:intakes?|applications?|awards?|pengambilan|tawaran|permohonan)\b[^.;:]{0,60}\b(?:this\s+year|20\d\d|until|further|notice|tahun\s+ini|sehingga)\b`),
   // The last round has been: "no longer accepting new applicants", "the final cohort", "pengambilan terakhir".
   /\b(?:no\s+longer|not\s+(?:currently\s+|now\s+)?|stopped)\s*(?:accepting|taking|considering|inviting|receiving|recruiting|admitting)\b[^.;:]{0,30}\b(?:applica\w+|nominations?|candidates?|entries|students?|scholars?|members?)\b|\b(?:final|last)\s+(?:ever\s+)?(?:cohort|intake|batch|round|call|group\s+of)\b|\b(?:pengambilan|kohort|tawaran|kumpulan|ambilan|sesi)\s+(?:yang\s+)?terakhir\b|\btidak\s+(?:lagi\s+)?menerima\s+(?:sebarang\s+)?(?:permohonan|pemohon)\b/i,
+  // Full, frozen, kept as a record, or put off to another year.
+  /\b(?:places?|spots?|seats?|positions?|slots?|tempat)\b[^.;:]{0,60}\b(?:filled|full|taken|penuh)\b|\b(?:frozen|dibekukan|wound\s+up)\b|\b(?:archived?|kept\s+for\s+(?:our\s+|the\s+)?records?)\b|\bwill\s+not\s+(?:host|run|hold|offer|be\s+hosting)\b|\b(?:taking|having)\s+a\s+(?:year|break)\b|\b(?:funded|offered|open|available|resumes?|returns?|again|back)\s+(?:from|in)\s+20\d\d\b|\btaking\s+(?:nobody|no\s+one)\b/i,
   /\buntil\s+further\s+notice\b|\bsehingga\s+(?:diberitahu|dimaklumkan)\b|\bsehingga\s+(?:satu\s+)?(?:notis|makluman)\b/i,
 ];
 /** What may happen to one student who breaks the rules is not the programme ending. ("may" in small letters: May is a month.) */
@@ -176,30 +178,13 @@ export const STUDY_AWAY = [
   // The US by name: "a degree in the UK, US or Australia", "American universities", "belajar di Amerika Syarikat".
   re(String.raw`\b${STUDY}\b[^.;:]{0,60}\b(?:in|at|to|for|di|ke|,|or|and|atau|dan)\s+${THE_US}|\b(?:american|u\.?\s?s\.?)\s+(?:universit(?:y|ies)|colleges?|institutions?)\b`),
 ];
-/** The US is named, as a country. */
-export const NAMES_US = re(String.raw`\b(?:in|at|to|for|of|the|or|and|ke|di|atau|dan|bagi|untuk|kecuali|excluding|except|,)\s+${THE_US}|\b(?:american|u\.?\s?s\.?)\s+(?:universit(?:y|ies)|colleges?|institutions?|degrees?)\b|\b(?:united\s+states|amerika(?:\s+syarikat)?)\b|^usa?\b`);
 /** A no or a doubt about it: "not covered", "subject to current policy", "tertakluk kepada dasar semasa". */
 export const DOUBTS = /\b(?:not|no|never|cannot|except|excluding|excluded?|exclusion|without|unless|other\s+than|subject\s+to|depend\w*|suspend\w*|paused?|halted|restrict\w*|under\s+review|left\s+out|on\s+hold|temporar\w+|for\s+now|at\s+present|buat\s+(?:masa|sementara)|sementara|pending|until|unavailable|ineligible|withdrawn|discourag\w*|tidak|tiada|bukan|belum|kecuali|selain|tanpa|tertakluk|bergantung|ditangguhkan|digantung|dihentikan|dibekukan|dikecualikan|dihadkan|sehingga)\b|n't\b/i;
-/** A limit or a no of any kind. Beside a word about studying, it takes a yes back unless it is a kind we know. */
-export const LIMITS = /\b(?:not|no|never|neither|nor|cannot|except|excluding|excluded?|unless|only|solely|exclusively|restricted|limited\s+to|tidak|tiada|bukan|belum|kecuali|selain|sahaja|hanya|khusus|terhad)\b|n't\b/i;
-const NEGATES = /\b(?:not|no|never|neither|nor|cannot|except|excluding|excluded?|unless|tidak|tiada|bukan|belum|kecuali|selain)\b|n't\b/i;
-export const ABOUT_PLACE_OF_STUDY = /\b(?:study|studies|studying|enrol\w*|universit(?:y|ies)|colleges?|institutions?|degrees?|courses?|kursus|abroad|overseas|pengajian|belajar|menuntut|universiti|institusi|kolej|ipt[as]?|mendaftar|berdaftar|mengikuti|luar\s+negara|dalam\s+negara)\b/i;
-/** Limits we know don't shut our reader out: counted the other way round, full-time study, a second sponsor, office matters. */
+const NEGATES = /\b(?:not|no|none|nobody|never|neither|nor|cannot|except|excluding|excluded?|unless|tidak|tiada|bukan|belum|kecuali|selain)\b|n't\b/i;
+/** Limits counted the other way round: "not more than 30". They are no "no". */
 const COUNTED_DOWN = /\b(?:not\s+(?:exceed\w*|more\s+than|less\s+than|below|above|older|younger|be\s+(?:more|less|older|below))|no\s+(?:more|less|later|older)\s+than|not\s+later\s+than|tidak\s+(?:melebihi|kurang|lewat|lebih))\b/gi;
-const KNOWN_LIMIT = /\b(?:full[\s-]time|sepenuh\s+masa|part[\s-]time|separuh\s+masa|distance\s+learning|jarak\s+jauh|shortlisted|disenarai\s+pendek|successful|berjaya|incomplete|lengkap)\b/i;
-const PLACES = /\b(?:in|at|di|universit\w*|colleges?|kolej|institutions?|institusi|ipt[as]?|abroad|overseas|negara|enrol\w*|mendaftar|berdaftar|pertama|first)\b/i;
-/** The limit is one we know, so it says nothing against someone already studying in the US. */
-export function isKnownLimit(s: string): boolean {
-  const text = s.replace(COUNTED_DOWN, " ");
-  if (!LIMITS.test(text)) return true;
-  // "Airfare (only for students studying overseas)": a limit to people like our reader.
-  if (!NEGATES.test(text)) return STUDY_AWAY.some((r) => r.test(text)) || KNOWN_LIMIT.test(text) || (!PLACES.test(text) && Object.values(CONDITIONS).some((r) => r.test(text)));
-  // "Students who have not started are not eligible", "universities outside the US are not eligible".
-  if (TURNS_AWAY.test(text) && (NOT_STARTED.some((r) => r.test(text)) || /\boutside\s+(?:of\s+)?the\s+(?:united\s+states|u\.?s)/i.test(text))) return true;
-  return !PLACES.test(text) && (KNOWN_LIMIT.test(text) || CONDITIONS.sponsor!.test(text));
-}
-/** Words that spoil the proof: a no, a condition, another time, another thing abroad, or a degree that must come first. */
-export const SPOILS_PROOF = /\?\s*$|\b(?:not|no|nor|never|cannot|without|except|excluding|unless|if|whether|instead|was|were|had|formerly|previous(?:ly)?|tidak|tiada|bukan|belum|kecuali|selain|tanpa|jika|sekiranya)\b|n't\b|\b(?:trips?|tours?|visits?|travel\w*|offices?|branch(?:es)?|alumni|alumnus|exchange|semester\s+abroad|partners?|transfer\w*|twinning|pathways?|before|after|later|then|recogni[sz]ed\s+by|conferences?|competitions?|internships?\s+(?:abroad|overseas)|speakers?|lawatan|pejabat|cawangan|pertukaran|berkembar|persidangan|pertandingan|sebelum|selepas|setelah|kemudian)\b/i;
+/** The sentence says no to something. */
+export const saysNo = (s: string) => NEGATES.test(s.replace(COUNTED_DOWN, " "));
 /** Only for people studying somewhere other than the US: "enrolled at a university outside the United States". */
 export const ELSEWHERE_ONLY = /\b(?:enrolled|studying|attending|students?)\b.{0,60}\b(?:outside\s+(?:of\s+)?the\s+(?:united\s+states|u\.?s\.?)|in\s+their\s+home\s+countr(?:y|ies))|\bhome\s+(?:universit(?:y|ies)|institutions?)\s+(?:abroad|overseas|outside)\b/i;
 /** The round is over, by the page's own words. */
@@ -209,10 +194,84 @@ export const ROUND_OPEN = /\b(?:applications?|registration)\s+(?:is|are)\s+(?:no
 /** There is a round every year, or no closing day at all. */
 export const EVERY_YEAR = /\b(?:yearly|annually|every\s+year|each\s+year|year-round|all\s+year(?:\s+round)?|throughout\s+the\s+year|rolling|sepanjang\s+(?:tahun|masa)|setiap\s+tahun|pada\s+bila-bila\s+masa)\b/i;
 /** A year stands beside a word for a round, so it is the round's year. */
-export const ROUND_YEAR = /\b(?:permohonan|intake|applications?|tahun|sesi|pengambilan|cycle|round|batch|ambilan|program(?:me)?|scholarships?|awards?|bursar(?:y|ies)|fellowships?|grants?|internships?|biasiswa|dermasiswa|tajaan|pinjaman|bantuan|spm)\b[^.;:]{0,30}?\b(20\d\d)\b|\b(20\d\d)\s+(?:intake|applications?|cycle|round|batch|spm|scholarships?|cohort|awards?|bursar(?:y|ies)|fellowships?|grants?|internships?|program(?:me)?)\b/gi;
+export const ROUND_YEAR = /\b(?:permohonan|intake|applications?|tahun|sesi|pengambilan|cycle|round|batch|ambilan|program(?:me)?|scholarships?|awards?|bursar(?:y|ies)|fellowships?|grants?|internships?|biasiswa|dermasiswa|tajaan|pinjaman|bantuan|spm|year|summer|spring|fall|autumn|winter)\b[^.;:]{0,30}?\b(20\d\d(?:\s?[/-]\s?(?:20)?\d\d\b)?)|\b(20\d\d)\s+(?:intake|applications?|cycle|round|batch|spm|scholarships?|cohort|awards?|bursar(?:y|ies)|fellowships?|grants?|internships?|program(?:me)?)\b/gi;
 /** A news story or a post: it tells what happened, not who may apply. */
 export const NEWS_URL = /\/(?:news|berita|article|artikel|media-releases?|press(?:-releases?)?|blog|tag|stories)(?:[/.?-]|$)|\/20\d\d\/\d\d\/\d\d\/|\bnews\.php/i;
 export const NEWS_LINE = /^(?:[A-Z][A-Z ]{2,30},\s+)?(?:\d{1,2}\s+\w{3,9}\.?|\w{3,9}\.?\s+\d{1,2})(?:,?\s+20\d\d)?\s*(?:\(\w+\)\s*)?(?:--?)\s+\S|\b(?:said|told reporters|katanya|kata beliau|menurut beliau|ujar beliau)\b/;
+
+// ---- The closed world ------------------------------------------------------------------------------------------
+
+/**
+ * The sentence may set a rule or say how the round stands, so it has to be of a kind we know. Missing one is what a wrong
+ * yes is made of, so the list is wide: a sentence caught here for nothing only sends the page to a person.
+ */
+export const MAY_BE_RULE = re(
+  String.raw`\b(?:must|shall|should|need(?:s|ed)?|requir\w+|ha(?:s|ve)\s+to|only|solely|exclusively|restrict\w*|limited|reserved|priority|preference|eligib\w+|nominat\w+|select(?:s|ed)|chosen|chooses?|picks?|picked|(?:is|are|was|were)\s+(?:\w+\s+)?for|serves|everyone|every|each|all\s+(?:\w+\s+){0,2}(?:participants?|applicants?|students?|places?|spots?)|attend\w*|in\s+person|present|resid\w+|citizen\w*|employees?|incoming|home\s+(?:countr\w+|universit\w+|institutions?)|cpt|opt|sevis|filled|frozen|last|final|review\w*|archived?|records?|again|taking|ended|closed|missed|window|before|prior\s+to|sebelum|admissions?|americans?|where|countr(?:y|ies)|approved|accepted|participating|partners?|hanya|sahaja|khusus|khas|terhad|mesti\w*|hendaklah|perlu|wajib|dikehendaki|dicalonkan|dipilih|keutamaan|berada|tanah\s+air|bermastautin|penuh|terakhir|ditutup|dibekukan)\b`,
+);
+/** The sentence is about the people who take part, so what it says of them may be a rule: "Participants show an I-551". */
+export const OF_THE_PEOPLE = /^(?:the\s+|our\s+|all\s+)?(?:participants?|applicants?|candidates?|fellows|scholars|interns?|students?|awardees?|recipients?|you|pemohon|calon|peserta|penerima|pelajar)\b/i;
+
+/** Every word a rule may be made of. One word outside it, and we don't know what the rule says. */
+const WORDS = new Set(
+  `a an the and or of in at to for on by with from as is are be has have hold holds holding who you your their this any all both either another other must should need needs required may can also
+  minimum maximum least most more less than not no only exceed exceeding above below over under up between and older younger higher lower better equal equivalent
+  applicant applicants candidate candidates student students undergraduate undergraduates postgraduate postgraduates graduate scholars participant participants intern interns sophomore sophomores junior juniors senior seniors
+  malaysian malaysians malaysia citizen citizens national nationals nationality nationalities youth youths bumiputera muslim muslims
+  study studies studying enrolled pursuing undertaking undergoing attending taking admitted currently presently already full time place
+  year years semester semesters term terms quarter quarters one two three four five six seven eight nine ten twelve eighteen twenty thirty sixty enrolment finished priority first second third fourth final penultimate bachelor bachelor's bachelors master master's masters phd doctoral degree degrees course courses program programs programme programmes level
+  university universities college colleges institution institutions education higher tertiary academic accredited recognised recognized approved top leading world world's worldwide outside
+  local locally overseas abroad foreign international globally united states kingdom uk us usa u s america american australia canada ireland zealand new europe f visa visas status valid
+  apply applying application applications eligible eligibility open available offered welcome encouraged invited criteria requirement requirements qualification qualifications basic general who
+  scholarship scholarships award awards fellowship fellowships bursary bursaries grant grants loan loans internship internships sponsorship sponsor sponsored funding summer research
+  aged age ages old income household family gross monthly month annual financial low rm myr cgpa gpa pngk grade point average result results excellent good strong outstanding achievement achievements credit credits completed employed experience prior work working scale
+  resident residents receiving received recipient recipients receive stipend stipends housing travel tuition allowance allowances fee fees airfare living cost costs insurance cover covers
+  submit send upload attach complete form forms online letter letters recommendation reference transcript transcripts essay statement personal resume cv document documents supporting copy
+  closing close closes deadline deadlines date dates due opens opening until later annually every rolling basis accepted
+  willing serve return after graduation bond
+  engineering science sciences medicine law business economics accounting finance mathematics computing computer technology biology chemistry physics arts humanities field fields majoring major
+  ini itu dan atau yang di ke dari daripada dalam luar negara pada bagi untuk dengan adalah ialah mestilah hendaklah perlu seorang semua mana sahaja hanya terdiri merupakan sekurang kurangnya tidak melebihi kurang lebih atas bawah minimum serta mahupun
+  pemohon calon pelajar mahasiswa belia rakyat warganegara warga anak kelahiran beragama islam berumur umur tahun bulan sebulan
+  pengajian belajar menuntut mengikuti melanjutkan sedang ijazah sarjana muda doktor falsafah kursus universiti institusi tempatan peringkat penuh masa tahun semester pertama kedua ketiga akhir terkemuka dunia mendapat tempat diiktiraf amerika syarikat
+  terbuka dibuka kepada layak boleh memohon mohon biasiswa tajaan pinjaman permohonan tarikh tutup sehingga hingga mulai sepanjang keputusan cemerlang pendapatan keluarga isi rumah
+  bersedia berkhidmat selepas tamat kelayakan syarat siapa
+  perlis kedah perak kelantan terengganu pahang selangor johor melaka sabah sarawak penang pulau pinang negeri sembilan`
+    .split(/\s+/)
+    .concat("january february march april may june july august september october november december januari februari mac mei jun julai ogos oktober disember jan feb mar apr jul aug sep sept oct nov dec dis".split(" ")),
+);
+/** The name of the offer: "the Meranti Scholarship", "Biasiswa Meranti". */
+const OFFER_NAME = /(?:\p{Lu}[\p{L}'&-]*\s+){1,4}(?=(?:Scholarship|Award|Fellowship|Bursary|Internship|Grant|Loan|Program(?:me)?)s?\b)|(?<=\b(?:Biasiswa|Dermasiswa|Pinjaman|Tajaan)\s)(?:\p{Lu}[\p{L}'&-]*\s*){1,4}/gu;
+/** Every word of the sentence is one a plain rule is made of. */
+export const allKnownWords = (s: string) => (s.replace(OFFER_NAME, " ").toLowerCase().match(/[\p{L}]+(?:'[\p{L}]+)?/gu) ?? []).every((x) => WORDS.has(x) || x === "s");
+
+/** The applicant studies there: read from the first word of the sentence. */
+export const STUDIES_THERE =
+  /^(?:(?:the\s+|all\s+)?(?:applicants?|candidates?|students?|undergraduates?|you|pemohon|calon|pelajar|mahasiswa)\s+)?(?:(?:who|yang|must|should|may|can|is|are|be|mestilah|hendaklah|perlu|boleh|currently|presently|already|sedang|full-time)\s+)*(?:study(?:ing)?|enrolled|pursuing|undertaking|undergoing|attending|admitted|(?:holds?|have|has)\s+a\s+place|at\s+(?:an?\s+|any\s+)?(?:\w+\s+){0,3}(?:universit|colleg|institut)|for\s+(?:(?:under|post)?graduate\s+)?(?:study|studies|degrees?)|(?:under|post)graduate\b|(?:local|overseas)\b|pengajian|belajar|menuntut|mengikuti|melanjutkan|mendapat\s+tempat|di\s+universiti)/i;
+/** The sentence itself says who may apply, or take part. */
+export const MAY_APPLY = /\b(?:may\s+(?:also\s+)?apply|can\s+(?:also\s+)?apply|eligible|open\s+to|layak|boleh\s+memohon|terbuka\s+kepada)\b/i;
+/** Any student from abroad is let in: on a US page that takes nothing back. */
+export const TAKES_ALL = /\b(?:international\s+students?|any\s+nationality|all\s+nationalities|f-?1)\b/i;
+/** The place of study or work is one of our own: beside any other limit it may be the one that shuts our reader out. */
+export const NAMES_LOCAL = /\b(?:malaysia|local(?:ly)?|tempatan|dalam\s+negara|kingdom|uk|australia|canada|ireland|zealand|europe)\b/i;
+/** Something to hand in. */
+export const HAND_IN = /\b(?:submit|send|upload|attach|complete)\b.{0,80}\b(?:forms?|letters?|transcripts?|essay|statement|resume|cv|documents?|applications?)\b/i;
+/** Work promised for afterwards. */
+export const AFTERWARDS = /^(?:(?:applicants?|scholars|recipients?|you|pemohon)\s+)?(?:must\s+|should\s+|perlu\s+|hendaklah\s+)?(?:be\s+)?(?:willing|bersedia|serve|berkhidmat)\b.{0,60}\b(?:after|bond|years?|selepas|tahun)\b/i;
+/** Whole sentences with a no or an "only" in them that say nothing against anyone we care for. */
+export const HARMLESS = [
+  /^(?:the\s+)?(?:scholarship|award|loan|funding)\s+(?:may|can|will)\s+be\s+(?:terminated|withdrawn|stopped)\s+if\s+(?:your\s+|the\s+)?(?:results|grades)\s+(?:fall|drop)\W*$/i,
+  /^only\s+(?:shortlisted|successful)\s+(?:applicants?|candidates?|students?)\s+will\s+be\s+(?:contacted|notified|informed)\W*$/i,
+  /^hanya\s+(?:pemohon|calon)\s+yang\s+(?:berjaya|disenarai\s+pendek|layak)\s+akan\s+(?:dihubungi|dimaklumkan)\W*$/i,
+  /^we\s+(?:do\s+not|don't|cannot)\s+(?:reply\s+to|answer|take|return)\s+(?:phone\s+)?(?:calls|emails|messages)\W*$/i,
+  /^u\.?s\.?\s+citizenship\s+is\s+not\s+(?:required|needed|necessary)\W*$/i,
+  /^(?:applicants?|students?|candidates?)\s+who\s+have\s+not\s+(?:yet\s+)?(?:started|begun|commenced)\s+(?:their|a)\s+(?:degree|stud(?:y|ies)|course)\s+(?:are\s+not\s+eligible|(?:cannot|may\s+not)\s+apply)\W*$/i,
+];
+/** A cell or an answer that is only a no. */
+export const BARE_NO = /^\W*(?:no|n\/a|none|nil|tidak|tiada|x)\W*$|[\u2717\u2718\u2716\u274c\u00d7]/i;
+/** A question answered by yes or no. */
+export const YES_OR_NO = /^(?:q\s*\d*\s*[:.)]\s*)?(?:can|could|may|is|are|am|do|does|did|will|would|should|must|have|has|boleh(?:kah)?|adakah|perlukah|mestikah|layakkah)\b|\b(?:can|may|am|do|must|will|should)\s+(?:i|we|they)\b|\bboleh(?:kah)?\s+(?:saya|kami)\b/i;
+/** The question is whether somebody may apply, so a yes to it lets them in. */
+export const ASKS_WHO = /^(?:q\s*\d*\s*[:.)]\s*)?(?:can|may|are|am|boleh(?:kah)?|adakah|layakkah)\b.{0,120}\b(?:apply|eligible|memohon|mohon|layak)\W*$/i;
+export const PLAIN_YES = /^(?:a\s*[:.)]\s*)?(?:yes|ya|boleh)\b/i;
 
 // ---- Conditions that travel with a yes ------------------------------------------------------------------------
 
@@ -262,11 +321,13 @@ export const HEADINGS: Record<"who" | "gives" | "asks" | "date" | "not", RegExp>
   asks: /^(?:\W*|.{0,40}\b)(?:(?:service\s+)?bond(?:\s+period)?|obligations?|terms\s+(?:and|&)\s+conditions|commitments?|required\s+documents|documents?\s+(?:required|needed|checklist)|supporting\s+documents|what\s+to\s+bring|fees?|dokumen(?:\s+\w+){0,5}|ikatan|tanggungjawab|caj(?:\s+perkhidmatan)?|bayaran|fi)\W*:?$/i,
   // The lines below are the dates of the round.
   date: /^(?:\W*|.{0,40}\b)(?:deadlines?|(?:application|closing|opening|important|key)\s+(?:dates?|periods?|cycles?|deadlines?|timeline)|announcement\s+of\s+applications?|timeline|when\s+to\s+apply|tarikh(?:\s+(?:tutup|buka|permohonan|penting|akhir))*(?:\s*\(.{0,20}\))?|tempoh\s+permohonan)\W*$/i,
-  // The list below is of who may not apply.
-  not: /\b(?:not\s+(?:be\s+)?eligible|ineligible|not\s+open\s+to|cannot\s+apply|excluded|tidak\s+layak|tidak\s+terbuka)\b/i,
+  // The list below is of who may not apply. Tested first, and before any line is read as a heading of who may.
+  not: /\b(?:not\s+(?:be\s+)?eligible|ineligible|not\s+open\s+to|cannot\s+apply|excluded|tidak\s+layak|tidak\s+terbuka|fall\s+outside)\b|^\W*(?:exclu\w+|except\w*|restrictions?|disqualif\w+|pengecualian|kecuali)\b|^\W*(?:who|which|siapa|yang)\b.{0,60}(?:\b(?:not|cannot|never|no|exclu\w+|except|outside|unable|barred|tidak|tak|bukan|dikecualikan)\b|n't\b)/i,
 };
+/** A heading of who may not apply that says no more than that. */
+export const ONLY_A_HEADING = /^(?:who|siapa)\b|^(?:not\s+eligible|ineligible|exclusions?|exceptions?|tidak\s+layak|pengecualian)\W*$/i;
 /** Another part of the page starts here. */
-export const OTHER_HEADING = /^\W*(?:how\s+to\s+apply|apply(?:\s+now)?|application\s+(?:process|procedures?|form|overview|guidelines)|contact(?:\s+us)?|about(?:\s+\w+){0,3}|selection\s+process|general\s+information|overview|useful\s+links|related\b.{0,30}|share\s+this\W*|testimonials?|our\s+(?:scholars|stories|alumni).{0,30}|cara\b.{0,40}|permohonan|tatacara\b.{0,30}|hubungi(?:\s+kami)?|maklumat\s+lanjut|prosedur\b.{0,30}|accepted\s+(?:fields|universities).{0,20}|approved\s+universities|subject\s+areas|study\s+courses|bidang\b.{0,40}|latar\s+belakang|pengenalan)\W*$/i;
+export const OTHER_HEADING = /^\W*(?:how\s+to\s+apply|apply(?:\s+now)?|application\s+(?:process|procedures?|form|overview|guidelines)|contact(?:\s+us)?|about(?:\s+\w+){0,3}|selection\s+process|general\s+information|overview|useful\s+links|related\b.{0,30}|share\s+this\W*|testimonials?|our\s+(?:scholars|stories|alumni).{0,30}|cara\b.{0,40}|permohonan|tatacara\b.{0,30}|hubungi(?:\s+kami)?|maklumat\s+lanjut|prosedur\b.{0,30}|latar\s+belakang|pengenalan)\W*$/i;
 /** Questions and answers start here: they speak for the whole page. */
 export const FAQ_HEADING = /^\W*(?:(?:frequently\s+asked\s+questions|faqs?)\b.{0,20}|soalan\s+lazim.{0,60})$/i;
 /** A short line that names one programme. */

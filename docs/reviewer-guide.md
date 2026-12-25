@@ -70,12 +70,11 @@ A program left out comes back on the next run. A deleted policy draft does not: 
 
 ## What the finder found
 
-**Review what the finder found** comes from a third bot. It reads the official sites on our list and looks for things a Malaysian student in the US can use. It runs only when someone starts **Find facts** (last section). Its pull request has up to four parts:
+**Review what the finder found** comes from a third bot. It reads the official sites on our list and looks for things a Malaysian student in the US can use. It runs only when someone starts **Find facts** (last section). Its pull request has up to three parts:
 
 - **Facts that still stand.** The files under `src/content/facts/` where only `readOn` changed: every quote is still on its page. Nothing to do.
-- **Look at these again.** A quote is gone from its page, or a new date is on it. The bot changes nothing here. Open the page, then edit the fact's file yourself.
-- **New pages.** Each is a **draft** named `found-...`: it never shows on the site. If it is for us, rename the file and its `slug`, write out every "To be written by a volunteer" in plain words, add the limits (age, grade, year, field), set `answer`, and set `status` to `published`. Then put its slug on a page, as in `<!-- facts: slug-a, slug-b -->`. If it isn't for us, delete the file.
-- **Worth a look.** A page that welcomes people like us in one sentence and leaves a doubt in another. There is no file: if you settle the doubt, write the fact yourself, starting from a copy of one like it.
+- **Look at these again.** A quote is gone from its page or now stands beside a no, or the page has a new date, a new limit, or says the program is closed. The bot changes nothing here. Open the page, then edit the fact's file yourself.
+- **Worth a look.** Pages that seem to welcome people like us and that no fact speaks of yet, the plainest first, each with the limits and doubts the bot saw. It claims nothing and makes no file: **read the whole page yourself.** In a test with made-up pages its rules were tricked more often than not. If it is for us, copy a fact like it in `src/content/facts/`, write it out in plain words with its limits (age, grade, year, field), set `answer`, and put its slug on a page, as in `<!-- facts: slug-a, slug-b -->`.
 
 A fact is `yes` only when the page itself says that someone like us may apply. When it doesn't settle it, the answer is `ask`, and `first` says what to ask. When you have checked a fact against its page, set `verifiedAt` to today: the site then says "Checked by a NAMSA volunteer" instead of "Read on".
 

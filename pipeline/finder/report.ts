@@ -1,12 +1,20 @@
 // The finder's report for a person: what was read, and what to open by hand. Link texts come from web pages,
-// so they are escaped and never become links or markup.
+// so they stand in code spans and never become links, mentions or markup.
 import type { SiteResult } from "./crawl";
 
 const SHOWN = 15;
 const STOPPED = { done: "nothing left to open", pages: "page cap", time: "time cap" } as const;
 
-export const escaped = (s: string) => s.replace(/[\\`*_{}[\]()<>#+\-!|~&:@]/g, "\\$&");
-export const address = (url: string) => `\`${url.replaceAll("`", "%60")}\``;
+/**
+ * Text from a page, in a code span it can't end: the fence is longer than any run of backticks in it, and line breaks and
+ * invisible characters are gone. GitHub makes no link, mention or issue number of what stands in one.
+ */
+export function code(s: string): string {
+  const text = s.replace(/[\s\p{Cc}]+/gu, " ").replace(/\p{Cf}/gu, "").trim();
+  const fence = "`".repeat(1 + Math.max(0, ...(text.match(/`+/g) ?? []).map((run) => run.length)));
+  return `${fence} ${text || "-"} ${fence}`;
+}
+export const address = (url: string) => `\`${url.replace(/[`\s]/g, encodeURIComponent)}\``;
 
 export function crawlReport(results: SiteResult[], today: string): string {
   const total = (what: (r: SiteResult) => number) => results.reduce((sum, r) => sum + what(r), 0);
@@ -20,7 +28,7 @@ export function crawlReport(results: SiteResult[], today: string): string {
     parts.push(`## ${r.id}`, ...lines);
     if (r.byHand.length === 0) continue;
     const more = r.byHand.length - SHOWN;
-    const items = r.byHand.slice(0, SHOWN).map((h) => `- ${h.why}: ${address(h.url)}${h.text ? ` (${escaped(h.text)})` : ""}`);
+    const items = r.byHand.slice(0, SHOWN).map((h) => `- ${h.why}: ${address(h.url)}${h.text ? ` (${code(h.text)})` : ""}`);
     parts.push("Open by hand:", [...items, ...(more > 0 ? [`- and ${more} more`] : [])].join("\n"));
   }
   return `${parts.join("\n\n")}\n`;

@@ -1,6 +1,7 @@
 // Proposes the sentences of one page that tell a Malaysian student already at a US college something they can use:
 // who may apply, what it gives, what it asks and by when. No network, no guessing. A wrong "you may apply" costs far
-// more than a missed one, so a yes needs a plain sentence and a page with nothing that takes it back.
+// more than a missed one, so a yes needs a plain sentence, a page with nothing that takes it back, and no rule on the
+// page that we don't know. Everything else goes to a person, with the line that raises the doubt.
 // The page's text is only text: nothing in it is ever followed as an instruction.
 import { isoDay } from "../../src/lib/dates";
 import { classifyF1 } from "../classify";
@@ -15,7 +16,6 @@ export const LONGEST_QUOTE = 400;
 /** A limit is worth showing even when it is long. */
 const LONGEST_CONDITION = 700;
 const MOST_FACTS = 25;
-const MOST_CONDITIONS = 15;
 /** Only this much of an endless line is read. */
 const READ = 2000;
 /** How many of each kind come first, before the rest compete for the places left. */
@@ -34,6 +34,8 @@ interface Sentence {
   lang: Lang;
   /** A heading or an opening line: it names what follows and says nothing itself. */
   opens: boolean;
+  /** For a heading we know: which kind of thing stands below it. */
+  heading: Part | undefined;
   /** The programme's section it stands in; -1 is what belongs to the whole page. */
   section: number;
 }
@@ -55,7 +57,7 @@ function partOf(line: string): Part | undefined {
   const s = w.fold(line.slice(0, 300));
   const opensList = /[:*-]$/.test(s);
   if (s.length > (opensList ? 220 : 90)) return undefined;
-  if (w.HEADINGS.not.test(s) && (opensList || s.length <= 50) && !/\.$/.test(s)) return "not";
+  if ((w.HEADINGS.not.test(s) || (opensList && w.saysNo(sentences(s).at(-1) ?? ""))) && (opensList || s.length <= 50) && !/\.$/.test(s)) return "not";
   if (/\.$/.test(s)) return undefined;
   for (const part of ["who", "date", "gives", "asks"] as const) if (w.HEADINGS[part].test(s)) return part;
   if (opensList && /\b(?:eligib\w+|you must|applicants? (?:must|should)|requirements?|syarat|kelayakan|layak)\b/i.test(s)) return "who";
@@ -113,13 +115,14 @@ function read(page: FinderPage): Read {
   const parts = lines.map(partOf);
   const faqAt = lines.findIndex((l, i) => i > 0 && l.length <= 100 && w.FAQ_HEADING.test(w.fold(l)) && !w.FAQ_HEADING.test(w.fold(lines[i + 1] ?? "")) && i > lines.length / 4);
   const { starts, unclear } = programmes(lines, parts, faqAt);
+  for (const i of starts) parts[i] = "other";
   let head: { part: Part; at: number } = { part: "other", at: 0 };
   const all = lines.flatMap((line, i) => {
     const part = parts[i];
     if (part) head = { part, at: i };
     const current: Part = !part && i - head.at <= REACH[head.part] ? head.part : "other";
     const section = faqAt >= 0 && i >= faqAt ? -1 : starts.filter((s) => s <= i).length - 1;
-    return sentences(line).map((quote) => ({ quote, text: plain(quote), line: i, part: current, lang: languageOf(quote), opens: part !== undefined || /:-?$/.test(quote), section }));
+    return sentences(line).map((quote) => ({ quote, text: plain(quote), line: i, part: current, lang: languageOf(quote), opens: part !== undefined || /:-?$/.test(quote), heading: part, section }));
   });
   return { lines, all, sections: starts.length, unclear };
 }
@@ -193,6 +196,9 @@ interface TakenBack {
 const any = (rules: RegExp[], text: string) => rules.some((r) => r.test(text));
 const allows = (s: Sentence, r: RegExp) => s.part !== "not" && !w.TURNS_AWAY.test(s.text) && r.test(s.text);
 
+/** "2024/2025" and "2024-25" are the round of 2025. */
+const lastYear = (s: string) => 2000 + Number(s.slice(-2));
+
 /** The round these sentences speak of is over: the page says so, or every day and year it names has passed. */
 function roundIsOver(scope: Sentence[], page: FinderPage, today: string): Sentence | undefined {
   const host = hostOf(page.url);
@@ -201,7 +207,7 @@ function roundIsOver(scope: Sentence[], page: FinderPage, today: string): Senten
     .flatMap((s) => daysIn(s.text, host).flatMap((d) => (d.iso ? [{ s, day: d.iso }] : [])))
     .sort((a, b) => b.day.localeCompare(a.day));
   if (dated[0] && dated[0].day >= today) return undefined;
-  const closed = scope.find((s) => w.ROUND_CLOSED.test(s.text) && !/\?$|\b(?:if|once|when|after|jika|sekiranya|selepas|apabila)\b/i.test(s.text));
+  const closed = scope.find(saysClosed);
   if (closed) return closed;
   const comesRound = scope.some((s) => !w.AMOUNT.test(s.text) && ((w.EVERY_YEAR.test(s.text) && (s.part === "date" || w.MONTH_LINE.test(s.text) || w.DATE_CUE.test(s.text))) || (w.ROLLING.test(s.text) && !w.NOT_ROLLING.test(s.text))));
   if (comesRound) return undefined;
@@ -209,7 +215,7 @@ function roundIsOver(scope: Sentence[], page: FinderPage, today: string): Senten
   const year = Number(today.slice(0, 4));
   const years = scope
     .filter((s) => s.text.length <= 160 && !w.DATE_OF_ELSE.test(s.text))
-    .flatMap((s) => [...s.text.matchAll(w.ROUND_YEAR)].map((m) => ({ s, year: Number(m[1] ?? m[2]) })))
+    .flatMap((s) => [...s.text.matchAll(w.ROUND_YEAR)].map((m) => ({ s, year: lastYear(m[1] ?? m[2]!) })))
     .sort((a, b) => b.year - a.year);
   return years[0] && years[0].year < year ? years[0].s : undefined;
 }
@@ -220,17 +226,26 @@ function listOfLocal(scope: Sentence[]): Sentence | undefined {
   return new Set(named.map((s) => s.text.toLowerCase())).size >= 3 ? named[0] : undefined;
 }
 
+const outsideUS = (s: Sentence) => /\boutside\s+(?:of\s+)?the\s+(?:united|u\.?s)/i.test(s.text);
+/** Malaysians are turned away by name. */
+const shutsMalaysians = (s: Sentence) => any(w.SHUTS_OUT_MALAYSIANS, s.text) || (s.part === "not" && any(w.ITEM_MALAYSIAN, s.text));
+/** People studying abroad, or in the US, are turned away. */
+const shutsAway = (s: Sentence) => (s.part === "not" ? w.IS_AWAY : w.TURNS_AWAY.test(s.text) ? w.IS_AWAY_CLOSE : NEVER).test(s.text) && !outsideUS(s);
+/** The programme is off, for now or for good. */
+const isOff = (s: Sentence) => s.text.length <= 300 && any(w.PROGRAMME_OFF, s.text) && !w.ONLY_IF.test(s.text);
+const saysClosed = (s: Sentence) => w.ROUND_CLOSED.test(s.text) && !/\?$|\b(?:if|once|when|after|jika|sekiranya|selepas|apabila)\b/i.test(s.text);
+
 /** The first sentence that takes a yes back for someone already studying in the US. */
 function takenBack(scope: Sentence[], page: FinderPage, today: string): TakenBack | undefined {
   const find = (test: (s: Sentence) => boolean) => scope.find((s) => !/\?$/.test(s.text) && test(s));
-  const shut = find((s) => w.SHUTS_OUT_MALAYSIANS.some((r) => r.test(s.text)) || (s.part === "not" && w.ITEM_MALAYSIAN.some((r) => r.test(s.text))));
+  const shut = find(shutsMalaysians);
   if (shut) return { by: shut, label: "closed" };
-  const away = find((s) => (s.part === "not" ? w.IS_AWAY : w.TURNS_AWAY.test(s.text) ? w.IS_AWAY_CLOSE : NEVER).test(s.text) && !/\boutside\s+(?:of\s+)?the\s+(?:united|u\.?s)/i.test(s.text));
+  const away = find(shutsAway);
   if (away) return { by: away, label: "closed" };
   const started = find((s) => (s.part === "not" || w.TURNS_AWAY.test(s.text)) && w.ALREADY_STARTED.test(s.text) && !any(w.NOT_STARTED, s.text) && !/\boutside\b/i.test(s.text));
   if (started) return { by: started, label: "unclear" };
 
-  const off = find((s) => s.text.length <= 300 && any(w.PROGRAMME_OFF, s.text) && !w.ONLY_IF.test(s.text));
+  const off = find(isOff);
   if (off) return { by: off, label: "unclear" };
 
   // "Public universities" and "community colleges" are the ones in Malaysia when the offer is a Malaysian one.
@@ -257,42 +272,82 @@ function takenBack(scope: Sentence[], page: FinderPage, today: string): TakenBac
   return by && { by, label: "unclear" };
 }
 
+/** Studying abroad is named, in whatever way: enough to show the page to a person, never enough for a yes. */
+const hintsAway = (s: Sentence) => s.part !== "not" && !w.TURNS_AWAY.test(s.text) && !w.OF_SPONSORS.test(s.text) && any(w.STUDY_AWAY, s.text);
+
+/** Studying abroad, in words we know to the last one. */
+const plainlyAway = (s: Sentence) => any(w.STUDY_AWAY, s.text) && !w.saysNo(s.text) && !w.WAS_THERE.test(s.text) && w.allKnownWords(s.text);
+
 /**
- * The sentence that makes "Malaysian citizen" a yes for our reader: it says outright that studying abroad, or in the US,
- * is fine. Listing what may rule our reader out never ends, so the page has to rule them in.
+ * The sentence that makes "Malaysian citizen" a yes for our reader: the applicant studies abroad, or in the US, and that is
+ * fine. It stands in the list of who may apply, or says "may apply" itself, and it speaks of the applicant from its first
+ * word: a founder's life, a contact line and a cookie banner name study abroad too.
  */
 function provesAway(s: Sentence): boolean {
-  if (s.part === "not" || s.opens || s.quote.length > LONGEST_CONDITION) return false;
-  if (w.SPOILS_PROOF.test(s.text) || w.TURNS_AWAY.test(s.text) || w.OF_SPONSORS.test(s.text) || w.WAS_THERE.test(s.text)) return false;
-  // A short line outside the list of who may apply is a menu or a title, perhaps of another programme.
-  if (s.part !== "who" && s.text.length < 40 && !/[.;!]$/.test(s.text)) return false;
-  return any(w.STUDY_AWAY, s.text) && /\b(?:stud|degree|universit|colleg|institut|educat|course|undergrad|scholar|pengajian|belajar|pelajar|menuntut|ipt|ijazah|kursus)/i.test(s.text);
+  if (s.part === "not" || s.opens || /\?$/.test(s.text) || !plainlyAway(s)) return false;
+  return saysMalaysiansMay(s) || (w.STUDIES_THERE.test(s.text) && (s.part === "who" || w.MAY_APPLY.test(s.text)));
 }
 
 /** Where the offer lets a student study: a limit like any other. */
 const namesPlace = (s: string) => (w.STUDY_ABROAD_OK.test(s) || w.STUDY_LOCAL.test(s)) && !w.OF_SPONSORS.test(s) && w.OFFER_FOR.test(s);
 
+/** A rule of a kind we know, every word of it known: none of these shuts out a Malaysian student in the US. */
+function isKnownRule(s: Sentence, host: string): boolean {
+  const { text } = s;
+  if (any(w.HARMLESS, text)) return true;
+  if (!w.allKnownWords(text)) return false;
+  if (w.CONDITIONS.sponsor!.test(text)) return true;
+  if (w.saysNo(text)) return false;
+  if (saysMalaysiansMay(s) || any(w.STUDY_AWAY, text) || (w.MAY_APPLY.test(text) && w.TAKES_ALL.test(text)) || w.AFTERWARDS.test(text)) return true;
+  if (w.NAMES_LOCAL.test(text)) return false;
+  const dated = daysIn(text, host).length > 0 || w.EVERY_YEAR.test(text);
+  return hasCondition(text) || w.HAND_IN.test(text) || (w.DATE_CUE.test(text) && dated) || (w.HANDS_OVER.test(text) && w.BENEFIT.test(text));
+}
+
+/** The question or table cell this sentence answers says no, or yes to something that isn't about applying. */
+function answersNo(s: Sentence, asked: string): boolean {
+  if (w.BARE_NO.test(s.quote)) return true;
+  return /\?$/.test(asked) && w.YES_OR_NO.test(asked) && !(w.PLAIN_YES.test(s.text) && w.ASKS_WHO.test(asked) && w.allKnownWords(asked));
+}
+
 /**
- * With study abroad allowed, any other sentence that sets a limit or says no about studying, and is not a kind we know,
- * leaves the matter open. So does any doubt about the US itself. Doubt wins.
+ * The closed world: rules that shut our reader out never end, so every line of the list of who may apply, and every other
+ * sentence that may set a rule, has to be of a kind we know. This is one that isn't, from the list itself if there is one.
  */
-function leavesDoubt(scope: Sentence[]): Sentence | undefined {
-  const at = scope.findIndex((s, i) => {
-    const { text } = s;
+function firstUnknown(scope: Sentence[], page: FinderPage, today: string): Sentence | undefined {
+  const host = hostOf(page.finalUrl ?? page.url);
+  const lately = Number(today.slice(0, 4)) - 1;
+  // A sentence with a year in it may say how the round stands; a title with one says nothing.
+  const datesTheRound = (text: string) =>
+    [...text.matchAll(/\b20\d\d\b/g)].some((m) => Number(m[0]) >= lately) && !w.DATE_OF_ELSE.test(text) && !(text.length <= 60 && w.PROGRAMME_NAME.test(text) && !/[.!]$/.test(text));
+  const unknown = scope.filter((s, i) => {
+    const { text, part } = s;
+    // Only the start of an endless line is read, so nobody knows what the rest of it says.
+    if (s.quote.length > READ) return true;
+    // "Applicants from Penang excluded" and "Sabahans' eligibility" are headings with a rule in them.
+    if (s.heading === "not") return !w.ONLY_A_HEADING.test(text);
+    if (s.heading) return (s.heading === "who" || w.MAY_BE_RULE.test(text)) && !w.allKnownWords(text);
     if (/\?$/.test(text)) return false;
-    const asked = scope[i - 1]?.text ?? "";
-    if (/^(?:no|not|tidak|tak|belum)\b/i.test(text) && /\?$/.test(asked) && (w.ABOUT_PLACE_OF_STUDY.test(asked) || w.NAMES_US.test(asked))) return true;
-    if (w.NAMES_US.test(text) && (w.DOUBTS.test(text) || s.part === "not") && !/\boutside\s+(?:of\s+)?the\s+(?:united|u\.?s)/i.test(text)) return true;
-    return w.ABOUT_PLACE_OF_STUDY.test(text) && (s.part === "not" || !w.isKnownLimit(text));
+    if (answersNo(s, scope[i - 1]?.text ?? "")) return true;
+    const mayRule = part === "who" || part === "not" || w.MAY_BE_RULE.test(text) || w.OF_THE_PEOPLE.test(text) || w.DOUBTS.test(text) || w.saysNo(text) || w.NAMED_PLACE.test(text) || datesTheRound(text);
+    return mayRule && !isKnownRule(s, host);
   });
-  return at < 0 ? undefined : scope[at];
+  return unknown.find((s) => s.part === "who" || s.part === "not") ?? unknown[0];
+}
+
+/** The words of a welcome, and what stands above it, are about applying: not a dinner, a parking permit or a house. */
+function isAboutApplying(s: Sentence, all: Sentence[]): boolean {
+  const above = all[all.indexOf(s) - 1];
+  if (!w.allKnownWords(s.text)) return false;
+  if (w.PLAIN_YES.test(s.text)) return above !== undefined && w.ASKS_WHO.test(above.text) && w.allKnownWords(above.text);
+  return s.part === "who" || !above || above.heading !== undefined || above.line === s.line || /[.!;]$/.test(above.text) || above.text.length > 90 || w.allKnownWords(above.text);
 }
 
 /** The limits a page sets, each word for word. */
 function conditionsOf(scope: Sentence[]): Sentence[] {
   const seen = new Set<string>();
   const found = scope.filter((s) => {
-    if (s.opens || s.quote.length > LONGEST_CONDITION || s.part === "not" || /\?$/.test(s.text) || !(hasCondition(s.text) || namesPlace(s.text))) return false;
+    if (s.opens || s.part === "not" || /\?$/.test(s.text) || !(hasCondition(s.text) || namesPlace(s.text))) return false;
     if (s.part !== "who" && !w.RULE.test(s.text) && !namesPlace(s.text)) return false;
     const key = s.text.toLowerCase();
     return !seen.has(key) && Boolean(seen.add(key));
@@ -301,6 +356,7 @@ function conditionsOf(scope: Sentence[]): Sentence[] {
   return [...found.filter((s) => s.part === "who"), ...found.filter((s) => s.part !== "who")];
 }
 
+const NOT_PLAIN = { but: "The sentence may be about something other than applying.", quoted: false };
 const NAMES_F1 = /\bF-?1\b|\b(?:enrolled|studying|matriculated|attending|students?)\b.{0,60}\b(?:u\.?\s?s\.?|united states|american)\b.{0,30}(?:\b(?:colleges?|universit(?:y|ies)|institutions?|schools?)\b)|\b(?:colleges?|universit(?:y|ies)|institutions?|schools?)\s+in\s+the\s+(?:u\.?\s?s\b|united\s+states)/i;
 
 // ---- The page -------------------------------------------------------------------------------------------------
@@ -348,7 +404,9 @@ export function findFacts(page: FinderPage, options: { today: string }): FoundFa
     const back = takenBack(scope, page, today);
     // A Malaysian college's offer is for studying there, whether or not the page says it again.
     const ownCampus = w.MALAYSIAN_CAMPUS.test(host) && !scope.some((s) => allows(s, w.STUDY_ABROAD_OK) && w.OFFER_FOR.test(s.text) && w.RULE.test(s.text));
-    const conditions = conditionsOf(scope).slice(0, MOST_CONDITIONS).map((s) => s.quote);
+    const conditions = conditionsOf(scope).map((s) => s.quote);
+    const unknown = firstUnknown(scope, page, today);
+    const doubt = unknown && (unknown.quote.length <= LONGEST_CONDITION ? { but: unknown.quote, quoted: true } : { but: "A rule on the page is too long to quote.", quoted: false });
 
     // International students: only the F-1 rules may say yes, and on a Malaysian site the words mean other people.
     const isMalay = scope.filter((s) => s.lang === "ms").length > scope.length / 2;
@@ -361,7 +419,10 @@ export function findFacts(page: FinderPage, options: { today: string }): FoundFa
         if (back) {
           who(back.label, back.by, 95);
           who("unclear", quoted, 80);
-        } else who(NAMES_F1.test(quoted.text) ? "f1" : "international", quoted, 100, conditions);
+        } else if (!NAMES_F1.test(quoted.text)) lean(quoted, doubt ?? { but: "The page doesn't name students who are already in the US.", quoted: false }, conditions);
+        else if (doubt) lean(quoted, doubt, conditions);
+        else if (!isAboutApplying(quoted, all)) lean(quoted, NOT_PLAIN, conditions);
+        else who("f1", quoted, 100, conditions);
       } else who("unclear", quoted, 80);
     }
     for (const m of f1?.matches ?? []) {
@@ -374,20 +435,22 @@ export function findFacts(page: FinderPage, options: { today: string }): FoundFa
     }
 
     const yes = own.filter(saysMalaysiansMay);
-    const proof = own.find((s) => yes.includes(s) && provesAway(s)) ?? own.find((s) => s.part === "who" && provesAway(s)) ?? own.find(provesAway);
-    const doubt = yes.length > 0 && proof && !back ? leavesDoubt(scope) : undefined;
+    const proof = own.find((s) => yes.includes(s) && provesAway(s)) ?? own.find(provesAway);
+    const hint = proof ?? own.find(hintsAway);
+    const beside = hint ? [hint.quote, ...conditions.filter((c) => c !== hint.quote)] : conditions;
     for (const s of yes) {
       if (news || unclear || shutByF1 || ownCampus) who("unclear", s, 80);
       else if (back) {
         who(back.label, back.by, 95);
         // The page rules our reader in with one sentence and may rule them out with another: a person settles that.
-        if (proof && back.label === "unclear") lean(s, { but: back.by.quote, quoted: true }, conditions);
+        if (hint && back.label === "unclear") lean(s, { but: back.by.quote, quoted: true }, beside);
         else who("unclear", s, 80);
-      } else if (doubt) {
-        who("unclear", doubt, 95);
-        lean(s, { but: doubt.quote, quoted: true }, conditions);
-      } else if (proof) who("malaysians", s, 100, [proof.quote, ...conditions.filter((c) => c !== proof.quote)]);
-      else lean(s, { but: "The page doesn't say whether studying abroad is fine.", quoted: false }, conditions);
+      } else if (hint && unknown && doubt) {
+        if (unknown !== s) who("unclear", unknown, 95);
+        lean(s, doubt, beside);
+      } else if (proof && !isAboutApplying(s, all)) lean(s, NOT_PLAIN, beside);
+      else if (proof) who("malaysians", s, 100, beside);
+      else lean(s, { but: "The page doesn't say whether studying abroad is fine.", quoted: false }, beside);
     }
     // A plain no is worth showing even where nobody said yes.
     if (yes.length === 0 && back?.label === "closed") who("closed", back.by, 90);
@@ -399,7 +462,7 @@ export function findFacts(page: FinderPage, options: { today: string }): FoundFa
     const s = all.find((x) => x.part !== "not" && !x.opens && x.quote.length <= LONGEST_QUOTE && !/\?$/.test(x.text) && !w.TURNS_AWAY.test(x.text) && x !== back?.by && any(w.WELCOMES, x.text));
     // Someone turned away by name is turned away; "students at overseas branch campuses" are other people.
     if (s && (back?.label !== "closed" || NAMES_F1.test(s.text)))
-      lean(s, back ? { but: back.by.quote, quoted: true } : { but: "The rest of the page doesn't settle it.", quoted: false }, conditionsOf(all).slice(0, MOST_CONDITIONS).map((c) => c.quote));
+      lean(s, back ? { but: back.by.quote, quoted: true } : { but: "The rest of the page doesn't settle it.", quoted: false }, conditionsOf(all).map((c) => c.quote));
   }
   // With several programmes, a yes outside all of them could be about any one.
   if (several) for (const s of all.filter((x) => x.section === -1 && saysMalaysiansMay(x))) who("unclear", s, 80);
@@ -477,3 +540,83 @@ function choose(scored: Scored[]): FoundFact[] {
 
 /** Is this label a yes? */
 export const isYes = (label: WhoLabel | undefined) => label === "malaysians" || label === "international" || label === "f1";
+
+// ---- A fact already on the site ---------------------------------------------------------------------------------
+
+/** The same text whatever the quotes, dashes, spaces and compatibility characters look like. */
+export const flat = (s: string) => w.fold(s.normalize("NFKC").replace(/[\u200b-\u200d\ufeff\u00ad]/g, "")).toLowerCase();
+
+interface Place {
+  over: Sentence[];
+  /** What the sentences around the quote say beside it: "No" and "may apply" around "Malaysian citizens". */
+  beside: string;
+}
+/** Where a quote stands on the page, as a whole sentence if it does so anywhere. */
+function placeOf(all: Sentence[], quote: string): Place | undefined {
+  const wanted = flat(quote);
+  const spans: { s: Sentence; at: number; end: number }[] = [];
+  let text = "";
+  for (const s of all) {
+    const own = flat(s.quote);
+    spans.push({ s, at: text.length, end: text.length + own.length });
+    text += `${own} `;
+  }
+  let best: Place | undefined;
+  for (let at = text.indexOf(wanted); wanted && at >= 0; at = text.indexOf(wanted, at + 1)) {
+    const end = at + wanted.length;
+    const over = spans.filter((x) => x.at < end && x.end > at);
+    const beside = `${text.slice(over[0]!.at, at).replace(BULLET, "")} ${text.slice(end, over.at(-1)!.end)}`.trim();
+    if (!best || beside.length < best.beside.length) best = { over: over.map((x) => x.s), beside };
+  }
+  return best;
+}
+
+/** The limits that shut most students out. A fact that doesn't speak of one leaves out what matters most. */
+const HARD_LIMITS = ["age", "born", "bumiputera", "state", "religion", "income"] as const;
+/** Most students are eighteen, so this one is no news. */
+const OF_AGE = /\bat\s+least\s+(?:18|eighteen)\b/i;
+const numbers = (s: string) => s.match(/\d[\d,.]*\d/g) ?? [];
+/** The page is about the reader's own papers or account, not about the offer. */
+const ABOUT_A_CASE = /\b(?:i|my|you|your|saya|anda|tuan|puan)\b/i;
+
+export interface Told {
+  quotes: string[];
+  /** Everything the fact says, in one text: what it speaks of already is no news. */
+  text: string;
+  /** The fact is itself a no. */
+  isNo: boolean;
+  /** Something to apply for, not a service or a rule. */
+  isOffer: boolean;
+  /** No other fact on the site cites this page, so a limit on it is this fact's. */
+  alone: boolean;
+}
+
+/**
+ * Why a fact may no longer stand on its page: a quote is gone, or a no stands around it or above it, or the page says a no,
+ * a closing or a hard limit that the fact doesn't tell.
+ */
+export function whatChanged(page: FinderPage, told: Told): { why: string; quote: string }[] {
+  const { all } = read(page);
+  const changes: { why: string; quote: string }[] = [];
+  const mine: Sentence[] = [];
+  const letsIn = (q: string) => any([...w.ITEM_MALAYSIAN, ...w.SENTENCE_MALAYSIAN, w.MAY_APPLY, w.STUDIES_THERE, w.TAKES_ALL], plain(q));
+  for (const quote of told.quotes) {
+    const at = placeOf(all, quote);
+    if (!at) changes.push({ why: "no longer on", quote });
+    else if (w.saysNo(at.beside) || w.TURNS_AWAY.test(at.beside)) changes.push({ why: "now beside a no, on", quote: at.over.map((s) => s.quote).join(" ") });
+    else if (!told.isNo && letsIn(quote) && at.over.some((s) => s.part === "not")) changes.push({ why: "now in a list of who may not apply, on", quote });
+    else mine.push(...at.over);
+  }
+  if (told.isNo || mine.length === 0) return changes;
+  const sections = new Set(mine.map((s) => s.section));
+  const says = flat(told.text);
+  const recorded = (s: Sentence, limit: RegExp) => limit.test(told.text) || numbers(s.text).some((n) => says.includes(n));
+  for (const s of all) {
+    if (mine.includes(s) || /\?$/.test(s.text) || !(s.section === -1 || sections.has(-1) || sections.has(s.section)) || says.includes(flat(s.quote))) continue;
+    const limit = HARD_LIMITS.map((k) => w.CONDITIONS[k]!).find((r) => r.test(s.text));
+    if (shutsMalaysians(s) || (told.isOffer && shutsAway(s))) changes.push({ why: "a no we don't have, on", quote: s.quote });
+    else if ((isOff(s) || saysClosed(s)) && (told.isOffer || (s.text.length <= 120 && !ABOUT_A_CASE.test(s.text)))) changes.push({ why: "closed or stopped, by", quote: s.quote });
+    else if (told.isOffer && told.alone && limit && !OF_AGE.test(s.text) && (s.part === "who" || w.ONLY.test(s.text)) && !recorded(s, limit)) changes.push({ why: "a limit we don't have, on", quote: s.quote });
+  }
+  return changes;
+}

@@ -77,7 +77,7 @@ function writeProposal(sites: Site[], out: string): void {
   rmSync(join(out, "files"), { recursive: true, force: true });
   writeFiles(join(out, "files"), proposal.files);
   writeFiles(out, { "pr-body.md": proposal.body });
-  console.log(`${pages.length} pages: ${proposal.held.length} facts still stand, ${proposal.again.length} to look at again, ${proposal.drafts.length} new drafts, ${proposal.looks.length} worth a look.`);
+  console.log(`${pages.length} pages: ${proposal.held.length} facts still stand, ${proposal.again.length} to look at again, ${proposal.looks.length} worth a look.`);
 }
 
 async function main() {
