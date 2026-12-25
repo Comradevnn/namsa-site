@@ -76,7 +76,7 @@ async function main() {
   const pdfText = await pdfReader();
   if (!pdfText) console.log("pdftotext is not installed: PDFs are left to a person.");
 
-  const result = await look(
+  const { result, remember } = await look(
     facts,
     sites,
     fileMemory(args.memory ?? process.env.LOOK_DIR ?? MEMORY),
@@ -87,6 +87,7 @@ async function main() {
   const out = join(PATHS.proposals, "look");
   const looks = result.looks.map(({ site, page, fact, but }) => ({ site, url: page.finalUrl ?? page.url, title: page.title, quote: fact.quote, but: but.but, limits: fact.conditions ?? [] }));
   writeFiles(out, { "report.md": body, "looks.json": toJson({ ...result, looks }) });
+  remember();
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `changed=${changed}\n`);
   console.log(`${changed ? "Something to look at" : "Nothing new"}: ${out.replaceAll("\\", "/")}/report.md`);
   console.log(body.trimEnd().split("\n").at(-1));

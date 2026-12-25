@@ -31,12 +31,19 @@ Facts (`src/content/facts/*.json`) are optional. Without them the look only list
 
 The first look at a site only learns what is there, so it lists nothing (`--list-first` shows what it read). The report is
 `data/proposals/look/report.md`, with everything in `looks.json` beside it. The memory is in `data/state/look/`: addresses,
-fingerprints and days. Commit it, or the next look starts from nothing.
+fingerprints and days. Commit it, or the next look starts from nothing (`.github/workflows/weekly-look.yml` does both on GitHub).
 
 ## How polite it is
 It gives its name, obeys robots.txt, and sends one request a second to a host at most. It asks "has this changed?" where the
 server allows it, reads 20 pages a site at most, and leaves a host alone after two pages in a row without an answer. Once in eight weeks
 it reads a page behind a fact in full, whatever the server says.
+
+## What counts as new
+A page is new when it stands on a list or a page we had read before, and wasn't there then. So a first look, a site rebuilt
+under other addresses, a changed line in `sites.json` and the links of a page we never read before are learned, not told.
+A page that changes is news only when its sentence for us or its dates do. What can't be read is told once.
+
+The memory is written after the report. A run that is stopped halfway tells its news next time.
 
 ## Files it uses outside this folder
 - `pipeline/`: `fetch.ts`, `files.ts`, `normalise.ts`, `sentences.ts`, `dates.ts`, `evidence.ts`, `classify.ts`, and for the deep crawl

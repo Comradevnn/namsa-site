@@ -110,8 +110,22 @@ interface Read {
   unclear: boolean;
 }
 
+/** The rules take time by the square of a line's length: a page without paragraphs is cut at a space every so often. */
+const LONGEST_LINE = 4000;
+function inPieces(line: string): string[] {
+  const pieces: string[] = [];
+  let rest = line;
+  while (rest.length > LONGEST_LINE) {
+    const space = rest.lastIndexOf(" ", LONGEST_LINE);
+    const at = space > 0 ? space : LONGEST_LINE;
+    pieces.push(rest.slice(0, at));
+    rest = rest.slice(at);
+  }
+  return [...pieces, rest];
+}
+
 function read(page: FinderPage): Read {
-  const lines = page.lines.map((l) => l.trim()).filter(Boolean);
+  const lines = page.lines.flatMap(inPieces).map((l) => l.trim()).filter(Boolean);
   const parts = lines.map(partOf);
   const faqAt = lines.findIndex((l, i) => i > 0 && l.length <= 100 && w.FAQ_HEADING.test(w.fold(l)) && !w.FAQ_HEADING.test(w.fold(lines[i + 1] ?? "")) && i > lines.length / 4);
   const { starts, unclear } = programmes(lines, parts, faqAt);
@@ -562,9 +576,13 @@ function placeOf(all: Sentence[], quote: string): Place | undefined {
     text += `${own} `;
   }
   let best: Place | undefined;
+  let from = 0;
   for (let at = text.indexOf(wanted); wanted && at >= 0; at = text.indexOf(wanted, at + 1)) {
     const end = at + wanted.length;
-    const over = spans.filter((x) => x.at < end && x.end > at);
+    while (spans[from]!.end <= at) from++; // both run forward, so nothing before is looked at twice
+    let to = from;
+    while (to < spans.length && spans[to]!.at < end) to++;
+    const over = spans.slice(from, to);
     const beside = `${text.slice(over[0]!.at, at).replace(BULLET, "")} ${text.slice(end, over.at(-1)!.end)}`.trim();
     if (!best || beside.length < best.beside.length) best = { over: over.map((x) => x.s), beside };
   }

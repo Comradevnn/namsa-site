@@ -1,86 +1,7 @@
-import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { createFetcher } from "../pipeline/fetch";
-import { listedHosts, onlyListedHosts } from "../pipeline/finder/crawl";
-import { look, type LookOptions } from "../pipeline/finder/look";
+import { describe, expect, it } from "vitest";
 import { NEW_DATE } from "../pipeline/finder/look-facts";
-import { fileMemory, MOST_KNOWN, shortHash } from "../pipeline/finder/memory";
-import type { Site } from "../pipeline/finder/sites";
-import { factSchema, type Fact } from "../src/lib/schemas";
-
-const A = "https://a.example.org";
-const F = "https://facts.example.org";
-const filler = "The office reads every form that comes in and answers each one by letter. ".repeat(8);
-const welcome = ["Eligibility", "Malaysian citizen", "Currently pursuing a degree at a local or overseas university"];
-const site = (over: Partial<Site> = {}): Site => ({ id: "a", start: [`${A}/`], lang: ["en"], subject: "sponsor", ...over });
-const fact = (more: Record<string, unknown> = {}): Fact =>
-  factSchema.parse({
-    slug: "example", title: "Example", org: "Example", topic: "money", answer: "yes", who: "Anyone", readOn: "2026-12-24", status: "published",
-    says: [{ quote: "Malaysian citizen", lang: "en", url: `${F}/p`, source: "Example" }],
-    ...more,
-  });
-
-/** What a server holds: text lines and links with an ETag, a status, a redirect, or no answer. */
-interface Held {
-  lines?: string[];
-  links?: string[];
-  raw?: string;
-  type?: string;
-  status?: number;
-  to?: string;
-  down?: true;
-  noTag?: true;
-}
-class World {
-  day = "2027-02-01";
-  clock = 0;
-  calls: { url: string; asked: boolean; status: number }[] = [];
-  constructor(readonly held: Record<string, Held>) {}
-  readonly fetchImpl = (async (input: string | URL | Request, init: RequestInit = {}) => {
-    const url = String(input);
-    const tag = new Headers(init.headers).get("if-none-match");
-    const h = this.held[url] ?? { status: 404 };
-    const reply = (status: number, body: string | null, headers: Record<string, string> = {}) => {
-      this.calls.push({ url, asked: tag !== null, status });
-      return new Response(body, { status, headers });
-    };
-    if (h.down) {
-      this.calls.push({ url, asked: tag !== null, status: 0 });
-      throw new TypeError("down");
-    }
-    if (h.to) return reply(302, null, { location: h.to });
-    if (h.status) return reply(h.status, null);
-    if (h.raw !== undefined) return reply(200, h.raw, { "content-type": h.type ?? "text/plain" });
-    const body = `<title>${new URL(url).pathname}</title><nav>${(h.links ?? []).map((l) => `<a href="${l}">x</a>`).join("")}</nav><main>${[...(h.lines ?? []), `${url} ${filler}`].map((l) => `<p>${l}</p>`).join("")}</main>`;
-    const etag = `"${shortHash(`${A}/${encodeURIComponent(body).slice(0, 400)}`)}${body.length}"`;
-    if (tag === etag) return reply(304, null);
-    return reply(200, body, { "content-type": "text/html", ...(h.noTag ? {} : { etag }) });
-  }) as typeof fetch;
-  /** Pages read in full, and asked for with validators, since the last call. */
-  take() {
-    const pages = this.calls.filter((c) => !/robots\.txt|\.xml$/.test(c.url));
-    this.calls = [];
-    return { full: pages.filter((c) => c.status === 200).map((c) => c.url), asked: pages.filter((c) => c.asked).map((c) => c.url), all: pages.map((c) => c.url) };
-  }
-}
-
-let dir: string;
-beforeEach(() => void (dir = mkdtempSync(join(tmpdir(), "look-test-"))));
-afterEach(() => rmSync(dir, { recursive: true, force: true }));
-
-function run(w: World, facts: Fact[], sites: Site[], options: LookOptions & { maxRequests?: number; silentAfter?: number } = {}) {
-  const hosts = [...sites, { start: facts.flatMap((f) => [...f.says, ...f.dates].map((s) => s.url)) }];
-  const now = () => w.clock;
-  const fetcher = createFetcher({ userAgent: "TestBot/1.0", fetchImpl: onlyListedHosts(hosts, w.fetchImpl), now, sleep: async (ms) => void (w.clock += ms), concurrency: 10, silentAfter: options.silentAfter ?? 2 });
-  const out = () => fetcher.stats().requests >= (options.maxRequests ?? 3000);
-  return look(facts, sites, fileMemory(dir), { fetcher, isListed: listedHosts(hosts), today: w.day, out, now }, { ...options, now });
-}
-const factPages = () => fileMemory(dir).factPages().pages;
-const memoryOf = (id = "a") => fileMemory(dir).site(id);
-const files = () => ["pages.json", ...(existsSync(join(dir, "sites")) ? readdirSync(join(dir, "sites")) : []).map((f) => `sites/${f}`)].map((f) => readFileSync(join(dir, f), "utf8"));
-const sitemap = (...pages: [path: string, date?: string][]): Held => ({ raw: `<urlset>${pages.map(([p, d]) => `<url><loc>${A}${p}</loc>${d ? `<lastmod>${d}</lastmod>` : ""}</url>`).join("")}</urlset>` });
+import { MOST_KNOWN, shortHash } from "../pipeline/finder/memory";
+import { A, F, fact, factPages, files, forget, memoryOf, run, site, sitemap, welcome, World } from "./look-world";
 
 describe("pages behind facts", () => {
   it("a 304 keeps an old finding alive, without remembering the page's words", async () => {
@@ -163,7 +84,7 @@ describe("pages behind facts", () => {
     expect(pages.map((p) => p.failed)).toEqual(Array(2).fill({ why: "silent", inARow: 1 }));
     expect(pages.every((p) => p.findings.length === 1)).toBe(true);
     expect(Object.values(factPages()).map((p) => p.failures).sort()).toEqual([0, 0, 1, 1]);
-    expect(Object.entries(factPages()).map(([k, p]) => [k, { ...p, failures: 0 }])).toEqual(Object.entries(before));
+    expect(Object.entries(factPages()).map(([k, p]) => [k, { ...p, failures: 0, why: undefined, tried: undefined }])).toEqual(Object.entries(before));
   });
   it("pages that never answer don't keep us from the others on their host", async () => {
     const facts = many("1", "2", "3", "4");
@@ -219,7 +140,7 @@ describe("new pages on a site with a sitemap", () => {
     const first = await run(w, [], [site()]);
     expect(first).toMatchObject({ looks: [], sites: [{ id: "a", first: true, read: 2 }] });
     expect(memoryOf()).toMatchObject({ looked: w.day, by: "sitemap", known: [`${A}/scholarships/one`, `${A}/scholarships/two`].map(shortHash).sort() });
-    rmSync(dir, { recursive: true });
+    forget();
     expect((await run(w, [], [site()], { listFirst: true })).looks.map((l) => l.page.url)).toEqual([`${A}/scholarships/one`]);
   });
   it("a second look on an unchanged world reads nothing in full and writes the same files, but for the days", async () => {
@@ -283,7 +204,7 @@ describe("new pages on a site with a sitemap", () => {
     await run(w, [], [site()]);
     const paths = Array.from({ length: 25 }, (_, i) => `/scholarships/n${i}`);
     for (const p of paths) w.held[A + p] = {};
-    w.held[`${A}/sitemap.xml`] = sitemap(...paths.map((p): [string] => [p]));
+    w.held[`${A}/sitemap.xml`] = sitemap(["/scholarships/one", "2026-05-01"], ["/scholarships/two", "2026-06-01"], ...paths.map((p): [string] => [p]));
     w.take();
     expect((await run(w, [], [site()])).sites[0]).toMatchObject({ read: 20, waiting: 5, cut: false });
     const one = w.take().all;
@@ -347,7 +268,7 @@ describe("new pages on a site with a sitemap", () => {
     const before = memoryOf();
     w.held[`${A}/sitemap.xml`] = { status: 403 };
     expect((await run(w, [], [site()])).sites[0]!.failed).toEqual({ why: "blocked", inARow: 1 });
-    expect(memoryOf()).toEqual({ ...before, failures: 1 });
+    expect(memoryOf()).toEqual({ ...before, failures: 1, why: "blocked" });
   });
 });
 
@@ -388,8 +309,8 @@ describe("new pages on a site without a sitemap", () => {
     expect((await run(w, [], [site()])).sites[0]!.failed).toEqual({ why: "silent", inARow: 1 });
     expect((await run(w, [], [site()])).sites[0]!.failed).toEqual({ why: "silent", inARow: 2 });
     w.held[`${A}/robots.txt`] = { raw: "User-agent: *\nDisallow: /" };
-    expect((await run(w, [], [site()])).sites[0]!.failed).toEqual({ why: "robots", inARow: 3 });
-    expect(memoryOf()).toEqual({ ...before, failures: 3 });
+    expect((await run(w, [], [site()])).sites[0]!.failed).toEqual({ why: "robots", inARow: 1, fresh: true });
+    expect(memoryOf()).toEqual({ ...before, failures: 1, why: "robots", whysTold: ["robots"] });
   });
   it("a first look whose start page fails learns nothing", async () => {
     const w = new World({ [`${A}/`]: { status: 500 } });

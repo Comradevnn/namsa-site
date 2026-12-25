@@ -95,6 +95,8 @@ interface Rules {
   allows(url: string): boolean;
   sitemaps: string[];
   silent?: true;
+  /** Where robots.txt sent us when that address gave no answer: the whole host may have moved. */
+  movedTo?: string;
 }
 
 const ALLOW_ALL: Rules = { allows: () => true, sitemaps: [] };
@@ -274,7 +276,8 @@ export function createFetcher(o: FetcherOptions) {
       // No robots.txt means no rules; a refusal or a server in trouble means stay away.
       const absent = status >= 400 && status < 500 && status !== 401 && status !== 403 && status !== 429;
       if (absent) return ALLOW_ALL;
-      return status === 0 || status >= 500 ? SILENT : DENY_ALL;
+      if (status !== 0 && status < 500) return DENY_ALL;
+      return url.origin === origin ? SILENT : { ...SILENT, movedTo: `${url.origin}/` };
     }
     return DENY_ALL;
   }
@@ -299,7 +302,7 @@ export function createFetcher(o: FetcherOptions) {
     if (!url) return { outcome: "network" };
     for (let hop = 0; hop <= MAX_HOPS; hop++) {
       const rules = await rulesFor(url);
-      if (!rules.allows(url.href)) return { outcome: "robots", finalUrl: url.href, ...(rules.silent ? { silent: true } : {}) };
+      if (!rules.allows(url.href)) return { outcome: "robots", finalUrl: rules.movedTo ?? url.href, ...(rules.silent ? { silent: true } : {}) };
       const reply = await request(url, read);
       if (reply.location === undefined) return { ...reply, finalUrl: url.href };
       const next = resolve(reply.location, url);
@@ -312,6 +315,11 @@ export function createFetcher(o: FetcherOptions) {
   return {
     /** Requests sent and bytes of body received so far. */
     stats: () => ({ ...stats }),
+
+    /** Hosts that had fallen silent get another chance: the next part of a run may ask them for other pages. */
+    startAfresh(): void {
+      for (const host of hosts.values()) host.failures = 0;
+    },
 
     async page(url: string, known?: Validators): Promise<FetchResult> {
       try {
@@ -353,10 +361,10 @@ export function createFetcher(o: FetcherOptions) {
     },
 
     /** The sitemaps a host's robots.txt names, and whether that file could be asked for at all. */
-    async robots(input: string): Promise<{ sitemaps: string[]; silent: boolean }> {
+    async robots(input: string): Promise<{ sitemaps: string[]; silent: boolean; movedTo?: string }> {
       const url = safeUrl(input);
       const rules = url ? await rulesFor(url) : DENY_ALL;
-      return { sitemaps: rules.sitemaps, silent: rules.silent === true };
+      return { sitemaps: rules.sitemaps, silent: rules.silent === true, ...(rules.movedTo ? { movedTo: rules.movedTo } : {}) };
     },
 
     async json(url: string): Promise<{ outcome: FetchOutcome; httpStatus?: number; data?: unknown }> {

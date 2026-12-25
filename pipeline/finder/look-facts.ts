@@ -1,8 +1,8 @@
 // The pages behind the facts on the site: does each still say what we quote, and does it name a new date for applying?
 import type { Fact } from "../../src/lib/schemas";
 import { stillOn, whatChanged } from "./facts";
-import { pageKey } from "./frontier";
-import { atMost, readPage, type LookDeps, type Why } from "./look-read";
+import { isTrap, pageKey } from "./frontier";
+import { atMost, failAgain, readPage, type Failed, type LookDeps, type Why } from "./look-read";
 import { fingerprintOf, wordsHash, type FactPage, type FactPages, type Finding } from "./memory";
 import { newDatesOn, toldBy } from "./propose";
 import type { FinderPage } from "./types";
@@ -10,6 +10,8 @@ import type { FinderPage } from "./types";
 /** Raise it when the rules in facts.ts or here change what they find: every page is then read again. */
 export const LOOK_RULES = 1;
 const HOSTS_AT_ONCE = 10;
+/** For one host: a slow one with many facts would otherwise leave no time for the sites. The rest goes first next time. */
+const HOST_MS = 240_000;
 export const NEW_DATE = "a date we don't have";
 
 /** `seen` is the page's own sentence, for this week's report only: it is never remembered. */
@@ -19,7 +21,7 @@ export interface FactPageLook {
   /** The facts it stands behind. */
   slugs: string[];
   findings: Seen[];
-  failed?: { why: Why; inARow: number; to?: string };
+  failed?: Failed;
 }
 
 interface Cite {
@@ -80,7 +82,7 @@ export interface FactsLook {
 
 /** `wanted` narrows a trial to some addresses; what is remembered of the others stays. */
 export async function lookAtFacts(facts: Fact[], before: FactPages["pages"], deps: LookDeps, wanted: (url: string) => boolean = () => true): Promise<FactsLook> {
-  const { today } = deps;
+  const { today, now = Date.now } = deps;
   const all = pagesBehind(facts, today);
   const memory = Object.fromEntries(all.flatMap(({ key }) => (before[key] ? [[key, before[key]]] : [])));
   const looks: FactPageLook[] = [];
@@ -112,29 +114,49 @@ export async function lookAtFacts(facts: Fact[], before: FactPages["pages"], dep
       const { known } = reading;
       if (sameQuestion && old.text === reading.known.text) return settle(kept, known);
       const findings = page.cites.flatMap((c) => findingsOn(reading.page, c, today));
-      if (!reading.shell || !findings.some((f) => f.why === "no longer on")) return settle(findings, known);
-    } else if (reading.why === "gone") {
+      if (!findings.some((f) => f.why === "no longer on")) return settle(findings, known);
+      // Our quotes may only be behind a door: then the page itself hasn't been seen.
+      const { finalUrl } = reading.page;
+      const isDoor = reading.wall || (finalUrl !== undefined && isTrap({ url: finalUrl, text: "" }) && !isTrap({ url: page.url, text: "" }));
+      if (isDoor) return fail(page, old, result, kept, "blocked");
+      if (reading.shell) return fail(page, old, result, kept, "js");
+      return settle(findings, known);
+    }
+    if (reading.why === "gone") {
       return settle(page.cites.map((c) => ({ slug: c.fact.slug, why: "page not found:", since: today })), {});
     }
-    const failures = old.failures + 1;
-    memory[page.key] = { ...old, failures };
-    const to = reading.kind === "failed" && reading.why === "moved" ? reading.finalUrl : undefined;
-    looks.push({ ...result, findings: kept, failed: { why: reading.kind === "failed" ? reading.why : "js", inARow: failures, ...(to ? { to } : {}) } });
+    fail(page, old, result, kept, reading.why, reading.why === "moved" ? reading.finalUrl : undefined);
+  }
+
+  function fail(page: Behind, old: FactPage, result: Pick<FactPageLook, "url" | "slugs">, findings: Seen[], why: Why, to?: string): void {
+    const { memory: failures, failed } = failAgain(old, why);
+    memory[page.key] = { ...old, ...failures, tried: today };
+    looks.push({ ...result, findings, failed: { ...failed, ...(to ? { to } : {}) } });
   }
 
   const failures = (p: Behind) => memory[p.key]?.failures ?? 0;
-  const confirmed = (p: Behind) => memory[p.key]?.confirmed ?? "";
+  const asked = (p: Behind) => memory[p.key]?.tried ?? memory[p.key]?.confirmed ?? "";
   const byHost = new Map<string, Behind[]>();
-  // Longest unseen first, so that what one run leaves the next one starts with. Pages that don't answer go last: they
-  // would silence their host before the others had a turn.
-  for (const page of all.filter((p) => wanted(p.url)).sort((a, b) => failures(a) - failures(b) || confirmed(a).localeCompare(confirmed(b)))) {
+  // Longest not asked first, so that what one run leaves the next one starts with. Of one day, pages that don't answer go
+  // last: they would silence their host before the others had a turn.
+  for (const page of all.filter((p) => wanted(p.url)).sort((a, b) => asked(a).localeCompare(asked(b)) || failures(a) - failures(b))) {
     const { host } = new URL(page.url);
     byHost.set(host, [...(byHost.get(host) ?? []), page]);
   }
   await atMost(HOSTS_AT_ONCE, [...byHost.values()], async (pages) => {
+    const began = now();
     for (const page of pages) {
-      if (deps.out()) left++;
-      else await lookAt(page);
+      if (deps.out() || now() - began >= HOST_MS) {
+        left++;
+        continue;
+      }
+      try {
+        await lookAt(page);
+      } catch (error) {
+        console.error(page.url, error);
+        const old = memory[page.key] ?? { failures: 0, findings: [] };
+        fail(page, old, { url: page.url, slugs: page.cites.map((c) => c.fact.slug) }, [], "stumbled");
+      }
     }
   });
   looks.sort((a, b) => a.url.localeCompare(b.url));

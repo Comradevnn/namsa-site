@@ -8,7 +8,7 @@ import { scoreLink } from "../pipeline/finder/frontier";
 import type { LookResult } from "../pipeline/finder/look";
 import { datesPassed } from "../pipeline/finder/look-facts";
 import { lookReport } from "../pipeline/finder/look-report";
-import { fileMemory } from "../pipeline/finder/memory";
+import { fileMemory, shortHash } from "../pipeline/finder/memory";
 import { worthALook, type Look } from "../pipeline/finder/propose";
 import { ownDates, parseSitemap, readSitemaps } from "../pipeline/finder/sitemap";
 import type { Site } from "../pipeline/finder/sites";
@@ -133,7 +133,8 @@ describe("a sitemap", () => {
       [`${A}/old.xml`]: ok(url(`${A}/en/old`)),
     });
     expect(urls).toEqual([`${A}/robots.txt`, `${A}/index.xml`, `${A}/new.xml`, `${A}/old.xml`]);
-    expect(map).toEqual({ pages: [{ url: `${A}/en/new` }, { url: `${A}/en/old` }], partial: false, silent: false });
+    const [index, fresh, old] = ["index", "new", "old"].map((name) => shortHash(`${A}/${name}.xml`));
+    expect(map).toEqual({ pages: [{ url: `${A}/en/new`, file: fresh }, { url: `${A}/en/old`, file: old }], files: [index, fresh, old], partial: false, silent: false });
   });
   it("of more than ten files is read in part, and says so", async () => {
     const files = Array.from({ length: 12 }, (_, i) => `${A}/${i}.xml`);
@@ -142,7 +143,7 @@ describe("a sitemap", () => {
     expect(map.partial).toBe(true);
   });
   it("that is missing is no failure; one that doesn't answer is", async () => {
-    expect((await read({ [`${A}/sitemap.xml`]: status(404) })).map).toEqual({ pages: [], partial: false, silent: false });
+    expect((await read({ [`${A}/sitemap.xml`]: status(404) })).map).toEqual({ pages: [], files: [], partial: false, silent: false });
     expect((await read({})).map).toMatchObject({ failed: "silent", partial: true, silent: false });
   });
 });
@@ -204,7 +205,7 @@ describe("a site's own words", () => {
 });
 
 describe("the report", () => {
-  const empty: LookResult = { today, factPages: [], factPagesLeft: 0, passed: [], sites: [], looks: [], broken: [], minutes: 1.25, requests: 12, bytes: 3_400_000 };
+  const empty: LookResult = { today, factPages: [], factPagesLeft: 0, passed: [], sites: [], looks: [], byHand: [], broken: [], minutes: 1.25, requests: 12, bytes: 3_400_000 };
   const looks = (site: string, n: number) => Array.from({ length: n }, (_, i): Look & { site: string } => ({
     site, plain: true, but: { but: "Doubt", quoted: false }, fact: { quote: "Malaysian citizen" },
     page: { url: `https://${site}.example.org/${i}`, readOn: today, title: `${site}${i} @someone <img src=x>`, lines: [], subject: "sponsor" },
@@ -224,13 +225,17 @@ describe("the report", () => {
     expect(body).toMatch(/and 10 more, in `looks\.json`/);
     expect(body.replace(/(?<!`)(`+)(?!`)[^\n]*?(?<!`)\1(?!`)/g, "")).not.toMatch(/@someone|<img/);
   });
-  it("keeps apart a silent site, one that forbids, and one silent three looks running", () => {
+  it("keeps apart a silent site, one that forbids, and one silent for longer than three looks", () => {
     const site = (id: string, why: "silent" | "robots", inARow: number) => ({ id, first: false, read: 0, waiting: 0, cut: false, failed: { why, inARow } });
-    const { body, changed } = lookReport({ ...empty, sites: [site("quiet", "silent", 2), site("closed", "robots", 5), site("lost", "silent", 3)] });
+    const { body, changed } = lookReport({ ...empty, sites: [site("quiet", "silent", 2), site("closed", "robots", 5), site("lost", "silent", 4)] });
     expect(changed).toBe(false);
     expect(body).toMatch(/quiet `: didn't answer/);
     expect(body).toMatch(/closed `: its robots\.txt asks us to stay away/);
-    expect(body).toMatch(/Gone for 3 weeks\?\s+- the site ` lost `/);
+    expect(body).toMatch(/Gone for 3 weeks\?\s+- the site ` lost `: no answer 4 looks running/);
+    const lost = site("lost", "silent", 3);
+    const third = lookReport({ ...empty, sites: [{ ...lost, failed: { ...lost.failed, fresh: true } }] });
+    expect(third.changed).toBe(true);
+    expect(third.body).toMatch(/New on this list[^\n]*\s+- \[ \] the site ` lost `: no answer 3 looks running/);
   });
   const closed = { slug: "example", why: "closed or stopped, by" };
   it("tells a finding once in full; later in one line without the page's words, and that is no news", () => {

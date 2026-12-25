@@ -2,6 +2,7 @@
 // XML, so entities mean nothing, and every address must lie on the site's own hosts.
 import type { createFetcher } from "../fetch";
 import { canonical } from "./frontier";
+import { shortHash } from "./memory";
 import { isInside, type Site } from "./sites";
 import { whyFailed, type Why } from "./look-read";
 
@@ -50,31 +51,48 @@ export function ownDates(pages: Entry[], today: string): Entry[] {
 }
 
 export interface SiteMap {
-  pages: Entry[];
+  /** With the short hash of the file each one stands in. */
+  pages: (Entry & { file: string })[];
+  /** Short hashes of the files that were read to their end. */
+  files: string[];
   /** Some of it was left unread, so an address we don't know may still be old. */
   partial: boolean;
   /** A file that should be there didn't come, and why. */
   failed?: Why;
   /** None of the site's front doors answered. */
   silent: boolean;
+  /** They sent us on to a host we don't visit. */
+  movedTo?: string;
 }
 
-export async function readSitemaps(site: Site, fetcher: Pick<ReturnType<typeof createFetcher>, "robots" | "sitemap">, today: string, out: () => boolean): Promise<SiteMap> {
+export async function readSitemaps(site: Site, fetcher: Pick<ReturnType<typeof createFetcher>, "robots" | "sitemap">, today: string, out: () => boolean, filesBefore: string[] = []): Promise<SiteMap> {
   const wholeSite = { start: site.start, hosts: site.hosts }; // a sitemap may lie outside `within`
-  const waiting: Entry[] = [];
+  /** `age`: how long ago we read it, in files. One we never read is the oldest: a long list would hide it for ever. */
+  const waiting: (Entry & { age: number })[] = [];
+  const wait = (files: Entry[]) => {
+    for (const file of files) {
+      const url = canonical(file.url);
+      const at = url === undefined ? 0 : filesBefore.indexOf(shortHash(url));
+      waiting.push({ ...file, age: at < 0 ? Infinity : at });
+    }
+  };
   const origins = [...new Set(site.start.map((s) => new URL(s).origin))];
   let answered = 0;
+  let movedTo: string | undefined;
   for (const origin of origins) {
     const robots = await fetcher.robots(origin);
-    if (robots.silent) continue;
+    if (robots.silent) {
+      if (robots.movedTo && !isInside(robots.movedTo, wholeSite)) movedTo ??= robots.movedTo;
+      continue;
+    }
     answered++;
     const named = robots.sitemaps.filter((s) => isInside(s, wholeSite));
-    waiting.push(...(named.length > 0 ? named : [`${origin}/sitemap.xml`]).map((url) => ({ url })));
+    wait((named.length > 0 ? named : [`${origin}/sitemap.xml`]).map((url) => ({ url })));
   }
-  const map: SiteMap = { pages: [], partial: answered < origins.length, silent: answered === 0 };
+  const map: SiteMap = { pages: [], files: [], partial: answered < origins.length, silent: answered === 0, ...(movedTo ? { movedTo } : {}) };
   const seen = new Set<string>();
   while (waiting.length > 0) {
-    waiting.sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
+    waiting.sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "") || (a.age === b.age ? 0 : b.age - a.age));
     const address = canonical(waiting.shift()!.url);
     if (!address || seen.has(address) || !isInside(address, wholeSite)) continue;
     if (seen.size >= MOST_FILES || map.pages.length >= MOST_ENTRIES || out()) {
@@ -91,9 +109,17 @@ export async function readSitemaps(site: Site, fetcher: Pick<ReturnType<typeof c
       continue;
     }
     const file = parseSitemap(body ?? "");
+    if (file.pages.length + file.files.length === 0) {
+      // A web page in its place ("we are working on our site"), or a list with nothing on it.
+      map.failed ??= "unreadable";
+      map.partial = true;
+      continue;
+    }
     if (file.more) map.partial = true;
-    waiting.push(...file.files);
-    for (const page of ownDates(file.pages, today)) if (isInside(page.url, site)) map.pages.push(page);
+    wait(file.files);
+    const hash = shortHash(address);
+    if (!file.more) map.files.push(hash);
+    for (const page of ownDates(file.pages, today)) if (isInside(page.url, site)) map.pages.push({ ...page, file: hash });
   }
   return map;
 }

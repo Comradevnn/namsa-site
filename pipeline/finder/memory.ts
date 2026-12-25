@@ -8,8 +8,11 @@ import { safeName, toJson } from "../files";
 import { pageKey } from "./frontier";
 
 export const MOST_KNOWN = 2000;
+export const MOST_FILES_KNOWN = 500;
+export const MOST_TOLD = 1000;
 
 const day = z.iso.date();
+const hash = z.string().regex(/^[0-9a-f]{12}$/);
 const fingerprint = z.string().regex(/^[0-9a-f]{32}$/);
 const validator = z.string().regex(/^[\x20-\x7e]{1,200}$/);
 
@@ -19,7 +22,7 @@ const findingSchema = z.strictObject({
   /** Only ever a quote of the fact's own. */
   quote: z.string().optional(),
   /** Short hash of the page's sentence, so that another one is told as new. */
-  words: z.string().regex(/^[0-9a-f]{12}$/).optional(),
+  words: hash.optional(),
   /** A date for applying that the fact doesn't have. */
   date: day.optional(),
   since: day,
@@ -35,12 +38,20 @@ const answer = {
   /** The day its text was last read. */
   read: day.optional(),
 };
+const failure = {
+  /** Failures in a row, and why the last one was. */
+  failures: z.number().int().nonnegative(),
+  why: z.string().max(20).optional(),
+  /** The kinds of failure a person has been told of since the last answer: each is news once. */
+  whysTold: z.array(z.string().max(20)).optional(),
+};
 const factPageSchema = z.strictObject({
   ...answer,
   /** The day it was last read, or the server last said that it hasn't changed. */
   confirmed: day.optional(),
-  /** Failures in a row. */
-  failures: z.number().int().nonnegative(),
+  /** The day it last failed us, when that is later. */
+  tried: day.optional(),
+  ...failure,
   /** Of everything we checked the page for: an edited fact is a new question. */
   asked: fingerprint.optional(),
   rules: z.number().int().optional(),
@@ -70,14 +81,23 @@ const siteMemorySchema = z.strictObject({
   /** The last look ran out of time or requests: this site goes first. */
   cut: z.literal(true).optional(),
   by: z.enum(["sitemap", "links"]).optional(),
-  /** Not every sitemap file was read. */
+  /** Not every sitemap file was read. Then `files` are the ones that were, at this look or before. */
   partial: z.literal(true).optional(),
-  failures: z.number().int().nonnegative(),
+  files: z.array(hash).max(MOST_FILES_KNOWN).optional(),
+  /** Its sitemap had nothing for us at the first look: we go by its links, and by the sitemap too. */
+  poorMap: z.literal(true).optional(),
+  /** Of its line in the list of sites and of our rules for links: when they change, the site is learned again. */
+  setting: fingerprint.optional(),
+  ...failure,
   /** Set when the site has more pages than we remember: an unknown address with this score or less is no news. */
   floor: z.number().optional(),
-  known: z.array(z.string().regex(/^[0-9a-f]{12}$/)).max(MOST_KNOWN),
-  /** New pages that gave no answer last time: they go last, or they would stop the look at the same place for ever. */
-  noAnswer: z.array(z.string().regex(/^[0-9a-f]{12}$/)).optional(),
+  known: z.array(hash).max(MOST_KNOWN),
+  /** Pages we know that changed, and nobody has read since: the one that has waited longest first. */
+  changed: z.array(hash).optional(),
+  /** Pages that gave no answer last time. They get one more try, after the new ones. */
+  noAnswer: z.array(hash).optional(),
+  /** What its pages have told us, each with its page: a page that changes is news only when it says something else. */
+  told: z.array(hash).max(MOST_TOLD).optional(),
   /** Pages we have read, by address. */
   pages: z.record(z.string(), sitePageSchema),
 });
@@ -85,7 +105,12 @@ export type SiteMemory = z.infer<typeof siteMemorySchema>;
 
 const sha = (s: string) => createHash("sha256").update(s, "utf8").digest("hex");
 export const fingerprintOf = (text: string) => sha(text).slice(0, 32);
-export const wordsHash = (sentence: string) => sha(sentence).slice(0, 12);
+/** Counters and clocks tick: "closed 41 days ago" is no other sentence than "closed 48 days ago". */
+const COUNTER = /\d[\d,]*(?=\s*(?:seconds?|minutes?|hours?|days?|weeks?|visitors?|views?|visits|saat|minit|jam|hari|minggu|pelawat)\b)/gi;
+const CLOCK = /\b\d{1,2}(?::\d\d){1,2}\b|\b\d{1,2}[.]\d\d(?=\s*(?:[ap]\.?m\b|pagi|petang|malam|tengah hari))/gi;
+const steady = (sentence: string) => sentence.replace(COUNTER, "#").replace(CLOCK, "#");
+export const wordsHash = (sentence: string) => sha(steady(sentence)).slice(0, 12);
+export const tidingHash = (address: string, words: string) => sha(`${pageKey(address)} ${steady(words)}`).slice(0, 12);
 export const shortHash = (address: string) => sha(pageKey(address)).slice(0, 12);
 
 const sorted = <T>(record: Record<string, T>): Record<string, T> => Object.fromEntries(Object.entries(record).sort(([a], [b]) => (a < b ? -1 : 1)));

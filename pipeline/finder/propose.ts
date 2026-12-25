@@ -4,6 +4,7 @@
 import { formatDate } from "../../src/lib/dates";
 import type { Fact } from "../../src/lib/schemas";
 import { toJson, type FileChanges } from "../files";
+import { sentences } from "../sentences";
 import { findFacts, flat, isYes, LONGEST_QUOTE, whatChanged, type Told } from "./facts";
 import { hasWord, pageKey } from "./frontier";
 import { address, code } from "./report";
@@ -32,6 +33,8 @@ export interface Look {
   fact: Pick<FoundFact, "quote" | "conditions">;
   plain: boolean;
   but: { but: string; quoted: boolean };
+  /** Other pages of the site with the same sentence: a menu, or a second offer with the same rule. */
+  also?: string[];
 }
 export interface Proposal {
   files: FileChanges;
@@ -70,9 +73,19 @@ export function toldBy(f: Fact, facts: Fact[]): Omit<Told, "quotes"> {
   };
 }
 
+/** Coming dates for applying, as the page gives them. Today's may only be the day of our visit. */
+export function datesToApply(page: FinderPage, today: string): FoundFact[] {
+  return findFacts(page, { today }).filter((x) => x.kind === "date" && x.date && x.date > today && ON_APPLYING.test(x.quote));
+}
+
+const NOW_OPEN = /\b(?:applications?|registrations?|nominations?|rounds?|calls?|permohonan|pendaftaran)\b.{0,60}\b(?:(?:is|are|now) (?:now |re-?)?open(?:ed)?|opens?|reopen(?:s|ed)?|dibuka)\b/i;
+/** Sentences that say a round is open. Days are left out: some pages write today's. */
+export const nowOpen = (page: FinderPage): string[] =>
+  page.lines.flatMap(sentences).filter((s) => s.length <= LONGEST_QUOTE && NOW_OPEN.test(s)).map((s) => flat(s).replace(/(?<!\d)\d{1,2}(?!\d)/g, "#"));
+
 /** Coming dates for applying that the fact doesn't have. */
 export function newDatesOn(page: FinderPage, f: Fact, today: string): FoundFact[] {
-  return findFacts(page, { today }).filter((x) => x.kind === "date" && x.date && x.date >= today && !f.dates.some((d) => d.date === x.date) && ON_APPLYING.test(x.quote));
+  return datesToApply(page, today).filter((x) => !f.dates.some((d) => d.date === x.date));
 }
 
 /** The pages that may be for us and that no fact speaks of, the plainest first. */
@@ -88,9 +101,10 @@ export function worthALook(pages: Iterable<ReadPage>, spokenFor: Set<string>, to
     const own = forUs ? undefined : [page.title, ...page.lines].find((l) => hasWord(l, page.words));
     const fact = forUs ?? (own === undefined ? undefined : { quote: own.slice(0, LONGEST_QUOTE) });
     if (!fact) continue;
-    // A sentence in a site's menu or footer comes back on every page of it: once is enough.
-    const same = looks.some((l) => bareHost(new URL(l.page.url)) === bareHost(new URL(page.url)) && flat(l.fact.quote) === flat(fact.quote));
-    if (!same) looks.push({ page, fact, plain: forUs !== undefined && yes !== undefined, but: forUs ? (forUs.leans ?? NO_DOUBT_SEEN) : OWN_WORD });
+    // A sentence in a site's menu or footer comes back on every page of it: once is enough, with the other addresses.
+    const same = looks.find((l) => bareHost(new URL(l.page.url)) === bareHost(new URL(page.url)) && flat(l.fact.quote) === flat(fact.quote));
+    if (same) (same.also ??= []).push(readAt(page));
+    else looks.push({ page, fact, plain: forUs !== undefined && yes !== undefined, but: forUs ? (forUs.leans ?? NO_DOUBT_SEEN) : OWN_WORD });
   }
   // The plainest first, then the pages whose own words raise a doubt to settle, then those that say too little.
   return looks.sort((a, b) => Number(b.plain) - Number(a.plain) || Number(b.but.quoted) - Number(a.but.quoted) || (b.fact.conditions?.length ?? 0) - (a.fact.conditions?.length ?? 0));
