@@ -17,20 +17,32 @@
       "lang": "en",
       "url": "https://www.kln.gov.my/web/usa_new-york/passport_renewal",
       "source": "Consulate, New York"
+    },
+    {
+      "quote": "List of Countries that do not recognize Malaysian Emergency Certificate (EC) Travel Document:- Brunei Canada Chile France Germany Holland Iran Iraq Italy Jordan Kuwait Norway Oman Papua New Guinea Senegal Sudan Switzerland Turkey U.A.E Japan Vietnam Taiwan China",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/post/emergency-travel-document-ec-1",
+      "source": "Consulate, Los Angeles"
+    },
+    {
+      "quote": "Processing time for Emergency Travel Document will take approximately 3 – 5 business days.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/post/emergency-travel-document-ec-1",
+      "source": "Consulate, Los Angeles"
     }
   ],
   "gives": "One way to Malaysia. Coming back to the US needs a new passport",
   "needs": [
     "A flight ticket, MyKad and photos",
     "US$16 to US$18",
-    "In person in New York; 3 to 5 working days in Los Angeles"
+    "New York: in person. Los Angeles: in person or by post, 3 to 5 business days"
   ],
-  "first": "Ask which countries you may change planes in before you buy the ticket. The offices' lists differ.",
+  "first": "Ask your office where you may change planes before you buy the ticket. Los Angeles says Japan, Taiwan, China, Turkey and 19 more countries don't recognise it; New York allows only Hong Kong, Turkey and the UK.",
   "ask": [
     "Your Malaysian office",
     "Your international office"
   ],
   "rank": 6,
-  "readOn": "2026-12-24",
+  "readOn": "2026-12-25",
   "status": "published"
 }

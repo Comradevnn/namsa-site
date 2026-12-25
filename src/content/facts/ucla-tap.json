@@ -35,15 +35,22 @@
   ],
   "gives": "It counts when UCLA decides",
   "needs": [
-    "UC's Transfer Application Update form: UCLA's priority deadline is January 31",
     "A college that takes part",
     "More than one year there"
+  ],
+  "dates": [
+    {
+      "label": "Priority deadline for UC's Transfer Application Update form",
+      "date": "2027-01-31",
+      "quote": "All applicants must submit an online UC Transfer Application Update form (UCLA’s priority deadline is January 31).",
+      "url": "https://tap.ucla.edu/faq/"
+    }
   ],
   "ask": [
     "Your college's honors program"
   ],
   "program": "ucla-tap",
   "rank": 5,
-  "readOn": "2026-12-24",
+  "readOn": "2026-12-25",
   "status": "published"
 }

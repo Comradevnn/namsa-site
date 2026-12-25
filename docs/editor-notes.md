@@ -114,7 +114,7 @@ All 16 sources in `data/seed/sources.seed.json` were loaded once. 13 load and ar
 ### Policy items (M2.2 slice 2, 2026-12-21)
 Each item's evidence is in its `verificationNotes` in `data/seed/policy-items.seed.json`. All 11 stay unpublished.
 - Confirmed at the Federal Register (API): `opt-fees-proposal` (proposed), `h1b-cap-petition-fee-proposal` (proposed; the summary now follows the rule's own wording), `h1b-weighted-selection` (in effect), `entry-restrictions-39-countries` (in effect). Federal Register documents were added as official sources.
-- Set to `unclear` because the status was seen only through trackers: `ds-fixed-admission-rule` (court vacatur), `cpt-sevp-guidance-2026` (broadcasts and court stay), `h1b-100k-payment` (court rulings).
+- Set to `unclear` because the status was seen only through trackers: `ds-fixed-admission-rule` (court vacatur), `cpt-sevp-guidance-2026` (broadcasts and court stay), `h1b-100k-payment` (court rulings). On 2026-12-25 `ds-fixed-admission-rule` went back to `vacated`: ICE's own page for students states the court order of November 16, 2026.
 - Set to `unclear` because the official host refuses automated requests: `visa-interview-waiver-narrowed`, `online-presence-review`, `visa-integrity-fee`.
 
 **Manual checks needed** (a person, or the pipeline's browser fetch in M3.1; `PLACEHOLDER: crawl-blocked`): the court orders for the D/S rule, the CPT broadcasts and the $100,000 payment; travel.state.gov and my.usembassy.gov pages for the visa items.

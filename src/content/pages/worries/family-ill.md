@@ -27,7 +27,7 @@ Yes, you can go. **Speak to your international office before you fly,** or from 
 
 1. **Call your international office.** Say when you fly and when you hope to be back. Closed? Write, and fly: the travel signature is for coming back, not for leaving.
 2. **Look at three dates:** your passport, your visa, and the travel signature on your I-20.
-3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home, and not through every country: ask which route you may fly before you buy the ticket.
+3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home, and not through every country: the Los Angeles consulate names Japan, Taiwan, China and 20 more that don't recognise it. Ask which route you may fly before you buy the ticket.
 
 ## This week
 

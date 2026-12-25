@@ -1,7 +1,7 @@
 {
   "slug": "ds-fixed-admission-rule",
   "title": "Fixed admission periods instead of \"duration of status\" (D/S)",
-  "status": "unclear",
+  "status": "vacated",
   "summary": "A DHS final rule published July 17, 2026 would have replaced duration of status for F, J and I visa holders with fixed admission periods, generally capped at four years. A federal court in Massachusetts postponed the rule on Sept 14, 2026, a day before it was due to take effect, and vacated it on Nov 16, 2026. Duration of status still applies. The government can still appeal.",
   "whoItAffects": "F-1 students, J-1 exchange visitors and I (foreign media) visa holders.",
   "whatToDo": "Nothing changes for you right now. Before you travel or make plans that depend on your I-20 end date, check this tracker and talk to your DSO.",
@@ -29,10 +29,14 @@
     {
       "date": "2026-11-16",
       "event": "The court grants summary judgment and vacates the rule.",
-      "sourceUrl": "https://www.nafsa.org/legal-defense-DS"
+      "sourceUrl": "https://www.ice.gov/sevis/students"
     }
   ],
   "officialSources": [
+    {
+      "label": "ICE: Students, on the court order of November 16, 2026",
+      "url": "https://www.ice.gov/sevis/students"
+    },
     {
       "label": "Federal Register: final rule (document 2026-14439)",
       "url": "https://www.federalregister.gov/d/2026-14439"
@@ -50,5 +54,5 @@
   ],
   "published": false,
   "needsVerification": true,
-  "verificationNotes": "Federal Register link confirmed 2026-12-21: 91 FR 44976, published July 17, 2026, effective Sept 15, 2026; it says 'DHS is replacing D/S with an admission for a fixed time period for F, J, and I nonimmigrants.' The Nov 16 vacatur is reported by several higher-ed and law-firm sources. Attach quotes from the trackers and find a source for the Aug 28, 2025 proposal date. M2.2 check, 2026-12-21: the Federal Register API confirms the final rule (document 2026-14439, published July 17, 2026, effective Sept 15, 2026), and its abstract says the proposed rule 'was published in the Federal Register on August 28, 2025'. The lawsuit, the Sept 14 postponement and the Nov 16 vacatur were seen only through trackers, not in a court order; find the order (for example on CourtListener) and quote it. Status set to unclear (seeded as vacated) until then; listed for a manual check."
+  "verificationNotes": "Federal Register link confirmed 2026-12-21: 91 FR 44976, published July 17, 2026, effective Sept 15, 2026; it says 'DHS is replacing D/S with an admission for a fixed time period for F, J, and I nonimmigrants.' The Nov 16 vacatur is reported by several higher-ed and law-firm sources. Attach quotes from the trackers and find a source for the Aug 28, 2025 proposal date. M2.2 check, 2026-12-21: the Federal Register API confirms the final rule (document 2026-14439, published July 17, 2026, effective Sept 15, 2026), and its abstract says the proposed rule 'was published in the Federal Register on August 28, 2025'. The lawsuit, the Sept 14 postponement and the Nov 16 vacatur were seen only through trackers, not in a court order; find the order (for example on CourtListener) and quote it. Status set to unclear (seeded as vacated) until then; listed for a manual check. 2026-12-25: ICE's own page (ice.gov/sevis/students) says: 'On November 16, 2026, the U.S. District Court for the District of Massachusetts issued an order vacating the final rule'. Status set back to vacated. The postponement of Sept 14 is still seen only through trackers."
 }

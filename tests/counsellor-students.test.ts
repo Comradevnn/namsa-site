@@ -44,8 +44,8 @@ const students: Student[] = [
   {
     who: "Mei Ling, community college in California, her family pays, wants to transfer",
     taps: { after: "transfer", stage: "community_college", sponsor: "self", state: "CA" },
-    coming: [],
-    has: ["ucla-tap", "iowa-state-merit"],
+    coming: ["ucla-tap"],
+    has: ["iowa-state-merit"],
     not: ["spm-to-us", "taylors-adtp"],
   },
   {
