@@ -42,12 +42,25 @@
       "lang": "en",
       "url": "https://isss.umn.edu/fstudents/maintain-your-legal-status/losing-and-regaining",
       "source": "University of Minnesota"
+    },
+    {
+      "quote": "The student is currently pursuing or intending to pursue a full course of study in the immediate future at the school that issued the Form I‐20;",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-8",
+      "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "If otherwise eligible, an F-1 student may continue to work on-campus with a pending application for reinstatement or change of status.",
+      "lang": "en",
+      "url": "https://www.ice.gov/sevis/employment",
+      "source": "ICE, questions on work"
     }
   ],
-  "gives": "Two ways. An application to USCIS (Form I-539) with your school's recommendation: not after work without permission, and not after repeated breaches. Or leaving and coming back on a new I-20: that costs a new SEVIS fee, and a full academic year before CPT or OPT. Both carry risks, and nobody can promise the result. While USCIS decides, you can't travel, and you can't work, on campus either.",
+  "gives": "Two ways. An application to USCIS (Form I-539) with your school's recommendation: not after work without permission, and not after repeated breaches. Or leaving and coming back on a new I-20: that costs a new SEVIS fee, and a full academic year before CPT or OPT. Both carry risks, and nobody can promise the result. While USCIS decides, you can't travel. Work stops too: Minnesota rules out campus jobs as well, ICE allows them to some, so ask your office first.",
   "needs": [
     "For the application: within five months of the day you fell out of status, later only in exceptional circumstances",
-    "A cause you couldn't control (USCIS names a serious injury or illness, a school that closed, a natural disaster, or a mistake by the school's office), or fewer classes than the office could have allowed"
+    "A cause you couldn't control (USCIS names a serious injury or illness, a school that closed, a natural disaster, or a mistake by the school's office), or fewer classes than the office could have allowed",
+    "Full-time study, now or soon, at the school on your I-20"
   ],
   "first": "See your international office, then an immigration lawyer, before you choose.",
   "ask": [

@@ -38,9 +38,15 @@
       "lang": "en",
       "url": "https://www.kln.gov.my/web/usa_washington/passport_renewal",
       "source": "Embassy of Malaysia"
+    },
+    {
+      "quote": "In the event of an emergency or need for immediate consular assistance, Malaysians may contact the Consulate General at +1 (213) 892-1238 or via email at lax.info@kln.gov.my or mwlosangeles@kln.gov.my.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/post/consular-notice-earthquake",
+      "source": "Consulate General, Los Angeles"
     }
   ],
-  "gives": "+1 213 892 1238. We found no after-hours number.",
+  "gives": "+1 213 892 1238. A notice after an earthquake names the same number for emergencies; we found none for closed hours.",
   "needs": [
     "An appointment before you visit"
   ],

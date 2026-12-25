@@ -48,8 +48,9 @@
   ],
   "gives": "A new passport by post, in up to two months. New York can do it in person within a day.",
   "needs": [
-    "Form IM42, old passport, MyKad, notarized copies of your visa, 3 photos, a prepaid return envelope",
-    "US$70 by USPS money order. US$35 if you are 19 to 21 and the Malaysian government sponsors you"
+    "Form IM42, and the Embassy's registration and contact forms",
+    "Your passport and MyKad with two copies of each, two notarized copies of your visa, 3 photos, a prepaid return envelope",
+    "US$70 by USPS money order. US$35 if you are 19 to 21, on F-1 and sponsored by the Malaysian government: send proof"
   ],
   "first": "Start six months before it runs out.",
   "ask": [

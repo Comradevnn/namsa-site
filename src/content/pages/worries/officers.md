@@ -21,7 +21,7 @@ Stay calm, stay polite, and **don't lie, run or sign anything.** You may say tha
 
 ## Right now
 
-1. **At the door of your home:** you don't have to let them in unless they have a warrant from a court, signed by a judge. A paper from the immigration office isn't one. Ask them to slide it under the door or hold it to the window.
+1. **At the door of your home:** you don't have to let immigration officers in unless they have a warrant from a court, signed by a judge. A paper from the immigration office isn't one. Ask them to slide it under the door or hold it to the window.
 2. **Outside your home:** for an arrest there, ICE says, its officers need no judge's warrant. Ask "Am I free to go?" If yes, go calmly. If not, say: "I want to speak to a lawyer."
 3. **As soon as you can,** call your international office. If you're arrested or detained, ask the officers to inform the Embassy of Malaysia, **+1 202 375 4396,** or your consulate.
 
@@ -48,5 +48,5 @@ Stay calm, stay polite, and **don't lie, run or sign anything.** You may say tha
 
 ## What we don't know
 
-- The rules in your state. The door rules here are Washington State's own summary; a lawyer knows yours.
+- The rules in your state. The door rules here are Washington State's own summary, and about immigration officers only. When the police may come in, a lawyer knows.
 - What an officer will do. You can keep to your rights and still be detained. Then don't resist, and ask for a lawyer.

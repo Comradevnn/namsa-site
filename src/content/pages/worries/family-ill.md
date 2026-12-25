@@ -27,7 +27,7 @@ Yes, you can go. **Speak to your international office before you fly,** or from 
 
 1. **Call your international office.** Say when you fly and when you hope to be back. Closed? Write to it before you go. You can leave without the travel signature on your I-20, but you can't come back without a valid one, so ask how you get it from Malaysia.
 2. **Look at three dates:** your passport, your visa, and the travel signature on your I-20.
-3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home, and only through some countries. **Ask your own office for the route, in writing, before you buy the ticket.** Not through Japan, China, Taiwan or Turkey unless it says so.
+3. **No valid passport?** Call your Malaysian office about an Emergency Certificate. It only takes you home, and many countries on the way refuse it: Japan, China, Taiwan, the UAE, Germany, France, the Netherlands, Turkey and more. **Ask your own office for the route, in writing, before you buy the ticket.**
 
 ## This week
 

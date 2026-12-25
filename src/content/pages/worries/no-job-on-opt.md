@@ -27,7 +27,7 @@ You have **90 days without a job in all, or 150 with STEM OPT.** They add up ove
 
 ## This week
 
-- Ask the office which work stops the count: unpaid work, several small jobs, your own business. It must fit what you studied.
+- Ask the office which work stops the count: unpaid work, several small jobs, your own business. It must fit what you studied. On STEM OPT, Berkeley writes, unpaid work and working for yourself aren't allowed.
 - Ask your university's career centre whether graduates may still use it.
 - Tell the people who know your work: professors, old supervisors, seniors. Ask for one name each.
 - **Pick a date, two or three weeks before the last day,** and plan both ways: a new degree or school, or going home. Both need time.

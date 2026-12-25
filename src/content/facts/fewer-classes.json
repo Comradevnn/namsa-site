@@ -36,9 +36,15 @@
       "lang": "en",
       "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
       "source": "USCIS Policy Manual"
+    },
+    {
+      "quote": "If the F-1 student needs only one course to finish the program of study, it cannot be taken through online or distance education.",
+      "lang": "en",
+      "url": "https://www.uscis.gov/policy-manual/volume-2-part-f-chapter-3",
+      "source": "USCIS Policy Manual"
     }
   ],
-  "gives": "A hard start means trouble with English, the reading or US teaching, or a class at the wrong level; the next term must be full again. Of your online classes only one counts towards a full load.",
+  "gives": "A hard start means trouble with English, the reading or US teaching, or a class at the wrong level; the next term must be full again. Of your online classes only one counts towards a full load, and if you need just one more class to finish, it can't be online.",
   "needs": [
     "For a hard start: at least half the credits, 6 or more",
     "For illness: a letter from a doctor or psychologist"

@@ -212,7 +212,7 @@ export const factSchema = z
       })
       .default({}),
     /** The page's own words, each with its page. `english` is our short gloss of a Malay quote, shown as ours. */
-    says: z.array(z.strictObject({ quote: z.string().min(1), lang: z.enum(["en", "ms"]), english: z.string().min(1).optional(), url, source: z.string().min(1) })).min(1),
+    says: z.array(z.strictObject({ quote: z.string().min(1).max(700, "a quote is a sentence or a few, not a page"), lang: z.enum(["en", "ms"]), english: z.string().min(1).optional(), url, source: z.string().min(1) })).min(1),
     gives: z.string().min(1).optional(),
     needs: z.array(z.string().min(1)).default([]),
     dates: z.array(z.strictObject({ label: z.string().min(1), date: isoDateString, quote: z.string().min(1).optional(), url })).default([]),

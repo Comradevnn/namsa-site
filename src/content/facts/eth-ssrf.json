@@ -4,7 +4,7 @@
   "org": "ETH Zurich",
   "topic": "summer",
   "answer": "ask",
-  "who": "Undergraduates and Master's students of computer science, anywhere in the world",
+  "who": "Undergraduates and graduate students anywhere in the world, for research with its computer science department",
   "for": {
     "stage": [
       "malaysia",
@@ -13,7 +13,8 @@
       "graduate"
     ],
     "field": [
-      "engineering"
+      "engineering",
+      "science"
     ]
   },
   "says": [

@@ -60,6 +60,11 @@ describe("the facts on file", () => {
 });
 
 describe("the schema", () => {
+  it("refuses a quote that has swallowed a page", () => {
+    const quote = (length: number) => ({ says: [{ quote: "a".repeat(length), lang: "en", url: "https://example.org/", source: "Org" }] });
+    expect(() => fact(quote(700))).not.toThrow();
+    expect(() => fact(quote(701))).toThrow(/not a page/);
+  });
   it("wants a gloss for a Malay quote and refuses plain http", () => {
     expect(() => fact({ says: [{ quote: "Warganegara Malaysia", lang: "ms", url: "https://example.org/", source: "Org" }] })).toThrow(/gloss/);
     expect(() => fact({ says: [{ ...base.says[0], url: "http://example.org/" }] })).toThrow(/https/);

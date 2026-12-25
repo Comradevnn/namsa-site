@@ -12,11 +12,29 @@
       "english": "Malaysians abroad are advised to register with the nearest Malaysian office",
       "url": "https://ekonsular.kln.gov.my/login",
       "source": "e-Konsular"
+    },
+    {
+      "quote": "This is intended to help the Malaysian Representative Office provide appropriate assistance in the event of any disaster/emergency.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_washington/mysafe-travel",
+      "source": "Embassy of Malaysia, Washington"
+    },
+    {
+      "quote": "All Malaysians living abroad are encouraged to register and update themselves at the nearest Malaysian Embassy/ Consulate every year.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/malaysian_reg",
+      "source": "Consulate, Los Angeles"
+    },
+    {
+      "quote": "Malaysians who fail to register would face the rish of having their nationality revoked under Article 25(2) of the Federal Constitution.",
+      "lang": "en",
+      "url": "https://www.kln.gov.my/web/usa_los-angeles/malaysian_reg",
+      "source": "Consulate, Los Angeles"
     }
   ],
-  "gives": "Your office can find you in a disaster or an emergency",
+  "gives": "Your office can help you in a disaster or an emergency",
   "needs": [
-    "An account, updated every year"
+    "An account, updated every year. The consulate in Los Angeles cites Article 25(2) of the Constitution, on losing citizenship, for whoever doesn't register: ask your office whom that concerns"
   ],
   "ask": [
     "Your Malaysian office"

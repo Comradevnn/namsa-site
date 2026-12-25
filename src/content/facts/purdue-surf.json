@@ -4,10 +4,9 @@
   "org": "Purdue University",
   "topic": "summer",
   "answer": "yes",
-  "who": "Undergraduates at any US college, one semester done and one left; engineering, science and technology",
+  "who": "Undergraduates, full-time in a first bachelor's degree at any US college, one semester done and one left; engineering, science and technology",
   "for": {
     "stage": [
-      "community_college",
       "university"
     ],
     "year": [
@@ -22,6 +21,12 @@
     ]
   },
   "says": [
+    {
+      "quote": "Be currently enrolled as a full-time undergraduate student pursuing a bachelor's degree at Purdue, another U.S. institution, or an international institution.",
+      "lang": "en",
+      "url": "https://engineering.purdue.edu/Engr/Research/EURO/students/about-SURF/prospectiveSURFApplicants",
+      "source": "Purdue"
+    },
     {
       "quote": "If you are in F-1 status at another U.S. institution and are selected for SURF, you will need authorization from your institution's international student office before participating.",
       "lang": "en",

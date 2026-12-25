@@ -17,7 +17,7 @@ sources: []
 
 # I can't go on this term. Can I take time off and come back?
 
-Often, yes. **But the order matters: first the international office, then the form.** With its yes you usually have 15 days to leave the US, counted from the day it ends your record. If you withdraw without it, you have none.
+Often, yes. **But the order matters: first the international office, then the form.** With its yes you usually have 15 days to leave the US, counted from the day it ends your record, at some schools from the day your withdrawal takes effect. Ask for the exact date. If you withdraw without its yes, you have none.
 
 ## Right now
 

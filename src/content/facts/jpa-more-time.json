@@ -30,10 +30,17 @@
       "english": "Late because of illness, or a leave the university allowed: the scholarship can go on in full or in part; a committee decides",
       "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
       "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Pelajar tidak dibenarkan membuat sebarang penangguhan pengajian tanpa terlebih dahulu mendapat kelulusan bertulis daripada JPA.",
+      "lang": "ms",
+      "english": "You may not put off your studies without JPA's written approval first",
+      "url": "https://esilav2.jpa.gov.my/online_progs/epenawaran/dokumen/_lampiranA_20123924.pdf",
+      "source": "JPA, terms from 2012 (PDF)"
     }
   ],
   "nextRound": "This handbook is from 2022. Your own agreement decides.",
-  "first": "Send JPA the doctor's letter or the university's yes with your request.",
+  "first": "Get JPA's yes in writing before you stop. Send it the doctor's letter or the university's yes with your request.",
   "ask": [
     "JPA",
     "Your international office"

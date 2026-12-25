@@ -30,9 +30,15 @@
       "lang": "en",
       "url": "https://studyinthestates.dhs.gov/sevis-help-hub/student-records/fm-student-employment/unemployment-counter",
       "source": "Study in the States"
+    },
+    {
+      "quote": "Volunteer/Unpaid positions and self employment are NOT allowed by the 24-Month STEM OPT Extension.",
+      "lang": "en",
+      "url": "https://internationaloffice.berkeley.edu/students/employment/stemopt",
+      "source": "UC Berkeley, STEM OPT"
     }
   ],
-  "gives": "In all, not in a row. A job that nobody reported counts as a day without one.",
+  "gives": "In all, not in a row. A job that nobody reported counts as a day without one. On STEM OPT, Berkeley writes, unpaid work and working for yourself aren't allowed.",
   "first": "Ask your international office how many days your record shows.",
   "ask": [
     "Your international office"

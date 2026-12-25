@@ -5,7 +5,7 @@
   "topic": "worry",
   "answer": "ask",
   "who": "Many campuses have this. Who may use it differs, so ask",
-  "rule": "Many campuses have an emergency fund, free food, or a plan to pay your fees in parts. At Wisconsin international students may use most of it; some government aid is only for US citizens and permanent residents.",
+  "rule": "Many campuses have an emergency fund, free food, or a plan to pay your fees in parts. At Wisconsin most help with food and housing is open to international students, but their emergency fund doesn't pay tuition or insurance.",
   "says": [
     {
       "quote": "The International Student Emergency Fund (ISEF) supports students who find themselves in unexpected and temporary financial hardship in order to help them continue to make progress on their degrees.",
@@ -26,12 +26,19 @@
       "source": "University of Wisconsin-Madison"
     },
     {
+      "quote": "It is not meant to pay tuition or student insurance fees since these are not unexpected costs.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "University of Wisconsin-Madison"
+    },
+    {
       "quote": "The Bursar’s office offers BadgerPay as a payment plan option for students to pay down their student account balance through smaller, scheduled payments.",
       "lang": "en",
       "url": "https://iss.wisc.edu/financial-hardship/",
       "source": "University of Wisconsin-Madison"
     }
   ],
+  "gives": "Such money can be a loan. Some government aid is only for US citizens and permanent residents.",
   "first": "Ask before the bill is late.",
   "ask": [
     "The dean of students",

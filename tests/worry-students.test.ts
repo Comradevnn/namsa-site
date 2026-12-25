@@ -158,8 +158,8 @@ describe("what they read first", () => {
   it("doesn't call the way back into status open to everybody", () => {
     expect(page("not-finished").sections["This week"]).toMatch(/stop any work.*There may be a way back.*It isn't open to everybody/);
   });
-  it("sends nobody home through Turkey on an Emergency Certificate", () => {
-    expect(page("family-ill").sections["Right now"]).toMatch(/route, in writing, before you buy the ticket.*Not through Japan, China, Taiwan or Turkey/);
+  it("names the countries that refuse an Emergency Certificate, Turkey and the usual European stops among them", () => {
+    expect(page("family-ill").sections["Right now"]).toMatch(/many countries on the way refuse it: Japan, China, Taiwan, the UAE, Germany, France, the Netherlands, Turkey.*route, in writing, before you buy the ticket/);
   });
   it("says once, and gently, when 988 sends help without a yes", () => {
     const { lead, sections } = page("crisis");

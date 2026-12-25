@@ -26,13 +26,19 @@
       "source": "Iowa State University"
     },
     {
+      "quote": "Depart the United States (immediately after or prior to immigration status ending)",
+      "lang": "en",
+      "url": "https://isso.dso.iastate.edu/students/academic-dismissal",
+      "source": "Iowa State University"
+    },
+    {
       "quote": "If you are suspended, disqualified or dismissed while you are outside of the U.S., you are not allowed to return to the U.S. using your I-20 issued by ASU.",
       "lang": "en",
       "url": "https://issc.asu.edu/f-1j-1-students/withdrawal-disqualified",
       "source": "Arizona State University"
     }
   ],
-  "gives": "After a dismissal: an appeal, another school that takes you and your record, or leaving. The letter has the dates.",
+  "gives": "After a dismissal: an appeal, another school that takes you and your record, or leaving, at Iowa State before your status ends or right after. The letter has the dates.",
   "ask": [
     "Your international office",
     "Your academic adviser"

@@ -44,6 +44,13 @@
       "english": "You have your final transcript or your first degree's scroll. If you have finished but not graduated, the Senate's letter must come with the application, by the closing date at the latest",
       "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-ijazah-lanjutan-pil.html",
       "source": "JPA"
+    },
+    {
+      "quote": "Bagi pelajar tajaan JPA di peringkat Ijazah Pertama, obligasi ikatan kontrak berkhidmat bagi penajaan JPA yang diterima terdahulu hendaklah diuruskan sewajarnya berdasarkan dasar-dasar penajaan yang berkuat kuasa;",
+      "lang": "ms",
+      "english": "If JPA paid for your first degree, the bond from it must be dealt with under the policy in force",
+      "url": "https://penajaan.jpa.gov.my/info-penajaan/latihan-sebelum-perkhidmatan/program-pelajar/program-ijazah-lanjutan-pil.html",
+      "source": "JPA"
     }
   ],
   "gives": "A loan for up to 24 months; the better your grades, the less you repay",
@@ -53,7 +60,8 @@
     "CGPA 3.50 in a first degree from Malaysia or the US",
     "A top-100 university on JPA's list (26 are in the US)",
     "A field on its list; not medicine, dentistry, pharmacy, education or nursing",
-    "No work until the sponsorship ends"
+    "No work until the sponsorship ends",
+    "If JPA paid for your first degree: its bond settled with JPA"
   ],
   "nextRound": "2027 terms: not announced. Today's page covers study that starts by December 31, 2026.",
   "first": "Ask JPA whether it sends anyone to the US this year before you prepare papers.",

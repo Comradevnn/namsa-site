@@ -40,7 +40,7 @@ Coming from a college in Malaysia? See [the award for ADTP transfers](/resources
 
 <!-- facts: purdue-emergency-loan, purdue-food, purdue-cpt, purdue-opt, purdue-travel, purdue-a-level, purdue-winter, purdue-halal, purdue-prayer, purdue-malaysian-group -->
 
-Purdue also runs [a paid summer of research](/resources/pathways/summer/#f-purdue-surf) for students of any US college.
+Purdue also runs [a paid summer of research](/resources/pathways/summer/#f-purdue-surf) for bachelor's students of any US college.
 
 ## UC Berkeley {#uc-berkeley}
 

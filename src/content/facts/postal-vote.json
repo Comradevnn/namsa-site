@@ -11,14 +11,20 @@
       "lang": "en",
       "url": "https://spr.gov.my/wp-content/uploads/2025/10/7.-PANDUAN-PERMOHONAN-UNDI-POS-KATEGORI-1B-LUAR-NEGARA-BAHASA-INGGERIS.pdf",
       "source": "SPR guide (PDF)"
+    },
+    {
+      "quote": "Apply for postal voting through the MySPR portal before the postal voting application deadline set by the Election Commission (SPR).",
+      "lang": "en",
+      "url": "https://spr.gov.my/wp-content/uploads/2025/10/7.-PANDUAN-PERMOHONAN-UNDI-POS-KATEGORI-1B-LUAR-NEGARA-BAHASA-INGGERIS.pdf",
+      "source": "SPR guide (PDF)"
     }
   ],
   "gives": "A ballot sent to your US address",
   "needs": [
     "A MySPR account: a photo of your MyKad and a selfie",
-    "A new application for every election"
+    "An application there before SPR's deadline"
   ],
-  "nextRound": "Only in the window SPR opens for each election.",
+  "nextRound": "Only in the period SPR announces.",
   "ask": [
     "SPR"
   ],

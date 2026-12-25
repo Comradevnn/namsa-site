@@ -153,8 +153,8 @@ const students: Student[] = [
   {
     who: "Chloe, second year at a community college, biology, wants a summer",
     taps: { after: "summer", stage: "community_college", year: "second", field: "life", sponsor: "self", state: "AZ" },
-    coming: SUMMER_LIFE,
-    not: ["closed-summer-programs", "ey-summer-internship"],
+    coming: SUMMER_LIFE.filter((s) => s !== "purdue-surf"), // Purdue: "pursuing a bachelor's degree"
+    not: ["purdue-surf", "closed-summer-programs", "ey-summer-internship"],
   },
   {
     who: "Haziq, final year at a university in Malaysia, wants money for a Master's in the US",

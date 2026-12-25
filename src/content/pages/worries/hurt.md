@@ -30,7 +30,7 @@ It isn't your fault. **If you aren't safe now, call 911.** After that, you decid
 - You don't have to decide about the police today. **But call the hotline today:** ask where you can be examined, how long that is possible, and what is kept in case you decide later.
 - Look for your campus's "confidential advocate". With anybody else, ask first: "Do you have to report what I tell you?"
 - Can't keep up with your classes? The dean of students can help, and your international office can say what is possible before you drop one.
-- **Shouted at or threatened because of your tudung, your face or your accent?** Write down where, when and what was said. Tell the dean of students. If somebody threatens or touches you, call 911.
+- **Shouted at or threatened because of your tudung, your face or your accent?** Write down where, when and what was said. Tell the dean of students. If you're in danger, call 911.
 - **Robbed, or something stolen?** If they are still near, call 911. Then tell the campus police, your bank, and for a passport your Malaysian office.
 - Does your partner keep your passport? Tell the advocate, and call your Malaysian office.
 

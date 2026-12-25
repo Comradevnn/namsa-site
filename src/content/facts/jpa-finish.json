@@ -46,10 +46,17 @@
       "english": "Whoever refuses to report can be made to pay back everything the government spent, in one sum",
       "url": "https://docs.jpa.gov.my/docs/pelbagai/2022/BMIpedia.pdf",
       "source": "BMIpedia 2022 (PDF)"
+    },
+    {
+      "quote": "Kembali ke Malaysia dengan segera apabila tamat sahaja pengajian dalam masa tiga (3) bulan selepas tarikh peperiksaan akhir atau tarikh tamat penajaan atau mana yang terdahulu;",
+      "lang": "ms",
+      "english": "Come back to Malaysia as soon as your studies end, within three months of the last exam or the end of the sponsorship, whichever is first",
+      "url": "https://esilav2.jpa.gov.my/online_progs/epenawaran/dokumen/_lampiranA_20123924.pdf",
+      "source": "JPA, terms from 2012 (PDF)"
     }
   ],
   "gives": "The 30 days count from the last exam, not from graduation. The form asks for your degree or the Senate's letter, your transcript, and proof that you applied for a job through SPA. Whoever refuses to report can be made to pay everything back at once.",
-  "nextRound": "30 days after your last exam.",
+  "nextRound": "30 days after your last exam, by the handbook of 2022. Terms from 2012 also want you home within three months. Your own agreement decides.",
   "first": "Tell JPA's office (PPL) three months before you finish, and book the ticket home with it. Ask it what to send if your transcript isn't out in time.",
   "ask": [
     "JPA"

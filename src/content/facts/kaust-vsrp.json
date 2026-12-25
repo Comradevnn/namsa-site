@@ -40,12 +40,19 @@
       "lang": "en",
       "url": "https://admissions.kaust.edu.sa/study/internships",
       "source": "KAUST"
+    },
+    {
+      "quote": "An English test score is not required if you earned a degree through in-person study at an accredited institution in the United States, Canada, the United Kingdom, Ireland, Australia, New Zealand.",
+      "lang": "en",
+      "url": "https://admissions.kaust.edu.sa/study/internships",
+      "source": "KAUST"
     }
   ],
   "gives": "Housing, return flights and a monthly stipend, for 2 to 6 months",
   "needs": [
     "GPA 3.5",
-    "A project you pick yourself"
+    "A project you pick yourself",
+    "An English test before you start: only a finished degree from the US or another English-speaking country on its list frees you"
   ],
   "rolling": true,
   "first": "Leaving the US for a summer needs a plan for the way back: see your international office before you book.",

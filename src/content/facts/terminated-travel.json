@@ -18,9 +18,22 @@
       "lang": "en",
       "url": "https://www.ice.gov/sevis/travel",
       "source": "ICE, travel questions"
+    },
+    {
+      "quote": "If you need to travel on a terminated record, you must first visit your DSO. If your school has requested a correction request or data fix, the DSO will put your correction request or help desk ticket number on your Form I-20 and report your pending travel to SEVP.",
+      "lang": "en",
+      "url": "https://www.ice.gov/sevis/travel",
+      "source": "ICE, travel questions"
+    },
+    {
+      "quote": "You will have to pay the I-901 SEVIS fee again and you will lose any time that you have accrued toward qualification for training (OPT) or employment.",
+      "lang": "en",
+      "url": "https://www.ice.gov/sevis/travel",
+      "source": "ICE, travel questions"
     }
   ],
-  "gives": "If the record is wrong, the school can ask for it to be corrected",
+  "gives": "If the record is wrong, the school can ask for a correction and note that on your I-20. If it can't be corrected, coming back takes a new I-20 and a new SEVIS fee, and your time towards OPT starts again.",
+  "first": "See your international office before any trip.",
   "ask": [
     "Your international office"
   ],

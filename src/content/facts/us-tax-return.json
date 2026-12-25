@@ -4,7 +4,7 @@
   "org": "IRS",
   "topic": "papers",
   "answer": "yes",
-  "who": "Anyone with US wages or a taxable scholarship",
+  "who": "Anyone with US wages, a taxable scholarship or other income taxed in the US",
   "for": {
     "stage": [
       "community_college",

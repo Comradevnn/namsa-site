@@ -18,20 +18,33 @@
       "lang": "en",
       "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
       "source": "ISEP"
+    },
+    {
+      "quote": "We process applications throughout the year, but for your best chances of getting into your top schools, get your application in by the priority deadline.",
+      "lang": "en",
+      "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange/isep-exchange-deadlines",
+      "source": "ISEP, deadlines"
+    },
+    {
+      "quote": "When applying for ISEP Exchange, a non-refundable application fee of US$100 is due with your application.",
+      "lang": "en",
+      "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
+      "source": "ISEP, fees"
     }
   ],
   "gives": "A place abroad while you pay your own university's price",
   "needs": [
-    "A nomination from your study abroad office"
+    "A nomination from your study abroad office",
+    "ISEP's own fees, US$100 and US$495, and flights, visa and insurance"
   ],
   "dates": [
     {
-      "label": "Fall or the full year",
+      "label": "Priority deadline: fall or the full year",
       "date": "2027-03-01",
       "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange/isep-exchange-deadlines"
     },
     {
-      "label": "Second semester",
+      "label": "Priority deadline: second semester",
       "date": "2027-09-15",
       "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange/isep-exchange-deadlines"
     }
