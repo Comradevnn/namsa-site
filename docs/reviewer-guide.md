@@ -68,6 +68,17 @@ A program left out comes back on the next run. A deleted policy draft does not: 
 3. Set `"status"` to `"published"` and `"verifiedAt"` to today (`YYYY-MM-DD`).
 4. Keep `approvedEvidenceHash` as the bot's proposal wrote it. Never make one up. If there is none, run the program check first.
 
+## What the finder found
+
+**Review what the finder found** comes from a third bot. It reads the official sites on our list and looks for things a Malaysian student in the US can use. It runs only when someone starts **Find facts** (last section). Its pull request has up to four parts:
+
+- **Facts that still stand.** The files under `src/content/facts/` where only `readOn` changed: every quote is still on its page. Nothing to do.
+- **Look at these again.** A quote is gone from its page, or a new date is on it. The bot changes nothing here. Open the page, then edit the fact's file yourself.
+- **New pages.** Each is a **draft** named `found-...`: it never shows on the site. If it is for us, rename the file and its `slug`, write out every "To be written by a volunteer" in plain words, add the limits (age, grade, year, field), set `answer`, and set `status` to `published`. Then put its slug on a page, as in `<!-- facts: slug-a, slug-b -->`. If it isn't for us, delete the file.
+- **Worth a look.** A page that welcomes people like us in one sentence and leaves a doubt in another. There is no file: if you settle the doubt, write the fact yourself, starting from a copy of one like it.
+
+A fact is `yes` only when the page itself says that someone like us may apply. When it doesn't settle it, the answer is `ask`, and `first` says what to ask. When you have checked a fact against its page, set `verifiedAt` to today: the site then says "Checked by a NAMSA volunteer" instead of "Read on".
+
 ## Write a policy summary
 
 Say what the rule does, its status, its dates, who it affects and where to verify it. Stay neutral: no opinion and no prediction. `whatToDo` always sends students to their DSO (the school's international student office).
@@ -99,5 +110,5 @@ With the project on a computer, you can instead run `npm run new:program -- --sl
 ## Run a check by hand
 
 1. Click **Actions**.
-2. Pick the program check (`check-programs.yml`) or the policy watch (`watch-policy.yml`).
+2. Pick the program check (`check-programs.yml`), the policy watch (`watch-policy.yml`) or the finder (`find-facts.yml`, about half an hour).
 3. Click **Run workflow**, then the green **Run workflow** button.

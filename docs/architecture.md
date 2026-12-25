@@ -30,11 +30,13 @@ flowchart LR
 | Path | Contents |
 |---|---|
 | `src/content/pages/` | Page copy in Markdown |
+| `src/content/facts/` | One file per researched fact: quotes, pages, dates, whom it is for. The pages and the counsellor read the same files |
 | `src/content/programs/`, `policy/`, `updates/` | Program, policy and change-log files |
 | `src/content/sources.json`, `links.json` | Watched sources and official links |
 | `src/lib/` | Schemas, the display rule, dates and feeds |
 | `src/pages/`, `src/components/` | The site |
 | `pipeline/` | Fetching, extraction, proposals and reports |
+| `pipeline/finder/`, `data/finder/sites.json` | The finder: crawls the listed official sites and proposes facts |
 | `data/state/` | The bot's memory of each page and each run |
 | `data/reviewed/` | What a volunteer last approved for each watched policy or guide source |
 | `digests/` | Weekly plain-text digests |
