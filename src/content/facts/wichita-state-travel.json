@@ -1,0 +1,53 @@
+{
+  "slug": "wichita-state-travel",
+  "title": "Two things to watch on your I-20: the signature and the last day",
+  "org": "Wichita State International Education",
+  "topic": "papers",
+  "campus": "wichita-state",
+  "answer": "yes",
+  "who": "F-1 students who leave the US, or who need more time for the degree",
+  "rule": "Before a trip, this office wants a signature on page 2 that is less than six months old. Need more time for your degree? Hand in the form well before the I-20 ends: after that day you are out of status.",
+  "says": [
+    {
+      "quote": "Before exiting the U.S., ensure your I-20 has been endorsed for travel by an International Student Advisor (DSO) within the last six months (check page 2 of your I-20).",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/current_students/fact_sheet.php",
+      "source": "Wichita State International Education"
+    },
+    {
+      "quote": "If a student will not complete his/her academic objective before the program end date, he/she must submit to the OIE a completed Request for I-20 Extension Form signed by the academic adviser well in advance of the I-20 end date.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/current_students/fact_sheet.php",
+      "source": "Wichita State International Education"
+    },
+    {
+      "quote": "Extend your I-20 if you will not complete your studies by the Program End Date (this is based on academic necessity; you may not choose to delay your program completion).",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/current_students/fact_sheet.php",
+      "source": "Wichita State International Education"
+    },
+    {
+      "quote": "Graduate students who have already had two extensions will also need approval from the Graduate School.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/current_students/fact_sheet.php",
+      "source": "Wichita State International Education"
+    },
+    {
+      "quote": "Students who submit the form after the expiration date are out of status and will be responsible for applying for reinstatement.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/current_students/fact_sheet.php",
+      "source": "Wichita State International Education"
+    }
+  ],
+  "needs": [
+    "For more time: a reason in your studies. You can't simply choose to finish later",
+    "The Request for I-20 Extension, signed by your academic adviser",
+    "Graduate students who have had two extensions: a yes from the Graduate School too"
+  ],
+  "ask": [
+    "Wichita State International Education"
+  ],
+  "rank": 18,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

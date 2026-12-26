@@ -1,0 +1,78 @@
+{
+  "slug": "wichita-state-winter",
+  "title": "First year: a university hall. Winter: not in the price",
+  "org": "Wichita State Housing",
+  "topic": "campus",
+  "campus": "wichita-state",
+  "answer": "yes",
+  "who": "New undergraduates, international students too, and everybody who stays over the winter break",
+  "rule": "First-year students live in Shocker Hall, The Suites or The Flats for two semesters, with some exceptions. The contract doesn't include the winter break. If you live there all year, staying is often free.",
+  "says": [
+    {
+      "quote": "All first-year students, including undergraduate international students and Intensive English students (unless otherwise eligible for an exemption under provision two of this policy statement), must live in Shocker Hall, The Suites, or The Flats during their first two semesters (Fall/Spring) at Wichita State University.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/Frequently_Asked_Questions.php",
+      "source": "Wichita State Housing"
+    },
+    {
+      "quote": "Twenty-one (21) years of age or older.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/Frequently_Asked_Questions.php",
+      "source": "Wichita State Housing"
+    },
+    {
+      "quote": "Transferring 24 or more credit hours.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/Frequently_Asked_Questions.php",
+      "source": "Wichita State Housing"
+    },
+    {
+      "quote": "Food options will be available through the Groundhouse and the Housing department.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/resident_dining.php",
+      "source": "Wichita State Housing and Dining"
+    },
+    {
+      "quote": "The housing costs for the agreement does not include the winter break.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/application_faq.php",
+      "source": "Wichita State Housing"
+    },
+    {
+      "quote": "Often, the cost of staying in the halls during winter break is waived when a student lives on campus for the full academic year.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/application_faq.php",
+      "source": "Wichita State Housing"
+    },
+    {
+      "quote": "However, additional costs may apply if a student leaves on-campus housing mid-year or is no longer enrolled in enough credits to remain in housing.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/application_faq.php",
+      "source": "Wichita State Housing"
+    },
+    {
+      "quote": "If you plan to leave your housing assignment before the end of the academic year, you may be liable for additional cancellation fees.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/application_faq.php",
+      "source": "Wichita State Housing"
+    },
+    {
+      "quote": "You will not incur cancellation fees as a result of graduation or internships, but if you stay past the Fall semester end date (usually mid-December), you may have nightly fees added to your student account.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/Frequently_Asked_Questions.php",
+      "source": "Wichita State Housing"
+    }
+  ],
+  "gives": "Not bound to the halls are, among others, students of 21 or older, those who bring 24 credits or more, and those who are married and live together",
+  "needs": [
+    "Moving out in the middle of the year, or with too few classes to stay: the winter can cost extra, and there can be a fee for cancelling",
+    "Leaving at the end of the fall? Every night after the semester can cost money",
+    "The dining hall is closed in the winter break. The page says that there is food through the Groundhouse and the housing office: ask what and when"
+  ],
+  "ask": [
+    "Wichita State Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

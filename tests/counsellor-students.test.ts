@@ -36,7 +36,7 @@ const students: Student[] = [
     who: "Hafiz, community college in Washington state, MARA pays, wants to transfer",
     taps: { after: "transfer", stage: "community_college", sponsor: "mara", state: "WA" },
     first: "mara-change-course",
-    coming: ["michigan-new-students"],
+    coming: ["minnesota-new-students", "michigan-new-students"],
     has: ["iowa-state-merit"],
     never: ["ucla-tap"], // only for California's community colleges
     office: "office-los-angeles",
@@ -44,7 +44,7 @@ const students: Student[] = [
   {
     who: "Mei Ling, community college in California, her family pays, wants to transfer",
     taps: { after: "transfer", stage: "community_college", sponsor: "self", state: "CA" },
-    coming: ["asu-transfer-award", "ucla-tap", "michigan-new-students"],
+    coming: ["minnesota-new-students", "asu-transfer-award", "ucla-tap", "michigan-new-students"],
     has: ["iowa-state-merit"],
     not: ["spm-to-us", "taylors-adtp"],
   },
@@ -103,7 +103,7 @@ const students: Student[] = [
   {
     who: "Amir, SPM done, wants a US engineering degree",
     taps: { after: "transfer", stage: "malaysia", sponsor: "self" },
-    coming: ["asu-transfer-award", "michigan-new-students", "iowa-state-adtp"],
+    coming: ["minnesota-new-students", "asu-transfer-award", "michigan-new-students", "iowa-state-adtp"],
     has: ["spm-to-us", "taylors-adtp", "sunway-adtp"],
     not: ["ucla-tap"],
     never: ["mara-change-course"],
@@ -147,7 +147,7 @@ const students: Student[] = [
     who: "Ravi, second year in physics, JPA pays, doesn't know what he wants",
     taps: { after: "closing", stage: "university", year: "second", field: "science", sponsor: "jpa", state: "NV" },
     first: "jpa-rules",
-    coming: ["penang-zakat-grant", "cshl-urp", "purdue-surf", "cmu-riss", "stanford-summer-session", "mcw-spur", "rockefeller-surf", "stanford-engineering-surf", "mayo-surf", "caltech-surf", "isep-exchange", "ies-abroad-aid", "michigan-new-students", ...TAX],
+    coming: ["penang-zakat-grant", "minnesota-new-students", "cshl-urp", "purdue-surf", "cmu-riss", "stanford-summer-session", "mcw-spur", "rockefeller-surf", "stanford-engineering-surf", "mayo-surf", "caltech-surf", "isep-exchange", "ies-abroad-aid", "michigan-new-students", ...TAX],
     never: ["khazanah-trainee", "global-ugrad"],
   },
   {
@@ -324,6 +324,31 @@ describe("invented students at a campus we have read", () => {
     const { own, not } = atCampus({ after: "money", stage: "graduate", field: "science", sponsor: "self", state: "CA", campus: "stanford" });
     expect(own).toEqual(expect.arrayContaining(["stanford-emergency", "stanford-insurance"]));
     expect(not).toEqual(expect.arrayContaining(["stanford-college-aid", "stanford-research-grant"]));
+  });
+  it("Aina, third year at Minnesota, whose father's company has closed: help with tuition and both emergency funds, not the graduates' money", () => {
+    const { own, not } = atCampus({ after: "money", stage: "university", year: "third", field: "business", sponsor: "self", state: "MN", campus: "minnesota" });
+    expect(own).toEqual(["minnesota-emergency", "minnesota-tuition-help"]);
+    expect(not).toEqual(expect.arrayContaining(["minnesota-fellowship", "minnesota-travel-grant"]));
+  });
+  it("Danial, final year at Indiana, nobody sponsors him, short of money before he graduates: the ASEAN award, the emergency money with its day, the loan", () => {
+    const { own, not } = atCampus({ after: "money", stage: "university", year: "final", field: "science", sponsor: "self", state: "IN", campus: "indiana" });
+    expect(own[0]).toBe("indiana-emergency"); // the form opens on January 11
+    expect(own).toEqual(expect.arrayContaining(["indiana-asia-grant", "indiana-emergency-loan", "indiana-insurance"]));
+    expect(not.filter((s) => s.startsWith("indiana"))).toEqual([]);
+  });
+  it("Sofea, first year at Indiana: neither the ASEAN award nor the loan for the last year is hers yet", () => {
+    const { own, not } = atCampus({ after: "money", stage: "university", year: "first", sponsor: "self", state: "IN", campus: "indiana" });
+    expect(own).toEqual(["indiana-emergency", "indiana-insurance"]);
+    expect(not).toEqual(expect.arrayContaining(["indiana-asia-grant", "indiana-emergency-loan"]));
+  });
+  it("Hui Min, second year at Wichita State, has an offer for the spring (awkward: her degree may not demand an internship): the CPT card with its last days", () => {
+    const { own } = atCampus({ after: "work", stage: "university", year: "second", field: "business", sponsor: "self", state: "KS", campus: "wichita-state" });
+    expect(own).toEqual(["wichita-state-cpt"]);
+  });
+  it("Irfan, a Master's at Western Michigan, wants money for his research: the emergency fund, and the grants that close in February with a word to ask first", () => {
+    const { own, not } = atCampus({ after: "money", stage: "graduate", field: "science", sponsor: "self", state: "MI", campus: "western-michigan" });
+    expect(own).toEqual(["western-michigan-emergency", "western-michigan-insurance", "western-michigan-research-grant"]);
+    expect(not.filter((s) => s.startsWith("western-michigan"))).toEqual([]);
   });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);

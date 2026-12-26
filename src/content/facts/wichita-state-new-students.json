@@ -1,0 +1,93 @@
+{
+  "slug": "wichita-state-new-students",
+  "title": "Wichita State: about a third off the tuition, with the admission",
+  "org": "Wichita State, Global Select",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "New international students at Wichita State: first-year, transfer and graduate. Not for those already there without it",
+  "rule": "With a GPA of 3.0, or 3.3 for a Master's, you pay one and a half times what students from Kansas pay, instead of the full rate. The university puts that at US$5,500 to US$6,000 less a year, until you finish.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university",
+      "graduated"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Available for incoming International Students (freshman, transfer, and graduate).",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "International Students (see below for definition) who qualify for Global Select receive a substantial tuition discount equivalent to 150% of the tuition rate students from Kansas pay.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "GPA of 3.0 (out of 4.0) or its international equivalent.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "GPA of 3.3 (out of 4.0) or its international equivalent.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "Automatically awarded to eligible students at the time of admission.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "Only awarded at the time of admission.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "Global Select may be rescinded if the CGPA on a student's final transcript used at the time of admission drops below the minimum CGPA requirement.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "If a student's immigration status changes after admission and the student is no longer classified as an International Student, Global Select will be rescinded.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "Transfer from Wichita State to another institution voids the Global Select Scholarship award.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    },
+    {
+      "quote": "Global Select does not apply if student receives resident or other discount tuition rates including: graduate assistantships, legacy tuition waivers, online programs (including the hybrid MBA program), Intensive English Language Program (effective Fall 2024), tuition waivers through Comité Paraguay Kansas (CPK), or WSU employees and their dependents.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/admissions/international/undergraduate/globalselect.php",
+      "source": "Wichita State"
+    }
+  ],
+  "needs": [
+    "Answer the scholarship question in the application",
+    "Only at the admission: nobody gets it later for good grades, unless a new degree begins",
+    "On tuition only, not on fees, and not in programs with one fixed price, nursing among them",
+    "Not with a graduate assistantship or another lower rate, not for online programs, and not for the English program",
+    "It can be taken back if your final transcript falls below that GPA. It is gone for good if you move to another university, and ends if you are no longer an international student"
+  ],
+  "nextRound": "It comes by itself with the admission.",
+  "ask": [
+    "Wichita State International Education"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

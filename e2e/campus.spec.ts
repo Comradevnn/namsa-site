@@ -11,7 +11,7 @@ const pageOf = (id: Campus) => `/namsa-site${campusRoute(id)}`;
  * Looked at closely, at every width: one of each kind (only facts; our own sentences as well; a date to come), and the
  * campuses added last. The others are opened once, and the content, unit and link checks hold their facts.
  */
-const CLOSELY: Campus[] = ["ohio-state", "arizona-state", "stanford", "uc-berkeley", "ucla"];
+const CLOSELY: Campus[] = ["ohio-state", "arizona-state", "minnesota", "indiana", "western-michigan", "wichita-state"];
 
 const facts = readdirSync("src/content/facts").map((f) => JSON.parse(readFileSync(`src/content/facts/${f}`, "utf8")) as Fact).filter((f) => f.status === "published");
 const widths = (project: string) => (project === "mobile" ? [375] : [1440, 1280, 1024, 768]);
@@ -83,6 +83,7 @@ test("the way in fits and is accessible", async ({ page }, info) => {
 
 for (const id of CLOSELY)
   test(`${id}: its facts, the contents, and every width`, async ({ page }, info) => {
+    test.slow(); // four widths, each read by axe: 10 seconds alone, more than 30 on a busy machine
     for (const width of widths(info.project.name)) {
       await page.setViewportSize({ width, height: 900 });
       await page.goto(pageOf(id));

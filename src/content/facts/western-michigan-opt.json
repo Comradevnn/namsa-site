@@ -1,0 +1,74 @@
+{
+  "slug": "western-michigan-opt",
+  "title": "OPT at Western Michigan begins with a workshop",
+  "org": "International Student and Scholar Services, Western Michigan",
+  "topic": "work",
+  "campus": "western-michigan",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree, after nine months or more of full-time study",
+  "rule": "Sign up for an OPT workshop at the office, then ask for the new I-20 in Terra Dotta. Your application must reach the government (USCIS) with that I-20 within 30 days, or OPT is refused.",
+  "says": [
+    {
+      "quote": "Contact I3S to sign up for an Optional Practical Training workshop.",
+      "lang": "en",
+      "url": "https://wmich.edu/international/immigration/f-1",
+      "source": "International Student and Scholar Services, Western Michigan"
+    },
+    {
+      "quote": "Complete the Post-Completion Optional Practical Training Application Request in Terra Dotta.",
+      "lang": "en",
+      "url": "https://wmich.edu/international/immigration/f-1",
+      "source": "International Student and Scholar Services, Western Michigan"
+    },
+    {
+      "quote": "This OPT I-20 MUST be submitted with the OPT application within 30 days.",
+      "lang": "en",
+      "url": "https://wmich.edu/international/immigration/f-1",
+      "source": "International Student and Scholar Services, Western Michigan"
+    },
+    {
+      "quote": "Failure to timely submit the OPT I-20 with your application to USCIS will result in your OPT being denied.",
+      "lang": "en",
+      "url": "https://wmich.edu/international/immigration/f-1",
+      "source": "International Student and Scholar Services, Western Michigan"
+    },
+    {
+      "quote": "To maintain status, students on Optional Practical Training must report to I3S within 10 days of any change of name or address",
+      "lang": "en",
+      "url": "https://wmich.edu/international/immigration/f-1",
+      "source": "International Student and Scholar Services, Western Michigan"
+    },
+    {
+      "quote": "All employment must be entered directly into the SEVP portal by the student.",
+      "lang": "en",
+      "url": "https://wmich.edu/international/immigration/f-1",
+      "source": "International Student and Scholar Services, Western Michigan"
+    }
+  ],
+  "gives": "Parts of the page are old, on the STEM extension above all: ask the office for today's rules",
+  "needs": [
+    "Send the office a copy of your OPT card as soon as it comes",
+    "A new name or address: tell the office within 10 days. Jobs go into the government's SEVP portal, by yourself"
+  ],
+  "dates": [
+    {
+      "label": "OPT workshop, 10 to 11 am",
+      "date": "2027-01-20",
+      "quote": "Wednesday, Jan. 20 — 10 to 11 a.m.",
+      "url": "https://wmich.edu/international/students"
+    },
+    {
+      "label": "OPT workshop, 2 to 3 pm",
+      "date": "2027-02-04",
+      "quote": "Thursday, Feb. 4 — 2 to 3 p.m.",
+      "url": "https://wmich.edu/international/students"
+    }
+  ],
+  "first": "Finished in December? Don't wait for a workshop: ask the office now which day is your last to apply.",
+  "ask": [
+    "International Student and Scholar Services, Western Michigan"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

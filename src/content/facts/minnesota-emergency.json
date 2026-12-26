@@ -1,0 +1,99 @@
+{
+  "slug": "minnesota-emergency",
+  "title": "Two emergency funds: One Stop's, and one for international students",
+  "org": "One Stop Student Services, Minnesota",
+  "topic": "money",
+  "campus": "minnesota",
+  "answer": "yes",
+  "who": "Students in a degree program. ISSS's fund is for F-1 and J-1 students only",
+  "rule": "One Stop usually gives US$50 to US$1,000, once in your time here, and asks for no FAFSA from international students. ISSS has its own fund, given once for most. Both want papers, and neither is certain.",
+  "says": [
+    {
+      "quote": "The typical range of awards is $50-$1,000 depending on types of expenses, circumstances, and/or documentation provided.",
+      "lang": "en",
+      "url": "https://onestop.umn.edu/finances/types-financial-aid/student-emergency-funds",
+      "source": "One Stop Student Services, Minnesota"
+    },
+    {
+      "quote": "Students are eligible for one emergency grant per career.",
+      "lang": "en",
+      "url": "https://onestop.umn.edu/finances/types-financial-aid/student-emergency-funds",
+      "source": "One Stop Student Services, Minnesota"
+    },
+    {
+      "quote": "A FAFSA is not required for international students, undocumented students, and students enrolled in DACA.",
+      "lang": "en",
+      "url": "https://onestop.umn.edu/finances/types-financial-aid/student-emergency-funds",
+      "source": "One Stop Student Services, Minnesota"
+    },
+    {
+      "quote": "You are a degree-seeking student currently enrolled at least half-time at the University of Minnesota Twin Cities during the term when the emergency funds would be applied.",
+      "lang": "en",
+      "url": "https://onestop.umn.edu/finances/types-financial-aid/student-emergency-funds",
+      "source": "One Stop Student Services, Minnesota"
+    },
+    {
+      "quote": "You are maintaining Satisfactory Academic Progress (SAP) or have successfully appealed a SAP suspension status.",
+      "lang": "en",
+      "url": "https://onestop.umn.edu/finances/types-financial-aid/student-emergency-funds",
+      "source": "One Stop Student Services, Minnesota"
+    },
+    {
+      "quote": "Completing an emergency grant form does not guarantee funding.",
+      "lang": "en",
+      "url": "https://onestop.umn.edu/finances/types-financial-aid/student-emergency-funds",
+      "source": "One Stop Student Services, Minnesota"
+    },
+    {
+      "quote": "ISSS Emergency Funds are available to provide financial support for current F-1/J-1 international students who have experienced an emergency situation.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/funding/emergency",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "In most circumstances, these funds will be only given one time and for a specific emergency situation.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/funding/emergency",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "A serious illness or death in the student's immediate family that requires travel to visit a sick family member or attend a funeral",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/funding/emergency",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "Be registered for at least 1 credit during the semester for which you will apply",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/funding/emergency",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "The application for Fall 2026 has closed.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/funding/emergency",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "It typically takes at least two (2) weeks for the ISSS Funding Committee to review submitted applications and at least another two (2) weeks for approved awards to be fully processed.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/students/support-services/funding/emergency",
+      "source": "ISSS, University of Minnesota"
+    }
+  ],
+  "gives": "One Stop helps with food, rent, a doctor, travel or a broken laptop in a crisis. ISSS names a serious illness, a crime, a fire, a trip home when somebody in your close family is very ill or has died, and food for a short time",
+  "needs": [
+    "One Stop: enrolled at least half-time in that term, and good enough progress (SAP) or a successful appeal",
+    "ISSS: at least one credit in that semester, in the summer too. The money takes four weeks or more, so it can come after your rent is due",
+    "Bills or other papers about what happened"
+  ],
+  "nextRound": "ISSS's fund is closed for the fall, and the page names no day for the spring. One Stop's page names no dates.",
+  "first": "Need it now? Write to One Stop: it sends you the form within one or two working days.",
+  "ask": [
+    "One Stop Student Services, Minnesota",
+    "ISSS, University of Minnesota"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

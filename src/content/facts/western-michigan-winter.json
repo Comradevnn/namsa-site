@@ -1,0 +1,73 @@
+{
+  "slug": "western-michigan-winter",
+  "title": "The halls are locked all through the winter break",
+  "org": "Western Michigan Housing",
+  "topic": "campus",
+  "campus": "western-michigan",
+  "answer": "yes",
+  "who": "Students in the residence halls. In the university's apartments you can stay",
+  "rule": "The halls are closed from December 18 to January 9, and the page names no way to stay in one. In the university's apartments you can. For next winter, plan where you will sleep before you choose a room.",
+  "says": [
+    {
+      "quote": "Residence halls close for holiday recess 7 p.m. Friday, Dec. 18.",
+      "lang": "en",
+      "url": "https://wmich.edu/housing/breaks",
+      "source": "Western Michigan Housing"
+    },
+    {
+      "quote": "Access to your hall will not be available Dec. 19 to Jan. 4.",
+      "lang": "en",
+      "url": "https://wmich.edu/housing/breaks",
+      "source": "Western Michigan Housing"
+    },
+    {
+      "quote": "WMU apartment residents will still have access to their units.",
+      "lang": "en",
+      "url": "https://wmich.edu/housing/breaks",
+      "source": "Western Michigan Housing"
+    },
+    {
+      "quote": "Dining Services resumes Monday, Jan 11 at 7 a.m.",
+      "lang": "en",
+      "url": "https://wmich.edu/housing/breaks",
+      "source": "Western Michigan Housing"
+    },
+    {
+      "quote": "WMU and the housing office are closed 5 p.m. Dec. 23 and reopen at 9 a.m. Jan. 4, 2027.",
+      "lang": "en",
+      "url": "https://wmich.edu/housing/breaks",
+      "source": "Western Michigan Housing"
+    },
+    {
+      "quote": "For emergencies, call WMU Public Safety at (269) 387-5555.",
+      "lang": "en",
+      "url": "https://wmich.edu/housing/breaks",
+      "source": "Western Michigan Housing"
+    },
+    {
+      "quote": "If you are in need of food when we are closed over break, you can access emergency bags of food at WMU's Department of Public Safety located at 511 Monroe St.",
+      "lang": "en",
+      "url": "https://wmich.edu/essential-needs/food",
+      "source": "Montgomery Essential Needs"
+    }
+  ],
+  "gives": "Nothing to eat in the break? The university's Public Safety, 511 Monroe Street, has bags of food for students",
+  "needs": [
+    "The dining halls open only on January 11: bring food for the first days"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again at 10 am",
+      "date": "2027-01-09",
+      "quote": "Residence halls reopen at 10 a.m. Saturday, Jan. 9.",
+      "url": "https://wmich.edu/housing/breaks"
+    }
+  ],
+  "first": "The housing office is closed until January 4. Nowhere safe to sleep now? Call Public Safety, +1 269 387 5555.",
+  "ask": [
+    "Western Michigan Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

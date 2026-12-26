@@ -1,0 +1,66 @@
+{
+  "slug": "wichita-state-insurance",
+  "title": "US$2,747 a year for insurance, unless you ask every semester",
+  "org": "Wichita State Student Health",
+  "topic": "money",
+  "campus": "wichita-state",
+  "answer": "yes",
+  "who": "International students at Wichita State",
+  "rule": "The university puts you into its health insurance by itself and bills you. If you have another one that meets US law (ACA), you can ask to leave, again every semester, before the deadline.",
+  "says": [
+    {
+      "quote": "As an international student you will automatically be enrolled and charged for this plan unless you provide proof of other ACA-compliant health insurance.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/services/studenthealth/HealthInsuranceInternational.php",
+      "source": "Wichita State Student Health"
+    },
+    {
+      "quote": "Cost per Year: $2747.00 (2026-2027)",
+      "lang": "en",
+      "url": "https://www.wichita.edu/services/studenthealth/HealthInsuranceInternational.php",
+      "source": "Wichita State Student Health"
+    },
+    {
+      "quote": "A new waiver request and supporting insurance documentation must be submitted each semester by the deadline.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/services/studenthealth/HealthInsuranceInternational.php",
+      "source": "Wichita State Student Health"
+    },
+    {
+      "quote": "You must have a combined benefit of $100,000 of Medical Evacuation and Repatriation.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/services/studenthealth/HealthInsuranceInternational.php",
+      "source": "Wichita State Student Health"
+    },
+    {
+      "quote": "U.S. employer medical insurance plan may meet the health insurance requirements BUT will probably not provide the required medical evacuation and repatriation coverage.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/services/studenthealth/HealthInsuranceInternational.php",
+      "source": "Wichita State Student Health"
+    },
+    {
+      "quote": "No, documents must be in English and coverage amounts in U.S. dollars.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/services/studenthealth/HealthInsuranceInternational.php",
+      "source": "Wichita State Student Health"
+    },
+    {
+      "quote": "If you do not complete the waiver process by the deadline or if your coverage does not meet the requirements, you will be automatically enrolled and charged for medical insurance on your WSU bill.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/services/studenthealth/HealthInsuranceInternational.php",
+      "source": "Wichita State Student Health"
+    }
+  ],
+  "needs": [
+    "US$100,000 for medical evacuation and repatriation together. If your plan lacks it, you can buy that part alone",
+    "Papers in English, with the amounts in US dollars",
+    "Wait for the email that says yes. Look in the junk mail too"
+  ],
+  "first": "The page doesn't name the deadline. Ask Student Health before classes begin.",
+  "ask": [
+    "Wichita State Student Health"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

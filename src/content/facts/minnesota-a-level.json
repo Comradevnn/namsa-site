@@ -1,0 +1,89 @@
+{
+  "slug": "minnesota-a-level",
+  "title": "A-Levels from C up earn credit, chemistry even with an E",
+  "org": "Minnesota Admissions",
+  "topic": "campus",
+  "campus": "minnesota",
+  "answer": "yes",
+  "who": "Students with A-Levels. AS Levels, STPM and UEC aren't named",
+  "rule": "With an A, B or C most subjects on the list earn credit: 12 for physics, 8 for mathematics or economics, up to 17 for chemistry. The list is from September 2023: ask whether it still holds.",
+  "says": [
+    {
+      "quote": "The University of Minnesota Twin Cities awards transfer credit for students who earn qualifying scores in A-Level subject",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Physics A, B, or C PHYS 1301, 1302 & 2303 (12 credits)",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Mathematics A, B, or C MATH 1271 (4 credits) & MATH 1272 (4 credits)",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Mathematics, Further A, B, or C MATH 2142 (4 credits)",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Economics A, B, or C ECON 1101 (4 credits) & ECON 1102 (4 credits)",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Biology A, B, or C BIOL 1009 (4 credits)",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Chemistry A or B CHEM 1061, 1062, 1065 & 1066 (8 credits) & CHEM 2301, 2302, & 2311 (9 credits)",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "D or E CHEM 1061, 1062, 1065 & 1066 (8 credits)",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "In order to conduct an evaluation of credit for A-Level exam results, an official copy of the A-Level exam certificate issued by the examination board must be submitted to the Office of Admissions.",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Please note that additional placement tests may be required depending on the degree program.",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    },
+    {
+      "quote": "Information is current as of September 2023",
+      "lang": "en",
+      "url": "https://admissions.tc.umn.edu/level-course-awards",
+      "source": "Minnesota Admissions"
+    }
+  ],
+  "gives": "Further mathematics and biology earn 4 credits each. Chemistry earns 17 with an A or B, 11 with a C, 8 with a D or E",
+  "needs": [
+    "An official copy of the certificate from the exam board, sent to the Office of Admissions",
+    "Some degrees also ask for a placement test"
+  ],
+  "ask": [
+    "Minnesota Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

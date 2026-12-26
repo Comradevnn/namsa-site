@@ -1,0 +1,93 @@
+{
+  "slug": "indiana-insurance",
+  "title": "IU puts you into its own insurance, and few may leave it",
+  "org": "OIS, Indiana University",
+  "topic": "money",
+  "campus": "indiana",
+  "answer": "yes",
+  "who": "International students on F-1 and J-1",
+  "rule": "Once you register for classes, IU enrolls you in its plan and bills you every semester. Don't buy another insurance unless you are sure that you may leave: you could end up paying for two.",
+  "says": [
+    {
+      "quote": "After you register for classes, we will enroll you in the IU International Plan, which is administered by Anthem and managed by University Health Plans (UHP), and will bill your bursar account each semester.",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/index.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Do not purchase health insurance from another company unless you are sure you qualify for an exemption.",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/exemptions.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Sponsored students whose sending organization provides approved health insurance as stated in their financial guarantee or contract",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/exemptions.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Graduate students with Assistantships or Fellowships who are enrolled on a different IU health insurance plan",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/exemptions.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Students enrolled in a health insurance plan provided by their spouse's or parent's U.S.-based employer",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/exemptions.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Students working on CPT or OPT who receive health insurance through their U.S.-based employer",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/exemptions.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "If you qualify for one of the other exemption categories, complete the Health Insurance Exemption request in Atlas, and submit your health insurance ID card, effective coverage dates, and benefit information by the exemption deadline.",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/exemptions.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "All IU international students in F or J status along with their dependents are required to have health insurance for their entire stay in the United States.",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/index.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Dependents are not automatically enrolled in the IU Plan, and the cost cannot be billed to your bursar account.",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/index.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "F-1 students on OPT who are not registered in IU classes will not be enrolled in the IU Plan automatically.",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/index.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Contact OIS to request removal from the IU Plan and reimbursement of the fee during the same semester you withdraw from classes.",
+      "lang": "en",
+      "url": "https://ois.iu.edu/living-in-the-us/health/insurance/student-insurance/index.html",
+      "source": "OIS, Indiana University"
+    }
+  ],
+  "gives": "Two groups are let out by themselves: students whose sponsor's guarantee or contract names an approved insurance, and graduate students on another IU plan through an assistantship or fellowship",
+  "needs": [
+    "Insured through a job in the US, your own on CPT or OPT or that of a parent, husband or wife? Ask in Atlas, with your card, dates and benefits. The page doesn't name the deadline",
+    "On OPT you still have to be insured, but nobody puts you in: ask OIS",
+    "A husband, wife or child with you has to be insured too. IU doesn't add them by itself",
+    "On J-1, in an exchange that gives you insurance as good as the J-1 rules ask? Ask in Atlas too",
+    "Leaving all your classes? Ask for the fee back in the same semester"
+  ],
+  "first": "Does JPA, MARA or somebody else pay for you? Look whether your guarantee letter names the health insurance.",
+  "ask": [
+    "OIS, Indiana University"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "western-michigan-research-grant",
+  "title": "Up to US$1,000 for graduate research or a conference",
+  "org": "Western Michigan Graduate College",
+  "topic": "money",
+  "campus": "western-michigan",
+  "answer": "ask",
+  "who": "Graduate students in a degree program with a GPA of 3.0. The pages name no citizenship rule, so ask",
+  "rule": "The Graduate College has two grants of up to US$1,000: one for your own research, one for a trip on which you present it. Both close on February 16 at 5 pm and need a letter from a professor.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Grants range up to $1,000",
+      "lang": "en",
+      "url": "https://wmich.edu/grad/fellowships-grants/gsrg",
+      "source": "Western Michigan Graduate College"
+    },
+    {
+      "quote": "Grants range up to $1,000 for the travel grants",
+      "lang": "en",
+      "url": "https://wmich.edu/grad/fellowships-grants/gstg",
+      "source": "Western Michigan Graduate College"
+    },
+    {
+      "quote": "In good academic standing (3.0 GPA)",
+      "lang": "en",
+      "url": "https://wmich.edu/grad/fellowships-grants/gsrg",
+      "source": "Western Michigan Graduate College"
+    },
+    {
+      "quote": "Enrolled in the semester that the application is made (one credit hour only if at dissertation/thesis hours)",
+      "lang": "en",
+      "url": "https://wmich.edu/grad/fellowships-grants/gsrg",
+      "source": "Western Michigan Graduate College"
+    },
+    {
+      "quote": "The intent of this funding is to support the student's research, not the student with a salary/stipend.",
+      "lang": "en",
+      "url": "https://wmich.edu/grad/fellowships-grants/gsrg",
+      "source": "Western Michigan Graduate College"
+    },
+    {
+      "quote": "The invited presenter via a letter/email of invitation from the conference/exhibit officials",
+      "lang": "en",
+      "url": "https://wmich.edu/grad/fellowships-grants/gstg",
+      "source": "Western Michigan Graduate College"
+    },
+    {
+      "quote": "Applicants are REQUIRED to have an advisor, or other faculty member familiar with your project, write a Letter of Support for your project and upload it in InfoReady (instructions will be emailed to the individual you identify as writing the Letter of Support).",
+      "lang": "en",
+      "url": "https://wmich.edu/grad/fellowships-grants/gsrg",
+      "source": "Western Michigan Graduate College"
+    }
+  ],
+  "needs": [
+    "Enrolled in the semester in which you ask",
+    "A letter of support from your adviser or another professor who knows the project",
+    "For the trip: the invitation to present, and a project that is mainly yours",
+    "Not for your living costs, a computer or having the thesis typed"
+  ],
+  "dates": [
+    {
+      "label": "Both close at 5 pm, Michigan time",
+      "date": "2027-02-16",
+      "quote": "Spring Deadline: Feb. 16, 2027 before 5 p.m.",
+      "url": "https://wmich.edu/grad/fellowships-grants/gsrg"
+    }
+  ],
+  "first": "Ask your professor for the letter in January.",
+  "ask": [
+    "Western Michigan Graduate College"
+  ],
+  "rank": 10,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

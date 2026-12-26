@@ -1,0 +1,107 @@
+{
+  "slug": "indiana-emergency",
+  "title": "Up to US$500 in an emergency, and OIS is the first door",
+  "org": "Indiana Student Life",
+  "topic": "money",
+  "campus": "indiana",
+  "answer": "yes",
+  "who": "Students at Bloomington who are enrolled this term and have a GPA of at least 2.0",
+  "rule": "International students first ask OIS, the international office, with its form for hardship. If needed, OIS sends you on to Student Life, which gives at most US$500, once in an academic year. You don't pay it back.",
+  "says": [
+    {
+      "quote": "If you are an international student, you should start with reviewing the Office of International Services hardship assistance criteria on the Emergency Need-based Aid page.",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "If necessary, the OIS staff will refer you to the Office of Student Life Emergency Funding program.",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "Emergency funding will be capped at $500 in order for us to assist as many students as possible.",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "Emergency funding is made possible by generous donations to help students in emergency situations and does not have to be repaid.",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "Student must be enrolled in current term based on when they apply (i.e. fall or spring) and have a minimum GPA of 2.0;",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "Student must demonstrate an emergency, one-time, unexpected financial hardship that hinders their ability to continue at IU;",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "The supporting documentation should reflect the financial emergency and display both the student's name and the cost of the expense(s);",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "Emergency funding may be issued to eligible applicants one time per academic year.",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    },
+    {
+      "quote": "If you face an unexpected expense, you may apply for a short-term loan of up to $400 through the Office of International Services (OIS).",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/loans/",
+      "source": "Indiana Financial Aid"
+    },
+    {
+      "quote": "To qualify, you must be enrolled and have no past-due bursar balance.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/loans/",
+      "source": "Indiana Financial Aid"
+    },
+    {
+      "quote": "You can apply any time of year if your financial situation has changed or you need help covering essential costs.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/scholarships/apply/international/",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Additionally, all students are expected to exhaust all other financial aid options with Student Central and the Office of Student Financial Assistance before being considered for this emergency grant from the Student Care and Resource Center.",
+      "lang": "en",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html",
+      "source": "Indiana Student Life"
+    }
+  ],
+  "gives": "OIS also lends up to US$400 for a short time, if you are enrolled and owe IU nothing that is overdue. And you can ask it for need-based money in Atlas at any time of the year",
+  "needs": [
+    "One cost that you couldn't foresee and that makes it hard to go on at IU",
+    "A bill or another paper with your name and the amount",
+    "Every other kind of aid tried first",
+    "Luddy students start at their own school's office"
+  ],
+  "dates": [
+    {
+      "label": "Student Life's form opens again",
+      "date": "2027-01-11",
+      "quote": "Our emergency funding application will be closed Friday, December 18 and will resume Monday, January 11.",
+      "url": "https://studentlife.indiana.edu/care-advocacy/care-and-resource-center/emergency-funding/index.html"
+    }
+  ],
+  "first": "Need money before January 11? Ask OIS about its own loan and its form in Atlas.",
+  "ask": [
+    "OIS, Indiana University",
+    "Indiana Student Life"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "wichita-state-halal",
+  "title": "Halal meat every day in the Shocker Dining Hall",
+  "org": "Wichita State Dining",
+  "topic": "campus",
+  "campus": "wichita-state",
+  "answer": "yes",
+  "who": "Everyone who eats in the Shocker Dining Hall",
+  "rule": "The dining hall serves halal meat every day it is open. Dining Services can walk you through the stations and show you what is halal. It is closed at Thanksgiving and in the winter break.",
+  "says": [
+    {
+      "quote": "Halal meat is offered daily at the Shocker Dining Hall.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/resident_dining.php",
+      "source": "Wichita State Housing and Dining"
+    },
+    {
+      "quote": "Dining Services will be able to guide you through each station and determine options for your dietary needs.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/resident_dining.php",
+      "source": "Wichita State Housing and Dining"
+    },
+    {
+      "quote": "The Dining Hall is closed over Thanksgiving break and Winter Break.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/housing/resident_dining.php",
+      "source": "Wichita State Housing and Dining"
+    },
+    {
+      "quote": "The dedication plaque in the foyer reads \"This chapel is to be open to all creeds and all races of people.\"",
+      "lang": "en",
+      "url": "https://www.wichita.edu/about/chapel/",
+      "source": "Wichita State, Grace Memorial Chapel"
+    }
+  ],
+  "gives": "We found no page about a prayer room. The campus has a chapel, Grace Memorial, open to all creeds: ask International Education whether you can pray there",
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "wichita-state-travel-grant",
+  "title": "Up to US$1,500 back for a conference",
+  "org": "Wichita State Student Government (SGA)",
+  "topic": "money",
+  "campus": "wichita-state",
+  "answer": "yes",
+  "who": "Students at Wichita State. The page has a form for international students",
+  "rule": "The student government can pay back up to US$1,500 a year for a trip to a conference. Ask on ShockerSync at least 10 days before you leave. The money comes only afterwards, against your receipts.",
+  "says": [
+    {
+      "quote": "Finally, individuals may apply for funding up to $1,500 in funding per individual may be approved per fiscal year.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Please note that all requests must be submitted 10 days prior to first date of travel.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Letter of Acceptance or Proof of Registration to the Conference: generally in the form of an email confirmation that can be saved as an attachment or screen shot.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "The W-8BEN replaces the W-9 if the applicant is an international student.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "SGA funding is in the form of reimbursement to the individual, meaning the student must submit all original receipts to the Treasurer to receive the approved amount of money after returning from travel.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Receipts must be submitted within 10 business days from the date of return from travel.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Receipts must be submitted 10 business days of the last of travel regardless if you have been seen or approved by the Finance Commission.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Applicant attends a Finance Commission Hearing",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "It is important for applicants to understand that SGA funding is a form of supplemental funding, not a means of completely financing travel.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    }
+  ],
+  "needs": [
+    "Proof that you are registered, a description of the conference and the travel form",
+    "Form W-8BEN, for international students",
+    "You come to a hearing, then the student senate votes",
+    "All receipts within 10 working days of your return, even if nobody has decided yet",
+    "Not for university faculty and staff who also study"
+  ],
+  "first": "Ask much earlier than 10 days: a hearing and a vote come before the yes.",
+  "ask": [
+    "Wichita State Student Government (SGA)"
+  ],
+  "rank": 9,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

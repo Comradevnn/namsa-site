@@ -1,0 +1,80 @@
+{
+  "slug": "wichita-state-emergency",
+  "title": "The Student Hardship Fund opens again in January",
+  "org": "Wichita State Student Government (SGA)",
+  "topic": "money",
+  "campus": "wichita-state",
+  "answer": "yes",
+  "who": "Students in a degree program. The page for international students names it for them too",
+  "rule": "The fund helps in the hardest cases only, with at most US$1,000 or US$1,200: two pages of the university differ. It doesn't pay for tuition or fees. It is closed until January 2027.",
+  "says": [
+    {
+      "quote": "This Fund Is Now Closed Until January 2027.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Students may only receive this grant ONCE per fiscal year and the grant cannot exceed $1,200.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Only students in a degree-seeking program are eligible.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "Additonally, these funds CANNOT be used to cover any costs of Tuition or Fees.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    },
+    {
+      "quote": "The purpose of this fund is to provide interim financial support to qualified international students in need of emergency financial assistance to enable them to continue their academic pursuits at Wichita State University.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/administration/financial_aid/international/index.php",
+      "source": "Wichita State Financial Aid"
+    },
+    {
+      "quote": "The maximum amount of an award to a single student shall not exceed $1,000 and are limited to only one hardship grant per their academic career.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/administration/financial_aid/international/index.php",
+      "source": "Wichita State Financial Aid"
+    },
+    {
+      "quote": "Students must complete an application form and provide an accurate and detailed report of their income and expenses and the nature of their particular hardship.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/administration/financial_aid/international/index.php",
+      "source": "Wichita State Financial Aid"
+    },
+    {
+      "quote": "These funds cannot be used as the down payment required to establish a payment plan with Financial Operations for past due balances.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/administration/financial_aid/international/index.php",
+      "source": "Wichita State Financial Aid"
+    },
+    {
+      "quote": "Please note: Current University Faculty and Staff who are currently enrolled as a student at Wichita State are not eligible to apply for any Scholarships, Hardship Funds or access to Individual or Organizational Funds from the Student Government Association.",
+      "lang": "en",
+      "url": "https://www.wichita.edu/student_life/sga/scholarships_funding.php",
+      "source": "Wichita State Student Government (SGA)"
+    }
+  ],
+  "needs": [
+    "What you earn, what you spend and what has happened, in detail",
+    "Once a year, says one page. Once in all your studies, says the other",
+    "Not for the first payment of a payment plan",
+    "Faculty and staff who also study can't apply. Do you work on campus? Ask SGA whether that counts"
+  ],
+  "nextRound": "January 2027. The page names no day.",
+  "ask": [
+    "Wichita State Student Government (SGA)",
+    "Wichita State International Education"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

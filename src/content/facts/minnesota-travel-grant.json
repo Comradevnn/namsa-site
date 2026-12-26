@@ -1,0 +1,133 @@
+{
+  "slug": "minnesota-travel-grant",
+  "title": "Up to US$3,000 for research travel, up to US$2,500 for a time abroad",
+  "org": "Minnesota Graduate School",
+  "topic": "money",
+  "campus": "minnesota",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "Graduate students of any citizenship. Research Travel: research degrees. Judd: research Master's and professional degrees, not a PhD",
+  "rule": "Research Travel pays for trips for your thesis and closes on the 15th of every month until April. The Judd award pays for study, an internship or research outside the US in 2027. Whoever has had either of the two can't get the Judd award.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Doctoral candidates: up to $3,000",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Doctoral pre-candidates: up to $1,500",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Master’s students: up to $500",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Note: Applicants meeting all of the above eligibility requirements can apply regardless of citizenship status.",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Applicants must be travelling for research during the request year, September 1, 2026 through August 31, 2027.",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "RTRs do not support travel to present at conferences or professional development opportunities.",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "If there are more applications each month than allocated funding then all applications recommended for funding will go into a lottery system, one recommended by UMN OIT, for award selection.",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Pre-candidacy Level (Before Passing Doctoral Exams or Master’s Student): Maximum of one award (cannot receive the Judd Award concurrently).",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Judd Award maximum amount: $2,500",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/judd-travel-awards",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Academic Status: Applicants must be a current student to a University of Minnesota research-based master's degree program or professional degree program for the 2026-27 academic year.",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/judd-travel-awards",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Activity Restriction: Applicants must pursue a study, internship, and/or research project that is taking place outside of the 50 United States and the District of Columbia with proposed travel during the 2027 calendar year (January 1, 2027 through December 31, 2027).",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/judd-travel-awards",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "Prior Fellowship History: Applicants must not have previously or concurrently received either the Judd Travel Grant or the Research Travel Request/Grant.",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/judd-travel-awards",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "If your research does not involve Human or Animal subjects then submit the Human Subjects Statement (requires Advisor signature).",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests",
+      "source": "Minnesota Graduate School"
+    },
+    {
+      "quote": "One letter must be from UMN Research Advisor or UMN Project Advisor.",
+      "lang": "en",
+      "url": "https://grad.umn.edu/funding/current-students/judd-travel-awards",
+      "source": "Minnesota Graduate School"
+    }
+  ],
+  "gives": "Research Travel: US$3,000 for PhD candidates, US$1,500 before the exams, US$500 for a Master's. If there are too many good applications in a month, a lottery decides. You hear within seven working days",
+  "needs": [
+    "At least one credit that you pay tuition for",
+    "Research Travel: a trip between September 1, 2026 and August 31, 2027, outside your own county and the ones beside it. Not for a conference",
+    "Judd: two letters of recommendation, one from your adviser here",
+    "Research on people or animals: the approval (IRB or IACUC). Any other research: a statement that your adviser signs",
+    "Research Travel: once before the PhD exams and once after"
+  ],
+  "dates": [
+    {
+      "label": "Research Travel: closes at 8 am, Minnesota time, then every 15th until April",
+      "date": "2027-01-15",
+      "quote": "The monthly deadline to be considered for funding is the 15th of every month by 8:00 am central time.",
+      "url": "https://grad.umn.edu/funding/current-students/research-travel-requests"
+    },
+    {
+      "label": "Judd award: closes at 5 pm, Minnesota time",
+      "date": "2027-01-27",
+      "quote": "The submission deadline is January 27, 2027 by 5:00pm central time.",
+      "url": "https://grad.umn.edu/funding/current-students/judd-travel-awards"
+    }
+  ],
+  "first": "For the Judd award ask for your two letters now.",
+  "ask": [
+    "Minnesota Graduate School"
+  ],
+  "rank": 9,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

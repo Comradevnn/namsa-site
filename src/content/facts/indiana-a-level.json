@@ -1,0 +1,110 @@
+{
+  "slug": "indiana-a-level",
+  "title": "A-Levels earn credit, but IU has two lists that differ",
+  "org": "Indiana Admissions",
+  "topic": "campus",
+  "campus": "indiana",
+  "answer": "yes",
+  "who": "Students with A-Levels or AS Levels. STPM and UEC aren't named",
+  "rule": "One list is for British-style A-Levels, one for Cambridge International. Only the first has mathematics (12 credits from a D) and physics and economics (8). Chemistry earns 10 on both, from a D or from an E.",
+  "says": [
+    {
+      "quote": "Mathematics D or higher MATH-M 118 (4 cr.) 211 (4 cr.) 212 (4 cr.) 12",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Physics D or higher PHYS-P 201 (4 cr.) 202 (4 cr.) 8",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Economics D or higher BUS-UNECON-E 100 (3 cr.) 201 (4 cr.) 202 (4 cr.) 8",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Chemistry D or higher CHEM-C 105 (3 cr.) 106 (3 cr.) 125 (2 cr.) 126 (2 cr.) 10",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Biology (Cambridge International, OCR, WJEC) D or higher BIOL-L 111 (3 cr.) 112 (3 cr.) 113 (3 cr.) 9",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Chemistry A Level (9701) E or higher CHEM-C 105/125/106/126 10",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/cambridge-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Chemistry AS Level (9701) E or higher CHEM-C 105/125 5",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/cambridge-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Biology A Level (9700) A or B BIOL-L 111/112/113 9",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/cambridge-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Biology A Level (9700) C or D BIOL-L 111/112 6",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/cambridge-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Biology AS Level (9700) E or higher BIOL-UN 100 3",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/cambridge-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "To be considered for credit, have your official score sent directly from the testing agency to the IU Office of Admissions.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/cambridge-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "To receive credit for Advanced/AS Level or International Baccalaureate exams, send an official original copy of your Advanced/AS Level certificate to the Office of International Services.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Color photocopies or notarized photocopies cannot be used to award credit.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    },
+    {
+      "quote": "Some programs may require a higher score for direct equivalency credit.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/admissions/apply/freshman/exam-credits/british-style-exam-credits.html",
+      "source": "Indiana Admissions"
+    }
+  ],
+  "gives": "Cambridge biology earns 9 credits from a D on one list, on the other 9 only with an A or B and 6 with a C or D. AS Levels count too: chemistry 5, biology 3",
+  "needs": [
+    "Cambridge mathematics, physics or economics? Those aren't on the Cambridge list: ask before you count on them",
+    "One page wants an official original of the certificate at OIS, the other the result straight from the exam board at Admissions. Ask which one you need. Copies don't count, not even certified ones",
+    "Some programs want a better grade"
+  ],
+  "first": "Ask Admissions in writing which list is used for your exam board.",
+  "ask": [
+    "Indiana Admissions",
+    "OIS, Indiana University"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

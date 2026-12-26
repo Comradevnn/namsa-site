@@ -1,0 +1,90 @@
+{
+  "slug": "indiana-winter",
+  "title": "Staying in your hall over a break: sign up, and ask about the cost",
+  "org": "Indiana Housing",
+  "topic": "campus",
+  "campus": "indiana",
+  "answer": "yes",
+  "who": "Students in the residence halls and the university's apartments",
+  "rule": "The housing page says you may stay in your room for free at Thanksgiving, in winter and in spring, if you register first. The contract for 2026-27 speaks of a request that must be approved, and of a fee. Ask before you count on it.",
+  "says": [
+    {
+      "quote": "Residents may stay in their assigned room or apartment during Thanksgiving, Winter, and Spring Breaks.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/apply/break-housing.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Staying on campus during break is free of charge, but residents must register online if they intend to access their assigned space during any portion of the break.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/apply/break-housing.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "During these break and intersession periods, you may petition to remain on campus.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/contracts/2026-27-housing-contract.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Failure to submit your petition by the deadline may result in denial of your petition.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/contracts/2026-27-housing-contract.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Your petition must be approved, and such approval is at the sole discretion of the University.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/contracts/2026-27-housing-contract.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Residents who receive approval to remain on campus will be charged a flat rate determined by the University.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/contracts/2026-27-housing-contract.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Residents who leave and return to campus for IU athletic events or another reason must register to have access to their building.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/apply/break-housing.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Overnight guests are NOT allowed.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/apply/break-housing.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Limited dining will be available on campus.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/apply/break-housing.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Packages will not be accepted.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/apply/break-housing.html",
+      "source": "Indiana Housing"
+    },
+    {
+      "quote": "Staff will be on-call and will be able to be reached at your center desk’s phone number.",
+      "lang": "en",
+      "url": "https://housing.indiana.edu/living-on-campus/apply/break-housing.html",
+      "source": "Indiana Housing"
+    }
+  ],
+  "gives": "Little food is sold on campus in a break, there is no post, and parcels aren't taken in. Guests may not stay the night",
+  "needs": [
+    "The form Request Break Housing: on one.iu.edu under IU Bloomington Housing Applications. You can change it as often as you like",
+    "Coming back for a few days only? Register for those too"
+  ],
+  "first": "Here now and not registered? Do it today, and call your center's desk: somebody is on call.",
+  "ask": [
+    "Indiana Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

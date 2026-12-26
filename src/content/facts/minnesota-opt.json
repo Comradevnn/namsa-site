@@ -1,0 +1,107 @@
+{
+  "slug": "minnesota-opt",
+  "title": "OPT at Minnesota: the workshop first, then ten working days",
+  "org": "ISSS, University of Minnesota",
+  "topic": "work",
+  "campus": "minnesota",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree, after an academic year or more of full-time study in the US",
+  "rule": "Do the online OPT workshop, then ask ISSS for the new I-20, which takes up to 10 working days. The government (USCIS) must have your application within 30 days of the date on that I-20, or it says no.",
+  "says": [
+    {
+      "quote": "You will be required to complete the ISSS OPT Online Workshop before submitting your OPT Request.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "ISSS processing time is up to 10 business days for the new I-20.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "USCIS will deny an application if it is received more than 30 days after the OPT I-20 issue date.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "Earliest date to submit a request to ISSS 100 days before the date of degree completion September 14, 2026",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "Earliest date USCIS can receive OPT application 90 days before the date of degree completion September 24, 2026",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "These are key dates for undergraduate and Plan C masters students graduating in Fall 2026.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "You may not continue any on-campus employment after the completion date in block 3 of your OPT I-20, even if you have not yet completed your degree.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "If you have applied for post-completion OPT before you finish your final paper or thesis, you must complete all degree requirements by the OPT end date.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/travel-study",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "A program extension is not possible after your OPT ends.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/travel-study",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "However, ISSS cautions graduate students with thesis credits remaining, who are considering post-completion OPT, because a program extension is not possible.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/basics",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "Departing the US before the end of your grace period results in the loss of the rest of your grace period and effectively ends your F-1 status and eligibility to apply for OPT.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/basics",
+      "source": "ISSS, University of Minnesota"
+    },
+    {
+      "quote": "During OPT, the travel signature on page 2 of your OPT I-20 is valid for 6 months only.",
+      "lang": "en",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/travel-study",
+      "source": "ISSS, University of Minnesota"
+    }
+  ],
+  "gives": "The I-20 comes by email. Then you wait for the card (EAD), and work only from the day on it",
+  "needs": [
+    "Don't leave the US after your degree ends until USCIS has your application. Whoever leaves first loses OPT and can't come back on this status",
+    "Ask ISSS from 100 days before your degree ends. USCIS takes the application from 90 days before to 60 days after",
+    "Work on campus stops on the date in block 3 of the OPT I-20, even if the degree isn't finished",
+    "Thesis not done yet? After this OPT the I-20 can't be extended. Talk to ISSS before you choose it",
+    "On OPT a travel signature lasts six months, not a year"
+  ],
+  "dates": [
+    {
+      "label": "Undergraduates and Plan C who finished on December 23: the last day for USCIS to get your form",
+      "date": "2027-02-21",
+      "quote": "Latest date USCIS can receive OPT application 60 days after the date of degree completion February 21, 2027",
+      "url": "https://isss.umn.edu/fstudents/employment/opt/apply"
+    }
+  ],
+  "first": "Finished in December? Do the workshop this week. With a thesis your dates can differ: ask ISSS.",
+  "ask": [
+    "ISSS, University of Minnesota"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

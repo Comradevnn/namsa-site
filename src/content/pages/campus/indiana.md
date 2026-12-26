@@ -1,0 +1,1 @@
+This page is for Bloomington. The campuses in Indianapolis, Columbus and Fort Wayne have an international office of their own (OIA), and its rules aren't here. What stands in Atlas, IU's own system, we can't open.

@@ -1,0 +1,93 @@
+{
+  "slug": "indiana-emergency-loan",
+  "title": "The Miller Loan: up to US$10,000 in your last year",
+  "org": "OIS, Indiana University",
+  "topic": "money",
+  "campus": "indiana",
+  "answer": "yes",
+  "who": "International students in the last year of a degree, with a GPA of at least 2.75",
+  "rule": "A committee at OIS decides, and can lend you up to US$5,000 a semester, US$10,000 in all, at 5% interest. You pay back from nine months after your studies end, in US dollars, within ten years. Ask at any time.",
+  "for": {
+    "stage": [
+      "university",
+      "graduate"
+    ],
+    "year": [
+      "final"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Available to students in the final year of their degree program, this loan offers up to $5,000 per semester (not to exceed $10,000 total) as determined by the OIS Scholarship Committee.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "The interest rate is 5%",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Repayment begins 9 months after ending studies",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "The repayment period will not exceed 10 years",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Repayment will be in U.S. dollars",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Have a cumulative program GPA of at least 2.75",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Be fully enrolled",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Have exhausted all other possible funding options",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "As long as all the criteria are met, you may apply at any time.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    },
+    {
+      "quote": "Please allow up to three weeks from the date you submit all information for the loan to be fully processed.",
+      "lang": "en",
+      "url": "https://bloomington.iu.edu/cost-aid/financial-aid/international.html",
+      "source": "OIS, Indiana University"
+    }
+  ],
+  "needs": [
+    "Fully enrolled, with a need that nothing else covers",
+    "The form Need-based Assistance in Atlas, with yes to the question about a loan",
+    "Up to three weeks until it is ready"
+  ],
+  "rolling": true,
+  "ask": [
+    "OIS, Indiana University"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

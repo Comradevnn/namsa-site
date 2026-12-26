@@ -1,0 +1,52 @@
+{
+  "slug": "minnesota-halal",
+  "title": "A prayer space in Coffman Union, and where to look for halal food",
+  "org": "University of Minnesota",
+  "topic": "campus",
+  "campus": "minnesota",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "Coffman Memorial Union has a prayer space on its second floor, at the Al-Madinah Cultural Center, and rooms for meditation on the third. Wilson, Walter and the Health Sciences Library have quiet rooms too.",
+  "says": [
+    {
+      "quote": "Prayer space (Al-Madinah Cultural Center) on floor 02",
+      "lang": "en",
+      "url": "https://campusmaps.umn.edu/coffman-memorial-union",
+      "source": "University of Minnesota, campus maps"
+    },
+    {
+      "quote": "Meditation and reflection rooms on floor 03",
+      "lang": "en",
+      "url": "https://campusmaps.umn.edu/coffman-memorial-union",
+      "source": "University of Minnesota, campus maps"
+    },
+    {
+      "quote": "For example, the University offers reflection and meditation rooms in several libraries, including Wilson Library, Walter Library, and the Health Sciences Library.",
+      "lang": "en",
+      "url": "https://youru.umn.edu/university-minnesotas-commitment-combating-islamophobia",
+      "source": "University of Minnesota"
+    },
+    {
+      "quote": "Halal food options are available during Ramadan to support students observing the fast.",
+      "lang": "en",
+      "url": "https://youru.umn.edu/university-minnesotas-commitment-combating-islamophobia",
+      "source": "University of Minnesota"
+    },
+    {
+      "quote": "The space can be reserved for 30 minutes at a time.",
+      "lang": "en",
+      "url": "https://hsl.lib.umn.edu/spaces/meditationroom",
+      "source": "Health Sciences Library"
+    },
+    {
+      "quote": "Halal & Kosher: Look for certified options across campus, or speak directly with dining hall managers to arrange specific dietary accommodations.",
+      "lang": "en",
+      "url": "https://gopherguide.umn.edu/life-u-m/eating-campus-your-umn-dining-guide",
+      "source": "Gopher Guide"
+    }
+  ],
+  "gives": "Halal Schack sells food on the ground floor of the Carlson School. In a dining hall ask the manager. We couldn't open the dining halls' own page, and found no hours for the prayer space",
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

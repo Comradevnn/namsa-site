@@ -17,8 +17,10 @@ export const CAMPUSES = {
   cornell: { name: "Cornell", state: "NY", place: "Ithaca" },
   harvard: { name: "Harvard", state: "MA" },
   illinois: { name: "Illinois", state: "IL", place: "Urbana-Champaign", also: ["UIUC", "U of I"] },
+  indiana: { name: "Indiana", state: "IN", place: "Bloomington", also: ["IU"] },
   "iowa-state": { name: "Iowa State", state: "IA", place: "Ames", also: ["ISU"] },
   michigan: { name: "Michigan", state: "MI", place: "Ann Arbor", also: ["UMich", "U-M"] },
+  minnesota: { name: "Minnesota", state: "MN", place: "Twin Cities", also: ["UMN", "Minneapolis", "St. Paul"] },
   "ohio-state": { name: "Ohio State", state: "OH", place: "Columbus", also: ["OSU"] },
   penn: { name: "Penn (University of Pennsylvania)", state: "PA", also: ["UPenn", "Philadelphia"] },
   "penn-state": { name: "Penn State", state: "PA", also: ["PSU", "Pennsylvania State"] },
@@ -30,6 +32,8 @@ export const CAMPUSES = {
   ucla: { name: "UCLA", state: "CA", also: ["UC Los Angeles"] },
   usc: { name: "USC", state: "CA", place: "Los Angeles", also: ["Southern California", "SC"] },
   washington: { name: "Washington", state: "WA", place: "Seattle", also: ["UW", "UDub"] },
+  "western-michigan": { name: "Western Michigan", state: "MI", place: "Kalamazoo", also: ["WMU"] },
+  "wichita-state": { name: "Wichita State", state: "KS", also: ["WSU"] },
   "wisconsin-madison": { name: "Wisconsin-Madison", state: "WI", also: ["UW-Madison", "UW"] },
 } as const satisfies Record<string, CampusLine>;
 
