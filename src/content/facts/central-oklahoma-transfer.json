@@ -1,0 +1,55 @@
+{
+  "slug": "central-oklahoma-transfer",
+  "title": "Were you part-time, or out for a semester? Ask UCO before you move there",
+  "org": "UCO Office of Global Affairs",
+  "topic": "papers",
+  "campus": "central-oklahoma",
+  "answer": "ask",
+  "who": "F-1 students who want to move to UCO from another US university",
+  "rule": "UCO's catalog says: whoever on F-1 was part-time, or out of school for a semester, must file for reinstatement (USCIS) before enrolling, and have its yes for the semester after. It doesn't mention time off that your school approved.",
+  "says": [
+    {
+      "quote": "Any F-1 visa holder who has been out of school for a semester or who has been a part-time student must file for a reinstatement of visa status with the USCIS prior to initial enrollment and must receive USCIS approval for the subsequent semester’s enrollment.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1232",
+      "source": "UCO catalog, 2026-2027"
+    },
+    {
+      "quote": "International students transferring from United States universities must be in proper status with the U.S. Citizenship and Immigration Services (USCIS).",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1232",
+      "source": "UCO catalog, 2026-2027"
+    },
+    {
+      "quote": "Transferring students (F1 and J1 status) from U.S. universities must be in good standing with immigration and financial status prior to any request for transfer.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1232",
+      "source": "UCO catalog, 2026-2027"
+    },
+    {
+      "quote": "Enrollment of such students will be pending upon the transcript of the final semester and SEVIS release.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1232",
+      "source": "UCO catalog, 2026-2027"
+    },
+    {
+      "quote": "Nonresident applicants must have a retention 2.0 grade point average at institutions previously attended.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1232",
+      "source": "UCO catalog, 2026-2027"
+    }
+  ],
+  "needs": [
+    "Did your school approve the time off or the fewer classes? Ask its international office first, before you file anything, and then UCO, in writing",
+    "Before you ask to transfer: your immigration status in order, no open bill, good standing at your university, and a GPA of 2.0",
+    "UCO enrolls you only when it has your last transcript and your SEVIS record"
+  ],
+  "first": "Talk to the international office you have now, before you leave it.",
+  "ask": [
+    "Your current international office (DSO)",
+    "UCO Office of Global Affairs"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "central-oklahoma-insurance",
+  "title": "Insurance: US$430 for January 12 to August 17, and what it doesn't pay",
+  "org": "ISO, insurance for UCO students",
+  "topic": "money",
+  "campus": "central-oklahoma",
+  "answer": "yes",
+  "who": "F-1 and J-1 students at UCO, full-time. Not on OPT, and not on medical leave",
+  "rule": "UCO requires insurance, and this is the plan made for its students: US$430 for spring and summer together. What you had before, even only signs of it, is covered after six months on this plan. A gap or another plan starts that wait again.",
+  "says": [
+    {
+      "quote": "Spring & Summer 2027 dates: 1/12/2027 to 8/17/2027",
+      "lang": "en",
+      "url": "https://www.isoa.org/schools/university-of-central-oklahoma",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Student (12 – 64) $430",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Pre-existing conditions Covered after 6 months",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Please be aware that if you have a gap between policies or choose to change plans in any subsequent policy enrollment the plan benefits will be subjected to all plan exclusions, including a new pre-existing condition exclusion and waiting period.",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Emergency room copay (waived if admitted) $250",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Hospitalization copay $250",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Expenses incurred during an emergency room visit that is not of an emergency nature;",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Practice or play in any amateur, club, intramural, interscholastic, intercollegiate, professional or semiprofessional sports contest, competition or exhibition;",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Regular health checkups, immunizations, vaccinations, routine physical or other examination where there are no objective indications of impairment in normal health;",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Coverage will terminate at 11:59 pm on the earliest of either the last date for which premium has been paid, or on the date you are no longer eligible or return to your home country/country of permanent residence.",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Deductible per event in/out-of-network $100/$500",
+      "lang": "en",
+      "url": "https://www.isoa.org/schools/university-of-central-oklahoma",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Students currently on medical leave or on OPT are not eligible.",
+      "lang": "en",
+      "url": "https://api.isoa.org/docs/plans/2027/GroupUs_UCO_SP27_A.pdf",
+      "source": "ISO, insurance for UCO students"
+    },
+    {
+      "quote": "Admitted International Students can read more information on the UCO International Insurance website regarding the required insurance.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1234",
+      "source": "UCO catalog, 2026-2027"
+    }
+  ],
+  "gives": "Up to US$125,000 for each illness or injury. You pay the first US$100 of each, except at Edmond Primary Care, INTEGRIS Family Care Edmond Renaissance or Morgan Family Medicine. After that, there or elsewhere in the network, you usually pay 20%. Outside its network (Aetna PPO) it is US$500 and 40% or more",
+  "needs": [
+    "Emergency room: US$250 more, or US$250 for the hospital if they keep you. If it wasn't an emergency, the plan pays nothing",
+    "It doesn't pay for injuries from practice or matches in any sports competition, amateur and intramural too, or from riding a motorcycle or scooter. Nor for check-ups, vaccines, glasses, or teeth, except after an accident",
+    "Medicine: you pay a quarter. A visit for your mental health: you pay US$50, and the plan pays at most US$150 for that visit",
+    "Flying home? The plan says that cover ends when you return to your home country. Ask ISO before you book, also about the six months",
+    "Pregnancy is covered only if it began on this plan",
+    "Graduating, or starting OPT? The cover can end before August 17: ask ISO",
+    "We couldn't open UCO's own insurance page. Ask the Office of Global Affairs whether the plan goes on your bill by itself, and until when another plan is accepted. Last year UCO added US$45 a term"
+  ],
+  "ask": [
+    "UCO Office of Global Affairs",
+    "ISO, insurance for UCO students"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

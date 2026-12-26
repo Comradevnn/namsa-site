@@ -1,0 +1,67 @@
+{
+  "slug": "purdue-indianapolis-emergency-loan",
+  "title": "Emergency loan, also for Indianapolis: up to US$1,000, without interest for 30 days",
+  "org": "Purdue, Office of the Dean of Students",
+  "topic": "money",
+  "campus": "purdue-indianapolis",
+  "answer": "yes",
+  "who": "Students in Indianapolis with at least one credit hour this semester. The pages don't mention F-1, so ask",
+  "rule": "Purdue lends you up to US$1,000 at a time and US$2,000 a semester for costs of your studies, without interest for 30 days. The paper you sign says when it has to be back.",
+  "says": [
+    {
+      "quote": "You must be registered for at least one (1) credit hour in the current semester through the Purdue University - West Lafayette or Indianapolis campus at the time of application for the loan.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/students/emergency-loans.php",
+      "source": "Purdue, Office of the Dean of Students"
+    },
+    {
+      "quote": "Students who meet all eligibility criteria may borrow up to $1000 at a time and a maximum of $2000 per semester.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/students/emergency-loans.php",
+      "source": "Purdue, Office of the Dean of Students"
+    },
+    {
+      "quote": "Emergency loans are interest-free for thirty (30) days and are available to Purdue University students who are registered in the current semester.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/students/emergency-loans.php",
+      "source": "Purdue, Office of the Dean of Students"
+    },
+    {
+      "quote": "You cannot have a monetary hold for $100 or over.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/students/emergency-loans.php",
+      "source": "Purdue, Office of the Dean of Students"
+    },
+    {
+      "quote": "If you have acquired two late emergency loan payments, you are no longer eligible for emergency loans.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/students/emergency-loans.php",
+      "source": "Purdue, Office of the Dean of Students"
+    },
+    {
+      "quote": "The fund assists undergraduate students by providing financial support when unexpected, unforeseen, and unavoidable emergency expenses occur and all other financial resources, including emergency loans and financial aid, have been exhausted.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/resources/campus/critical-need-fund.php",
+      "source": "Purdue, Office of the Dean of Students"
+    },
+    {
+      "quote": "Funds distributed do not generally exceed $500.00.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/odos/support/resources/campus/critical-need-fund.php",
+      "source": "Purdue, Office of the Dean of Students"
+    }
+  ],
+  "gives": "When nothing else is left, undergraduates can ask the Critical Need Fund for help, as a rule US$500 at most. Its page doesn't say whether Indianapolis counts",
+  "needs": [
+    "No hold of US$100 or more on your account",
+    "Twice late in paying back, and you get no more loans",
+    "Your bank account set up in Purdue's eRefund"
+  ],
+  "first": "Call the Dean of Students at +1 765 494 1747, Monday to Friday, 8 a.m. to 4 p.m.",
+  "ask": [
+    "Purdue, Office of the Dean of Students"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

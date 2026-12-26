@@ -11,7 +11,7 @@ const pageOf = (id: Campus) => `/namsa-site${campusRoute(id)}`;
  * Looked at closely, at every width: one of each kind (only facts; our own sentences as well; a date to come), and the
  * campuses added last. The others are opened once, and the content, unit and link checks hold their facts.
  */
-const CLOSELY: Campus[] = ["ohio-state", "arizona-state", "ut-dallas"];
+const CLOSELY: Campus[] = ["ohio-state", "arizona-state", "tulsa", "oklahoma", "central-oklahoma", "purdue-indianapolis"];
 
 const facts = readdirSync("src/content/facts").map((f) => JSON.parse(readFileSync(`src/content/facts/${f}`, "utf8")) as Fact).filter((f) => f.status === "published");
 const widths = (project: string) => (project === "mobile" ? [375] : [1440, 1280, 1024, 768]);
@@ -30,7 +30,7 @@ test("the way in names every campus with its state, and each leads to its page",
   const rows = page.getByRole("list", { name: "Universities" }).getByRole("link");
   expect((await rows.allTextContents()).map((t) => t.replace(/\s+/g, " ").trim())).toEqual(CAMPUS_IDS.map((id) => `${CAMPUSES[id].name} ${campusState(id)}`));
   expect(await rows.evaluateAll((all) => all.map((a) => a.getAttribute("href")))).toEqual(CAMPUS_IDS.map(pageOf));
-  await rows.filter({ hasText: "Purdue" }).click();
+  await rows.filter({ hasText: /^\s*Purdue\s+Indiana\s*$/ }).click(); // not Purdue in Indianapolis
   await expect(page).toHaveURL(new RegExp(`${pageOf("purdue")}$`));
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Purdue, West Lafayette");
   await page.getByRole("link", { name: "All campuses" }).click();

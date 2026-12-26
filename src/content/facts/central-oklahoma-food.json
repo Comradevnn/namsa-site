@@ -1,0 +1,53 @@
+{
+  "slug": "central-oklahoma-food",
+  "title": "Central Pantry: free food once a week, if your household's income is low",
+  "org": "Central Pantry, UCO",
+  "topic": "money",
+  "campus": "central-oklahoma",
+  "answer": "yes",
+  "who": "Students enrolled at UCO, under an income limit. The page doesn't name international students",
+  "rule": "Room 151 in the Nigh University Center. You need your UCO ID, and a form that Community Engagement in room 141 has approved. The limit is 185% of the government's poverty line for your household.",
+  "says": [
+    {
+      "quote": "All that is needed to utilize the Central Pantry is proof that you are currently enrolled or employed at UCO and a current Client Application on file with Community Engagement.",
+      "lang": "en",
+      "url": "https://ucore.uco.edu/pantry/home/",
+      "source": "Central Pantry, UCO"
+    },
+    {
+      "quote": "Once a form is on file and approved, clients can use the Central Pantry once per week.",
+      "lang": "en",
+      "url": "https://ucore.uco.edu/pantry/home/",
+      "source": "Central Pantry, UCO"
+    },
+    {
+      "quote": "The Central Pantry is intended to be used by UCO students, faculty, and staff members who meet the gross income limits set forth by the Oklahoma Emergency Assistance Program (TEFAP) only.",
+      "lang": "en",
+      "url": "https://ucore.uco.edu/pantry/home/",
+      "source": "Central Pantry, UCO"
+    },
+    {
+      "quote": "These limits are found by calculating 185% of the Federal Poverty Guidelines.",
+      "lang": "en",
+      "url": "https://ucore.uco.edu/pantry/home/",
+      "source": "Central Pantry, UCO"
+    },
+    {
+      "quote": "Operating Hours Monday-Friday: 9 a.m.-4 p.m.",
+      "lang": "en",
+      "url": "https://ucore.uco.edu/pantry/home/",
+      "source": "Central Pantry, UCO"
+    }
+  ],
+  "gives": "Open Monday to Friday, 9 a.m. to 4 p.m., by its page. You choose the food yourself",
+  "needs": [
+    "Look at the page before you go: last spring it opened later on Fridays, and it closes in the spring break",
+    "Not sure what counts as income, money from home for example? Ask at room 141"
+  ],
+  "ask": [
+    "Community Engagement, UCO"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

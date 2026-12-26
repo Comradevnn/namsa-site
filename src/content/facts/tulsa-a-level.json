@@ -1,0 +1,55 @@
+{
+  "slug": "tulsa-a-level",
+  "title": "A-Levels and AS Levels count here, but only with an A or a B",
+  "org": "Transfer Credit, UTulsa",
+  "topic": "campus",
+  "campus": "tulsa",
+  "answer": "yes",
+  "who": "Undergraduates with Cambridge A or AS Levels",
+  "rule": "Only A and B earn credit. A full A-Level gives 6 credit hours in chemistry, economics or accounting, 4 in maths, and 8 for maths with further maths. STPM and UEC aren't on the list: ask.",
+  "says": [
+    {
+      "quote": "Chemistry CHEM 1013: General Chemistry I A or B 6",
+      "lang": "en",
+      "url": "https://utulsa.edu/admissions/apply/transfer-applicants/transfer-credit-and-credit-by-exam/cambridge-international-equivalencies/",
+      "source": "Transfer Credit, UTulsa"
+    },
+    {
+      "quote": "Mathematics & Mathematics Further MATH 2014: Calculus I A or B 8",
+      "lang": "en",
+      "url": "https://utulsa.edu/admissions/apply/transfer-applicants/transfer-credit-and-credit-by-exam/cambridge-international-equivalencies/",
+      "source": "Transfer Credit, UTulsa"
+    },
+    {
+      "quote": "Mathematics MATH 2014: Calculus I A or B 4",
+      "lang": "en",
+      "url": "https://utulsa.edu/admissions/apply/transfer-applicants/transfer-credit-and-credit-by-exam/cambridge-international-equivalencies/",
+      "source": "Transfer Credit, UTulsa"
+    },
+    {
+      "quote": "A- and AS-Level examinations are administered through Cambridge Assessment International Education.",
+      "lang": "en",
+      "url": "https://utulsa.edu/admissions/apply/transfer-applicants/transfer-credit-and-credit-by-exam/cambridge-international-equivalencies/",
+      "source": "Transfer Credit, UTulsa"
+    },
+    {
+      "quote": "TU also accepts IB, AP, and A-Level (with department approval) credits, but if you complete these exams in secondary school, you will be considered a freshman.",
+      "lang": "en",
+      "url": "https://utulsa.edu/admissions/apply/international-students/international-applicants/",
+      "source": "UTulsa Admission"
+    }
+  ],
+  "gives": "An AS Level gives as much as the A-Level in maths, and half in chemistry, economics and accounting",
+  "needs": [
+    "The department has to agree. Even with the credit you enter as a first-year",
+    "Biology and physics: keep your lab notebooks, they want to see them",
+    "The list speaks of Cambridge and is from 2019. Another exam board, such as Edexcel? Ask"
+  ],
+  "ask": [
+    "UTulsa Admission",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

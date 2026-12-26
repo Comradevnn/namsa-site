@@ -1,0 +1,101 @@
+{
+  "slug": "purdue-indianapolis-insurance",
+  "title": "Insurance for the spring: bought, or a waiver approved, by February 2, 5 p.m.",
+  "org": "Purdue Student Insurance Office",
+  "topic": "money",
+  "campus": "purdue-indianapolis",
+  "answer": "yes",
+  "who": "International students at Purdue without cover for the spring. Graduate staff paid for 20 hours or more a week have another plan",
+  "rule": "It doesn't come by itself: you buy the plan online, for US$1,036.23 from January to July. A waiver has to be approved by the same day, and no private plan gets one. Late costs US$200 and a hold on your registration.",
+  "says": [
+    {
+      "quote": "Enrollment in student insurance is a condition of enrollment for international students at Purdue University and is mandatory.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/push/insurance-payment/plan-information/enrollment/international.php",
+      "source": "Purdue Student Insurance Office"
+    },
+    {
+      "quote": "Those international students who have not purchased insurance by the deadline will have a hold placed on their academic record and will incur a $200 late fee.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/push/insurance-payment/plan-information/enrollment/international.php",
+      "source": "Purdue Student Insurance Office"
+    },
+    {
+      "quote": "Waiver must be submitted and approved during the insurance open enrollment period for each semester:",
+      "lang": "en",
+      "url": "https://www.purdue.edu/push/insurance-payment/plan-information/waivers/deadlines.php",
+      "source": "Purdue Student Insurance Office"
+    },
+    {
+      "quote": "Individual and private insurance plans DO NOT qualify for a waiver.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/healthInsurance.html",
+      "source": "International Student Services (ISS), Purdue"
+    },
+    {
+      "quote": "These include late fees, a hold on your account to prevent registration and/or unavailability of transcript, and possible cancellation of classes resulting in violation of your visa status.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/f1/healthInsurance.html",
+      "source": "International Student Services (ISS), Purdue"
+    },
+    {
+      "quote": "Insurance is purchased directly through Academic Health Plans (AHP) and is not billed with tuition, nor can it be billed to a third party.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/gpp/iss/student/prearrival/ugDegree.html",
+      "source": "International Student Services (ISS), Purdue"
+    },
+    {
+      "quote": "You must Visit the Student Insurance Office in PUSH, Rooms G11 or G13 to enroll after the deadline date.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/push/insurance-payment/plan-information/enrollment/international.php",
+      "source": "Purdue Student Insurance Office"
+    },
+    {
+      "quote": "Student $ 1,776.40 $ 740.17 $ 1,036.23 $ 444.10",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/Purdue_PC_INTL-26-27.pdf",
+      "source": "Purdue's plan for international students, prices"
+    },
+    {
+      "quote": "On-Campus Care: IUI Indianapolis Campus Health at Lockefield Village (980 Indiana Ave) offers general medicine, acute care, physical exams, wellness screenings, women’s health, sexual health, immunizations, and travel medicine.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/indianapolis/faq/",
+      "source": "Purdue University in Indianapolis"
+    },
+    {
+      "quote": "Virtual Care: Telehealth through PUSH providers in West Lafayette via the Patient Portal.",
+      "lang": "en",
+      "url": "https://www.purdue.edu/indianapolis/faq/",
+      "source": "Purdue University in Indianapolis"
+    },
+    {
+      "quote": "The Deductible will be waived and benefits will be paid at 100% for Covered Medical Expenses incurred when treatment is rendered at the Purdue University Student Health Center (PUSH) after a $15 Copay per visit.",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/Purdue_PHF-26-27.pdf",
+      "source": "Purdue's plan, benefits"
+    }
+  ],
+  "gives": "In Indianapolis you see a doctor at IUI Campus Health, 980 Indiana Avenue, or by video with Purdue's own health center (PUSH)",
+  "needs": [
+    "Missing it can get your classes cancelled, and that breaks your status",
+    "You bought the whole year in the fall? Then you are covered until July 31. Only the fall? That ends on December 31",
+    "JPA, MARA or another sponsor behind you? The insurer can't send it the bill: you pay. Ask your sponsor first whether you get the money back, and the insurance office whether the sponsor's own plan gets a waiver",
+    "After the last day you have to go to the insurance office in West Lafayette, rooms G11 or G13 at PUSH",
+    "The US$15 for a visit is promised only at PUSH, in West Lafayette. Ask Campus Health what you pay there with Purdue's plan"
+  ],
+  "dates": [
+    {
+      "label": "Last day for the spring, by 5 p.m.",
+      "date": "2027-02-02",
+      "quote": "Spring/Summer deadline - February 2, 2027 at 5 p.m. ET",
+      "url": "https://www.purdue.edu/push/insurance-payment/plan-information/enrollment/international.php"
+    }
+  ],
+  "ask": [
+    "Purdue Student Insurance Office",
+    "International Student Services (ISS), Purdue"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

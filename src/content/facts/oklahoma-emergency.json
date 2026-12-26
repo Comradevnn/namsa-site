@@ -1,0 +1,81 @@
+{
+  "slug": "oklahoma-emergency",
+  "title": "An emergency: two funds, one of them for students from abroad",
+  "org": "OU Student Relief Fund",
+  "topic": "money",
+  "campus": "oklahoma",
+  "answer": "yes",
+  "who": "Students enrolled in Norman. The second fund is for those who study away from home, international students too; the first one's page doesn't name them",
+  "rule": "The Student Relief Fund usually gives up to US$500, once in a calendar year. The Global Engagement fund pays three quarters of what you need, up to US$800, once in your time at OU. Neither pays the costs you knew of.",
+  "says": [
+    {
+      "quote": "The average grant dispersed does not typically exceed $500 (each application is reviewed on a case-by-case basis).",
+      "lang": "en",
+      "url": "https://www.ou.edu/studentaffairs/resources/srf",
+      "source": "OU Student Relief Fund"
+    },
+    {
+      "quote": "Applicants have not previously received a grant from the OU Student Relief Fund within the current calendar year.",
+      "lang": "en",
+      "url": "https://www.ou.edu/studentaffairs/resources/srf",
+      "source": "OU Student Relief Fund"
+    },
+    {
+      "quote": "This does NOT include expected costs, such as tuition, fees, and monthly living expenses.",
+      "lang": "en",
+      "url": "https://www.ou.edu/studentaffairs/resources/srf",
+      "source": "OU Student Relief Fund"
+    },
+    {
+      "quote": "Replacement of essential personal belongings or temporary housing needs, due to fire, theft, or natural disaster.",
+      "lang": "en",
+      "url": "https://www.ou.edu/studentaffairs/resources/srf",
+      "source": "OU Student Relief Fund"
+    },
+    {
+      "quote": "Unexpected loss of primary income due to death of immediate family.",
+      "lang": "en",
+      "url": "https://www.ou.edu/studentaffairs/resources/srf",
+      "source": "OU Student Relief Fund"
+    },
+    {
+      "quote": "The Global Engagement (GE) Emergency Fund provides emergency assistance to students studying abroad (in the US or elsewhere) who have experienced emergencies leading to unexpected financial obligations they are unable to meet with their available financial resources.",
+      "lang": "en",
+      "url": "https://ou.edu/globalengagement/international-student-scholarships",
+      "source": "International Student Programs, OU"
+    },
+    {
+      "quote": "This scholarship is awarded once to a qualified individual during their academic career at the University of Oklahoma.",
+      "lang": "en",
+      "url": "https://ou.edu/globalengagement/international-student-scholarships",
+      "source": "International Student Programs, OU"
+    },
+    {
+      "quote": "For cases determined to merit assistance, the committee will award 3/4 of the amount needed up to $800.",
+      "lang": "en",
+      "url": "https://ou.edu/globalengagement/international-student-scholarships",
+      "source": "International Student Programs, OU"
+    },
+    {
+      "quote": "Loss of employment, income, or other financial support.",
+      "lang": "en",
+      "url": "https://ou.edu/globalengagement/international-student-scholarships",
+      "source": "International Student Programs, OU"
+    }
+  ],
+  "gives": "The first names fire, theft, disaster, and a death that ends the family's income. The second names a sudden illness, an accident, money from home that stops, or something dramatic at home. Both answer in about two weeks",
+  "needs": [
+    "Papers that show what happened",
+    "You can use the second one only once: think before you spend it on something small",
+    "The first doesn't pay tuition, fees, internships or a lawyer. The second doesn't pay card debts, or help for friends and family",
+    "Money is limited, not everybody gets it, and some of it may be taxed"
+  ],
+  "rolling": true,
+  "ask": [
+    "International Student Programs, OU",
+    "Student Affairs, OU"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

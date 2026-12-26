@@ -1,0 +1,54 @@
+{
+  "slug": "oklahoma-office-fees",
+  "title": "On your bill each semester: US$77.25, and US$309 more if you are sponsored",
+  "org": "International Student Services (ISS), OU",
+  "topic": "money",
+  "campus": "oklahoma",
+  "answer": "yes",
+  "who": "International students at OU. The page doesn't say which sponsors count",
+  "rule": "Every international student pays US$77.25 a semester and US$51.50 in the summer. A sponsored student pays US$309 a semester on top, and US$154.50 in the summer. The first semester has US$206 more.",
+  "says": [
+    {
+      "quote": "International Student Maintenance Fee - $77.25 per semester ($51.50 during the Summer)",
+      "lang": "en",
+      "url": "https://www.ou.edu/globalengagement/iss/students/international-student-fees",
+      "source": "International Student Services (ISS), OU"
+    },
+    {
+      "quote": "This fee applies to all international students and is charged to a student at the beginning of each semester in which the student enrolls.",
+      "lang": "en",
+      "url": "https://www.ou.edu/globalengagement/iss/students/international-student-fees",
+      "source": "International Student Services (ISS), OU"
+    },
+    {
+      "quote": "Sponsored Student Program Support Fee - $309 per semester ($154.50 during the Summer)",
+      "lang": "en",
+      "url": "https://www.ou.edu/globalengagement/iss/students/international-student-fees",
+      "source": "International Student Services (ISS), OU"
+    },
+    {
+      "quote": "This fee is charged to individual sponsored students at the beginning of each academic semester in which the sponsored student enrolls.",
+      "lang": "en",
+      "url": "https://www.ou.edu/globalengagement/iss/students/international-student-fees",
+      "source": "International Student Services (ISS), OU"
+    },
+    {
+      "quote": "International Programs Fee - $206",
+      "lang": "en",
+      "url": "https://www.ou.edu/globalengagement/iss/students/international-student-fees",
+      "source": "International Student Services (ISS), OU"
+    }
+  ],
+  "needs": [
+    "Exchange students pay US$154.50 a semester as well",
+    "The list is headed \"As of August 3, 2023\", though the page was changed in September 2026: compare it with your bill",
+    "JPA, MARA or another sponsor behind you? Ask it whether it pays this fee, and send it the bill before the last day to pay"
+  ],
+  "ask": [
+    "International Student Services (ISS), OU",
+    "Your sponsor"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

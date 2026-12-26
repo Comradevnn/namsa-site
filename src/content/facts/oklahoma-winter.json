@@ -1,0 +1,61 @@
+{
+  "slug": "oklahoma-winter",
+  "title": "The halls stay open over the winter break",
+  "org": "OU Housing",
+  "topic": "campus",
+  "campus": "oklahoma",
+  "answer": "yes",
+  "who": "Students in OU's halls who are enrolled for the spring",
+  "rule": "Enrolled for the spring? Then you don't have to leave your hall between December 19 and January 18. The outside doors are locked, so carry your OU ID. Most dining places are closed for weeks.",
+  "says": [
+    {
+      "quote": "All students who will continue to be enrolled in spring 2027 are not required to move out nor leave campus over winter break.",
+      "lang": "en",
+      "url": "https://www.ou.edu/housingandfood",
+      "source": "OU Housing"
+    },
+    {
+      "quote": "Winter Break is from December 19 – January 18.",
+      "lang": "en",
+      "url": "https://www.ou.edu/housingandfood",
+      "source": "OU Housing"
+    },
+    {
+      "quote": "Exterior building doors will be locked.",
+      "lang": "en",
+      "url": "https://www.ou.edu/housingandfood",
+      "source": "OU Housing"
+    },
+    {
+      "quote": "Dining hours will be limited during winter break.",
+      "lang": "en",
+      "url": "https://www.ou.edu/housingandfood",
+      "source": "OU Housing"
+    },
+    {
+      "quote": "Couch Restuarants will be closed from December 19-January 1.",
+      "lang": "en",
+      "url": "https://www.ou.edu/housingandfood/dining/restaurants-and-catering/special-dining-hours",
+      "source": "OU Housing"
+    },
+    {
+      "quote": "Residential Colleges' Dining Hall will be open from December 19-31 with modified dining hours.",
+      "lang": "en",
+      "url": "https://www.ou.edu/housingandfood/dining/restaurants-and-catering/special-dining-hours",
+      "source": "OU Housing"
+    },
+    {
+      "quote": "The Housing Office will be closed Wednesday, December 23 – Friday, January 1.",
+      "lang": "en",
+      "url": "https://www.ou.edu/housingandfood",
+      "source": "OU Housing"
+    }
+  ],
+  "gives": "To eat: the Residential Colleges' hall until December 31, Couch from January 2, with shorter hours. Nothing is listed for January 1: keep food for that day. The page names no extra price for the room and no form. The Housing Office is back on January 4",
+  "ask": [
+    "OU Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

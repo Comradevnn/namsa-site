@@ -1,0 +1,3 @@
+UCO's own site, www.uco.edu, doesn't let our reader in. So its rules on CPT, OPT, travel and more time on the I-20 are missing here, and so are its scholarships for international students. Ask the [Office of Global Affairs](https://catalog.uco.edu/content.php?catoid=33&navoid=1234), room 137 in the Nigh University Center.
+
+Not here yet? We found only last year's day for the scholarships that come with the admission, [February 1](https://news.uco.edu/s/069451c6-4638-41fc-83d8-cf806ce6ed6e). Its page doesn't say whether international students can get them. Ask for this year's day and for the answer.

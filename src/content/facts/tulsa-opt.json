@@ -1,0 +1,59 @@
+{
+  "slug": "tulsa-opt",
+  "title": "OPT: two appointments, and sent off by day 50 after graduation",
+  "org": "International Student Services (ISS), UTulsa",
+  "topic": "work",
+  "campus": "tulsa",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree",
+  "rule": "Two appointments with a SEVIS officer: one for the steps, one to check your papers and make the new I-20. Apply from 90 days before graduation, best before you graduate. UTulsa's last day is the 50th after it, because mail takes time.",
+  "says": [
+    {
+      "quote": "You will meet two times with your SEVIS officer to discuss OPT.",
+      "lang": "en",
+      "url": "https://utulsa.edu/student-life/international-students/employment/",
+      "source": "International Student Services (ISS), UTulsa"
+    },
+    {
+      "quote": "You can apply for OPT as early as 90 days before graduation and as late as 50 (to allow time for mailing and processing) days into your 60 day grace period.",
+      "lang": "en",
+      "url": "https://utulsa.edu/student-life/international-students/employment/",
+      "source": "International Student Services (ISS), UTulsa"
+    },
+    {
+      "quote": "For the second OPT appointment you will bring all of the required documents.",
+      "lang": "en",
+      "url": "https://utulsa.edu/student-life/international-students/employment/",
+      "source": "International Student Services (ISS), UTulsa"
+    },
+    {
+      "quote": "OPT approval takes about 90 days, so you should apply sooner rather than later in order to get the full 12-month benefit.",
+      "lang": "en",
+      "url": "https://utulsa.edu/student-life/international-students/employment/",
+      "source": "International Student Services (ISS), UTulsa"
+    },
+    {
+      "quote": "Your post-completion OPT start date must begin within the 60 day grace period following your program end date/graduation.",
+      "lang": "en",
+      "url": "https://utulsa.edu/student-life/international-students/employment/",
+      "source": "International Student Services (ISS), UTulsa"
+    },
+    {
+      "quote": "The minimum processing time at the ISS office for any document/form for signature is two weeks.",
+      "lang": "en",
+      "url": "https://utulsa.edu/student-life/international-students/immigration-and-maintaining-status/",
+      "source": "International Student Services (ISS), UTulsa"
+    }
+  ],
+  "gives": "After the second appointment your papers are ready to send the same day. The page counts about 90 days for the government's answer, so waiting can cost you part of the 12 months",
+  "needs": [
+    "Finished in December? Ask for the first appointment now: the office wants two weeks at least for papers it signs",
+    "The start date you choose lies within the 60 days after your program ends"
+  ],
+  "ask": [
+    "International Student Services (ISS), UTulsa"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

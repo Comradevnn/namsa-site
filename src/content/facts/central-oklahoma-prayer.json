@@ -1,0 +1,43 @@
+{
+  "slug": "central-oklahoma-prayer",
+  "title": "The Y Chapel is open every day to pray or be quiet",
+  "org": "UCO catalog, 2026-2027",
+  "topic": "campus",
+  "campus": "central-oklahoma",
+  "answer": "yes",
+  "who": "Students, faculty and staff at UCO",
+  "rule": "The Y Chapel, north of Wantland Hall, is open daily for prayer and meditation. Its stained glass is about scripture, and weddings and events can take it. The Muslim Student Association lists a prayer room of its own.",
+  "says": [
+    {
+      "quote": "The Y Chapel is open daily for students, faculty and staff to use for meditation and prayer.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1234",
+      "source": "UCO catalog, 2026-2027"
+    },
+    {
+      "quote": "It is also available for student activities and ceremonies, as well as weddings.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1234",
+      "source": "UCO catalog, 2026-2027"
+    },
+    {
+      "quote": "Jan 12 | 7:00am - May 7 | 8:00pm Prayer Room",
+      "lang": "en",
+      "url": "https://ucore.uco.edu/msa/home/",
+      "source": "Muslim Student Association, UCO"
+    },
+    {
+      "quote": "The Y Chapel of Song is located north of Wantland Hall and west of the Music Building.",
+      "lang": "en",
+      "url": "https://catalog.uco.edu/content.php?catoid=33&navoid=1234",
+      "source": "UCO catalog, 2026-2027"
+    }
+  ],
+  "gives": "The association's page showed the prayer room for January 12 to May 7, from 7 a.m. to 8 p.m., without the year or the place: ask the group",
+  "ask": [
+    "Muslim Student Association, UCO"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
