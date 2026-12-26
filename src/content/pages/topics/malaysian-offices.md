@@ -34,7 +34,7 @@ Read on December 24, 2026. Call or write before you go: all three see people by 
 | Price | US$70 | US$70 for 5 years, US$123 for 10 | US$70 |
 | Official page | [Embassy](https://www.kln.gov.my/web/usa_washington/home) | [Consulate General](https://www.kln.gov.my/web/usa_new-york/home) | [Consulate General](https://www.kln.gov.my/web/usa_los-angeles/home) |
 
-- **An emergency, and nobody answers?** The [foreign ministry's emergency line](https://www.kln.gov.my/) in Malaysia: +603 8000 8000 from 8.30 am to 5.30 pm there (evening and night in the US), +603 8887 4570 at all other times.
+- **An emergency, and nobody answers?** The [foreign ministry's emergency line](https://www.kln.gov.my/) in Malaysia: +603 8000 8000 in its office hours, 8.30 am to 5.30 pm there (in winter from 7.30 pm in New York and 4.30 pm in Los Angeles), +603 8887 4570 outside them, weekends included.
 
 ## Renew your passport
 
