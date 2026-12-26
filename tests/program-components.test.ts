@@ -131,8 +131,8 @@ describe("ProgramRow", () => {
   });
   it("shows the next deadline, org, pathway, compact badge, source and checked state", async () => {
     const html = decode(await row(bySlug("example-cc-transfer-guarantee")));
-    expect(html).toContain("1 Feb 2027");
-    expect(html).toContain("in 42 days");
+    expect(html).toContain("28 Dec 2026");
+    expect(html).toContain("in 7 days");
     expect(html).toContain("Example Community College · Pathway X");
     expect(html).toContain("Open to F-1 students");
     expect(html).toContain("compact");

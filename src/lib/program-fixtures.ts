@@ -36,7 +36,10 @@ export function loadFixturePrograms(dir = `${ROOT}/programs`): Program[] {
 /** The day the sample deadlines were written for. */
 const FIXTURE_DAY = "2026-12-21";
 
-/** Moves the sample deadlines on with the calendar, so the filled layouts never run dry. Dates only, not quotes. */
+/**
+ * Moves the sample deadlines on with the calendar, so the filled layouts never run dry. Dates only, not quotes. One of them is
+ * always a week away: "Closing next" has room for six, and the real dates share it.
+ */
 export function withCurrentDeadlines(programs: Program[], today: string): Program[] {
   const days = daysBetween(FIXTURE_DAY, today);
   return programs.map((p) => ({
