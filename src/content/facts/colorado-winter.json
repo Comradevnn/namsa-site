@@ -1,0 +1,80 @@
+{
+  "slug": "colorado-winter",
+  "title": "The halls close over the winter, unless you pay to stay",
+  "org": "CU Boulder Housing",
+  "topic": "campus",
+  "campus": "colorado",
+  "answer": "yes",
+  "who": "Students in the residence halls who come back for the spring",
+  "rule": "The halls close on December 12. Staying costs US$966 for the whole break, without meals, and after October 23 a place isn't certain. In Code Talker and Bear Creek, or with a Break Housing contract, you can simply stay.",
+  "says": [
+    {
+      "quote": "The Winter Break Housing Agreement provides the student access to housing from Dec. 12, 2026, at 10 a.m. to Jan. 5, 2027, at noon.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/living/winter-break-2026-27-residence-hall-housing-application-process",
+      "source": "CU Boulder Housing"
+    },
+    {
+      "quote": "Applications received after Oct. 23 are not guaranteed housing, but may still apply.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/living/winter-break-2026-27-residence-hall-housing-application-process",
+      "source": "CU Boulder Housing"
+    },
+    {
+      "quote": "Students will be charged for the entirety of the agreement period on Dec. 12, and there are no refunds despite the number of days spent occupying the room regardless of the reason, including inclement weather or lack of transportation.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/living/winter-break-2026-27-residence-hall-housing-application-process",
+      "source": "CU Boulder Housing"
+    },
+    {
+      "quote": "Housing may not be offered in your current assignment, and an alternative assignment may be provided in north campus.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/living/winter-break-2026-27-residence-hall-housing-application-process",
+      "source": "CU Boulder Housing"
+    },
+    {
+      "quote": "At this time dining is not included",
+      "lang": "en",
+      "url": "https://www.colorado.edu/living/winter-break-2026-27-residence-hall-housing-application-process",
+      "source": "CU Boulder Housing"
+    },
+    {
+      "quote": "The Buff Bus will not be operating during the Winter Break period.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/living/winter-break-2026-27-residence-hall-housing-application-process",
+      "source": "CU Boulder Housing"
+    },
+    {
+      "quote": "Students who live in Code Talker and Bear Creek halls, and students with a Break Housing contract are welcome to remain in their room throughout the winter break or to come and go as they need.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/today/2026/12/07/staying-or-going-here-are-some-winter-break-reminders",
+      "source": "CU Boulder Today"
+    },
+    {
+      "quote": "If a student needs housing over winter break, they need to select it in their housing application.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/living/housing/undergraduate-housing/contracts-and-rates/residence-hall-contracts-and-rates",
+      "source": "CU Boulder Housing"
+    }
+  ],
+  "gives": "Will you be here every winter? Choose Break Housing already in the housing application: for 2026-27 that was in Weber Hall, about US$1,030 to US$1,150 more a semester",
+  "needs": [
+    "You may have to move to another hall for the break",
+    "The full price even for a few days, and nothing back",
+    "Not for students who won't be back in the spring: they move out by December 12, 10 am"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again at 10 am. Another page says in the afternoon",
+      "date": "2027-01-05",
+      "quote": "Students returning for the spring semester can access their rooms beginning at 10 a.m. on Tuesday, Jan. 5.",
+      "url": "https://www.colorado.edu/today/2026/12/07/staying-or-going-here-are-some-winter-break-reminders"
+    }
+  ],
+  "ask": [
+    "CU Boulder Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

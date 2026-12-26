@@ -1,0 +1,73 @@
+{
+  "slug": "colorado-opt",
+  "title": "OPT at Colorado begins with an online course and a quiz",
+  "org": "International Student and Scholar Services (ISSS), CU Boulder",
+  "topic": "work",
+  "campus": "colorado",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree, after a full fall and spring of full-time study",
+  "rule": "Finish the office's online course, with at least 8 of 10 points in its quiz. Then your adviser fills in a part, and ISSS needs 5 to 7 working days for the new I-20. Apply to the government (USCIS) before you have it, and OPT is refused.",
+  "says": [
+    {
+      "quote": "100% completed Post-Completion OPT Homebase course",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    },
+    {
+      "quote": "ISSS will confirm you received a score of at least 8/10 on the Post-Completion OPT Essentials Quiz.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    },
+    {
+      "quote": "Typical ISSS processing for a Post-Completion OPT I-20 Request is 5-7 business days after a complete request is submitted to ISSS.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    },
+    {
+      "quote": "You must first receive the I-20 recommending post-completion OPT from ISSS before submitting your I-765 application to USCIS.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    },
+    {
+      "quote": "USCIS must receive your post-completion OPT application within 30 days of the date ISSS enters the recommendation for post-completion OPT into your SEVIS record.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    },
+    {
+      "quote": "(It can take one day for USCIS to receipt an application, therefore it is recommended to submit your application no later than February 5)",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/media/353",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    },
+    {
+      "quote": "Note: You must be registered for credits that require on-campus presence in your final semester.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    }
+  ],
+  "needs": [
+    "In your last semester: classes on campus, not only online",
+    "From the day ISSS makes the new I-20 you have 30 days, even if the last day below is later"
+  ],
+  "dates": [
+    {
+      "label": "Finished in December 2026: the last day for your form to reach the government. Send it by February 5, says the office",
+      "date": "2027-02-09",
+      "quote": "The last day USCIS can receive your materials to apply for Post-Completion OPT is February 9, 2027, 60 days after December 11, 2026.",
+      "url": "https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt"
+    }
+  ],
+  "first": "Finished in December? Do the course this week.",
+  "ask": [
+    "International Student and Scholar Services (ISSS), CU Boulder"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

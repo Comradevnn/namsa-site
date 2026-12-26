@@ -361,6 +361,15 @@ describe("invented students at a campus we have read", () => {
     expect(own).toEqual(expect.arrayContaining(["caltech-visa-fund", "caltech-emergency", "caltech-insurance"]));
     expect(not).toEqual(expect.arrayContaining(["caltech-emergency-loan", "caltech-college-aid"]));
   });
+  it("Syafiq, third year at Colorado, has a summer offer in Texas: the CPT card, which says when work outside the state is allowed", () => {
+    const { own } = atCampus({ after: "work", stage: "university", year: "third", field: "engineering", sponsor: "self", state: "CO", campus: "colorado" });
+    expect(own).toContain("colorado-cpt");
+  });
+  it("Li Wen, a Master's at Colorado, short of money in January: the insurance day first, then the pantry, the scholarships and the emergency fund", () => {
+    const { own, not } = atCampus({ after: "money", stage: "graduate", field: "science", sponsor: "self", state: "CO", campus: "colorado" });
+    expect([...own].sort()).toEqual(["colorado-emergency", "colorado-food", "colorado-grant", "colorado-insurance"]);
+    expect(not.filter((s) => s.startsWith("colorado"))).toEqual([]);
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });

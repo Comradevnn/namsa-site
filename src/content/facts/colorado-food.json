@@ -1,0 +1,73 @@
+{
+  "slug": "colorado-food",
+  "title": "The Buff Pantry: free food every week",
+  "org": "Basic Needs Center, CU Boulder",
+  "topic": "money",
+  "campus": "colorado",
+  "answer": "yes",
+  "who": "All students at CU Boulder. The Basic Needs Center names international students",
+  "rule": "Once a week you get free groceries. Order in PantrySoft at least 48 hours ahead, weekends not counted; new pickup times come out on Fridays by 5 pm. The pantry is in the C4C, room N161, and opens again on January 11.",
+  "says": [
+    {
+      "quote": "The Buff Pantry, CU Boulder's on-campus food pantry, supports all undergraduate and graduate students experiencing food insecurity.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/support/basicneeds/buff-pantry",
+      "source": "Basic Needs Center, CU Boulder"
+    },
+    {
+      "quote": "Except for some governmental assistance programs, all Basic Needs Center programs are available to undocumented and international students.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/support/basicneeds/frequently-asked-questions",
+      "source": "Basic Needs Center, CU Boulder"
+    },
+    {
+      "quote": "Students are welcome to visit the Buff Pantry once per week and select grocery items of their choosing.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/support/basicneeds/buff-pantry",
+      "source": "Basic Needs Center, CU Boulder"
+    },
+    {
+      "quote": "Appointments are released on a weekly basis on Fridays by 5 p.m.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/support/basicneeds/buff-pantry",
+      "source": "Basic Needs Center, CU Boulder"
+    },
+    {
+      "quote": "Orders must be submitted at least 48 hours in advance, excluding weekends.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/support/basicneeds/buff-pantry",
+      "source": "Basic Needs Center, CU Boulder"
+    },
+    {
+      "quote": "All students using the Buff Pantry must complete this form once per academic year.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/support/basicneeds/buff-pantry",
+      "source": "Basic Needs Center, CU Boulder"
+    },
+    {
+      "quote": "New location, effective Jan. 13, 2026: The Buff Pantry is located in the Center for Community (C4C) N161.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/support/basicneeds/buff-pantry",
+      "source": "Basic Needs Center, CU Boulder"
+    }
+  ],
+  "gives": "The Basic Needs Center also helps if you are about to lose your home",
+  "needs": [
+    "Sign up in PantrySoft once a year",
+    "Your Buff OneCard and your own bags"
+  ],
+  "dates": [
+    {
+      "label": "The pantry opens again after the break",
+      "date": "2027-01-11",
+      "quote": "The Buff Pantry will be closed Dec. 14–Jan. 8. Regular hours resume Jan. 11.",
+      "url": "https://www.colorado.edu/today/2026/12/07/staying-or-going-here-are-some-winter-break-reminders"
+    }
+  ],
+  "ask": [
+    "Basic Needs Center, CU Boulder"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

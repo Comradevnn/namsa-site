@@ -1,0 +1,67 @@
+{
+  "slug": "colorado-grant",
+  "title": "One form for many scholarships, open now",
+  "org": "CU Boulder Scholarships",
+  "topic": "money",
+  "campus": "colorado",
+  "answer": "ask",
+  "who": "Students at CU Boulder, first degree or graduate, and people who have applied. International students can get only a few of them, so ask which",
+  "rule": "The CU Boulder Scholarship Application for 2027-28 has been open since December 1. Most scholarships in it close between February 15 and March 15. For international undergraduates there are a few, given for merit.",
+  "says": [
+    {
+      "quote": "The CU Boulder Scholarship Application allows undergraduate and graduate first-year, continuing, and transfer students apply for multiple scholarship opportunities with one general application.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/scholarships/cuboulder-scholarship-app",
+      "source": "CU Boulder Scholarships"
+    },
+    {
+      "quote": "The application opens Dec. 1, 2026 for the 2027-28 school year.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/scholarships/cuboulder-scholarship-app",
+      "source": "CU Boulder Scholarships"
+    },
+    {
+      "quote": "Scholarships are highly competitive and selection for one is not guaranteed.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/scholarships/cuboulder-scholarship-app",
+      "source": "CU Boulder Scholarships"
+    },
+    {
+      "quote": "Prospective students will have access after applying for admission.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/scholarships/cuboulder-scholarship-app",
+      "source": "CU Boulder Scholarships"
+    },
+    {
+      "quote": "International students are eligible for a few merit-based CU Boulder scholarships.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/admissions/cost/scholarships-financial-aid/international",
+      "source": "CU Boulder Admissions"
+    },
+    {
+      "quote": "CU Boulder cannot provide federal financial aid to international students, and immigration regulations severely restrict employment of international students.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/admissions/cost/scholarships-financial-aid/international",
+      "source": "CU Boulder Admissions"
+    }
+  ],
+  "gives": "Undergraduates already there hear by May 1, new first-years by April 15, transfers by July 15. Graduate students ask the Graduate School for their days",
+  "needs": [
+    "Send the form by March 1: that is the day the page recommends, to be considered for the most",
+    "Each scholarship has its own day and its own rules: open them one by one, and leave out those that ask for US citizens or for the FAFSA"
+  ],
+  "dates": [
+    {
+      "label": "The first scholarships in the form close",
+      "date": "2027-02-15",
+      "quote": "Most applications are due between Feb. 15 and March 15.",
+      "url": "https://www.colorado.edu/scholarships/cuboulder-scholarship-app"
+    }
+  ],
+  "ask": [
+    "CU Boulder Scholarships"
+  ],
+  "rank": 8,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

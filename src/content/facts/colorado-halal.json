@@ -1,0 +1,67 @@
+{
+  "slug": "colorado-halal",
+  "title": "Halal food at the C4C, and three quiet rooms to pray in",
+  "org": "CU Boulder Dining",
+  "topic": "campus",
+  "campus": "colorado",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "The Persian Station in the C4C Dining Center has halal-certified dishes. The Muslim Student Association names three rooms to pray in: Norlin Library E103A, UMC 227, and ECOT 357 in the Engineering Center. Bring your own mat.",
+  "says": [
+    {
+      "quote": "The Persian Station at the C4C Dining Center offers a diverse selection of Halal-certified dishes.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/dining/dietary-needs",
+      "source": "CU Boulder Dining"
+    },
+    {
+      "quote": "Bring your own prayer mats/prayer abayas",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentgroups/msa/resources",
+      "source": "Muslim Student Association at CU Boulder"
+    },
+    {
+      "quote": "Mindfulness Room, E103A 1st Floor of Norlin Library",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentgroups/msa/resources",
+      "source": "Muslim Student Association at CU Boulder"
+    },
+    {
+      "quote": "Quiet Space, UMC 227",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentgroups/msa/resources",
+      "source": "Muslim Student Association at CU Boulder"
+    },
+    {
+      "quote": "Quiet/Meditation Room, ECOT 357 (Engineering Center)",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentgroups/msa/resources",
+      "source": "Muslim Student Association at CU Boulder"
+    },
+    {
+      "quote": "Jumu'ah Prayer: 12:10 PM",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentgroups/msa/resources",
+      "source": "Muslim Student Association at CU Boulder"
+    },
+    {
+      "quote": "5496 Baseline Rd.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentgroups/msa/resources",
+      "source": "Muslim Student Association at CU Boulder"
+    },
+    {
+      "quote": "Sun 12/13-Mon 1/4: Closed",
+      "lang": "en",
+      "url": "https://www.colorado.edu/dining/dining-locations-and-hours",
+      "source": "CU Boulder Dining"
+    }
+  ],
+  "gives": "Friday prayer is at the Islamic Center of Boulder, 5496 Baseline Road, at 12:10 pm. The association's page has no date, so check the time. The C4C opens again on January 5",
+  "ask": [
+    "Muslim Student Association at CU Boulder"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

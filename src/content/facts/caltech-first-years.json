@@ -5,7 +5,7 @@
   "topic": "transfer",
   "answer": "yes",
   "who": "First-years for the fall of 2027. Not for transfers: international transfers get no aid at Caltech",
-  "rule": "Say in the application that you want aid, and send each money form on time. If Caltech admits you, it meets all the need it works out. Miss an aid deadline, or get nothing for the first year, and no later year is open to you.",
+  "rule": "Say in the application that you want aid, and send each money form on time. If Caltech admits you, it meets all the need it works out. Miss an aid deadline, or get no aid for year one, and you get none in any later year.",
   "for": {
     "stage": [
       "malaysia"
@@ -97,11 +97,11 @@
       "source": "Caltech Admissions"
     }
   ],
-  "gives": "Counted in: tuition, a room, food, books, fees and personal costs, and the health insurance (US$5,388) if you ask for it. Not counted: your flights home. A part can be a loan at 5%, which you may turn down.",
+  "gives": "Counted in: tuition, a room, food, books, fees and personal costs, and the health insurance (US$5,388) if you ask for it. Not counted: your flights home. A part can be a loan at 5%. You may turn it down, but no page says that a grant takes its place.",
   "needs": [
     "At school: calculus, physics and chemistry. With A-Levels that means A-Level Maths, in the IB Higher Level Math",
     "The SAT or ACT, taken before December 31. If there was no test you could reach, the application has a place to say so",
-    "IELTS 7, TOEFL 5 on the new scale or Duolingo 130, in every part too, taken before the deadline. Not if English is your native language or your school teaches in it",
+    "IELTS 7, TOEFL 5 or Duolingo 130, in every part too, taken before the deadline. A TOEFL from before January 21, 2026 needs 100, with 25 in every part. No test if English is your native language or your school teaches in it",
     "Letters from two teachers. Papers that are missing on January 4 can follow until January 10",
     "US$85. If you ask for aid and that is hard to pay, ask for the waiver, the Caltech Active Transport Pass",
     "Already enrolled at a university? Then you can only come as a transfer, without aid. In an American degree program in Malaysia, ask Caltech which of the two you are",

@@ -1,0 +1,55 @@
+{
+  "slug": "colorado-insurance",
+  "title": "Insurance: choose by February 1, or you are billed",
+  "org": "CU Boulder Student Health Insurance",
+  "topic": "money",
+  "campus": "colorado",
+  "answer": "yes",
+  "who": "International students at CU Boulder, except exchange students",
+  "rule": "Say in the insurance portal by February 1 whether you take the university's plan or your own. If your own isn't approved by that day, you are put into the university's plan and billed for the semester, and nothing is paid back.",
+  "says": [
+    {
+      "quote": "International students (excluding exchange students)",
+      "lang": "en",
+      "url": "https://www.colorado.edu/health/insurance",
+      "source": "CU Boulder Student Health Insurance"
+    },
+    {
+      "quote": "You’ll need to complete the university's mandatory insurance requirement your first semester at CU and at the beginning of every academic year.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/health/insurance",
+      "source": "CU Boulder Student Health Insurance"
+    },
+    {
+      "quote": "*Please note: Those who do not submit a waiver and have it approved by the deadline will be automatically enrolled in the Anthem Gold SHIP and billed for the semester.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/health/insurance",
+      "source": "CU Boulder Student Health Insurance"
+    },
+    {
+      "quote": "No refunds are issued after the deadline.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/health/insurance",
+      "source": "CU Boulder Student Health Insurance"
+    }
+  ],
+  "gives": "The page says once in every academic year. An older sheet of the international office says every semester. Did it in the fall? Look into the portal all the same",
+  "needs": [
+    "Your own plan must be approved by the deadline, not only sent in: send it in January",
+    "The page names neither the price nor what your own plan must cover. Ask before you buy one"
+  ],
+  "dates": [
+    {
+      "label": "Last day to choose for the spring",
+      "date": "2027-02-01",
+      "quote": "Deadline: Feb. 1, 2027",
+      "url": "https://www.colorado.edu/health/insurance"
+    }
+  ],
+  "ask": [
+    "CU Boulder Student Health Insurance"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "colorado-emergency",
+  "title": "The Student Emergency Fund: up to US$1,500, once a year",
+  "org": "CU Boulder Student Life",
+  "topic": "money",
+  "campus": "colorado",
+  "answer": "yes",
+  "who": "Students with at least three credits this semester, or the next one if you ask in a break. ISSS sends international students to this fund",
+  "rule": "The fund can pay up to US$1,500 once in an academic year, for a medical, dental or mental health emergency, for rent in an emergency, or for your immigration case. You have to show that savings, family and friends can't help any more.",
+  "says": [
+    {
+      "quote": "There is a monetary cap of $1,500 for financial requests, and documentation must align for each request.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "Students can only receive funds once per academic year regardless of whether they have reached the capped amount.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "Be currently enrolled in CU Boulder for at least three credit hours.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "If it is a break period, you must be enrolled for the upcoming semester.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "Have a demonstrated need for financial support through the emergency fund and be able to show you have exhausted all other options for funding including savings, family support or friends.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "Costs related to one’s immigration case or court hearing.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "SEF is considered taxable income and could impact a student’s future financial aid.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "Once funds are exhausted, application reviews will pause.",
+      "lang": "en",
+      "url": "https://www.colorado.edu/studentlife/student-emergency-fund",
+      "source": "CU Boulder Student Life"
+    },
+    {
+      "quote": "If you experience an unexpected financial emergency, ISSS encourages you to look into the following CU Boulder emergency funds:",
+      "lang": "en",
+      "url": "https://www.colorado.edu/isss/students/current-students/information-all-international-students/financial-support-opportunities",
+      "source": "International Student and Scholar Services (ISSS), CU Boulder"
+    }
+  ],
+  "gives": "Once means once, even if you got less than US$1,500: ask for everything the emergency costs",
+  "needs": [
+    "The online form, a personal statement and papers for every cost",
+    "Not for tuition and fees, credit cards, loans, trips or a lawyer in other matters",
+    "In the summer: enrolled in the summer",
+    "The money can run out, and then the forms wait",
+    "It counts as income for tax"
+  ],
+  "rolling": true,
+  "ask": [
+    "CU Boulder Student Life",
+    "International Student and Scholar Services (ISSS), CU Boulder"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
