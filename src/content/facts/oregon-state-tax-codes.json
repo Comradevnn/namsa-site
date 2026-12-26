@@ -1,0 +1,65 @@
+{
+  "slug": "oregon-state-tax-codes",
+  "title": "A free code for the tax program, by late February",
+  "org": "Office of International Services (OIS), Oregon State",
+  "topic": "papers",
+  "campus": "oregon-state",
+  "answer": "yes",
+  "who": "International students at Oregon State",
+  "rule": "OIS emails you a code for Sprintax by late February. The codes are limited and go to whoever comes first, so do your tax early. No code by then? Write to OIS. Sprintax fills in the forms, but you have to send them yourself.",
+  "says": [
+    {
+      "quote": "OIS will send you a payment code via your ONID email account by late February to use Sprintax.",
+      "lang": "en",
+      "url": "https://internationalservices.oregonstate.edu/students/maintaining-status/shipping-finances-taxes",
+      "source": "Office of International Services (OIS), Oregon State"
+    },
+    {
+      "quote": "Some tax preparation is free using OSU’s Sprintax code, however, there may be a fee associated with other services.",
+      "lang": "en",
+      "url": "https://internationalservices.oregonstate.edu/students/maintaining-status/shipping-finances-taxes",
+      "source": "Office of International Services (OIS), Oregon State"
+    },
+    {
+      "quote": "The access code will be available on a first-come, first-serve basis, so please file your taxes early.",
+      "lang": "en",
+      "url": "https://internationalservices.oregonstate.edu/students/maintaining-status/shipping-finances-taxes",
+      "source": "Office of International Services (OIS), Oregon State"
+    },
+    {
+      "quote": "You will not be able to submit your tax forms online.",
+      "lang": "en",
+      "url": "https://internationalservices.oregonstate.edu/students/maintaining-status/shipping-finances-taxes",
+      "source": "Office of International Services (OIS), Oregon State"
+    },
+    {
+      "quote": "Form 8843 IRS form filed annually, by all international persons in the U.S., whether receiving U.S. income or not.",
+      "lang": "en",
+      "url": "https://finance.oregonstate.edu/nonresident-pay-and-tax-resources",
+      "source": "Oregon State Finance"
+    },
+    {
+      "quote": "In addition to a Federal (US) tax return, you might need to file a state income tax return.",
+      "lang": "en",
+      "url": "https://finance.oregonstate.edu/nonresident-pay-and-tax-resources",
+      "source": "Oregon State Finance"
+    },
+    {
+      "quote": "Sprintax will help you prepare your tax return and provide you with step-by-step instructions of when to file, how to file, and where to file your taxes.",
+      "lang": "en",
+      "url": "https://internationalservices.oregonstate.edu/students/maintaining-status/shipping-finances-taxes",
+      "source": "Office of International Services (OIS), Oregon State"
+    }
+  ],
+  "gives": "Some of it is free with the code, other services cost something",
+  "needs": [
+    "No income at all? Form 8843 still has to go to the tax office every year",
+    "Oregon can want a tax return of its own: ask at the workshop in the winter term"
+  ],
+  "ask": [
+    "Office of International Services (OIS), Oregon State"
+  ],
+  "rank": 17,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

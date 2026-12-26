@@ -1,0 +1,123 @@
+{
+  "slug": "oregon-insurance",
+  "title": "Insurance: US$1,296 a term, unless a waiver comes in by January 13",
+  "org": "Oregon University Health Services",
+  "topic": "money",
+  "campus": "oregon",
+  "answer": "yes",
+  "who": "All international students at Oregon",
+  "rule": "You are put into the university's plan and billed US$1,296 a term, US$3,888 a year. If you have an equal plan of your own, ask for a waiver by January 13. Until February 5 it may still work, but a fee of US$57 is lost.",
+  "says": [
+    {
+      "quote": "All international students are automatically billed for and enrolled in the UO Student Health Benefits Plan.",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/uo-international-student-health-insurance-requirement-procedure",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "2026–27 annual premium: $3,888 (paid as $1,296 per term or $1,944 per semester)",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/uo-student-insurance",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "Alternative health insurance coverage must extend through the entire academic term in which the student is enrolled and meet the following criteria:",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "The plan deductible must be $500 or less per accident/illness per year",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "The plan must have co-insurance of 20 percent or less",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "The plan must treat all claims from University Health Services as in-network",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "The plan must include medical evacuation coverage of at least $50,000",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "The plan must include repatriation coverage of at least $25,000",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "Foreign plans without a US-based claims administrator will only be considered if they meet the following additional requirements:",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "The institution offering the plan has been pre-approved by the University of Oregon as offering financial and administrative assistance to any student so they do not encounter barriers to care relating to a healthcare provider being unable or unwilling to bill a foreign plan/entity",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-insurance-waivers",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "If you are granted a late waiver, you will not receive a refund of your administrative fee ($57).",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-plan",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "International students are required to provide insurance that meets the UO standards for their eligible dependents who are with them here in the United States.",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-plan",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "If you are a graduate employee, you will submit your Waiver Request Form through the GTFF Office.",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-plan",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "If you do not pay your premiums before this deadline, you will have an academic hold placed on your account and may be subject to a late-payment fee of $100.",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-plan",
+      "source": "Oregon University Health Services"
+    },
+    {
+      "quote": "If you already have a waiver on file from fall 2026, you do not need to submit another request for this academic year.",
+      "lang": "en",
+      "url": "https://health.uoregon.edu/international-student-plan",
+      "source": "Oregon University Health Services"
+    }
+  ],
+  "gives": "A waiver from the fall counts for the whole year. Law students pay US$1,944 a semester and have until January 25. Graduate employees send the waiver through the GTFF Office",
+  "needs": [
+    "Your own plan: for the whole term, at most US$500 that you pay first (deductible) and 20% after that, University Health Services in its network, US$50,000 for evacuation and US$25,000 for repatriation, no limit on what it pays for the main kinds of care, and nothing left out for older illnesses, sport or mental health",
+    "A plan from Malaysia without an office for claims in the US counts only if Oregon has approved the insurer before, with papers in English",
+    "A husband, wife or child who is with you must be insured too, at the same price each",
+    "In the plan? Pay by January 13 too, or your account is blocked and US$100 can be added"
+  ],
+  "dates": [
+    {
+      "label": "Waiver for the winter term, and last day to pay",
+      "date": "2027-01-13",
+      "quote": "Deadline to submit a timely waiver for winter term is January 13, 2027.",
+      "url": "https://health.uoregon.edu/international-student-plan"
+    }
+  ],
+  "ask": [
+    "Oregon University Health Services"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "oregon-state-insurance",
+  "title": "Insurance: you are in the university's plan. Ask for a waiver by January 22",
+  "org": "Oregon State Student Health Services",
+  "topic": "money",
+  "campus": "oregon-state",
+  "answer": "ask",
+  "who": "International students in a degree or at INTO OSU, with at least one credit on campus. Exchange students have another plan, without a waiver",
+  "rule": "You are put into the university's plan and charged for it. If another plan covers you as well, ask for a waiver between December 17 and January 22 for the winter term. You can ask only once a term.",
+  "says": [
+    {
+      "quote": "All international and INTO OSU students who are registered for a minimum of one (1) on-campus credit are automatically enrolled in and charged for the OSU student plan.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "For your convenience, we provide the option to waive coverage if you have comparable coverage through a different company.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "Students with health insurance coverage through an employer may submit a health insurance waiver for review.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "Provide a copy of your health plans schedule of benefits, including dental coverage.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "Please note that students may submit one health insurance waiver per term for review.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "If the waiver is approved, the mandatory health insurance charge will be removed from your student account.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "Please note: Students cannot waive the BCBS Global Solutions coverage.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "To be eligible, you must remain outside the U.S. from the first day of classes through the last day of finals week.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    },
+    {
+      "quote": "Eligible dependents of those enrolled in the plan may enroll on a voluntary basis.",
+      "lang": "en",
+      "url": "https://studenthealth.oregonstate.edu/ship",
+      "source": "Oregon State Student Health Services"
+    }
+  ],
+  "gives": "One line of the page speaks of any comparable plan, another only of a plan through an employer. The price for international students isn't on the page: look at your account",
+  "needs": [
+    "The form, the list of what your plan pays, with dental care, and both sides of your insurance card. The charge stays until they say yes",
+    "Only online classes, from Malaysia? There may be a waiver for that too, by the same day, if you are outside the US the whole term"
+  ],
+  "dates": [
+    {
+      "label": "Last day of the waiver for the winter term",
+      "date": "2027-01-22",
+      "quote": "Winter Term: 12/17/26 – 1/22/27",
+      "url": "https://studenthealth.oregonstate.edu/ship"
+    }
+  ],
+  "first": "Ask the insurance office what counts as comparable before you buy another plan.",
+  "ask": [
+    "Student Health Insurance Plan office, Oregon State"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

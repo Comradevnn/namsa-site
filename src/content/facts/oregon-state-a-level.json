@@ -1,0 +1,60 @@
+{
+  "slug": "oregon-state-a-level",
+  "title": "A-Levels with a C or better count: 15 credits for Physics or Chemistry",
+  "org": "Oregon State Admissions",
+  "topic": "campus",
+  "campus": "oregon-state",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels from Cambridge, AQA, OCR or Pearson Edexcel. The table names no STPM or UEC",
+  "rule": "The university has a table for each subject: Mathematics 8 credits, Further Math 8, Economics 9, Biology 12, Physics and Chemistry 15. An AS Level gives half. Have the examining board send your official results.",
+  "says": [
+    {
+      "quote": "The following credit will be granted to students entering OSU who have submitted official GCE scores from any of the following examination boards: University of Cambridge International Examinations (CIE) , Assessment and Qualifications Alliance (AQA), Oxford, Cambridge and RSA Examinations (OCR), and Pearson Edexcel.",
+      "lang": "en",
+      "url": "https://admissions.oregonstate.edu/credit-opportunities",
+      "source": "Oregon State Admissions"
+    },
+    {
+      "quote": "Admissions will use the following guidelines in awarding credit for courses with grade C or better *:",
+      "lang": "en",
+      "url": "https://admissions.oregonstate.edu/credit-opportunities",
+      "source": "Oregon State Admissions"
+    },
+    {
+      "quote": "Please note that if the subject is taken at the AS Level, half of the credit amount below will be granted.",
+      "lang": "en",
+      "url": "https://admissions.oregonstate.edu/credit-opportunities",
+      "source": "Oregon State Admissions"
+    },
+    {
+      "quote": "MATHEMATICS 8 MTH 241,245",
+      "lang": "en",
+      "url": "https://admissions.oregonstate.edu/credit-opportunities",
+      "source": "Oregon State Admissions"
+    },
+    {
+      "quote": "PHYSICS 15 PH 201,202,203",
+      "lang": "en",
+      "url": "https://admissions.oregonstate.edu/credit-opportunities",
+      "source": "Oregon State Admissions"
+    },
+    {
+      "quote": "While all acceptable transfer credits will be transcripted at OSU, no more than 135 quarter credits of non-OSU course work can be applied to an OSU baccalaureate degree (Academic Regulation 2)",
+      "lang": "en",
+      "url": "https://admissions.oregonstate.edu/advanced-standing-report",
+      "source": "Oregon State Admissions"
+    }
+  ],
+  "gives": "These are quarter credits: a full year is about 45. At most 135 credits from elsewhere count towards the degree",
+  "needs": [
+    "The official results, not a copy",
+    "STPM and UEC are listed for admission, with grades. Whether they give credit isn't on the page: ask",
+    "Look in the table which course each subject replaces, before you choose your first classes"
+  ],
+  "ask": [
+    "Oregon State Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "oregon-state-winter",
+  "title": "The halls stay open in every break, at no extra cost, if you sign up",
+  "org": "Oregon State Housing & Dining (UHDS)",
+  "topic": "campus",
+  "campus": "oregon-state",
+  "answer": "yes",
+  "who": "Students in the residence halls",
+  "rule": "You may stay in your room over the winter for nothing more, but you have to sign up for break housing. This winter that was due by December 10. Still there without it? Write to Housing today.",
+  "says": [
+    {
+      "quote": "All OSU residence halls will remain open during breaks.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/rates-guides/break-housing",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    },
+    {
+      "quote": "Break housing is included in UHDS room and board rates.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/rates-guides/break-housing",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    },
+    {
+      "quote": "Please sign up for break housing via the Housing Portal by December 10, 2026, at 5 p.m.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/rates-guides/break-housing",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    },
+    {
+      "quote": "If you will be in your building any time between 5 p.m. Friday, December 11, and 9 a.m. Sunday, January 3, you will need to sign up for break housing.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/rates-guides/break-housing",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    },
+    {
+      "quote": "If your plans for winter break change after December 10, 2026, please email UHDS with your updated plans.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/rates-guides/break-housing",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    },
+    {
+      "quote": "Dining locations remain open on campus during break periods, though some locations may close and schedules may vary from hours during the academic term.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/rates-guides/break-housing",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    },
+    {
+      "quote": "Winter term dining plan dollars will be available January 3, 2027.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/rates-guides/break-housing",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    }
+  ],
+  "gives": "Some dining places stay open, with other hours. You pay with what is left on your plan, or add money. The new term's money comes on January 3",
+  "needs": [
+    "Sign up again before every break, on the Housing Portal, by the day on the break page"
+  ],
+  "ask": [
+    "Oregon State Housing & Dining (UHDS)"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

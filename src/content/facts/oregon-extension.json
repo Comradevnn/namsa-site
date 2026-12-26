@@ -1,0 +1,52 @@
+{
+  "slug": "oregon-extension",
+  "title": "More time: two weeks before your I-20 ends, and mind an old page",
+  "org": "International Student and Scholar Services (ISSS), Oregon",
+  "topic": "papers",
+  "campus": "oregon",
+  "answer": "yes",
+  "who": "F-1 students who can't finish their degree by the date on the I-20",
+  "rule": "Talk to your academic adviser, then send ISSS the form at least two weeks before your I-20 ends. If it ends first, your status is lost. ISSS's guide on \"extension of stay\" is out of date: duration of status (D/S) still holds.",
+  "says": [
+    {
+      "quote": "Login to iConnect (international student portal) and submit the I-20 Extension Request e-form at least 2 weeks before your I-20 expires.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/i-20-program-extension",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "Failure to request an extension before the I-20 program end date expires will result in the termination of your I-20.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/i-20-program-extension",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "Duration of status for F and J students and scholars is still in effect and there are no academic restrictions for undergraduate and graduate F-1 students as originally sought by the government.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/federal-updates",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "We anticipate that the federal authorities will appeal this decision and seek to implement the rule change.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/federal-updates",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "Effective September 15, 2026, the duration of status (D/S) admission policy for F-1 and J-1 students ends.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/extension-stay-filing-guide",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    }
+  ],
+  "gives": "The office expects the government to appeal, so look at its page of federal updates before you act",
+  "needs": [
+    "The name and email address of your academic adviser on the form"
+  ],
+  "ask": [
+    "International Student and Scholar Services (ISSS), Oregon"
+  ],
+  "rank": 19,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

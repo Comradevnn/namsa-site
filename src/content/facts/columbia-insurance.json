@@ -1,0 +1,86 @@
+{
+  "slug": "columbia-insurance",
+  "title": "Insurance: you must be in Columbia's plan. Spring costs US$3,605",
+  "org": "Columbia College Bulletin",
+  "topic": "money",
+  "campus": "columbia",
+  "answer": "yes",
+  "who": "All international students at Columbia. We read it in the bulletin of Columbia College",
+  "rule": "Every international student has to join Columbia's own plan and confirm it by February 15 for the spring. A waiver is given only now and then: ask by the end of January. Whoever does nothing is charged for the plan.",
+  "says": [
+    {
+      "quote": "To help ensure that international students have access to the highest quality of care on- and off-campus, Columbia University requires all international students to enroll in the Columbia Student Health Insurance Plan.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "On a limited case-by-case basis, international students may request consideration of a waiver.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Approval is not guaranteed and is contingent upon meeting the University Requirements.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "It is recommended to submit requests at least two weeks before the enrollment deadline.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Students must confirm their enrollment or submit a waiver request on the Columbia Health Patient Portal every year.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Spring Term January 1, 2027–August 14, 2027 $3,605",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Spring Term January 1, 2027–August 14, 2027 $759",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "This mandatory, non-refundable fee cannot be waived and is not pro-rated.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "All students holding a non-resident visa are charged an international services charge of $175 each term, totaling $350 for academic year 2026-2027.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    }
+  ],
+  "gives": "The spring price covers January 1 to August 14. On top come US$759 a term for Columbia Health, which nobody can waive, and US$175 a term for international services",
+  "needs": [
+    "Confirm on the Columbia Health Patient Portal, every year",
+    "Don't cancel another plan before you have an answer to your waiver",
+    "In another school of Columbia? Check the day and the price in its own bulletin. At Barnard ask Barnard which plan, price and day are yours"
+  ],
+  "dates": [
+    {
+      "label": "Confirm the plan or ask for the waiver, for the spring",
+      "date": "2027-02-15",
+      "quote": "Students must confirm enrollment or submit a waiver request by the deadline: September 30 for Fall enrollment; February 15 for Spring enrollment; or June 15 for Summer enrollment.",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/"
+    }
+  ],
+  "ask": [
+    "Columbia's Student Health Insurance office"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

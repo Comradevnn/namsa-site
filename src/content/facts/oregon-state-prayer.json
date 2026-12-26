@@ -1,0 +1,59 @@
+{
+  "slug": "oregon-state-prayer",
+  "title": "Rooms to pray in, with mats and a place to wash, and halal dishes with a label",
+  "org": "INTO OSU",
+  "topic": "campus",
+  "campus": "oregon-state",
+  "answer": "yes",
+  "who": "Students at Oregon State",
+  "rule": "The International Living-Learning Center has a room to pray in on the 4th floor, the Student Experience Center a meditation room on the 3rd. There are mats and places to wash your feet. The dining halls label halal dishes.",
+  "says": [
+    {
+      "quote": "You can find multifaith praying rooms and foot baths at the following locations on campus.",
+      "lang": "en",
+      "url": "https://intoosu.oregonstate.edu/life-corvallis",
+      "source": "INTO OSU"
+    },
+    {
+      "quote": "Praying mats are available as well.",
+      "lang": "en",
+      "url": "https://intoosu.oregonstate.edu/life-corvallis",
+      "source": "INTO OSU"
+    },
+    {
+      "quote": "International Living-Learning Center (ILLC): 4th Floor.",
+      "lang": "en",
+      "url": "https://intoosu.oregonstate.edu/life-corvallis",
+      "source": "INTO OSU"
+    },
+    {
+      "quote": "Student Experience Center: 3rd Floor - Meditation room & foot washing station.",
+      "lang": "en",
+      "url": "https://intoosu.oregonstate.edu/life-corvallis",
+      "source": "INTO OSU"
+    },
+    {
+      "quote": "Each term during the academic year Dietary Practice Menu Guides are published with food options available across campus for each of the four dietary practices labeled at OSU.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/dining/nutrition/managing-needs-and-accommodations",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    },
+    {
+      "quote": "Use the built-in nutrition calculator in our online menus to screen out select allergens or only include select dietary practices.",
+      "lang": "en",
+      "url": "https://uhds.oregonstate.edu/dining/nutrition/managing-needs-and-accommodations",
+      "source": "Oregon State Housing & Dining (UHDS)"
+    }
+  ],
+  "gives": "Housing & Dining puts out a halal menu guide each term, and its online menus can show halal dishes alone. INTO OSU's page also names halal restaurants in town",
+  "needs": [
+    "The pages don't say who certifies the meat: ask Dining's nutrition team"
+  ],
+  "ask": [
+    "INTO OSU",
+    "Oregon State Housing & Dining (UHDS)"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

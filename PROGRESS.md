@@ -109,7 +109,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M12.5 (67daa53) `npm run campus -- <id>`, the campus finder: one university's own sentences by topic, read on your own computer in one and a half to five minutes, without a model or a key; 68 universities on its list. On ten universities it had never seen, 38 of 89 cards had a right sentence on its sheet (43%), and 45 the right page; the aim was 80%.
 - [x] M12.6 (53c6e6b) Indiana, Minnesota, Western Michigan and Wichita State: 40 facts, begun with the campus finder, each read by a second reader and the corrected ones by a third. Three awards for new students, at Minnesota, Wichita State and Western Michigan, on the transfer page
 - [x] M12.7 (6d44bae) Caltech: 9 facts, each read by a second reader and the corrected ones once more, and its aid for first-years on the transfer page, which has to be asked for by January 4, 2027
-- [x] M12.8 (this commit) Colorado (Boulder): 9 facts, each read by a second reader and the corrected ones once more; five wordings on Caltech's cards made plainer
+- [x] M12.8 (6113c3d) Colorado (Boulder): 9 facts, each read by a second reader and the corrected ones once more; five wordings on Caltech's cards made plainer
+- [x] M12.9 (this commit) Oregon, Oregon State and Columbia: 25 facts, each read by a second reader and the corrected ones once more. Two awards for new students, at Oregon and at Oregon State, on the transfer page
+- [x] M12.10 (this commit) The CSS Profile, the form that many universities want for aid, is closed until about January 15, 2027: a card from the College Board's own notice, under money and on the transfer page
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21

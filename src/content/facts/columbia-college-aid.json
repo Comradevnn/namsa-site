@@ -1,0 +1,53 @@
+{
+  "slug": "columbia-college-aid",
+  "title": "Columbia College: who didn't ask for aid in year one can't ask later",
+  "org": "Columbia College Bulletin",
+  "topic": "money",
+  "campus": "columbia",
+  "answer": "ask",
+  "who": "International undergraduates at Columbia College. Other schools of Columbia have rules of their own",
+  "rule": "An international student who didn't ask for financial aid in the first year can't ask in any later year. Transfers from abroad get aid only very rarely. There are no scholarships for grades, sport or art.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students who did not apply for financial aid in their first year are not eligible to apply for financial aid in any subsequent years.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Foreign transfer candidates applying for aid must understand that such aid is awarded on an extremely limited basis.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "International students should contact the International Students and Scholars Office to ensure that a leave will not jeopardize their ability to return to Columbia College.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/regulations/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Columbia does not give any scholarships for academic, athletic, or artistic merit.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/fees-expenses-financial-aid/",
+      "source": "Columbia College Bulletin"
+    }
+  ],
+  "gives": "The money from home stops, and you never asked for aid? This rule stands in the way of aid. Before you stop studying talk to your advising dean and to ISSO, because a leave can cost you your place and your papers",
+  "needs": [
+    "You did ask in the first year? Then ask the aid office what to send this spring, and by when: its pages didn't open for us"
+  ],
+  "ask": [
+    "Columbia's financial aid office",
+    "Your advising dean",
+    "International Students and Scholars Office (ISSO)"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

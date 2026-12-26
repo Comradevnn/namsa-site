@@ -1,0 +1,67 @@
+{
+  "slug": "oregon-state-emergency-loan",
+  "title": "A loan of up to US$350, back by the end of the term",
+  "org": "Oregon State Cashier's Office",
+  "topic": "money",
+  "campus": "oregon-state",
+  "answer": "ask",
+  "who": "Students admitted to the university, at least half-time and in good financial standing. Citizenship isn't mentioned",
+  "rule": "The Cashier's Office can lend you up to US$350 a term. You pay it back by the last day of the same term. If you don't, you can't register for the next one. For money that isn't a loan, ask your own college: some have a little.",
+  "says": [
+    {
+      "quote": "Emergency loans, not to exceed $350.00 per term, are available to students in good financial standing, attending at least half time, and formally admitted to the university.",
+      "lang": "en",
+      "url": "https://catalog.oregonstate.edu/tuition-fees-payment/",
+      "source": "Oregon State Cashier's Office"
+    },
+    {
+      "quote": "Loans are to be repaid by the last day of the current term.",
+      "lang": "en",
+      "url": "https://catalog.oregonstate.edu/tuition-fees-payment/",
+      "source": "Oregon State Cashier's Office"
+    },
+    {
+      "quote": "Loan amounts become part of the revolving account balance and carry interest at 1 percent per month (12 percent APR).",
+      "lang": "en",
+      "url": "https://catalog.oregonstate.edu/tuition-fees-payment/",
+      "source": "Oregon State Cashier's Office"
+    },
+    {
+      "quote": "Interest is not charged to currently registered students.",
+      "lang": "en",
+      "url": "https://catalog.oregonstate.edu/tuition-fees-payment/",
+      "source": "Oregon State Cashier's Office"
+    },
+    {
+      "quote": "A financial hold will prevent the student from registering for future terms and will restrict the student from other campus services as determined by the University.",
+      "lang": "en",
+      "url": "https://catalog.oregonstate.edu/tuition-fees-payment/",
+      "source": "Oregon State Cashier's Office"
+    },
+    {
+      "quote": "The Cashier’s Office reviews the applications and issues payment if approved.",
+      "lang": "en",
+      "url": "https://catalog.oregonstate.edu/tuition-fees-payment/",
+      "source": "Oregon State Cashier's Office"
+    },
+    {
+      "quote": "Some departments and colleges can provide limited emergency financial assistance to students for unexpected expenses.",
+      "lang": "en",
+      "url": "https://financialaid.oregonstate.edu/sources-emergency-aid",
+      "source": "Oregon State Financial Aid"
+    }
+  ],
+  "gives": "The page says two things about interest: 1% a month for this loan, and none for students who are registered. Ask before you sign",
+  "needs": [
+    "Your OSU card and a second photo ID, at the Cashier's Office in the Kerr Administration Building"
+  ],
+  "rolling": true,
+  "ask": [
+    "Oregon State Cashier's Office",
+    "Your college",
+    "Office of International Services (OIS), Oregon State"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

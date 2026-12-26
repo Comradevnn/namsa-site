@@ -1,0 +1,78 @@
+{
+  "slug": "columbia-a-level",
+  "title": "A-Levels: a B at Columbia College and Engineering, a C at General Studies",
+  "org": "Columbia College Bulletin",
+  "topic": "campus",
+  "campus": "columbia",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels. STPM and UEC aren't named",
+  "rule": "The College and Engineering can give 6 points for an A-Level with a B in a subject they teach, 16 in all. General Studies takes a C or better and names no number. It gives nothing for AS, O-Level or Pre-University.",
+  "says": [
+    {
+      "quote": "Students can earn up to a maximum of 16 points of academic credit (6 credits each) toward the Bachelor of Arts degree from Columbia College for GCE British Advanced Level (A-Levels) examinations with a grade of B or higher, if the academic discipline of the examination is represented in the academic offerings of Columbia College.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/regulations/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Credit earned through A-Levels scores cannot be used toward exemption from any of the shared Core Curriculum courses, the Global Core Requirement, or the Science Requirement.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/regulations/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Students wishing to arrange advanced credit must meet with their advising dean in the Berick Center for Student Advising and provide the relevant transcript or certification.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-college/regulations/",
+      "source": "Columbia College Bulletin"
+    },
+    {
+      "quote": "Students with grades of A*, A, or B on British Advanced Level examinations may be granted 6 points of credit if the examinations were taken in disciplines offered as undergraduate programs at Columbia University.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-engineering/undergraduate-studies/undergraduate-programs/first-year-sophomore-program/",
+      "source": "Columbia Engineering Bulletin"
+    },
+    {
+      "quote": "A maximum of 16 points may be applied.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-engineering/undergraduate-studies/undergraduate-programs/first-year-sophomore-program/",
+      "source": "Columbia Engineering Bulletin"
+    },
+    {
+      "quote": "If they start with MATH UN1101 CALCULUS I, they will not receive any advanced standing credit.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-engineering/undergraduate-studies/undergraduate-programs/first-year-sophomore-program/",
+      "source": "Columbia Engineering Bulletin"
+    },
+    {
+      "quote": "Students with A-level or IB calculus credit must start with MATH UN1102 CALCULUS II.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/columbia-engineering/undergraduate-studies/undergraduate-programs/first-year-sophomore-program/",
+      "source": "Columbia Engineering Bulletin"
+    },
+    {
+      "quote": "Students may be eligible to earn transfer credit toward the Bachelor of Arts degree for GCE British Advanced Level (A-Levels) examinations with a grade of C or better.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/general-studies/transfer-credit/",
+      "source": "Columbia General Studies Bulletin"
+    },
+    {
+      "quote": "No advanced standing will be awarded for Pre-University, O-levels, or AS-levels.",
+      "lang": "en",
+      "url": "https://bulletin.columbia.edu/general-studies/transfer-credit/",
+      "source": "Columbia General Studies Bulletin"
+    }
+  ],
+  "gives": "At the College the points don't free you from the Core Curriculum or the science courses. An engineer with credit for calculus has to begin with Calculus II: start with Calculus I and you lose the credit you brought",
+  "needs": [
+    "The 16 points are for everything together: A-Levels, other exams and courses from before",
+    "Take the certificate to your advising dean. At the College the points come after the first year, and a course in that subject at the same level or easier can cost you them",
+    "STPM or UEC? The College and Engineering can give credit for some other countries' exams, so ask your advising dean. At General Studies ask Admissions"
+  ],
+  "ask": [
+    "Your advising dean at the Berick Center"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

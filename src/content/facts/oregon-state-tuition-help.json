@@ -1,0 +1,92 @@
+{
+  "slug": "oregon-state-tuition-help",
+  "title": "Graduate students: tuition help, asked for by your department",
+  "org": "Oregon State Graduate Education",
+  "topic": "money",
+  "campus": "oregon-state",
+  "answer": "ask",
+  "who": "Graduate students, international ones included, who have no assistantship",
+  "rule": "You can't apply yourself. No assistantship and no fellowship: your department can name you for a Laurels scholarship, for part or all of the tuition. A fellowship that pays little or no tuition: it asks for a waiver by February 15.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Graduate students, including international students, who are not on assistantship or fellowship appointment, may be awarded a Laurels Block Grant Scholarship for a full or partial tuition scholarship upon recommendation of the unit and with the approval of the Dean of Graduate Education.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/tuition-waiver-policy",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "The goal for use of these funds is that at least half of the funds will be allocated during the graduate student recruiting phase and committed by April 15 each year.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/tuition-waiver-policy",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "Funds must be fully committed by June 30 each year.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/tuition-waiver-policy",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "This is available to students on qualifying fellowships that provide partial or no tuition support.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/faqs-about-graduate-fellowships",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "The tuition waiver deadline is firm (3rd Monday in February) for full consideration.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/faqs-about-graduate-fellowships",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "During the 2026-2027 academic year, the rate is $2399 per month, or $7197 per term.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/faqs-about-graduate-fellowships",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "It will be $2447 per month ($7341 per term) for the 2027-2028 academic year.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/faqs-about-graduate-fellowships",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "For appointed fellowships, waivers cover up to 12 credits of enrollment each academic term, not including summer term.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/faqs-about-graduate-fellowships",
+      "source": "Oregon State Graduate Education"
+    },
+    {
+      "quote": "Each year, the Office of Graduate Education receives far more tuition support requests than waiver funding available.",
+      "lang": "en",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/faqs-about-graduate-fellowships",
+      "source": "Oregon State Graduate Education"
+    }
+  ],
+  "needs": [
+    "Laurels: your department's recommendation, and the dean's yes. At least half of the money is meant for people who are being admitted",
+    "The waiver: a fellowship that Oregon State runs and that pays at least US$7,341 a term in 2027-28 (US$7,197 this year). Money paid straight to you doesn't count",
+    "It covers the tuition for up to 12 credits a term, not the fees and not the summer"
+  ],
+  "dates": [
+    {
+      "label": "Departments ask for the fellows' tuition waiver. Later only what is left",
+      "date": "2027-02-15",
+      "quote": "In order to make the tuition waiver funding available regardless of award type, the deadline of the third Monday in February (e.g. February 15, 2027) allows sufficient time for programs to identify potential student awardees, allows qualified fellowships to be used as recruitment tools, and gives the Office of Graduate Education time to connect with the central budget office if waiver requests far exceed the budget.",
+      "url": "https://graduate.oregonstate.edu/finance/graduate-fellowships-and-scholarships/faqs-about-graduate-fellowships"
+    }
+  ],
+  "first": "Ask your department's graduate coordinator in January which of the two fits you.",
+  "ask": [
+    "Your department's graduate coordinator",
+    "Oregon State Graduate Education"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

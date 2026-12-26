@@ -1,0 +1,73 @@
+{
+  "slug": "oregon-winter",
+  "title": "The halls close over the winter, and staying costs US$836",
+  "org": "Oregon Housing",
+  "topic": "campus",
+  "campus": "oregon",
+  "answer": "yes",
+  "who": "Students in the residence halls",
+  "rule": "The halls are closed from noon on December 11 to January 1. To stay you had to ask on My Housing by December 4, and it costs US$836. In Yasui Hall staying is free, but you have to send the request there too.",
+  "says": [
+    {
+      "quote": "Halls Closed: December 11, 2026, at noon through January 1, 2027",
+      "lang": "en",
+      "url": "https://housing.uoregon.edu/winter-break",
+      "source": "Oregon Housing"
+    },
+    {
+      "quote": "If you need to stay in the residence halls over winter break, please submit a request on My Housing by December 4 to be considered.",
+      "lang": "en",
+      "url": "https://housing.uoregon.edu/winter-break",
+      "source": "Oregon Housing"
+    },
+    {
+      "quote": "If you are approved to stay past December 13, you will be charged the winter break fee of $836.",
+      "lang": "en",
+      "url": "https://housing.uoregon.edu/winter-break",
+      "source": "Oregon Housing"
+    },
+    {
+      "quote": "If approved, there is a $38 daily fee for staying past Friday, December 11, at noon.",
+      "lang": "en",
+      "url": "https://housing.uoregon.edu/winter-break",
+      "source": "Oregon Housing"
+    },
+    {
+      "quote": "Yasui residents are not charged extra for staying for winter break.",
+      "lang": "en",
+      "url": "https://housing.uoregon.edu/winter-break",
+      "source": "Oregon Housing"
+    },
+    {
+      "quote": "If you stay beyond December 11 at noon without prior approval, you will be charged $25 for every 15 minutes you stay late.",
+      "lang": "en",
+      "url": "https://housing.uoregon.edu/winter-break",
+      "source": "Oregon Housing"
+    },
+    {
+      "quote": "University housing dining will be closed during winter break, with limited venues opening on Saturday, January 2.",
+      "lang": "en",
+      "url": "https://housing.uoregon.edu/winter-break",
+      "source": "Oregon Housing"
+    }
+  ],
+  "gives": "Here every winter? Ask for Yasui Hall when you choose a room. It has kitchens and no meal plan. Whoever stays without permission pays US$25 for every 15 minutes",
+  "needs": [
+    "A few days only: US$38 a day, until December 13",
+    "No meals in the halls until January 2"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again at 9 am, for new students at noon",
+      "date": "2027-01-02",
+      "quote": "Current residents will be able to return January 2, 2027, after 9:00 a.m.",
+      "url": "https://housing.uoregon.edu/winter-break"
+    }
+  ],
+  "ask": [
+    "Oregon Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,1 @@
+Most of Columbia's offices turn our reader away, the international office (ISSO), housing, dining and financial aid among them. So this page is short, and says of each card which school it is about. For CPT, OPT, travel and more time on the I-20, ask ISSO.

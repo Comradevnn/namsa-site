@@ -1,0 +1,64 @@
+{
+  "slug": "oregon-fee-waiver",
+  "title": "The US$200 fee each term: ask to be let off",
+  "org": "International Student and Scholar Services (ISSS), Oregon",
+  "topic": "money",
+  "campus": "oregon",
+  "answer": "yes",
+  "who": "International undergraduates. Graduate students don't pay this fee",
+  "rule": "Undergraduates pay an International Student Fee of US$200 a term. The tenth of the students with the greatest need are let off. Ask anew each term, by 4 pm on the Friday of the first week of classes. In the summer nobody is let off.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The International Student Fee is a $200 fee charged to international undergraduate students for each term of enrollment at the University of Oregon.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/international-student-fee-waiver",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "Each term, the International Student Fee is waived for the 10% of the international student population showing the greatest financial need.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/international-student-fee-waiver",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "Deadline: First Friday of week 1 by 4 p.m. (PST)",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/international-student-fee-waiver",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "The International Student Fee is not waived for summer enrollment.",
+      "lang": "en",
+      "url": "https://isss.uoregon.edu/international-student-fee-waiver",
+      "source": "International Student and Scholar Services (ISSS), Oregon"
+    },
+    {
+      "quote": "Monday, January 4, 2027 Winter 2027 Classes begin",
+      "lang": "en",
+      "url": "https://registrar.uoregon.edu/",
+      "source": "Oregon Registrar"
+    }
+  ],
+  "needs": [
+    "The form, before the deadline of that term"
+  ],
+  "dates": [
+    {
+      "label": "Ask for the winter term by 4 pm, Pacific time",
+      "date": "2027-01-08",
+      "quote": "Deadline: First Friday of week 1 by 4 p.m. (PST)",
+      "url": "https://isss.uoregon.edu/international-student-fee-waiver"
+    }
+  ],
+  "ask": [
+    "International Student and Scholar Services (ISSS), Oregon"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

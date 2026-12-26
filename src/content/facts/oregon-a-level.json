@@ -1,0 +1,52 @@
+{
+  "slug": "oregon-a-level",
+  "title": "A-Levels from A to D can count, AS Levels don't",
+  "org": "Oregon Registrar",
+  "topic": "campus",
+  "campus": "oregon",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels, or courses from a college abroad. STPM, UEC and Malaysian colleges aren't named",
+  "rule": "Have your A-Level results sent to the Registrar by the examining board: A, B, C and D can earn credit. For AS and O-Levels the Registrar gives none, although the admissions page says that AS Levels and IGCSE can count.",
+  "says": [
+    {
+      "quote": "Students may transfer exam credit to the University of Oregon if they have received A, B, C, or D grades.",
+      "lang": "en",
+      "url": "https://registrar.uoregon.edu/transfer/standardized-tests",
+      "source": "Oregon Registrar"
+    },
+    {
+      "quote": "Scores should be sent to the Office of the Registrar from the testing agency.",
+      "lang": "en",
+      "url": "https://registrar.uoregon.edu/transfer/standardized-tests",
+      "source": "Oregon Registrar"
+    },
+    {
+      "quote": "No credit is awarded for Advanced Subsidiary (AS) or Ordinary Level Exams (O Levels).",
+      "lang": "en",
+      "url": "https://registrar.uoregon.edu/transfer/standardized-tests",
+      "source": "Oregon Registrar"
+    },
+    {
+      "quote": "Students who complete the IB Diploma or A Level, AS Level, or IGCSE exams can receive course credit based on their exam results.",
+      "lang": "en",
+      "url": "https://www.uoregon.edu/admissions/undergraduate/find-your-path/international-students/",
+      "source": "Oregon Admissions"
+    },
+    {
+      "quote": "Students may transfer in an unlimited number of credits to clear degree requirements, but only 124 credits from junior or community colleges will be counted toward the total number of credits required for the degree (of this only 90 credits may be transferred from an international junior college).",
+      "lang": "en",
+      "url": "https://registrar.uoregon.edu/transfer/transfer-credit",
+      "source": "Oregon Registrar"
+    }
+  ],
+  "gives": "From a junior college outside the US at most 90 credits count towards the degree. Oregon counts in quarter credits, three for every two semester credits",
+  "needs": [
+    "The Registrar decides, so ask there before you count on AS Levels"
+  ],
+  "ask": [
+    "Oregon Registrar"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

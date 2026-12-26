@@ -1,0 +1,84 @@
+{
+  "slug": "css-profile-closed",
+  "title": "The CSS Profile, the form for aid, is closed until about January 15",
+  "org": "College Board",
+  "topic": "money",
+  "also": [
+    "transfer"
+  ],
+  "answer": "yes",
+  "who": "Everyone who asks a US university for aid with the CSS Profile, before the admission or for next year",
+  "rule": "The College Board switched the form off after a security incident and expects to open a new one on January 15. You began but didn't send it by November 22? Then you have to start again. For the rest of this season it costs nothing.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "January 15, 2027: We expect to reopen CSS Profile to students on a new platform.",
+      "lang": "en",
+      "url": "https://cssprofile.collegeboard.org/",
+      "source": "College Board"
+    },
+    {
+      "quote": "Once live, students who started but did not submit a CSS Profile application on or before November 22, 2026, will need to complete a new application.",
+      "lang": "en",
+      "url": "https://cssprofile.collegeboard.org/",
+      "source": "College Board"
+    },
+    {
+      "quote": "Beginning with the relaunch of CSS Profile and continuing through the end of the current financial aid cycle, College Board will waive all student fees, including CSS Profile application and college submission fees.",
+      "lang": "en",
+      "url": "https://cssprofile.collegeboard.org/",
+      "source": "College Board"
+    },
+    {
+      "quote": "We are communicating directly with all institutions that use CSS Profile and its related components and are encouraging them to provide applicants with flexibility.",
+      "lang": "en",
+      "url": "https://cssprofile.collegeboard.org/",
+      "source": "College Board"
+    },
+    {
+      "quote": "Work remains underway to restore CSS Profile and IDOC.",
+      "lang": "en",
+      "url": "https://newsroom.collegeboard.org/securityupdate",
+      "source": "College Board"
+    },
+    {
+      "quote": "The Early Decision II financial aid deadline has been extended to January 22 in order to accommodate this delay.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Your parents’ income tax returns or wage statements from two years ago",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "source": "MIT Student Financial Services"
+    }
+  ],
+  "gives": "Sent it by November 22? The College Board expects the universities to have it by January 4.",
+  "needs": [
+    "Each university decides whether it moves its day. NYU did, from January 10 to January 22. Look at the aid page of every one on your list, and write to it if the page says nothing",
+    "The admission application isn't moved by this: send it on time",
+    "IDOC, where the papers go up, was closed as well"
+  ],
+  "dates": [
+    {
+      "label": "The form is expected to open again",
+      "date": "2027-01-15",
+      "quote": "January 15, 2027: We expect to reopen CSS Profile to students on a new platform.",
+      "url": "https://cssprofile.collegeboard.org/"
+    }
+  ],
+  "first": "Get the papers ready now: your parents' tax returns or wage statements from two years ago.",
+  "ask": [
+    "The financial aid office of each university"
+  ],
+  "rank": 2,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
