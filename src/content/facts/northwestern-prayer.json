@@ -1,0 +1,64 @@
+{
+  "slug": "northwestern-prayer",
+  "title": "Prayer rooms at Norris, Parkes and Tech, and halal food at Foster-Walker",
+  "org": "Northwestern Religious & Spiritual Life",
+  "topic": "campus",
+  "campus": "northwestern",
+  "answer": "yes",
+  "who": "Everyone at Northwestern",
+  "rule": "Rooms for Muslims: Norris BO52, from 8 am to midnight (Sunday from 10), and Parkes 144, daily 9 am to 10 pm. Friday prayers: 1:15 pm, Parkes 122. In the Tech building there is a room for everybody, DG16, on weekdays.",
+  "says": [
+    {
+      "quote": "Muslim Prayer Space (BO52) M-Sat: 8am-12am Sun: 10am-12am",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/religious-life/discover-our-spaces/meditation--prayer-spaces-on-campus.html",
+      "source": "Northwestern Religious & Spiritual Life"
+    },
+    {
+      "quote": "Muslim Prayer Space (Parkes 144) | daily from 9 am-10 pm",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/religious-life/discover-our-spaces/meditation--prayer-spaces-on-campus.html",
+      "source": "Northwestern Religious & Spiritual Life"
+    },
+    {
+      "quote": "Parkes Social Hall, Jummah Friday Prayers (Parkes 122)",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/religious-life/discover-our-spaces/meditation--prayer-spaces-on-campus.html",
+      "source": "Northwestern Religious & Spiritual Life"
+    },
+    {
+      "quote": "Fridays | 1:15 pm | Parkes 122",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/religious-life/find-a-community/",
+      "source": "Northwestern Religious & Spiritual Life"
+    },
+    {
+      "quote": "Meditation & Prayer Room (DG16) M-F: 8:30 am-10pm",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/religious-life/discover-our-spaces/meditation--prayer-spaces-on-campus.html",
+      "source": "Northwestern Religious & Spiritual Life"
+    },
+    {
+      "quote": "Foster Walker West is certified by the Halal Food and Nutrition Council of America (IFANCA).",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/purple-prep/living/dining.html",
+      "source": "Northwestern Dining"
+    },
+    {
+      "quote": "Additional halal options are found at all dining halls as well as retail locations in Norris University Center.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/purple-prep/living/dining.html",
+      "source": "Northwestern Dining"
+    }
+  ],
+  "gives": "The dining hall Foster-Walker West is certified halal (IFANCA). The other halls and the shops in Norris have some halal dishes",
+  "needs": [
+    "The hours may differ in the breaks: look before you walk over"
+  ],
+  "ask": [
+    "Religious & Spiritual Life"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

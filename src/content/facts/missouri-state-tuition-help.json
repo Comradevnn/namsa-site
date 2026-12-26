@@ -1,0 +1,71 @@
+{
+  "slug": "missouri-state-tuition-help",
+  "title": "Your first graduate degree: most of the extra tuition for outsiders taken off",
+  "org": "Missouri State Financial Aid",
+  "topic": "money",
+  "campus": "missouri-state",
+  "answer": "yes",
+  "who": "New graduate students, full-time, with a GPA of 3.25 or more from their first degree. Not with an assistantship or another award of the university",
+  "rule": "The MOGO Scholarship takes off three quarters of the difference between the tuition for people from Missouri and for others. It comes by itself with the admission. You keep it with 9 credits a semester and a GPA of 3.0.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students may be considered for the Missouri Outreach Graduate Opportunity (MOGO) Scholarship and Graduate Assistantships.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/Policy/Chapter5/Op5_08_22_Scholarships_for_International_Students.htm",
+      "source": "Missouri State policy library"
+    },
+    {
+      "quote": "The MOGO Scholarship has a value of three-fourths of the non-resident differential (the difference between in-state and out-of-state tuition) graduate student tuition for 9 credit hours (5 credits hours in the summer).",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/Scholarships/graduatemogo.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "No application is required.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/Scholarships/graduatemogo.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "have an undergraduate GPA of at least 3.25",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/Scholarships/graduatemogo.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "be a first-time, degree-seeking graduate student admitted into an eligible program (see below)",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/Scholarships/graduatemogo.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "The MOGO Scholarship cannot be combined with other forms of university aid, including scholarships, graduate assistantships, or fee waivers.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/Scholarships/graduatemogo.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "If a student becomes ineligible, the scholarship cannot be reinstated unless the student is approved for an exception by the dean of the Graduate College.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/Scholarships/graduatemogo.htm",
+      "source": "Missouri State Financial Aid"
+    }
+  ],
+  "gives": "It is worked out on 9 credits a semester, and 5 in the summer, which you may leave out. More credits bring nothing more. An assistantship can be worth more: compare before you choose",
+  "needs": [
+    "Not for Defense & Strategic Studies or Nurse Anesthesia",
+    "Finish fewer than 9 graduate credits in a semester, and it is gone. Only in your last one may it be fewer, but at least 7"
+  ],
+  "ask": [
+    "Missouri State Financial Aid",
+    "International Services, Missouri State"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -113,7 +113,9 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M12.9 (4e351a7) Oregon, Oregon State and Columbia: 25 facts, each read by a second reader and the corrected ones once more. Two awards for new students, at Oregon and at Oregon State, on the transfer page
 - [x] M12.10 (4e351a7) The CSS Profile, the form that many universities want for aid, is closed until about January 15, 2027: a card from the College Board's own notice, under money and on the transfer page
 - [x] M12.11 (cc89ebb) MIT, NYU and Yale: 25 facts, each read by a second reader and the corrected ones once more. Their aid for new students on the transfer page, whose list now covers first-years as well as transfers
-- [x] M12.12 (this commit) The campuses' cards on the counsellor's page in a file of their own: the page is 473 KB instead of 1,311, and a new campus no longer makes it slower. The file is the same for every visitor and loaded before any answer, so the request doesn't say who asks for which university
+- [x] M12.12 (49616ac) The campuses' cards on the counsellor's page in a file of their own: the page is 473 KB instead of 1,311, and a new campus no longer makes it slower. The file is the same for every visitor and loaded before any answer, so the request doesn't say who asks for which university
+- [x] M12.13 (this commit) Northwestern, Chicago, Michigan State and Missouri State: 37 facts, each read by a second reader and the corrected ones once more. Aid and awards for new students at all four on the transfer page; Northwestern's has to be asked for by January 2, Chicago's by January 4
+- [x] M12.14 (this commit) Two more with a day in the first week of January, ahead of their campuses' cards: Johns Hopkins's aid for first-years, to be asked for by January 2, and Northeastern's awards, for who applies by January 1. Each read twice by a second reader
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
@@ -297,6 +299,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-26: **"Money for new students, first-year or transfer"** is the new heading on the transfer page, because most of its thirteen awards are for first-years too, and two only for them.
 - 2026-12-26: **The browser tests that look closely** are now Ohio State, Arizona State and this batch (Columbia, MIT, NYU, Oregon, Oregon State, Yale); Caltech and Colorado are only opened, like the others.
 - 2026-12-26: **One file for all campuses' cards, loaded by everybody at once.** The first plan was to load it when "Which university?" can be answered; loading it with the page is simpler and gives away even less. What decides the list (titles, dates, who it is for) stays in the page, about 340 bytes for each card, so the count, the calendar and the questions never wait. If the file doesn't come, the campus's section says so and leads to the campus's own page. Over the wire: 72 KB for the page and 130 KB for the file, with 30 campuses.
+- 2026-12-26 (Claude Code): A card's quote needs an https address, and Chicago's College Catalog, the only page with its rules on A-Levels, answers only without one. The rule for the cards stays; what the catalog says stands in one paragraph of ours on Chicago's page, with a link to it.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

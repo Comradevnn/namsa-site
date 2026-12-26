@@ -1,0 +1,67 @@
+{
+  "slug": "chicago-winter",
+  "title": "Most halls close from December 13 to January 2. A place costs US$1,100",
+  "org": "UChicago Housing & Residence Life",
+  "topic": "campus",
+  "campus": "chicago",
+  "answer": "yes",
+  "who": "Students in the residence halls. We found nothing on graduate housing",
+  "rule": "Four houses have a few places: International House, Granville-Grossman, Woodlawn and Vue53. Living on campus in autumn and winter? Apply from October, show why you need it, and wait for a yes. US$1,100 however few nights. No aid for it.",
+  "says": [
+    {
+      "quote": "The majority of residence halls are closed during winter break and residents are expected to travel home or make alternative housing arrangements.",
+      "lang": "en",
+      "url": "https://housing.uchicago.edu/moving-breaks/",
+      "source": "UChicago Housing & Residence Life"
+    },
+    {
+      "quote": "Limited on campus housing during the break is available in International House, Renee Granville-Grossman Residential Commons, Woodlawn Residential Commons and Vue53 only.",
+      "lang": "en",
+      "url": "https://housing.uchicago.edu/moving-breaks/",
+      "source": "UChicago Housing & Residence Life"
+    },
+    {
+      "quote": "Residents living on campus during Autumn Quarter who intend to continue living on campus for Winter Quarter and have significant need for housing are required to apply and receive approval to stay on campus during the break.",
+      "lang": "en",
+      "url": "https://housing.uchicago.edu/moving-breaks/",
+      "source": "UChicago Housing & Residence Life"
+    },
+    {
+      "quote": "Students approved for break housing are assessed $1,100.00 to their University account to cover this additional period of housing, regardless of the number of nights spent on campus during the break.",
+      "lang": "en",
+      "url": "https://housing.uchicago.edu/moving-breaks/",
+      "source": "UChicago Housing & Residence Life"
+    },
+    {
+      "quote": "Financial aid dedicated to break housing is not available.",
+      "lang": "en",
+      "url": "https://housing.uchicago.edu/moving-breaks/",
+      "source": "UChicago Housing & Residence Life"
+    },
+    {
+      "quote": "Residence halls are open during the break.",
+      "lang": "en",
+      "url": "https://housing.uchicago.edu/moving-breaks/",
+      "source": "UChicago Housing & Residence Life"
+    }
+  ],
+  "gives": "Over Thanksgiving all halls stay open, and you need no permission",
+  "needs": [
+    "You live in another hall? There is hardly ever a place, and you would have to move for those weeks",
+    "Next winter: this year the form opened on October 19, in the myHousing Portal"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again, at 8 am",
+      "date": "2027-01-02",
+      "quote": "Saturday, January 2, 2027 (8 AM)",
+      "url": "https://housing.uchicago.edu/moving-breaks/"
+    }
+  ],
+  "ask": [
+    "UChicago Housing & Residence Life"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "michigan-state-winter",
+  "title": "The halls close until January 16. The whole break costs US$420, food included",
+  "org": "Michigan State, Live On",
+  "topic": "campus",
+  "campus": "michigan-state",
+  "answer": "yes",
+  "who": "Residents of the halls who book a winter break stay. We didn't look at the apartments for families",
+  "rule": "Without a booked stay you had to be out by December 18, 8 pm. With one you pay US$420 for the whole break or a part of it, with up to 46 meals. You book in My Housing, this winter until noon on December 18.",
+  "says": [
+    {
+      "quote": "If you’re not planning to stay on campus during winter break, please plan to leave your residence hall by 8 p.m. on Friday, December 18, 2026.",
+      "lang": "en",
+      "url": "https://liveon.msu.edu/Winter-Break",
+      "source": "Michigan State, Live On"
+    },
+    {
+      "quote": "Whether you're staying the whole time or just part of the break, the cost is a flat rate of $420, which includes both housing and dining.",
+      "lang": "en",
+      "url": "https://liveon.msu.edu/Winter-Break",
+      "source": "Michigan State, Live On"
+    },
+    {
+      "quote": "Please book by noon on December 18.",
+      "lang": "en",
+      "url": "https://liveon.msu.edu/Winter-Break",
+      "source": "Michigan State, Live On"
+    },
+    {
+      "quote": "Arriving Friday, January 15 – There will be a one-night charge to your student account.",
+      "lang": "en",
+      "url": "https://liveon.msu.edu/Winter-Break",
+      "source": "Michigan State, Live On"
+    },
+    {
+      "quote": "If you need to stay on campus for one or two nights while the residence halls are closed but do not need to stay for the entire winter break, the Kellogg Hotel & Conference Center is an option.",
+      "lang": "en",
+      "url": "https://liveon.msu.edu/Winter-Break",
+      "source": "Michigan State, Live On"
+    }
+  ],
+  "gives": "Back a day earlier, on January 15? Choose an early arrival in My Housing: it costs one night. For one or two nights in between the page names the Kellogg hotel on campus",
+  "needs": [
+    "Next winter: book as soon as the form is open in My Housing. We found no day for it"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again",
+      "date": "2027-01-16",
+      "quote": "The residence halls will reopen for the spring semester on Saturday, January 16, 2027, and service centers will return to full operations on Sunday, January 17 at 8 a.m.",
+      "url": "https://liveon.msu.edu/Winter-Break"
+    }
+  ],
+  "ask": [
+    "Michigan State, Live On"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

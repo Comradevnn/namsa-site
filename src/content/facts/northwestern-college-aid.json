@@ -1,0 +1,86 @@
+{
+  "slug": "northwestern-college-aid",
+  "title": "Aid: ask again every year by May 1. Without it in year one, you can't start later",
+  "org": "Northwestern Undergraduate Financial Aid",
+  "topic": "money",
+  "campus": "northwestern",
+  "answer": "yes",
+  "who": "International undergraduates who had need-based aid from Northwestern in their first year",
+  "rule": "You had aid in your first year? Send the University Aid Application again every year, by May 1. You didn't? Then you can't begin now. Only before the final year is there an appeal, for rare cases, and it covers tuition at most.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "If a student receives financial aid their first year, they must apply again for their second, third, and fourth years.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Only those admitted to this program when applying to the University are eligible for this financial assistance; current international students who do not receive financial aid are ineligible to apply.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/faqs/international-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Please note: International students will skip this step.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/current-returning-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "In rare and exceptional circumstances, international students entering their final year of undergraduate study may submit a written appeal to the Office of Financial Aid requesting reconsideration of their eligibility for institutional need-based assistance.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Approval is not guaranteed, and any assistance awarded will be limited to tuition expenses, subject to available institutional funding, and may not fully meet the student's demonstrated financial need.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/prospective-international-undocumented-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "If you change your enrollment from full-time to any other enrollment status, your financial aid and charges due may be recalculated.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/current-returning-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Request for Aid Beyond 4 Years: Submit one year before the additional term of aid needed.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/current-returning-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "However, international students receiving financial aid are not eligible to use their Northwestern aid to study in their home country or country of residence.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/faqs/international-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    }
+  ],
+  "gives": "The form is on your To-Do List in CAESAR, usually from the winter quarter on. The FAFSA is only for Americans: skip it",
+  "needs": [
+    "Papers the office asks for: by August 1. Look at your Northwestern email in the summer too",
+    "Before you go below full-time: ask what happens to the aid",
+    "You need more than four years? Ask one year ahead",
+    "Aid can't pay for a term of study in Malaysia, except after a written appeal"
+  ],
+  "dates": [
+    {
+      "label": "The University Aid Application for next year",
+      "date": "2027-05-01",
+      "quote": "May 1 Submit your University Aid Application",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/current-returning-students/"
+    }
+  ],
+  "ask": [
+    "Northwestern Undergraduate Financial Aid"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

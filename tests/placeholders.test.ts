@@ -16,5 +16,5 @@ describe("placeholders", () => {
     const rows = parseTable(readFileSync("PLACEHOLDERS.md", "utf8"));
     expect(rows.length).toBeGreaterThan(0);
     expect(compare(rows, scanRepo(process.cwd()))).toEqual({ undocumented: [], unreferenced: [] });
-  });
+  }, 30_000); // It opens every source file: under a second alone, but it once waited over five for a disk busy with a build.
 });

@@ -47,7 +47,7 @@ HELP University's 2026 fee list no longer has an American programme. We couldn't
 
 ## Money for new students, first-year or transfer
 
-<!-- facts: css-profile-closed, caltech-first-years, nyu-first-years, yale-new-students, mit-new-students, oregon-new-students, oregon-state-new-students, iowa-state-adtp, asu-transfer-award, michigan-new-students, minnesota-new-students, wichita-state-new-students, western-michigan-new-students, iowa-state-merit -->
+<!-- facts: css-profile-closed, northeastern-first-years, johns-hopkins-first-years, northwestern-first-years, chicago-first-years, caltech-first-years, nyu-first-years, yale-new-students, mit-new-students, oregon-new-students, oregon-state-new-students, michigan-state-new-students, missouri-state-new-students, iowa-state-adtp, asu-transfer-award, michigan-new-students, minnesota-new-students, wichita-state-new-students, western-michigan-new-students, iowa-state-merit -->
 
 **On Iowa State's automatic award:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
 

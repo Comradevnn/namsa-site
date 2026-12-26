@@ -36,7 +36,7 @@ const students: Student[] = [
     who: "Hafiz, community college in Washington state, MARA pays, wants to transfer",
     taps: { after: "transfer", stage: "community_college", sponsor: "mara", state: "WA" },
     first: "mara-change-course",
-    coming: ["minnesota-new-students", "oregon-new-students", "css-profile-closed", "oregon-state-new-students", "mit-new-students", "yale-new-students", "michigan-new-students"],
+    coming: ["minnesota-new-students", "oregon-new-students", "css-profile-closed", "michigan-state-new-students", "oregon-state-new-students", "mit-new-students", "yale-new-students", "michigan-new-students"],
     has: ["iowa-state-merit"],
     never: ["ucla-tap"], // only for California's community colleges
     office: "office-los-angeles",
@@ -44,7 +44,7 @@ const students: Student[] = [
   {
     who: "Mei Ling, community college in California, her family pays, wants to transfer",
     taps: { after: "transfer", stage: "community_college", sponsor: "self", state: "CA" },
-    coming: ["minnesota-new-students", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "ucla-tap", "oregon-state-new-students", "mit-new-students", "yale-new-students", "michigan-new-students"],
+    coming: ["minnesota-new-students", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "ucla-tap", "michigan-state-new-students", "oregon-state-new-students", "mit-new-students", "yale-new-students", "michigan-new-students"],
     has: ["iowa-state-merit"],
     not: ["spm-to-us", "taylors-adtp"],
   },
@@ -103,7 +103,7 @@ const students: Student[] = [
   {
     who: "Amir, SPM done, wants a US engineering degree",
     taps: { after: "transfer", stage: "malaysia", sponsor: "self" },
-    coming: ["minnesota-new-students", "caltech-first-years", "nyu-first-years", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "oregon-state-new-students", "mit-new-students", "yale-new-students", "michigan-new-students", "iowa-state-adtp"],
+    coming: ["minnesota-new-students", "northeastern-first-years", "johns-hopkins-first-years", "northwestern-first-years", "caltech-first-years", "chicago-first-years", "nyu-first-years", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "michigan-state-new-students", "oregon-state-new-students", "mit-new-students", "yale-new-students", "michigan-new-students", "iowa-state-adtp"],
     has: ["spm-to-us", "taylors-adtp", "sunway-adtp"],
     not: ["ucla-tap"],
     never: ["mara-change-course"],
@@ -147,7 +147,7 @@ const students: Student[] = [
     who: "Ravi, second year in physics, JPA pays, doesn't know what he wants",
     taps: { after: "closing", stage: "university", year: "second", field: "science", sponsor: "jpa", state: "NV" },
     first: "jpa-rules",
-    coming: ["penang-zakat-grant", "minnesota-new-students", "cshl-urp", "oregon-new-students", "purdue-surf", "css-profile-closed", "cmu-riss", "stanford-summer-session", "mcw-spur", "oregon-state-new-students", "rockefeller-surf", "stanford-engineering-surf", "mayo-surf", "mit-new-students", "yale-new-students", "caltech-surf", "isep-exchange", "ies-abroad-aid", "michigan-new-students", ...TAX],
+    coming: ["penang-zakat-grant", "minnesota-new-students", "cshl-urp", "oregon-new-students", "purdue-surf", "css-profile-closed", "cmu-riss", "stanford-summer-session", "mcw-spur", "michigan-state-new-students", "oregon-state-new-students", "rockefeller-surf", "stanford-engineering-surf", "mayo-surf", "mit-new-students", "yale-new-students", "caltech-surf", "isep-exchange", "ies-abroad-aid", "michigan-new-students", ...TAX],
     never: ["khazanah-trainee", "global-ugrad"],
   },
   {
@@ -400,6 +400,29 @@ describe("invented students at a campus we have read", () => {
     const { own, not } = atCampus({ after: "money", stage: "graduate", field: "other", sponsor: "self", state: "CT", campus: "yale" });
     expect(own).toEqual(expect.arrayContaining(["yale-asia-grant", "yale-emergency", "yale-insurance"]));
     expect(not).toEqual(expect.arrayContaining(["yale-college-aid", "yale-summer-scholarship"]));
+  });
+  it("Wei Jie, second year in biology at Northwestern without aid, needs money for the summer: the research grant and the insurance", () => {
+    const { own, not } = atCampus({ after: "money", stage: "university", year: "second", field: "life", sponsor: "self", state: "IL", campus: "northwestern" });
+    expect([...own].sort()).toEqual(["northwestern-college-aid", "northwestern-emergency", "northwestern-insurance", "northwestern-research-grant"]);
+    expect(not).toContain("northwestern-grant"); // the Graduate School's
+    expect(own).not.toContain("northwestern-first-years"); // for people who aren't at any university yet
+  });
+  it("Priya, Master's student at Chicago, has only her thesis left: the extension she can't get comes under papers, Malaysia's grant under money", () => {
+    const priya = { stage: "graduate", field: "other", sponsor: "self", state: "IL", campus: "chicago" } as const;
+    expect(atCampus({ after: "papers", ...priya }).own).toContain("chicago-extension");
+    const money = atCampus({ after: "money", ...priya });
+    expect(money.own).toEqual(expect.arrayContaining(["chicago-asia-grant", "chicago-emergency", "chicago-insurance"]));
+    expect(money.not).toContain("chicago-college-aid");
+  });
+  it("Farah, with MARA behind her at Michigan State: the insurance she may ask to leave, and the loan", () => {
+    const { own, not } = atCampus({ after: "money", stage: "university", year: "third", field: "engineering", sponsor: "mara", state: "MI", campus: "michigan-state" });
+    expect([...own].sort()).toEqual(["michigan-state-emergency", "michigan-state-insurance"]);
+    expect(not).toContain("michigan-state-grant");
+  });
+  it("Hakim, third year at Missouri State, has an offer in Texas: CPT there only in the summer", () => {
+    const hakim = { stage: "university", year: "third", field: "business", sponsor: "self", state: "MO", campus: "missouri-state" } as const;
+    expect(atCampus({ after: "work", ...hakim }).own).toEqual(expect.arrayContaining(["missouri-state-cpt", "missouri-state-opt"]));
+    expect(atCampus({ after: "money", ...hakim }).not).toContain("missouri-state-tuition-help"); // for new graduate students
   });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);

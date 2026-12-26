@@ -1,0 +1,71 @@
+{
+  "slug": "chicago-college-aid",
+  "title": "Aid in the College: only for those who asked with the admission",
+  "org": "UChicago Financial Aid",
+  "topic": "money",
+  "campus": "chicago",
+  "answer": "yes",
+  "who": "International undergraduates who got need-based aid for their first year. Not for transfers",
+  "rule": "You had aid in your first year? Apply again every year. You didn't ask when you applied for admission? Then you can't in any later year, and the pages name no way round it. Your family's money has changed? Tell the office all the same.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students who receive need-based financial aid in their first year will re-apply for need-based financial aid in future years.",
+      "lang": "en",
+      "url": "https://financialaid.uchicago.edu/undergraduate/how-aid-works/types-of-aid/undergraduate-international-aid/",
+      "source": "UChicago Financial Aid"
+    },
+    {
+      "quote": "International students who do not apply for need-based financial aid during the admissions process are not able to apply in later years.",
+      "lang": "en",
+      "url": "https://financialaid.uchicago.edu/undergraduate/how-aid-works/types-of-aid/undergraduate-international-aid/",
+      "source": "UChicago Financial Aid"
+    },
+    {
+      "quote": "The international student stipend can be used to cover billed charges over and above tuition and fees (i.e. food and housing, travel if applicable).",
+      "lang": "en",
+      "url": "https://financialaid.uchicago.edu/undergraduate/how-aid-works/types-of-aid/undergraduate-international-aid/",
+      "source": "UChicago Financial Aid"
+    },
+    {
+      "quote": "Students who wish to receive their stipend as a direct deposit will need to open a U.S. bank account.",
+      "lang": "en",
+      "url": "https://financialaid.uchicago.edu/undergraduate/how-aid-works/types-of-aid/undergraduate-international-aid/",
+      "source": "UChicago Financial Aid"
+    },
+    {
+      "quote": "Please note: International Transfer students are not eligible for need-based financial aid at UChicago.",
+      "lang": "en",
+      "url": "https://financialaid.uchicago.edu/undergraduate/how-aid-works/types-of-aid/undergraduate-international-aid/",
+      "source": "UChicago Financial Aid"
+    },
+    {
+      "quote": "International students and transfer students who do not apply for need-based financial aid during the admissions process are not able to apply in later years.",
+      "lang": "en",
+      "url": "https://collegeadmissions.uchicago.edu/financial-support/financial-support-faq/",
+      "source": "UChicago College Admissions"
+    },
+    {
+      "quote": "Submitting application materials after the priority deadline will NOT affect financial aid eligibility.",
+      "lang": "en",
+      "url": "https://financialaid.uchicago.edu/undergraduate/the-application-process/current-students/",
+      "source": "UChicago Financial Aid"
+    }
+  ],
+  "gives": "The aid is a grant, not a loan. It covers tuition and fees first; for a room, food and travel some also get a stipend",
+  "needs": [
+    "The page on renewing lists American tax papers and the FAFSA, and nothing for international students: ask which papers you send instead",
+    "Send them by May 31 if you want the answer before the first bill. That was the day for this year; the one for 2027 isn't up yet"
+  ],
+  "nextRound": "The form for next year isn't open yet: look at the page in the spring.",
+  "ask": [
+    "UChicago Financial Aid"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

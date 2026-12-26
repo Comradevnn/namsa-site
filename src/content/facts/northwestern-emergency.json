@@ -1,0 +1,95 @@
+{
+  "slug": "northwestern-emergency",
+  "title": "Emergency aid if you have Northwestern aid. Graduate School: a US$500 loan",
+  "org": "Northwestern Undergraduate Financial Aid",
+  "topic": "money",
+  "campus": "northwestern",
+  "answer": "ask",
+  "who": "Undergraduates in Evanston, at least half-time, who already get a need-based grant from Northwestern; and students of The Graduate School",
+  "rule": "Undergraduates with a need-based grant can ask for help with a doctor's bill, a broken laptop or a flight when a parent or sibling has died, in the same term. The Graduate School only lends: up to US$500 a quarter, back within 60 days.",
+  "says": [
+    {
+      "quote": "Emergency aid is available to Evanston Undergraduates enrolled at least half-time (2 units) who are also already receiving need-based Northwestern grant assistance.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/types-of-aid/emergency-aid.html",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Any student on need-based financial aid, regardless of citizenship status, might qualify or be considered for the below programs.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Requests for each term will only be accepted within the dates listed.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/undergraduate-emergency-aid.html",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Resources may be provided for a portion of an expense and may include options other than grant assistance.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/undergraduate-emergency-aid.html",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Emergency Travel due to the death of a parent or sibling",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/undergraduate-emergency-aid.html",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "If you have previously received emergency aid for this type of expense, or received start-up assistance during your first term, you are not eligible for additional institutional assistance for the remainder of your undergraduate enrollment.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/undergraduate-emergency-aid.html",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "Emergency aid applications are reviewed 1 to 2 weeks after submission.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/undergraduate-emergency-aid.html",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "A student may obtain an emergency loan of up to $500.00 per quarter (regardless of their Student Account status), if they are:",
+      "lang": "en",
+      "url": "https://www.tgs.northwestern.edu/funding/assistance/loans.html",
+      "source": "Northwestern, The Graduate School"
+    },
+    {
+      "quote": "Able to repay the loan within 60 days or by the end of the current term, whichever comes first.",
+      "lang": "en",
+      "url": "https://www.tgs.northwestern.edu/funding/assistance/loans.html",
+      "source": "Northwestern, The Graduate School"
+    },
+    {
+      "quote": "Emergency loans are not available before the start of (or after the end of) the quarter.",
+      "lang": "en",
+      "url": "https://www.tgs.northwestern.edu/funding/assistance/loans.html",
+      "source": "Northwestern, The Graduate School"
+    }
+  ],
+  "gives": "For undergraduates a part of the cost or all of it, and not always as a grant. An answer takes one to two weeks",
+  "needs": [
+    "A large bill: ask the hospital for its own financial help first, and send its answer along",
+    "Dentist: write to Financial Aid before the treatment",
+    "You had help for the same kind of cost before, or a start-up grant in your first term? Then there may be nothing more",
+    "Something else has happened? The page asks you to write: the list isn't complete",
+    "The loan: only while you are registered and the quarter runs. Back by its end, if that comes before the 60 days"
+  ],
+  "dates": [
+    {
+      "label": "Last day to ask for costs of the winter quarter, 5 pm (from January 4)",
+      "date": "2027-03-20",
+      "quote": "Winter 1/4/2027 3/20/2027",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/undergraduate-emergency-aid.html"
+    }
+  ],
+  "ask": [
+    "Northwestern Undergraduate Financial Aid",
+    "Evanston Office of Graduate Financial Aid"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

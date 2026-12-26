@@ -1,0 +1,80 @@
+{
+  "slug": "northwestern-winter",
+  "title": "The halls close for three weeks. Staying costs US$2,194 and is chosen with the room",
+  "org": "Northwestern Residential Services",
+  "topic": "campus",
+  "campus": "northwestern",
+  "answer": "yes",
+  "who": "Undergraduates in Northwestern housing",
+  "rule": "Only three halls stay open, 710 Emerson, 717 University and 1856 Orrington, and only for those who chose Continuous Housing when they got their room. The others are locked until January 2, noon. Hardly anything else is on offer.",
+  "says": [
+    {
+      "quote": "With the exception of students contracted for continuous housing in 710 Emerson, 717 University, and 1856 Orrington, all undergraduate residential facilities close for Winter Break at 12:00 p.m. (noon) on Saturday, December 12, 2026.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/current/thanksgiving-break-information-winter-break-closing.html",
+      "source": "Northwestern Residential Services"
+    },
+    {
+      "quote": "Students in Continuous Housing will be charged $2,194 to cover the additional 21 nights of housing and 22 days of dining during Winter Quarter fee assessment in early December, regardless of the number of nights spent on campus during the break.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/residential-experience/housing-options/continuous-housing.html",
+      "source": "Northwestern Residential Services"
+    },
+    {
+      "quote": "Students who receive Northwestern financial aid should contact Financial Aid Operations to discuss their eligibility for financial support for this cost.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/residential-experience/housing-options/continuous-housing.html",
+      "source": "Northwestern Residential Services"
+    },
+    {
+      "quote": "If demand for Continuous Housing exceeds spaces available, those students with the greatest need will be given priority.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/residential-experience/housing-options/continuous-housing.html",
+      "source": "Northwestern Residential Services"
+    },
+    {
+      "quote": "We expect to have very limited, if any, options for Winter Break Housing for residents who are not enrolled in Continuous Housing.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/residential-experience/housing-options/continuous-housing.html",
+      "source": "Northwestern Residential Services"
+    },
+    {
+      "quote": "Undergraduate residence halls and residential colleges will close at 12:00 p.m. on Saturday, December 11, 2027.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/incoming-undergraduates/faqs/move-in.html",
+      "source": "Northwestern Residential Services"
+    },
+    {
+      "quote": "Students living in other buildings who are seeking Winter Break housing should contact housing@northwestern.edu.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/incoming-undergraduates/faqs/move-in.html",
+      "source": "Northwestern Residential Services"
+    },
+    {
+      "quote": "Returning students will select Continuous Housing during the Returning Student Room Selection Process.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/living/residential-experience/housing-options/continuous-housing.html",
+      "source": "Northwestern Residential Services"
+    }
+  ],
+  "gives": "The price is for the room and food, the same for one night as for all 21. On Northwestern aid? Ask whether it pays a part",
+  "needs": [
+    "For next winter: choose Continuous Housing when you choose your room. The page doesn't say on which day that is. The halls then close on December 11, 2027, at noon",
+    "In another hall and nowhere to go? Write to Residential Services early"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again, at noon",
+      "date": "2027-01-02",
+      "quote": "All buildings reopen at 12:00 p.m. on Saturday, January 2, 2027.",
+      "url": "https://www.northwestern.edu/living/current/thanksgiving-break-information-winter-break-closing.html"
+    }
+  ],
+  "ask": [
+    "Northwestern Residential Services",
+    "Northwestern Undergraduate Financial Aid"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

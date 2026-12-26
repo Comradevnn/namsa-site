@@ -1,0 +1,62 @@
+{
+  "slug": "missouri-state-insurance",
+  "title": "Insurance: US$845.50 a semester, and nobody can choose another",
+  "org": "International Services, Missouri State",
+  "topic": "money",
+  "campus": "missouri-state",
+  "answer": "yes",
+  "who": "All students on F-1 or J-1",
+  "rule": "The plan is put on your bill each semester: US$845.50 for the spring and summer together. No page names a waiver for another insurance. Only a sponsor who pays all your costs can free you, says the university's policy.",
+  "says": [
+    {
+      "quote": "All International students with an F-1 or J-1 visa status (including ELI students) are required to enroll in the Student Health Insurance Plan on a mandatory basis, and the premium will be automatically billed to the student’s university account.",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/MSU_INTL_PHF-26-27.pdf",
+      "source": "Academic HealthPlans, Missouri State 2026-27"
+    },
+    {
+      "quote": "Student $845.50 $845.50 $845.50 $845.50 $323.00",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/MSU_INTL_PHF-26-27.pdf",
+      "source": "Academic HealthPlans, Missouri State 2026-27"
+    },
+    {
+      "quote": "Sponsored students, whose governments or sponsoring agencies have agreed to pay all the students expenses, will be exempt from this requirement.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/Policy/Chapter10/G10_03_RequiredInsurance.htm",
+      "source": "Missouri State policy library"
+    },
+    {
+      "quote": "Home study, correspondence, and online courses do not fulfill the eligibility requirements that the student actively attend classes.",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/MSU_INTL_PHF-26-27.pdf",
+      "source": "Academic HealthPlans, Missouri State 2026-27"
+    },
+    {
+      "quote": "Students must actively attend classes for at least the first 31 days for which coverage is purchased.",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/MSU_INTL_PHF-26-27.pdf",
+      "source": "Academic HealthPlans, Missouri State 2026-27"
+    }
+  ],
+  "gives": "At the university's own Magers clinic the care it covers is paid in full. Another doctor in the network: US$10 and 30%. The emergency room: US$100 and 30%. A hospital stay or surgery: the first US$250 a year, then 30%. Medicine costs US$15 to US$50. Outside the network you pay half or more",
+  "needs": [
+    "JPA, MARA or another sponsor pays for everything? Ask International Services before the bill comes. The plan's own page doesn't mention that exception",
+    "Go to your classes in person for the first 31 days: online courses alone don't count for the cover",
+    "A husband, wife or child costs US$845.50 each. You can add them until February 13"
+  ],
+  "dates": [
+    {
+      "label": "Last day to add your family for the spring",
+      "date": "2027-02-13",
+      "quote": "02/13/2027",
+      "url": "https://myahpcare.com/wp-content/uploads/MSU_INTL_PHF-26-27.pdf"
+    }
+  ],
+  "ask": [
+    "International Services, Missouri State"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

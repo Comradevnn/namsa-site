@@ -1,0 +1,81 @@
+{
+  "slug": "chicago-emergency",
+  "title": "US$500 for an emergency, twice at most. Otherwise an advance or a loan",
+  "org": "UChicago Office of the Bursar",
+  "topic": "money",
+  "campus": "chicago",
+  "answer": "ask",
+  "who": "Students in a degree program, first degree or graduate. The page names no rule on citizenship",
+  "rule": "Four things count: doctor's bills far above what your plan usually leaves you to pay, theft of what you need to study, urgent travel, and losing your home for a time. One form at my.UChicago, looked at in 2 to 3 working days.",
+  "says": [
+    {
+      "quote": "Emergency Assistance Programs are available to assist only currently matriculated degree-seeking students.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "Students will receive $500 per eligible circumstance.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "Students may only receive two Emergency Grants per Academic Career or lifetime maximum of $1000.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "1. Unanticipated/extraordinary medical and health expenses* above and beyond expected annual deductible and co-pays.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "*Excludes Dental and Vision Expenses.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "Grants are not subject to repayment; however, they are considered income and are subject to taxation.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "Students who are not eligible for an Emergency Grant, nor a Living Expense Advance, and who do not have a current outstanding Student Account balance are eligible for an Emergency Loan.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "Emergency Loans must begin repayment within 30 days of receiving the funds or by the end of the current academic year, whichever occurs first.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    },
+    {
+      "quote": "All applications will be reviewed within 2-3 business days.",
+      "lang": "en",
+      "url": "https://bursar.uchicago.edu/financial-wellness/emergency-assistance-programs",
+      "source": "UChicago Office of the Bursar"
+    }
+  ],
+  "gives": "No grant for you? The same form looks at an advance, up to US$1,500 or half of the aid that is due to you next quarter, whichever is less, and then at a loan of up to US$1,500 without interest or fees",
+  "needs": [
+    "Not for tuition, rent, food, books or the usual trip to campus, and not for a bill from the university",
+    "Not for teeth or glasses",
+    "The advance: only if your papers for aid are all in, and from 30 days before the quarter begins",
+    "The loan: you start to pay it back within 30 days, and it isn't for somebody who still owes the university",
+    "A loan or advance that isn't paid back can block your registration",
+    "The grant can be taxed"
+  ],
+  "ask": [
+    "UChicago Office of the Bursar"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "missouri-state-opt",
+  "title": "OPT costs US$75 at the office, the STEM extension US$150",
+  "org": "International Services, Missouri State",
+  "topic": "work",
+  "campus": "missouri-state",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree after a full year of full-time study, and again for the STEM extension",
+  "rule": "The office wants US$75 for the new I-20, or US$150 for the STEM extension, and doesn't pay it back. The government's own fee, US$470 online, comes on top. Be in the US when you apply, within 30 days of the new I-20.",
+  "says": [
+    {
+      "quote": "The fee is $75 for OPT (pre- and post-completion) and $150 for the STEM OPT extension.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/f-1-status-employment.htm",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "All students requesting a Form I-20 for OPT and the STEM OPT extension will be required to pay a non-refundable processing fee to the office of International Services.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/f-1-status-employment.htm",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "Must be physically present in the U.S.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/_Files/FA26OPTWorkshopPres_Dec2026.pdf",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "OPT I-20 only valid for 30 days after issuance by DSO",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/_Files/FA26OPTWorkshopPres_Dec2026.pdf",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "Required and nonrefundable fee: $470 (online) or $520 (paper)",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/_Files/FA26OPTWorkshopPres_Dec2026.pdf",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "Do not leave the U.S. and do not start working.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/_Files/FA26OPTWorkshopPres_Dec2026.pdf",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "We strongly encourage all students to attend a Post-Completion OPT Workshop before applying.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/f-1-status-employment.htm",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "The employer must be enrolled in E-Verify and have an IRS tax-payer ID (EIN).",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/forms.htm",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "Completed I-983 training plans are required.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/forms.htm",
+      "source": "International Services, Missouri State"
+    }
+  ],
+  "gives": "The slides of the office's December workshop show every step",
+  "needs": [
+    "From 90 days before you graduate to 60 days after. While you wait, don't leave the US, say the slides, and don't work before you hold the card",
+    "At most 90 days without work. Work means more than 20 hours a week in your field",
+    "STEM extension: a degree on the government's STEM list, an employer in E-Verify and the training plan I-983, filed before your OPT ends"
+  ],
+  "dates": [
+    {
+      "label": "Finished on December 11? The last day to apply for OPT",
+      "date": "2027-02-09",
+      "quote": "Feb. 9, 2027",
+      "url": "https://www.missouristate.edu/InternationalServices/_Files/FA26OPTWorkshopPres_Dec2026.pdf"
+    }
+  ],
+  "ask": [
+    "International Services, Missouri State"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

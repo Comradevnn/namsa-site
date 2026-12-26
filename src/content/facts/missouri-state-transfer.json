@@ -1,0 +1,54 @@
+{
+  "slug": "missouri-state-transfer",
+  "title": "Courses from a Malaysian college can count. A-Levels, STPM and UEC aren't named",
+  "org": "Missouri State policy library",
+  "topic": "campus",
+  "campus": "missouri-state",
+  "answer": "ask",
+  "who": "Undergraduates who took courses at a college or university outside the US",
+  "rule": "Credit is given for courses from colleges abroad that their country's Ministry of Education approves, if you passed them. They stand on your record as passed, without a grade. No number of credits is too many, says the policy.",
+  "says": [
+    {
+      "quote": "awarded for courses completed at colleges and universities outside of the United States that are accredited or approved by the Ministry of Education (or other appropriate governmental agency) of the country in which they are located.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/Policy/Chapter3/Op3_04_45_UndergraduateTransferCredit.htm",
+      "source": "Missouri State policy library"
+    },
+    {
+      "quote": "Credit will be awarded for courses in which a passing grade was earned.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/Policy/Chapter3/Op3_04_45_UndergraduateTransferCredit.htm",
+      "source": "Missouri State policy library"
+    },
+    {
+      "quote": "Students are generally awarded only lower division credit for courses completed at two-year institutions.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/Policy/Chapter3/Op3_04_45_UndergraduateTransferCredit.htm",
+      "source": "Missouri State policy library"
+    },
+    {
+      "quote": "This includes courses taken through colleges or universities in other countries.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/Policy/Chapter3/Op3_04_45_UndergraduateTransferCredit.htm",
+      "source": "Missouri State policy library"
+    },
+    {
+      "quote": "No limit exists on the number of credits that may be transferred from other institutions; however, students must meet the minimum residence and upper division requirements in effect at MSU to receive a degree, as described in the MSU catalog.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/Policy/Chapter3/Op3_04_45_UndergraduateTransferCredit.htm",
+      "source": "Missouri State policy library"
+    }
+  ],
+  "gives": "A part of the degree has to be done at Missouri State all the same, and among the higher courses: the catalog says how much",
+  "needs": [
+    "From a two-year college mostly only lower-level credit counts",
+    "A-Levels, AS Levels, STPM and UEC stand on none of the pages we read. The policy sends hard school exams to another one, \"prior learning assessment\": ask about it"
+  ],
+  "ask": [
+    "Missouri State Admissions",
+    "International Services, Missouri State"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

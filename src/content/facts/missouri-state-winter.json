@@ -1,0 +1,75 @@
+{
+  "slug": "missouri-state-winter",
+  "title": "Four halls close until January 16, the others stay open",
+  "org": "Missouri State Residence Life",
+  "topic": "campus",
+  "campus": "missouri-state",
+  "answer": "yes",
+  "who": "Students in the residence halls and the university's apartments",
+  "rule": "Blair-Shannon, Freddy, Wells and Woods close over Thanksgiving, the winter and the spring break. Hammons, Hutchens, Kentwood, Heitz, Scholars, Monroe and Sunvilla stay open. So choose one of these if you won't fly home.",
+  "says": [
+    {
+      "quote": "Blair-Shannon, Freddy, Wells, and Woods are closed for Thanksgiving, Winter and Spring Breaks.",
+      "lang": "en",
+      "url": "https://reslife.missouristate.edu/break-housing.htm",
+      "source": "Missouri State Residence Life"
+    },
+    {
+      "quote": "Hammons, Hutchens, Kentwood, Heitz, Scholars, Monroe Apartments and Sunvilla Tower will remain open during Thanksgiving, Winter and Spring breaks during the academic year",
+      "lang": "en",
+      "url": "https://reslife.missouristate.edu/FAQ2.htm",
+      "source": "Missouri State Residence Life"
+    },
+    {
+      "quote": "If you need break housing, Residence Life, Housing and Dining Services offers limited on-campus housing in open buildings for a per/night fee.",
+      "lang": "en",
+      "url": "https://reslife.missouristate.edu/break-housing.htm",
+      "source": "Missouri State Residence Life"
+    },
+    {
+      "quote": "Once these spaces are full, we work with a local hotel to offer a discounted rate for this period of time.",
+      "lang": "en",
+      "url": "https://reslife.missouristate.edu/break-housing.htm",
+      "source": "Missouri State Residence Life"
+    },
+    {
+      "quote": "Once these buildings are closed, students will not be permitted to return to their rooms until buildings reopen.",
+      "lang": "en",
+      "url": "https://reslife.missouristate.edu/FAQ2.htm",
+      "source": "Missouri State Residence Life"
+    },
+    {
+      "quote": "December 11 – Meal plans end",
+      "lang": "en",
+      "url": "https://reslife.missouristate.edu/FAQ2.htm",
+      "source": "Missouri State Residence Life"
+    },
+    {
+      "quote": "March 13 – Residence Halls close for Spring Break @ 10:00 AM.",
+      "lang": "en",
+      "url": "https://reslife.missouristate.edu/FAQ2.htm",
+      "source": "Missouri State Residence Life"
+    }
+  ],
+  "gives": "Living in one of the four? Fill in the Break Housing Request Form: a bed in an open hall for a price per night (the page doesn't say how much), or a cheaper rate at a hotel when these are full",
+  "needs": [
+    "Take your passport and medicine along: nobody can go back into a closed hall. There is no meal plan over the winter break, not in the open halls either",
+    "New in January? The office helps with arrival from January 4 to 13, before the four halls open: ask where you will sleep",
+    "The next time: March 13, 10 am, to March 21"
+  ],
+  "dates": [
+    {
+      "label": "The four halls open again, at 8 am (one page says 10)",
+      "date": "2027-01-16",
+      "quote": "January 16 – Residence Halls reopen at 8:00 AM and Meal Plans begin",
+      "url": "https://reslife.missouristate.edu/FAQ2.htm"
+    }
+  ],
+  "ask": [
+    "Missouri State Residence Life",
+    "International Services, Missouri State"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

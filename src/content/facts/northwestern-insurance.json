@@ -1,0 +1,87 @@
+{
+  "slug": "northwestern-insurance",
+  "title": "Insurance: US$5,996 a year, and international students are told to take it",
+  "org": "Northwestern Student Health Insurance",
+  "topic": "money",
+  "campus": "northwestern",
+  "answer": "yes",
+  "who": "International students in a degree program. Two offices say that the plan is mandatory for them",
+  "rule": "International students have to take Northwestern's plan (NU-SHIP), for the whole year. The same site explains a waiver, but nowhere says that international students may use it. So don't buy another insurance to replace this one.",
+  "says": [
+    {
+      "quote": "Unless you waive the NU-SHIP during the open enrollment period*, you will remain enrolled in the NU-SHIP, and you will be charged the annual premium of $5,996 on your student account, for coverage for the 2026-27 academic/plan year (Sept. 1, 2026 – Aug. 31, 2027).",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/student-insurance/plan-info-reqs/nu-ship-information/",
+      "source": "Northwestern Student Health Insurance"
+    },
+    {
+      "quote": "Why is NU-SHIP enrollment mandatory for international students?",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/student-insurance/",
+      "source": "Northwestern Student Health Insurance"
+    },
+    {
+      "quote": "All students must have health insurance coverage, and international students are required to use the Northwestern University Student Health Insurance Plan.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/help-support/international-students/",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "The NU-SHIP is annual plan.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/student-insurance/",
+      "source": "Northwestern Student Health Insurance"
+    },
+    {
+      "quote": "All insurance-eligible students are required to complete this process each academic year.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/student-insurance/",
+      "source": "Northwestern Student Health Insurance"
+    },
+    {
+      "quote": "During this time, students who are beginning their studies in the Winter 2027 quarter must make their insurance selection for the 2026-27 academic year.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/student-insurance/",
+      "source": "Northwestern Student Health Insurance"
+    },
+    {
+      "quote": "Based on the student's institutional aid application for the year, assistance may be provided in the form of a loan or institutional grant assistance.",
+      "lang": "en",
+      "url": "https://undergradaid.northwestern.edu/apply-for-aid/aid-for-health-insurance.html",
+      "source": "Northwestern Undergraduate Financial Aid"
+    },
+    {
+      "quote": "The NU-SHIP mandatory enrollment policy was enacted due to international students obtaining insurance plans that do not provide comprehensive coverage (i.e. travel plans, catastrophic plans, short-term plans, etc.) leaving the students and the university with significant financial burden.",
+      "lang": "en",
+      "url": "https://www.northwestern.edu/student-insurance/",
+      "source": "Northwestern Student Health Insurance"
+    },
+    {
+      "quote": "The support provided to PhD students during their period of guaranteed funding includes year-round tuition, stipend, and fully subsidized health insurance.",
+      "lang": "en",
+      "url": "https://www.tgs.northwestern.edu/funding/about-graduate-funding/",
+      "source": "Northwestern, The Graduate School"
+    }
+  ],
+  "gives": "Undergraduates who can't pay it can ask Financial Aid for help: a grant or a loan, by what their aid application shows. For PhD students of The Graduate School the plan is paid in the years their funding is promised. We found nothing like that for a Master's",
+  "needs": [
+    "Confirm the plan in CAESAR every year",
+    "It can't be bought or paid by the quarter",
+    "Help for next year: ask Financial Aid as early as you can, best by August 1"
+  ],
+  "dates": [
+    {
+      "label": "Starting in the winter quarter? Last day to choose in CAESAR",
+      "date": "2027-01-18",
+      "quote": "The Winter 2027 open enrollment period is December 17, 2026, through January 18, 2027.",
+      "url": "https://www.northwestern.edu/student-insurance/"
+    }
+  ],
+  "ask": [
+    "Northwestern Student Health Insurance",
+    "Northwestern Undergraduate Financial Aid"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

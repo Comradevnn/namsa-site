@@ -1,0 +1,74 @@
+{
+  "slug": "chicago-insurance",
+  "title": "Insurance: US$5,517 a year unless you waive it. New in January? By January 22, noon",
+  "org": "UChicago Student Insurance",
+  "topic": "money",
+  "campus": "chicago",
+  "answer": "yes",
+  "who": "Students in most programs in Hyde Park. PhD students have to take the plan, and it is paid for them",
+  "rule": "Do nothing, and you are in the university's plan (U-SHIP) until August 31, for US$1,839 a quarter. To leave it you need another insurance that pays for everyday care in Chicago too, not only emergencies, and a new waiver every year.",
+  "says": [
+    {
+      "quote": "Students who do not pro-actively enroll in U-SHIP or waive** U-SHIP by the deadline will be enrolled in U-SHIP by default for the remainder of the policy year (through August 31st) in keeping with the University’s Student Health Insurance Requirement.",
+      "lang": "en",
+      "url": "https://wellness.uchicago.edu/student-insurance/u-ship/",
+      "source": "UChicago Student Insurance"
+    },
+    {
+      "quote": "Additionally, the insurance must cover medical care provided in the Chicago area for both emergency and routine, non-emergency medical situations (or, if the student will not be in Chicago, it must provide this coverage wherever the student will be residing and studying during the academic year).",
+      "lang": "en",
+      "url": "https://studentmanual.uchicago.edu/administrative-policies/student-health-insurance-policy/",
+      "source": "UChicago Student Manual"
+    },
+    {
+      "quote": "Mid-year waivers are only possible with a Qualifying Life Event.",
+      "lang": "en",
+      "url": "https://wellness.uchicago.edu/student-insurance/u-ship/enroll-or-waive/",
+      "source": "UChicago Student Insurance"
+    },
+    {
+      "quote": "You must complete the waiver application each year.",
+      "lang": "en",
+      "url": "https://wellness.uchicago.edu/student-insurance/u-ship/enroll-or-waive/",
+      "source": "UChicago Student Insurance"
+    },
+    {
+      "quote": "Insurance company name, policy/group number, insurance company U.S. address and telephone number, and plan coverage details.",
+      "lang": "en",
+      "url": "https://wellness.uchicago.edu/student-insurance/u-ship/enroll-or-waive/",
+      "source": "UChicago Student Insurance"
+    },
+    {
+      "quote": "Students approved to register as a student after the insurance waiver deadline must submit a manual waiver application within 10 days of registration if they wish to waive U-SHIP coverage.",
+      "lang": "en",
+      "url": "https://wellness.uchicago.edu/student-insurance/u-ship/enroll-or-waive/",
+      "source": "UChicago Student Insurance"
+    },
+    {
+      "quote": "As such, PhD students are not eligible to waive U-SHIP with comparable coverage. Individual student premiums will be paid for PhD students at no cost to them.",
+      "lang": "en",
+      "url": "https://wellness.uchicago.edu/student-insurance/u-ship/enroll-or-waive/",
+      "source": "UChicago Student Insurance"
+    }
+  ],
+  "gives": "Beginning in January? Then it is two quarters, US$3,678. Here since the autumn? Your choice holds until August 31. Only an event like losing another insurance opens it again, and you have 31 days to ask",
+  "needs": [
+    "The waiver asks for the insurance company's address and phone number in the US",
+    "It has to run from September to August, or to the end of your program, and meet every point of the university's checklist. We couldn't read that list: look at it before you buy a plan at home",
+    "Registered late? You have 10 days from then for a waiver on paper"
+  ],
+  "dates": [
+    {
+      "label": "First quarter in winter 2027? Last day to choose the plan or waive it, by noon, Chicago time",
+      "date": "2027-01-22",
+      "quote": "The deadline to enroll/waive is Friday, January 22nd.",
+      "url": "https://wellness.uchicago.edu/student-insurance/u-ship/"
+    }
+  ],
+  "ask": [
+    "UChicago Student Insurance"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

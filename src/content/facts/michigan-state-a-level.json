@@ -1,0 +1,56 @@
+{
+  "slug": "michigan-state-a-level",
+  "title": "A-Levels may give credit, by exam board and grade",
+  "org": "Michigan State Admissions",
+  "topic": "campus",
+  "campus": "michigan-state",
+  "answer": "ask",
+  "who": "Undergraduates with International A Levels. STPM is named for getting in, not for credit, and UEC isn't named",
+  "rule": "Strong results in International A Levels may give credit or let you skip a course. Each exam board has its table, Cambridge and Edexcel too: we couldn't read them. The board itself has to send your results. Ask before you choose courses.",
+  "says": [
+    {
+      "quote": "Students may receive credit through Advanced Placement (AP), International Baccalaureate (IB) Diploma Program, College-Level Examination Program (CLEP), Dantes Subject Standardized Tests (DSST), and International A Level examinations.",
+      "lang": "en",
+      "url": "https://admissions.msu.edu/apply/international/advanced-credits",
+      "source": "Michigan State Admissions"
+    },
+    {
+      "quote": "Strong scores may allow for a course waiver or course credit.",
+      "lang": "en",
+      "url": "https://admissions.msu.edu/apply/international/advanced-credits",
+      "source": "Michigan State Admissions"
+    },
+    {
+      "quote": "All scores must be sent to the Office of Admissions directly from the testing agency.",
+      "lang": "en",
+      "url": "https://admissions.msu.edu/apply/international/advanced-credits",
+      "source": "Michigan State Admissions"
+    },
+    {
+      "quote": "International A Level Examinations - Cambridge Exams",
+      "lang": "en",
+      "url": "https://admissions.msu.edu/apply/international/advanced-credits",
+      "source": "Michigan State Admissions"
+    },
+    {
+      "quote": "International A Level Examinations - Pearson EdExcel Exams",
+      "lang": "en",
+      "url": "https://admissions.msu.edu/apply/international/advanced-credits",
+      "source": "Michigan State Admissions"
+    },
+    {
+      "quote": "Students transferring from two-year institutions may transfer a maximum of 60 semester credits for use toward a bachelor's degree.",
+      "lang": "en",
+      "url": "https://admissions.msu.edu/apply/transfer/transfer-credits",
+      "source": "Michigan State Admissions"
+    }
+  ],
+  "gives": "From a two-year college at most 60 credits come along, and only for courses with 2.0 or better",
+  "ask": [
+    "Michigan State Admissions",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

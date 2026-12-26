@@ -1,0 +1,104 @@
+{
+  "slug": "chicago-cpt",
+  "title": "CPT: only if your degree or a course demands it, one quarter at a time",
+  "org": "Office of International Affairs (OIA), UChicago",
+  "topic": "work",
+  "campus": "chicago",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "F-1 students in a degree program after three full-time quarters. Earlier only if the program demands CPT in its first year",
+  "rule": "The work has to be demanded by your degree, or by a course that counts toward it. A third way is an agreement between a department and an employer, like the College's Metcalf internships. Ask two to three weeks ahead.",
+  "says": [
+    {
+      "quote": "CPT can be authorized under three circumstances only:",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Course based CPT: Employment that is required for a specific credit-bearing course that will count towards your degree.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Off-campus Metcalf internships funded by a grant from the College require CPT authorization.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "For course-requirement CPT, you must register in the course during the quarter that you work or you must take the course before you perform the CPT work, e.g. taking the course in spring and working under CPT during the summer.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "CPT is approved on a quarterly basis only",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "CPT is limited to part-time (less than 20 hours per week) while classes are in session, and up to full-time (more than 20 hours per week) during official breaks (such as Summer, Winter or Spring break).",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "If you are graduating, CPT may not be available to you.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "We recommend applying at least 2-3 weeks in advance of your work start date.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "If you changed to F-1 status during that year, consult OIA about your eligibility for CPT.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "If you use one year (12 months) of full time CPT, you will be ineligible for OPT.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "You can start your internship or employment only after CPT is approved and reflected on an updated I-20 and the start date is reached.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Unpaid off-campus internships also require CPT authorization.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/curricular-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    }
+  ],
+  "gives": "No fee. The page has a list of courses that count, by department. It names neither the government's CPT rules of August 2026 nor the court's order of November: ask OIA which it works by",
+  "needs": [
+    "The course in the quarter you work, or before it. Afterwards doesn't count",
+    "Don't begin before the start date on your new I-20, unpaid work included. It can't be dated back",
+    "Under 20 hours a week while classes run. Twelve months of full-time CPT, and you lose OPT",
+    "A new request for each quarter, and a corrected one if the employer, place or days change",
+    "Work at the university itself, Metcalf too, needs no CPT",
+    "Booth, Harris, data science and computer science have steps of their own on the page. Harris uses a course without credit"
+  ],
+  "first": "Ask OIA or Career Advancement which way fits, before you accept.",
+  "ask": [
+    "Office of International Affairs (OIA), UChicago",
+    "Your academic adviser"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

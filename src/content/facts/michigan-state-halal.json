@@ -1,0 +1,44 @@
+{
+  "slug": "michigan-state-halal",
+  "title": "Halal for dinner in every neighborhood, and quiet rooms in five halls",
+  "org": "Eat at State, Michigan State",
+  "topic": "campus",
+  "campus": "michigan-state",
+  "answer": "yes",
+  "who": "Everyone who eats in the dining halls",
+  "rule": "In each neighborhood one dining hall has halal meat for dinner. Look for the word 'halal' in the name of the dish. Reflection rooms are in Butterfield, Owen, Case, Holmes and Campbell Hall: the page gives no hours, so ask at the desk.",
+  "says": [
+    {
+      "quote": "A dining hall in each neighborhood offers halal proteins for dinner.",
+      "lang": "en",
+      "url": "https://eatatstate.msu.edu/nutrition-guide",
+      "source": "Eat at State, Michigan State"
+    },
+    {
+      "quote": "Halal proteins will be designated as ‘halal’ and are tracked in the menu item name.",
+      "lang": "en",
+      "url": "https://eatatstate.msu.edu/nutrition-guide",
+      "source": "Eat at State, Michigan State"
+    },
+    {
+      "quote": "During the holy month of Ramadan, special dining accommodations are available to support observance.",
+      "lang": "en",
+      "url": "https://eatatstate.msu.edu/nutrition-guide",
+      "source": "Eat at State, Michigan State"
+    },
+    {
+      "quote": "Butterfield Hall, Owen Hall, Case Hall, Holmes Hall and Campbell Hall.",
+      "lang": "en",
+      "url": "https://mosaic.msu.edu/Initiatives/RSSI/rssi-info.html",
+      "source": "Michigan State, spiritual life (RSSI)"
+    }
+  ],
+  "gives": "In Ramadan there are special meals. The details come shortly before on Eat at State's events page.",
+  "ask": [
+    "Eat at State",
+    "Your hall's service center"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

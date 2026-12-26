@@ -1,0 +1,72 @@
+{
+  "slug": "missouri-state-emergency-loan",
+  "title": "In an emergency: a small loan, up to US$250 at Financial Aid",
+  "org": "Missouri State Financial Aid",
+  "topic": "money",
+  "campus": "missouri-state",
+  "answer": "ask",
+  "who": "Students enrolled at Missouri State. International students can't get aid from the government or the state",
+  "rule": "International Services has a small loan for emergencies, paid back in the same semester, and names no amount. Financial Aid lends up to US$250. Above US$100 you mostly need somebody who signs with you.",
+  "says": [
+    {
+      "quote": "These funds must be repaid within the same semester they were borrowed.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/financial-assistance.htm",
+      "source": "International Services, Missouri State"
+    },
+    {
+      "quote": "Emergency Loan (up to $250)",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/emergency-funding.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "Loans are not intended for normal monthly expenses, student fees, or other University charges.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/emergency-funding.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "In most situations a borrower will need to have a cosigner if applying for more than $100.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/emergency-funding.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "The Emergency Scholarship Fund is a one-time award intended to assist students who are confronted with an unforeseen personal crisis that has caused them to become unable to meet their college financial obligations.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/emergency-funding.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "Student has a cumulative grade point average (MSU and combined) of a 2.50 or higher;",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/FinancialAid/emergency-scholarship-fund.htm",
+      "source": "Missouri State Financial Aid"
+    },
+    {
+      "quote": "Today, the fund is nearing depletion.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/UnivAdvance/Foundation/Programs/emergency-scholarships.htm",
+      "source": "Missouri State Foundation"
+    },
+    {
+      "quote": "Additionally, several departmental scholarships are available that International Students may apply for.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/InternationalServices/financial-assistance.htm",
+      "source": "International Services, Missouri State"
+    }
+  ],
+  "gives": "There is also an Emergency Scholarship of up to US$2,000: full-time, a GPA of 2.5, after a death, a fire, a disaster or something as serious that you can prove. Its rules want American aid used up first and don't say whether you may ask. The university says that fund is nearly empty",
+  "needs": [
+    "Go in person to Carrington Hall 101, with papers from somebody else that show the emergency",
+    "Not for rent, everyday costs or a bill from the university"
+  ],
+  "ask": [
+    "Missouri State Financial Aid",
+    "International Services, Missouri State"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

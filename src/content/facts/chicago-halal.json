@@ -1,0 +1,37 @@
+{
+  "slug": "chicago-halal",
+  "title": "A certified halal station in every dining commons, and a room for prayer",
+  "org": "UChicago Dining",
+  "topic": "campus",
+  "campus": "chicago",
+  "answer": "yes",
+  "who": "Everyone who eats in the dining commons",
+  "rule": "Every dining commons has a halal station certified by IFANCA. The university also has a Muslim prayer room and Friday prayers every week. Its page doesn't say where the room is or when it is open: ask Spiritual Life.",
+  "says": [
+    {
+      "quote": "We also offer a diverse Halal station at each dining commons, certified by the Islamic Food and Nutrition Council of America (IFANCA), so students following Halal diets always have options.",
+      "lang": "en",
+      "url": "https://dining.uchicago.edu/nutrition-and-wellness",
+      "source": "UChicago Dining"
+    },
+    {
+      "quote": "Muslim Friday Prayers at the University of Chicago",
+      "lang": "en",
+      "url": "https://spirit.uchicago.edu/spaces/places-for-prayer/",
+      "source": "UChicago Spiritual Life"
+    },
+    {
+      "quote": "Spiritual Life offers campus-wide programs like Spirit Week to celebrate spiritual diversity on campus, in addition to hosting weekly Jumu’ah prayers, meditation, and yoga classes.",
+      "lang": "en",
+      "url": "https://csl.uchicago.edu/life-on-campus/spiritual-life/",
+      "source": "UChicago Campus and Student Life"
+    }
+  ],
+  "ask": [
+    "Spiritual Life",
+    "UChicago Dining"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

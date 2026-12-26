@@ -1,0 +1,37 @@
+{
+  "slug": "missouri-state-prayer",
+  "title": "The Room of Reflection in the student union, weekdays from 8 to 5",
+  "org": "Missouri State Student Resource Center",
+  "topic": "campus",
+  "campus": "missouri-state",
+  "answer": "yes",
+  "who": "Everyone at Missouri State",
+  "rule": "The room is for prayer and quiet, alone or in a small group: Student Resource Center, room 101, first floor of the Plaster Student Union, Monday to Friday, 8 am to 5 pm. From 5 to 10 pm you can reserve it.",
+  "says": [
+    {
+      "quote": "Located in the Student Resource Center, room 101, the Room of Reflection is open daily for individuals and group spiritual and or interfaith meditation, reflection, practice and prayer.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/StudentResourceCenter/retreatandrefocusspace.htm",
+      "source": "Missouri State Student Resource Center"
+    },
+    {
+      "quote": "The room is accessible during the regular business hours of the SRC: Monday through Friday 8am-5pm.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/StudentResourceCenter/retreatandrefocusspace.htm",
+      "source": "Missouri State Student Resource Center"
+    },
+    {
+      "quote": "Interested parties must be aware that reservations are made on a first-come, first-served basis.",
+      "lang": "en",
+      "url": "https://www.missouristate.edu/StudentResourceCenter/retreatandrefocusspace.htm",
+      "source": "Missouri State Student Resource Center"
+    }
+  ],
+  "gives": "The dining pages name food without meat, but nothing halal: ask Dining Services",
+  "ask": [
+    "Student Resource Center"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

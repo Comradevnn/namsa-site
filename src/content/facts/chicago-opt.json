@@ -1,0 +1,104 @@
+{
+  "slug": "chicago-opt",
+  "title": "OPT: two weeks for the I-20. With STEM OPT you can't work for the university",
+  "org": "Office of International Affairs (OIA), UChicago",
+  "topic": "work",
+  "campus": "chicago",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree after three full-time quarters, and again for the STEM extension",
+  "rule": "Finished, and left the US before you applied? Then your OPT is lost. The government must have your form within 30 days of OIA's signature, and must have given it a receipt within 60 days after your I-20 ends. OIA can't hurry anything.",
+  "says": [
+    {
+      "quote": "If you are outside of the U.S. or leave the U.S. after your program end date and you have not applied for OPT, you will lose your OPT eligibility.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/optional-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "USCIS must receipt (not receive) your application no later than 60 days after your I-20 end date.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/optional-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "USCIS must receive your application within 30 days of our OPT recommendation.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/optional-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "You can apply for OPT from 90 days before your end date, until 60 days after your end date.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/optional-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Submit your request to OIA at least two weeks before you would like your new I-20.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/optional-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "While on OPT, you are required to be employed and working at least 20 hours/week in a job (or multiple jobs) directly related to your field of study/major.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/optional-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Your eligibility for on campus employment ends on your I-20/DS-2019 end date.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/on-campus-employment",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Upload a signed Verification of Completion Form as a PDF (see below for more details)",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/optional-practical-training",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "The University of Chicago is enrolled in E-Verify only under the Federal Contractor exception, and is therefore not an eligible employer for students on STEM OPT.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/stem-opt-extension",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Unlike post-completion OPT, you cannot apply for the STEM OPT extension during the 60-day grace period after your post-completion OPT ends.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/stem-opt-extension",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "The STEM OPT application must be received by USCIS within 60 days of the International Student Adviser's signature on your Form I-20.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/stem-opt-extension",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "Your job must be more than 20 hours/week and directly related to your STEM degree.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/stem-opt-extension",
+      "source": "Office of International Affairs (OIA), UChicago"
+    },
+    {
+      "quote": "OIA will not provide reporting reminders or check-ins.",
+      "lang": "en",
+      "url": "https://internationalaffairs.uchicago.edu/students/current-students/stem-opt-extension",
+      "source": "Office of International Affairs (OIA), UChicago"
+    }
+  ],
+  "gives": "The STEM extension needs an employer in E-Verify, and the university doesn't count as one. Working for UChicago on OPT? For the extension you have to move to another employer. Any campus job ends on your I-20's end date, until your OPT card has begun",
+  "needs": [
+    "Apply from 90 days before your end date",
+    "The form \"Verification of Completion\", signed by your adviser or the Dean of Students",
+    "Work in your field, at least 20 hours a week. At most 90 days without work in the first year, 150 with the extension",
+    "STEM extension: paid work of at least 20 hours a week. Exactly 20? Ask OIA, because the page also says more than 20. File it from 90 days before your OPT card ends, and before that end",
+    "On the extension: a report every 6 months, even if nothing changed. OIA doesn't remind you"
+  ],
+  "ask": [
+    "Office of International Affairs (OIA), UChicago"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "northwestern-a-level",
+  "title": "A-Levels: no table. You send a form, and it may count toward the degree",
+  "org": "Northwestern Office of the Registrar",
+  "topic": "campus",
+  "campus": "northwestern",
+  "answer": "ask",
+  "who": "Undergraduates with A-Levels, or with courses from outside the US. STPM, UEC and AS Levels aren't named",
+  "rule": "Northwestern lists credit for AP and IB, not for A-Levels. You send a form with your results. Such credit never counts for the \"foundational disciplines\", and whether it helps with the rest of the degree is up to your school.",
+  "says": [
+    {
+      "quote": "Note: If you have taken an exam not listed here (British A-Levels, for example) and wish to have it considered for academic credit, send the International Test Credit Evaluation Request form and a copy of your score report to wcas-forms@northwestern.edu.",
+      "lang": "en",
+      "url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html",
+      "source": "Northwestern Office of the Registrar"
+    },
+    {
+      "quote": "Such credit is not applicable to the foundational disciplines but might still count towards the degree program of your school.",
+      "lang": "en",
+      "url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html",
+      "source": "Northwestern Office of the Registrar"
+    },
+    {
+      "quote": "For information on receiving other types of test credit such as European National Exams like the French Baccalaureate or GCE A-Level, please contact the Weinberg College of Arts and Sciences Office of Undergraduate Studies at (847) 491-7560, or bring a copy of your score report to 1922 Sheridan Road.",
+      "lang": "en",
+      "url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/advanced-placement-and-international-baccalaureate-credits.html",
+      "source": "Northwestern Office of the Registrar"
+    },
+    {
+      "quote": "Students hoping to earn credit for foreign national exams or any courses taken after enrolling at Northwestern (except Northwestern-affiliated study abroad programs and Northwestern Suggested Independent Summer Programs) must request an ECE evaluation of their records be sent to Northwestern as part of the transfer review process.",
+      "lang": "en",
+      "url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/transfer-credit-policies.html",
+      "source": "Northwestern Office of the Registrar"
+    },
+    {
+      "quote": "ECE costs are borne by the student; enrolled students receiving financial aid can contact the Office of Financial Aid (undergradaid@u.northwestern.edu) to inquire about using aid toward the cost of this evaluation.",
+      "lang": "en",
+      "url": "https://www.registrar.northwestern.edu/registration-graduation/transfer-and-test-credit/transfer-credit-policies.html",
+      "source": "Northwestern Office of the Registrar"
+    }
+  ],
+  "gives": "Another page wants an evaluation by ECE, a company outside the university, for foreign exams and for courses from outside the US. You pay for it. On aid? Ask Financial Aid whether it can be used",
+  "needs": [
+    "Ask first which of the two you need, before you pay ECE. In Weinberg, the college of arts and sciences, the Office of Undergraduate Studies answers questions on A-Levels"
+  ],
+  "ask": [
+    "Northwestern Office of the Registrar",
+    "Your school's academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

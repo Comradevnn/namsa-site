@@ -1,0 +1,57 @@
+{
+  "slug": "michigan-state-tax-codes",
+  "title": "Free Sprintax for the federal return, and the law school's tax clinic",
+  "org": "Office for International Students and Scholars (OISS), Michigan State",
+  "topic": "papers",
+  "campus": "michigan-state",
+  "answer": "yes",
+  "who": "International students who are nonresidents for tax",
+  "rule": "In the spring OISS gives out free codes for Sprintax, through MyOISS. They do the federal return only. The law school's Tax Clinic answers questions at the International Center, without an appointment, but doesn't fill in returns there.",
+  "says": [
+    {
+      "quote": "Each spring, OISS provides free Sprintax access codes to eligible nonresident students and scholars to help prepare federal tax returns.",
+      "lang": "en",
+      "url": "https://oiss.isp.msu.edu/resources/taxes",
+      "source": "Office for International Students and Scholars (OISS), Michigan State"
+    },
+    {
+      "quote": "Most international students and scholars are required to file U.S. tax documents, even if they did not earn income.",
+      "lang": "en",
+      "url": "https://oiss.isp.msu.edu/resources/taxes",
+      "source": "Office for International Students and Scholars (OISS), Michigan State"
+    },
+    {
+      "quote": "OISS Sprintax codes cover federal returns only.",
+      "lang": "en",
+      "url": "https://oiss.isp.msu.edu/resources/taxes",
+      "source": "Office for International Students and Scholars (OISS), Michigan State"
+    },
+    {
+      "quote": "Sprintax does not prepare city tax returns.",
+      "lang": "en",
+      "url": "https://oiss.isp.msu.edu/resources/taxes",
+      "source": "Office for International Students and Scholars (OISS), Michigan State"
+    },
+    {
+      "quote": "Each spring semester, we will host walk-in advising hours at the International Center on MSU's campus.",
+      "lang": "en",
+      "url": "https://taxclinic.law.msu.edu/international-students-and-scholars",
+      "source": "MSU College of Law Tax Clinic"
+    },
+    {
+      "quote": "We do not complete returns during walk-in hours.",
+      "lang": "en",
+      "url": "https://taxclinic.law.msu.edu/international-students-and-scholars",
+      "source": "MSU College of Law Tax Clinic"
+    }
+  ],
+  "gives": "Most international students have to file something, even without an income. For Michigan's own return Sprintax costs extra. Some cities, East Lansing among them, may want a return as well: ask the clinic",
+  "nextRound": "The hours for 2027 aren't up yet. In 2026 they began on February 24.",
+  "ask": [
+    "Office for International Students and Scholars (OISS), Michigan State",
+    "The MSU College of Law Tax Clinic"
+  ],
+  "rank": 17,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
