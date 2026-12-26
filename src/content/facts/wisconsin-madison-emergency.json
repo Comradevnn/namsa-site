@@ -1,0 +1,67 @@
+{
+  "slug": "wisconsin-madison-emergency",
+  "title": "Emergency money from the international office",
+  "org": "Wisconsin International Student Services",
+  "topic": "money",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "F-1 and J-1 students enrolled this semester, in good academic standing, whom something sudden has hit",
+  "rule": "If something sudden breaks your budget, the international office can give you a grant or a loan. Not for tuition, fees, health insurance, a lawyer, or costs outside the US.",
+  "says": [
+    {
+      "quote": "International Student Services (ISS) offers emergency funding support to international students on F-1 and J-1 visas.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "ISS Emergency Funds should only be requested when all other resources and options have been exhausted.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "It is not meant to pay tuition or student insurance fees since these are not unexpected costs.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Loan, which is not taxed but does require repayment after graduation; OR",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "A family crisis requiring your unexpected round-trip airfare home",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Grant, which is taxed at approximately 14% but does not require repayment.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/financial-hardship/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "International Students can not apply for emergency support through the Office of Student Financial Aid; see the International Student Services (ISS) section under School/College Support instead.",
+      "lang": "en",
+      "url": "https://financialaid.wisc.edu/emergencysupport/",
+      "source": "Wisconsin, Student Financial Aid"
+    }
+  ],
+  "gives": "A grant, taxed at about 14%, or a loan that you pay back after you graduate. A sudden flight home for a family crisis can count. There is very little in the fund",
+  "needs": [
+    "Everything else tried first",
+    "A budget sheet and your latest bank statement"
+  ],
+  "nextRound": "The page names no closing date.",
+  "first": "Apply in Terra Dotta, the international office's own system. The financial aid office's emergency form isn't for international students.",
+  "ask": [
+    "Wisconsin International Student Services"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

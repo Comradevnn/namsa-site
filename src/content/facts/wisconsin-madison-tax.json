@@ -1,0 +1,41 @@
+{
+  "slug": "wisconsin-madison-tax",
+  "title": "Free tax software for the federal return",
+  "org": "Wisconsin International Student Services",
+  "topic": "papers",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "International students who count as nonresidents for tax",
+  "rule": "The international office gives you a code that makes the federal return free in Sprintax, a tax program for nonresidents. Extra forms, and any tax you owe, you pay yourself.",
+  "says": [
+    {
+      "quote": "UW-Madison will provide international students with a code to waive the software cost of federal filing (any taxes owed or fees for additional forms are your responsibility).",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/taxes/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Most F and J students and scholars who did not work or receive income in the U.S. are still legally obliged to file Form 8843 to declare no earnings.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/taxes/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "If you worked in the state of Wisconsin, you have to file your Wisconsin state tax filing in addition to your federal tax return.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/taxes/",
+      "source": "Wisconsin International Student Services"
+    }
+  ],
+  "gives": "The office emails you when it opens. The page still shows last season, when that was February 9",
+  "needs": [
+    "No income? You very likely still have to send Form 8843",
+    "Worked in Wisconsin? Then a state return as well"
+  ],
+  "ask": [
+    "Wisconsin International Student Services"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

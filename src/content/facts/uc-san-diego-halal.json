@@ -1,0 +1,34 @@
+{
+  "slug": "uc-san-diego-halal",
+  "title": "Halal at Canyon Vista, and a quiet room to pray",
+  "org": "UC San Diego Dining",
+  "topic": "campus",
+  "campus": "uc-san-diego",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "Canyon Vista is the dining hall with a halal certificate. To pray: the Contemplation Lounge in Price Center West, level 3.",
+  "says": [
+    {
+      "quote": "In addition to our Glatt Kosher-certified platform, Spice, and our Halal-certified dining location, Canyon Vista, we have worked with and successfully accommodated students who require specific religious eating patterns.",
+      "lang": "en",
+      "url": "https://hdhdining.ucsd.edu/nutrition-services/accommodations.html",
+      "source": "UC San Diego Dining"
+    },
+    {
+      "quote": "Contemplation Lounge: A quiet space to meditate, reflect, pray, or ponder.",
+      "lang": "en",
+      "url": "https://newtriton.ucsd.edu/wellness/index.html",
+      "source": "UC San Diego, for new students"
+    },
+    {
+      "quote": "Meal service will resume with dinner on Sunday, January 3, 2027.",
+      "lang": "en",
+      "url": "https://hdhughousing.ucsd.edu/living-on-campus/housing-contract/2026-27-FINAL_UC-San-Diego-UG-Housing-Contract_9-month.pdf",
+      "source": "Housing contract 2026-27"
+    }
+  ],
+  "gives": "Over the winter break the dining halls stop until dinner on January 3, 2027. One market stays open, except on holidays",
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

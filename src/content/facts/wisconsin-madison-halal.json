@@ -1,0 +1,41 @@
+{
+  "slug": "wisconsin-madison-halal",
+  "title": "Halal in every dining market, and rooms to pray",
+  "org": "University Housing Dining",
+  "topic": "campus",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "All the dining markets in the halls have halal food. To pray: Red Gym, room 206A.",
+  "says": [
+    {
+      "quote": "We offer Halal options at all of our dining markets, and our staff have been trained on how to handle these items.",
+      "lang": "en",
+      "url": "https://media.housing.wisc.edu/documents/dining/nutrition-and-allergens-2026-6-10.pdf",
+      "source": "University Housing Dining"
+    },
+    {
+      "quote": "The Prayer and Meditation Room is located in the MSC Community Commons (Red Gym 206A).",
+      "lang": "en",
+      "url": "https://msc.wisc.edu/student_resources/",
+      "source": "Multicultural Student Center"
+    },
+    {
+      "quote": "The Prayer and Meditation Room contains prayer rugs, head coverings, thobes, yoga mats/blocks, and donated religious texts.",
+      "lang": "en",
+      "url": "https://msc.wisc.edu/student_resources/",
+      "source": "Multicultural Student Center"
+    },
+    {
+      "quote": "The Prayer & Reflection Space is open to all students, faculty, staff, and visitors.",
+      "lang": "en",
+      "url": "https://www.library.wisc.edu/steenbock/spaces/reflection-space/",
+      "source": "Steenbock Library"
+    }
+  ],
+  "gives": "Prayer rugs are in the Red Gym's room. Two libraries have a quiet corner too: Steenbock, fourth floor, and College Library, room 2191",
+  "first": "Eat only halal? Fill in the dining office's form, and its dietitian helps you.",
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

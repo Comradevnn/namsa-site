@@ -1,0 +1,72 @@
+{
+  "slug": "penn-state-insurance",
+  "title": "Health insurance: billed unless you act in time",
+  "org": "Penn State Student Health Insurance",
+  "topic": "papers",
+  "campus": "penn-state",
+  "also": [
+    "money"
+  ],
+  "answer": "yes",
+  "who": "International students (F and J visas) and their families",
+  "rule": "Do nothing, and Penn State signs you up for its own insurance and puts the price on your bill. If you have other insurance, you can only say so in the fall, or in your first semester.",
+  "says": [
+    {
+      "quote": "New international students who do not take action to Waive or Enroll through LionPATH by the spring deadline (January 19, 2027) will be automatically enrolled in the SHIP for Penn State and the health insurance premium will be charged to their student account",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance",
+      "source": "Penn State Student Health Insurance"
+    },
+    {
+      "quote": "A waiver is not permitted and will not be accepted if you are a returning student for the spring semester.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance",
+      "source": "Penn State Student Health Insurance"
+    },
+    {
+      "quote": "Once enrolled for the fall semester, you are automatically enrolled into the spring semester.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance",
+      "source": "Penn State Student Health Insurance"
+    },
+    {
+      "quote": "And Medical evacuation ($100,000/Repatriation ($50,000) minimum limits.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance",
+      "source": "Penn State Student Health Insurance"
+    },
+    {
+      "quote": "Deductible no greater than $500;",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance",
+      "source": "Penn State Student Health Insurance"
+    },
+    {
+      "quote": "Your online application will be reviewed and you will receive an e-mail approving or denying your application from United Healthcare Student Resources.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance",
+      "source": "Penn State Student Health Insurance"
+    }
+  ],
+  "gives": "The university's plan costs undergraduates US$4,365 for this school year",
+  "needs": [
+    "To use other insurance: a US insurer, a deductible of at most US$500, cover for illnesses you already have and for a flight home when you are ill (medical evacuation), and more. The page has the whole list",
+    "A sponsor's own plan can count, if it meets the same list, the insurance office approves it and the sponsor sends a letter of guarantee"
+  ],
+  "dates": [
+    {
+      "label": "Only for new students: last day to choose or waive",
+      "date": "2027-01-19",
+      "quote": "New international students who do not take action to Waive or Enroll through LionPATH by the spring deadline (January 19, 2027) will be automatically enrolled in the SHIP for Penn State and the health insurance premium will be charged to their student account",
+      "url": "https://studentaffairs.psu.edu/health-wellbeing/health-insurance"
+    }
+  ],
+  "nextRound": "The next chance to waive it is in the fall. In 2026 that ended on September 1.",
+  "first": "Look in LionPATH, under Health Insurance.",
+  "ask": [
+    "The Student Health Insurance office"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

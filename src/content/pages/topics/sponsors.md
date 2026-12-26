@@ -32,7 +32,7 @@ Little opens once you have started. Ask before you prepare any papers.
 
 Pass these on to friends at home. Fulbright opens to you too once you are back.
 
-<!-- facts: fulbright-malaysia, khazanah-first-degree, jpa-national-programme -->
+<!-- facts: fulbright-malaysia, khazanah-first-degree, king-morgridge, jpa-national-programme -->
 
 ## If JPA pays for you
 

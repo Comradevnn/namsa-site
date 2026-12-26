@@ -1,0 +1,40 @@
+{
+  "slug": "uc-san-diego-a-level",
+  "title": "A-Levels may count with an A, B or C",
+  "org": "UC San Diego Admissions",
+  "topic": "campus",
+  "campus": "uc-san-diego",
+  "answer": "yes",
+  "who": "Students with GCE A-Levels. For STPM and UEC no credit is named",
+  "rule": "With an A, B or C your A-Levels may earn credit. How much, you hear only after you are admitted and they have the official certificate.",
+  "says": [
+    {
+      "quote": "If you receive \"A\", \"B\" or \"C\" grades on your GCE A level examinations, UC San Diego may consider granting you transfer credit toward your bachelor’s degree.",
+      "lang": "en",
+      "url": "https://admissions.ucsd.edu/international/",
+      "source": "UC San Diego Admissions"
+    },
+    {
+      "quote": "Official A Level results must be sent directly from the examining authority (Cambridge, OCR, Pearson Edexcel, etc) in the form of the \"Certifying Statement of Results\" after A Level Certificates are released.",
+      "lang": "en",
+      "url": "https://admissions.ucsd.edu/international/",
+      "source": "UC San Diego Admissions"
+    },
+    {
+      "quote": "The exact credit amount will be determined after you have been formally admitted and provide your official certificate.",
+      "lang": "en",
+      "url": "https://admissions.ucsd.edu/international/",
+      "source": "UC San Diego Admissions"
+    }
+  ],
+  "needs": [
+    "The Certifying Statement of Results, sent by the exam board itself"
+  ],
+  "ask": [
+    "UC San Diego Admissions",
+    "Your college's advisers"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

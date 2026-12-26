@@ -1,0 +1,40 @@
+{
+  "slug": "arizona-state-prayer",
+  "title": "Rooms to pray, and one to wash",
+  "org": "ASU Library",
+  "topic": "campus",
+  "campus": "arizona-state",
+  "answer": "yes",
+  "who": "Everyone at ASU. These rooms are in Tempe",
+  "rule": "Hayden Library in Tempe has three small rooms to pray on the concourse level, for one person each, and a room for ablution. Ask for its key at the Information Desk there.",
+  "says": [
+    {
+      "quote": "Within this room are three private reflection rooms, limited to one person in each room.",
+      "lang": "en",
+      "url": "https://lib.asu.edu/hayden/services",
+      "source": "ASU Library, Hayden"
+    },
+    {
+      "quote": "There is an ablution room on the concourse level of the library, across from the wellness and lactation rooms.",
+      "lang": "en",
+      "url": "https://lib.asu.edu/hayden/services",
+      "source": "ASU Library, Hayden"
+    },
+    {
+      "quote": "This room is provided to the ASU Community for quiet contemplation, meditation, reflection or prayer.",
+      "lang": "en",
+      "url": "https://eoss.asu.edu/mu/whats-in/interfaith-room",
+      "source": "ASU Memorial Union"
+    },
+    {
+      "quote": "Sun Devils can have meals prepared without common food allergens, and kosher, halal, vegan and vegetarian options are all available.",
+      "lang": "en",
+      "url": "https://eoss.asu.edu/family/index",
+      "source": "ASU, for families"
+    }
+  ],
+  "gives": "The Memorial Union has a room as well, on the lower level. ASU says that there is halal food, but not in which dining hall: ask there",
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

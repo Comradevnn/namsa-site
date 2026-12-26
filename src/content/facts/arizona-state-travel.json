@@ -1,0 +1,60 @@
+{
+  "slug": "arizona-state-travel",
+  "title": "Travel signature: not more than 120 days ahead",
+  "org": "ASU International Students and Scholars Center (ISSC)",
+  "topic": "papers",
+  "campus": "arizona-state",
+  "answer": "yes",
+  "who": "F-1 students who leave the US and come back, on OPT too",
+  "rule": "Ask for the signature on your I-20 at most 120 days before you come back to the US. An earlier request is refused. Allow 10 days for it.",
+  "says": [
+    {
+      "quote": "F-1 student on Post-completion OPT or STEM OPT and their F-2 dependent(s) Page 2 of I-20 Valid for 6 months from date signed or the EAD card expiration date, whichever comes first",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/travel/travel-signatures",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "Please keep in mind that travel outside the United States may not exceed five months",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/traveling",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "if the student’s employment authorization document expires and the 24-Month STEM OPT extension document is pending the student must wait to receive the new employment authorization document to travel.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/traveling",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "If your return date to the U.S. is more than 120 days from today's date, your travel signature request will be denied.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/travel/travel-signatures",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "Travel signatures for current students are valid for twelve (12) months.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/traveling",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "However, while on Post-OPT are valid for six (6) months.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/traveling",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    }
+  ],
+  "gives": "Good for twelve months while you study and six on OPT, or until your I-20 or your OPT card ends, if that is sooner",
+  "needs": [
+    "Your address, and on OPT your employer, up to date before you ask",
+    "Once you have finished your degree: a valid OPT card in your hand to come back in, and at most five months away",
+    "Your OPT card has ended and STEM is still pending? Then don't leave the US"
+  ],
+  "ask": [
+    "ASU International Students and Scholars Center (ISSC)"
+  ],
+  "rank": 18,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

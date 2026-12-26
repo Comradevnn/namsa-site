@@ -289,7 +289,7 @@ test("a campus: asked without a state, its own lines, and the way to all of them
   const which = page.getByRole("group", { name: "Do you study at one of these?" });
   const state = page.getByLabel("Which US state do you live in?");
   await expect(state).toHaveValue("");
-  await expect(which.locator("label:visible")).toHaveText([/Skip/, /Harvard/, /Iowa State/, /Ohio State/, /Purdue/, /UC Berkeley/, /UCLA/]);
+  await expect(which.locator("label:visible")).toHaveText([/Skip/, /Arizona State/, /Harvard/, /Iowa State/, /Ohio State/, /Penn State/, /Purdue/, /UC Berkeley/, /UC San Diego/, /UCLA/, /Wisconsin-Madison/]);
   await expect(page.locator("#s-campus")).toBeHidden();
   await which.locator("label", { hasText: "Ohio State" }).click();
   // The campus settles the state, and with it the Malaysian office.

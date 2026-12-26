@@ -1,0 +1,77 @@
+{
+  "slug": "arizona-state-tuition-help",
+  "title": "Keep your New American University Scholarship",
+  "org": "Arizona State University",
+  "topic": "money",
+  "campus": "arizona-state",
+  "answer": "yes",
+  "who": "Undergraduates who got this scholarship when they were admitted",
+  "rule": "You lose this scholarship if a sponsor pays for you, if you change to an online major or another college, or if you start late or leave without an approved deferment. Ask first.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "You must remain self- or family-funded to qualify for your merit scholarship.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "ASU, scholarship renewal guide"
+    },
+    {
+      "quote": "If you become sponsored by a third-party, you will no longer be eligible for the scholarship.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "ASU, scholarship renewal guide"
+    },
+    {
+      "quote": "If you change your major to an online major, you will lose your scholarship eligibility.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "ASU, scholarship renewal guide"
+    },
+    {
+      "quote": "If you leave the university without an approved deferment on file, you will forfeit your scholarship",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "ASU, scholarship renewal guide"
+    },
+    {
+      "quote": "If you don’t start at ASU in that semester and do not have an approved deferment, any future semesters of your scholarship are forfeited.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "ASU, scholarship renewal guide"
+    },
+    {
+      "quote": "If you leave ASU to attend another post-secondary institution, you will forfeit your scholarship.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "ASU, scholarship renewal guide"
+    },
+    {
+      "quote": "Changes in admit type, degree program, or number of credits needed for your degree, may also result in a scholarship amount adjustment or cancellation.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "ASU, scholarship renewal guide"
+    },
+    {
+      "quote": "Changes in program, residency or campus may result in a scholarship amount adjustment.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/new-american-university/international",
+      "source": "ASU, for international students"
+    }
+  ],
+  "gives": "Eight semesters in a row for those who came as first-years, four for transfers. Not for summer classes. Another program, campus or number of credits can cut the amount or end it",
+  "needs": [
+    "Full-time every fall and spring, at least 12 credits, 9 of them in person. With fewer, that semester's money is lost and still counts",
+    "Satisfactory progress, looked at after each spring"
+  ],
+  "first": "If JPA, MARA or a company offers to pay, ask ASU first what happens to this scholarship.",
+  "ask": [
+    "ASU Financial Aid"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

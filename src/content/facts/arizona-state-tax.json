@@ -1,0 +1,38 @@
+{
+  "slug": "arizona-state-tax",
+  "title": "Free tax software, and volunteers who help",
+  "org": "ASU International Students and Scholars Center (ISSC)",
+  "topic": "papers",
+  "campus": "arizona-state",
+  "answer": "yes",
+  "who": "Nonresidents for tax; for F-1 undergraduates that is usually the first five calendar years in the US",
+  "rule": "Log in to Sprintax through your ASU account and the federal return costs nothing. The state return you pay yourself, at a lower price.",
+  "says": [
+    {
+      "quote": "This code will cover the cost of your federal tax return.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/resources/tax-information",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "If you meet the criteria above, you are eligible to attend a VITA tax filing workshop at which VITA volunteers will guide you through preparation of your federal tax return using Sprintax Tax Preparation and also assist in preparation of your Arizona state tax return.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/resources/tax-information",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "If you were physically in the U.S. in F or J status anytime between Jan. 1 and Dec. 31, 2026, you are obligated to send one form, Form 8843, to the U.S. tax agency IRS, even if you had no income.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/resources/tax-information",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    }
+  ],
+  "gives": "Volunteers (VITA) go through both returns with you if you had US income or a scholarship, have been here less than five years, and earn less than US$60,000. No income at all? You must still send Form 8843, by post",
+  "ask": [
+    "ASU International Students and Scholars Center (ISSC)",
+    "Tempe Community Council, for the volunteers"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

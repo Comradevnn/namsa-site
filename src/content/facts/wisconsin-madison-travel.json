@@ -1,0 +1,53 @@
+{
+  "slug": "wisconsin-madison-travel",
+  "title": "A travel signature in one working day",
+  "org": "Wisconsin International Student Services",
+  "topic": "papers",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "F-1 students enrolled full-time, or with fewer classes allowed by the office, who go on next semester or apply for OPT, and students on OPT",
+  "rule": "Drop your I-20 off at the international office and it is signed within one working day. If you ask online, it can take 15.",
+  "says": [
+    {
+      "quote": "Option 1: Go to the ISS office in person and drop off your most recent I-20/DS-2019 for our office to process your travel signature within 1 business day.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/students/current-students/travel/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Processing times are at a maximum of 15 business days.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/students/current-students/travel/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "You cannot travel outside the U.S. and reenter with your F-1 or J-1 student visa during your grace period.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/students/current-students/travel/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Proof of employment or an employment offer",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Your travel signature is valid for 6 months",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/students/current-students/travel/",
+      "source": "Wisconsin International Student Services"
+    }
+  ],
+  "gives": "Good for one year while you study, for six months on OPT",
+  "needs": [
+    "In the 60 days after your degree you can't leave and come back on your student visa, whatever is signed. With OPT there are other rules: ask",
+    "On OPT: your card, proof of a job or an offer, your reports up to date, and fewer than 90 days without a job (150 on STEM OPT)"
+  ],
+  "ask": [
+    "Wisconsin International Student Services"
+  ],
+  "rank": 18,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "asu-transfer-award",
+  "title": "Arizona State: US$3,000 to US$10,000 a year for transfers",
+  "org": "Arizona State University",
+  "topic": "transfer",
+  "also": [
+    "money"
+  ],
+  "answer": "yes",
+  "who": "International transfers for a first degree on campus, if you or your family pay. Not if a sponsor pays",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ],
+    "sponsor": [
+      "self"
+    ]
+  },
+  "says": [
+    {
+      "quote": "First-year and transfer international students are eligible for New American University Scholarships if they meet the following requirements:",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/new-american-university/international",
+      "source": "Arizona State"
+    },
+    {
+      "quote": "Students must remain self- or family-funded to qualify for this scholarship. If students become fully sponsored, the scholarship will be cancelled.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/new-american-university/international",
+      "source": "Arizona State"
+    },
+    {
+      "quote": "3.75+ & 63 TOEFL $10,000",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/new-american-university/international",
+      "source": "Arizona State, table for transfers in 2027-2028"
+    },
+    {
+      "quote": "3.0-3.24 & 76 TOEFL $3,000",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/new-american-university/international",
+      "source": "Arizona State, table for transfers in 2027-2028"
+    },
+    {
+      "quote": "International transfer merit scholarship recipients are eligible for a total of four consecutive semesters, fall and spring, toward completion of your first undergraduate degree, provided you meet the renewal criteria outlined below by the end of each spring semester.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/new-american-university/international",
+      "source": "Arizona State"
+    },
+    {
+      "quote": "Scholarship amounts shown are intended for planning purposes only and are not guaranteed.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/new-american-university/international",
+      "source": "Arizona State"
+    },
+    {
+      "quote": "If you become sponsored by a third-party, you will no longer be eligible for the scholarship.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "Arizona State, renewal guide"
+    },
+    {
+      "quote": "Students enrolled in an ASU Online major are ineligible for these scholarships.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/scholarship-renewal-guide",
+      "source": "Arizona State, renewal guide"
+    }
+  ],
+  "gives": "By your grades and TOEFL: US$10,000 from a GPA of 3.75, US$8,000 from 3.5, US$6,000 from 3.25, US$3,000 from 3.0, for four semesters at most. These are estimates, not a promise.",
+  "needs": [
+    "TOEFL 63, or 68 and 76 for the two lower amounts. With IELTS or another test, ask ASU how it counts before you take a second one",
+    "Full-time on campus, and good progress every year",
+    "A sponsor for a part? One page says \"fully sponsored\", the other any sponsor: ask ASU first"
+  ],
+  "dates": [
+    {
+      "label": "Apply to ASU by now for the fall, if you can",
+      "date": "2027-01-15",
+      "quote": "Jan. 15, 2027 Transfer application priority deadline",
+      "url": "https://admission.asu.edu/apply/international/transfer"
+    }
+  ],
+  "nextRound": "It comes by itself with the admission: no form.",
+  "ask": [
+    "Your college's transfer adviser",
+    "ASU's admission office"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

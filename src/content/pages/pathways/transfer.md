@@ -47,9 +47,9 @@ HELP University's 2026 fee list no longer has an American programme. We couldn't
 
 ## Money for these transfers
 
-<!-- facts: iowa-state-adtp, iowa-state-merit -->
+<!-- facts: iowa-state-adtp, asu-transfer-award, iowa-state-merit -->
 
-**On the automatic award:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
+**On Iowa State's automatic award:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
 
 **Sunway to Arizona State:** "students can transfer up to 60 credits for all programs and up to 90 credits for specific programs, ensuring a seamless transition to ASU." [Sunway's page](https://sunwayuniversity.edu.my/school-of-american-education/courses/asu-pathway-program)
 

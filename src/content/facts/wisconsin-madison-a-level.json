@@ -1,0 +1,53 @@
+{
+  "slug": "wisconsin-madison-a-level",
+  "title": "A-Levels count from A to E",
+  "org": "UW–Madison Registrar and Admissions",
+  "topic": "campus",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "Students with GCE A-Levels. The credit pages name neither STPM nor UEC",
+  "rule": "A-Levels earn credit with any grade from A to E. AS Levels earn none. STPM is asked for when you apply, but no page says that it earns credit.",
+  "says": [
+    {
+      "quote": "Credit is earned from A-Levels exams with grades ranging from A to E.",
+      "lang": "en",
+      "url": "https://guide.wisc.edu/undergraduate/undergraduate_placementandcreditbyexamtext.pdf",
+      "source": "UW–Madison Guide"
+    },
+    {
+      "quote": "Advanced Subsidiary (AS) Levels are not eligible for credit.",
+      "lang": "en",
+      "url": "https://guide.wisc.edu/undergraduate/undergraduate_placementandcreditbyexamtext.pdf",
+      "source": "UW–Madison Guide"
+    },
+    {
+      "quote": "Note: School counselors should make official copies of the original results certificates issued by the examining board(s) and submit them to our office; school transcripts that list student examination scores are not sufficient.",
+      "lang": "en",
+      "url": "https://admissions.wisc.edu/international/",
+      "source": "UW–Madison Admissions"
+    },
+    {
+      "quote": "Students in an American degree transfer program should apply as a freshman if they will have completed two semesters prior to beginning study at UW–Madison.",
+      "lang": "en",
+      "url": "https://admissions.wisc.edu/international/",
+      "source": "UW–Madison Admissions, for Malaysia"
+    },
+    {
+      "quote": "Students who will have completed more than two semesters must apply for transfer admission.",
+      "lang": "en",
+      "url": "https://admissions.wisc.edu/international/",
+      "source": "UW–Madison Admissions, for Malaysia"
+    }
+  ],
+  "gives": "From an American degree transfer programme in Malaysia: after two semesters you apply as a freshman, after more as a transfer student",
+  "needs": [
+    "Official copies of the exam board's certificates, sent by your school. Its own transcript isn't enough"
+  ],
+  "ask": [
+    "UW–Madison Admissions",
+    "The Registrar, for credit"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

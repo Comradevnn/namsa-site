@@ -1,0 +1,54 @@
+{
+  "slug": "penn-state-a-level",
+  "title": "A and AS Levels count from a C, and can raise your bill",
+  "org": "Penn State Undergraduate Admissions",
+  "topic": "campus",
+  "campus": "penn-state",
+  "answer": "yes",
+  "who": "Students with A or AS Levels. STPM and UEC aren't named",
+  "rule": "A and AS Levels earn credit with a C or better. But from 59.1 credits on, tuition is higher, even in the middle of a semester, and credits from exams count towards that number.",
+  "says": [
+    {
+      "quote": "Penn State will award transfer credit for exams taken at the Advanced (A-Level) or Advanced Subsidiary (AS) Level in which students have received a grade of C or above.",
+      "lang": "en",
+      "url": "https://www.psu.edu/admission/undergraduate/credit/advanced-level-exams",
+      "source": "Penn State Undergraduate Admissions"
+    },
+    {
+      "quote": "Please be advised that a student’s tuition will increase when the Penn State transcript reflects 59.1 total credits.",
+      "lang": "en",
+      "url": "https://www.psu.edu/admission/undergraduate/credit/advanced-level-exams",
+      "source": "Penn State Undergraduate Admissions"
+    },
+    {
+      "quote": "If the credits you are transferring or have transferred to Penn State place you above 59.1 total credits after the start of the semester, your tuition will increase immediately.",
+      "lang": "en",
+      "url": "https://www.psu.edu/admission/undergraduate/credit/advanced-level-exams",
+      "source": "Penn State Undergraduate Admissions"
+    },
+    {
+      "quote": "To be considered official, results certificates must be either originals or copies certified by the examining board.",
+      "lang": "en",
+      "url": "https://www.psu.edu/admission/undergraduate/credit/advanced-level-exams",
+      "source": "Penn State Undergraduate Admissions"
+    },
+    {
+      "quote": "Students earning credit through Advanced Level Exams cannot earn duplicate credit in the same subject, and the Advanced Level credit must be useful in a student's program of study.",
+      "lang": "en",
+      "url": "https://www.psu.edu/admission/undergraduate/credit/advanced-level-exams",
+      "source": "Penn State Undergraduate Admissions"
+    }
+  ],
+  "gives": "The page lists the credit for each subject",
+  "needs": [
+    "The original certificate, or a copy that your school or the exam board has signed or sealed, sent to Undergraduate Admissions"
+  ],
+  "first": "Before you send them, ask your adviser which credits help your degree.",
+  "ask": [
+    "Undergraduate Admissions",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

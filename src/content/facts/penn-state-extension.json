@@ -1,0 +1,51 @@
+{
+  "slug": "penn-state-extension",
+  "title": "More time on your I-20: 45 days before it ends",
+  "org": "Penn State International Student and Scholar Advising (ISSA)",
+  "topic": "papers",
+  "campus": "penn-state",
+  "answer": "yes",
+  "who": "F-1 students with a good academic or medical reason",
+  "rule": "If you need more time for your degree, the last day to ask is 45 days before the end date on your I-20. Once the I-20 has ended, it is impossible.",
+  "says": [
+    {
+      "quote": "If you will not complete your academic program by the program end date listed on your I-20, you must request an extension no later than 45 days before the expiration of your I-20.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-i-20-extension",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "You will not be able to request an extension after your I-20 expires.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-i-20-extension",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "The delay is caused by compelling academic or medical reasons, such as changes of major or research topics, unexpected research problems, or documented illnesses.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-i-20-extension",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "Note: Delays caused by academic warning or suspension are not acceptable reasons for program extension.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-i-20-extension",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    }
+  ],
+  "gives": "A new I-20 with a later end date",
+  "needs": [
+    "Your academic adviser's part of the form",
+    "Status kept, and full-time study, unless the office allowed you fewer classes",
+    "Not because of an academic warning or a suspension",
+    "Last semester in the summer? Then you must be enrolled in person"
+  ],
+  "first": "Ask your adviser two months before the end date.",
+  "ask": [
+    "Your academic adviser",
+    "Penn State International Student and Scholar Advising (ISSA)"
+  ],
+  "rank": 19,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

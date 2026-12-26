@@ -1,0 +1,28 @@
+{
+  "slug": "penn-state-malaysian-group",
+  "title": "Malaysian Students Club",
+  "org": "Malaysian Students Club at University Park",
+  "topic": "campus",
+  "campus": "penn-state",
+  "answer": "yes",
+  "who": "Any student at any Penn State campus",
+  "rule": "Malaysians at University Park have a club of their own, and students from the other Penn State campuses may join too.",
+  "says": [
+    {
+      "quote": "Any student at any Penn State campus",
+      "lang": "en",
+      "url": "https://discover.psu.edu/organization/mscindex",
+      "source": "Malaysian Students Club, on Penn State's list of groups"
+    },
+    {
+      "quote": "Follow us on Instagram for the latest updates and join our events to connect, engage, and have fun! :)",
+      "lang": "en",
+      "url": "https://discover.psu.edu/organization/mscindex",
+      "source": "Malaysian Students Club, on Penn State's list of groups"
+    }
+  ],
+  "first": "Its page on Discover, Penn State's list of groups, shows how to reach it.",
+  "rank": 24,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "penn-state-tuition-help",
+  "title": "Tuition grants only for international students",
+  "org": "Penn State International Student and Scholar Advising (ISSA)",
+  "topic": "money",
+  "campus": "penn-state",
+  "answer": "yes",
+  "who": "International students already enrolled. One of the two funds, PSTAG, is for undergraduates only",
+  "rule": "Two funds, SIGIA and PSTAG, give a limited number of grants towards tuition; a committee chooses. Apply by June 15 for the fall and by October 15 for the spring.",
+  "says": [
+    {
+      "quote": "Penn State has some scholarship funds that provide a limited number of tuition grants exclusively for currently enrolled international students.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/tuition-grant-information",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "Typically, these grants range from $100 to $2000.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/tuition-grant-information",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "Although tuition grants are available for graduate students from other sources, these are the only tuition scholarships for which undergraduate international students are eligible.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/tuition-grant-information",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "All applications will be reviewed by a staff committee.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/tuition-grant-information",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "Check eligibility requirements listed with each scholarship/tuition grant.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/tuition-grant-information",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    }
+  ],
+  "gives": "Usually US$100 to US$2,000",
+  "needs": [
+    "The conditions stand in iStart, the office's own system, where we can't read them"
+  ],
+  "dates": [
+    {
+      "label": "Closes, for the fall",
+      "date": "2027-06-15",
+      "quote": "June 15 for fall semester",
+      "url": "https://global.psu.edu/page/tuition-grant-information"
+    },
+    {
+      "label": "Closes, for the spring",
+      "date": "2027-10-15",
+      "quote": "October 15 for spring semester",
+      "url": "https://global.psu.edu/page/tuition-grant-information"
+    }
+  ],
+  "first": "Open the form in iStart soon: it shows what each fund asks for.",
+  "ask": [
+    "Penn State International Student and Scholar Advising (ISSA)"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

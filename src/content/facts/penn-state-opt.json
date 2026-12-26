@@ -1,0 +1,79 @@
+{
+  "slug": "penn-state-opt",
+  "title": "OPT at Penn State: ask four weeks ahead; STEM is US$250",
+  "org": "Penn State International Student and Scholar Advising (ISSA)",
+  "topic": "work",
+  "campus": "penn-state",
+  "answer": "yes",
+  "who": "Students finishing a degree, and again for the STEM extension",
+  "rule": "The office can write the OPT I-20 only from 90 days before your program ends. Send your request in iStart at least four weeks before it ends, as the office recommends.",
+  "says": [
+    {
+      "quote": "Note: ISSA can issue the I-20 with the OPT recommendation only after the 90-day window opens.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/post-completion-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "We recommend submitting the form at least 4 weeks before the end of your program end date.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/post-completion-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "Submit your OPT application to the U.S. Citizenship & Immigration Services (USCIS) within 30 days of the date of OPT I-20 issuance or by the 60th day from the program end date, whichever comes first.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/post-completion-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "You must be in the U.S. when you submit form I-765.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/post-completion-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "You cannot work on campus past your I-20 program end date unless you can continue working with your OPT EAD card.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/post-completion-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "When you are ready to apply for STEM OPT, you will be asked to pay a one-time $250 service fee through the STEM OPT form in iStart.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/stem-extension-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA), STEM OPT"
+    },
+    {
+      "quote": "Your employer must participate in USCIS’s E-Verify program.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/stem-extension-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA), STEM OPT"
+    },
+    {
+      "quote": "No self-employment or contract-based/third-party employment.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/stem-extension-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA), STEM OPT"
+    },
+    {
+      "quote": "USCIS must receive your STEM OPT application within 60 days of the DSO recommendation on the I-20 or by the end of the post-completion OPT (end date listed on the EAD card) – whichever comes first.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/stem-extension-opt",
+      "source": "Penn State International Student and Scholar Advising (ISSA), STEM OPT"
+    }
+  ],
+  "gives": "The I-20 you need for OPT or the STEM extension. For the first OPT the page names no fee of the office's own; the government's fee comes on top of both",
+  "needs": [
+    "First OPT: at USCIS within 30 days of the new I-20, and at most 60 days after your program ends",
+    "STEM extension: US$250, a paid job of at least 20 hours a week with an employer in E-Verify, not your own business or contract work, a training plan (Form I-983), and at USCIS in the last 90 days of your OPT card and within 60 days of the new I-20",
+    "You, in the US, when you file",
+    "A thesis? The semester you defend in counts as your last, and your campus job ends with it"
+  ],
+  "ask": [
+    "Penn State International Student and Scholar Advising (ISSA)"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

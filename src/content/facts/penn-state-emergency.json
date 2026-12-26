@@ -1,0 +1,39 @@
+{
+  "slug": "penn-state-emergency",
+  "title": "Emergency money: three funds, few details",
+  "org": "Penn State Student Care and Advocacy",
+  "topic": "money",
+  "campus": "penn-state",
+  "answer": "ask",
+  "who": "Students in a crisis. No page we could read says whether F-1 students may use the first fund",
+  "rule": "Three funds help in a crisis: the Student Emergency Fund, the Global Emergency Fund for international students, and one for graduate students. We found no page that says how to apply.",
+  "says": [
+    {
+      "quote": "Students from any campus may apply for a grant, which typically does not exceed $500, from the fund at any time.",
+      "lang": "en",
+      "url": "https://www.psu.edu/news/student-affairs/story/guide-resources-basic-needs-students-during-winter-break-penn-state",
+      "source": "Penn State News, December 2021"
+    },
+    {
+      "quote": "Through gifts to the Global Emergency Fund, we can help these students cover costs like tuition, fees, travel, insurance, housing, and other living expenses in times of crisis.",
+      "lang": "en",
+      "url": "https://global.psu.edu/landing/support-our-students",
+      "source": "Penn State Global, for donors"
+    },
+    {
+      "quote": "All graduate students at the University are eligible to receive these resources.",
+      "lang": "en",
+      "url": "https://gradschool.psu.edu/about/information-for/financial-supporters/fox-graduate-school-fundraising-priorities/graduate-student-emergency-fund",
+      "source": "Penn State Graduate School, for donors"
+    }
+  ],
+  "gives": "The first fund gave up to about US$500 in 2021, the newest page we found. The second can help with tuition, insurance, rent or a flight, the third with food, a doctor's bill or childcare",
+  "first": "Ask Student Care and Advocacy and the international office which one fits, and how to apply.",
+  "ask": [
+    "Penn State International Student and Scholar Advising (ISSA)",
+    "Student Care and Advocacy"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "wisconsin-madison-summer-scholarship",
+  "title": "Money for a summer class",
+  "org": "UW–Madison Summer Term",
+  "topic": "money",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "Undergraduates working on a degree at UW–Madison, with good grades. Not if you transfer in for spring 2027: that has its own award",
+  "rule": "Undergraduates with good grades who need the money can get help for a class in the summer. You can apply without the American aid form (FAFSA): explain your need in the form's open question.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Students that are unable to file the FAFSA are still eligible to apply and should utilize the open response financial need question on the application to explain their level of need.",
+      "lang": "en",
+      "url": "https://summer.wisc.edu/summer-scholarship/",
+      "source": "UW–Madison Summer Term"
+    },
+    {
+      "quote": "These are need-based awards given to high-achieving undergraduate students seeking financial support to attend Summer Term at UW–Madison.",
+      "lang": "en",
+      "url": "https://summer.wisc.edu/summer-scholarship/",
+      "source": "UW–Madison Summer Term"
+    },
+    {
+      "quote": "Scholarship availability and amounts are subject to vary, though typically awards range from $500-1,200.",
+      "lang": "en",
+      "url": "https://summer.wisc.edu/summer-scholarship/",
+      "source": "UW–Madison Summer Term"
+    },
+    {
+      "quote": "Enroll in at least one UW–Madison summer course by April 4, 2027.",
+      "lang": "en",
+      "url": "https://summer.wisc.edu/summer-scholarship/",
+      "source": "UW–Madison Summer Term"
+    },
+    {
+      "quote": "In particular, international students who cannot file a FAFSA will not receive a decision until late April.",
+      "lang": "en",
+      "url": "https://summer.wisc.edu/summer-scholarship/",
+      "source": "UW–Madison Summer Term"
+    }
+  ],
+  "gives": "Usually US$500 to US$1,200. Without a FAFSA the answer comes in late April",
+  "needs": [
+    "Signed up for at least one UW–Madison summer class by April 4, before you know the answer"
+  ],
+  "dates": [
+    {
+      "label": "Opens",
+      "date": "2027-02-08",
+      "quote": "Scholarship applications open February 8, 2027 and close April 4, 2027.",
+      "url": "https://summer.wisc.edu/summer-scholarship/"
+    },
+    {
+      "label": "Closes",
+      "date": "2027-04-04",
+      "quote": "Scholarship applications open February 8, 2027 and close April 4, 2027.",
+      "url": "https://summer.wisc.edu/summer-scholarship/"
+    }
+  ],
+  "ask": [
+    "Summer Term"
+  ],
+  "rank": 12,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

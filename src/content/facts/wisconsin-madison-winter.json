@@ -1,0 +1,59 @@
+{
+  "slug": "wisconsin-madison-winter",
+  "title": "Staying in the halls over winter: US$500",
+  "org": "University Housing",
+  "topic": "campus",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "Students in the residence halls",
+  "rule": "All halls close for the winter break unless you sign up to stay. That costs US$500, whether you stay for one week or all of it.",
+  "says": [
+    {
+      "quote": "All University Residence Halls will close at this time for residents not signed up for winter break housing and will reopen for the spring semester on January 16, 2027.",
+      "lang": "en",
+      "url": "https://www.housing.wisc.edu/undergraduate/moving/",
+      "source": "University Housing"
+    },
+    {
+      "quote": "Winter Break housing is available to residents who need to remain on campus during winter break for an additional fee ($500).",
+      "lang": "en",
+      "url": "https://www.housing.wisc.edu/undergraduate/winter/",
+      "source": "University Housing"
+    },
+    {
+      "quote": "Unless you are signed up for winter break housing, you should vacate your room within 24 hours of your last exam or by 7:00 p.m. on Thursday, December 17, 2026, whichever comes first.",
+      "lang": "en",
+      "url": "https://www.housing.wisc.edu/undergraduate/moving/",
+      "source": "University Housing"
+    },
+    {
+      "quote": "Fees for winter break housing are non-negotiable and will apply for any length of stay.",
+      "lang": "en",
+      "url": "https://www.housing.wisc.edu/undergraduate/winter/",
+      "source": "University Housing"
+    },
+    {
+      "quote": "Students staying over the winter break period will be responsible for their meals during this time.",
+      "lang": "en",
+      "url": "https://www.housing.wisc.edu/undergraduate/winter/",
+      "source": "University Housing"
+    },
+    {
+      "quote": "If you have not signed up for winter break housing, you will not have access to your building or room during winter break.",
+      "lang": "en",
+      "url": "https://www.housing.wisc.edu/undergraduate/moving/",
+      "source": "University Housing"
+    }
+  ],
+  "gives": "Your room and the halls' kitchens, but no meals and no overnight guests. For up to three nights after the closing day you can ask too: the first is free, the others US$40 each",
+  "needs": [
+    "Not staying? Then out within 24 hours of your last exam, and by the closing day at the latest"
+  ],
+  "first": "Sign up in My UW Housing in the fall. This winter the halls closed on December 17; they open again on January 16.",
+  "ask": [
+    "University Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

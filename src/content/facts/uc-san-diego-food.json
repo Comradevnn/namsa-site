@@ -1,0 +1,60 @@
+{
+  "slug": "uc-san-diego-food",
+  "title": "Grocery money for international students (iTable)",
+  "org": "UC San Diego international office (ISEO)",
+  "topic": "money",
+  "campus": "uc-san-diego",
+  "answer": "yes",
+  "who": "F-1 and J-1 students enrolled full-time at UC San Diego, not yet graduated. Not Extended Studies or exchange students",
+  "rule": "If you can't pay for food, the international office can email you a card for groceries. It is for a short emergency. The food pantry is free for every registered student too.",
+  "says": [
+    {
+      "quote": "Be an international student in a non-immigrant visa status (e.g., F-1 or J-1).",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/programs/iprograms/itable.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Be enrolled full-time at UC San Diego (more than 12 units per academic term) with UC San Diego as their home campus.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/programs/iprograms/itable.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "The iTable Program is intended for short-term, emergency needs.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/programs/iprograms/itable.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Beginning of quarter: iTable application opens and first-time applicants (those who have not applied in that academic year yet) are prioritized to provide equitable access to all.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/programs/iprograms/itable.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Funding for third-quarter applicants is not guaranteed due to constraints of iTable funds, and we encourage applicants to consider other forms of support (below).",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/programs/iprograms/itable.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "The Triton Food Pantry is for all registered UC San Diego Students, regardless of their status (i.e: International and Undocumented students)!",
+      "lang": "en",
+      "url": "https://basicneeds.ucsd.edu/food-security/pantry/index.html",
+      "source": "Triton Food Pantry"
+    }
+  ],
+  "gives": "Asking for the first time this school year? You come first. The second time you talk to a case manager before you get anything; a third time isn't promised",
+  "needs": [
+    "Full-time: the page says more than 12 units, so ask if you have exactly 12"
+  ],
+  "nextRound": "It opens at the beginning of every quarter.",
+  "ask": [
+    "UC San Diego international office (ISEO)",
+    "Triton Food Pantry"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

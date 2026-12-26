@@ -1,0 +1,41 @@
+{
+  "slug": "arizona-state-a-level",
+  "title": "Cambridge A and AS Levels, subject by subject",
+  "org": "ASU Academic Catalog",
+  "topic": "campus",
+  "campus": "arizona-state",
+  "answer": "yes",
+  "who": "Students with Cambridge International A or AS Levels. Other boards, STPM and UEC aren't named",
+  "rule": "The catalog lists what each Cambridge A or AS Level earns, in some subjects with an E already. The list of the year in which you took the exam counts.",
+  "says": [
+    {
+      "quote": "Students who have completed a Cambridge course in their secondary school and who have taken a Cambridge International AS or A level examination may receive university credit.",
+      "lang": "en",
+      "url": "https://catalog.asu.edu/credit_exam",
+      "source": "ASU Academic Catalog"
+    },
+    {
+      "quote": "Credit by exam is awarded based on the date the exam was taken.",
+      "lang": "en",
+      "url": "https://catalog.asu.edu/credit_exam",
+      "source": "ASU Academic Catalog"
+    },
+    {
+      "quote": "A student pursuing a bachelor’s degree may earn no more than 60 hours of credit by examination, including ASU comprehensive and proficiency exams, for any or all programs.",
+      "lang": "en",
+      "url": "https://catalog.asu.edu/credit_exam",
+      "source": "ASU Academic Catalog"
+    }
+  ],
+  "gives": "At most 60 credits from exams. Some A and AS Levels earn none",
+  "needs": [
+    "The scores sent to ASU"
+  ],
+  "ask": [
+    "ASU Admission",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "uc-san-diego-tax",
+  "title": "Free tax software for nonresidents",
+  "org": "UC San Diego international office (ISEO)",
+  "topic": "papers",
+  "campus": "uc-san-diego",
+  "answer": "yes",
+  "who": "International students who were nonresidents for tax last year",
+  "rule": "UC San Diego gives you Glacier Tax Prep for the federal return, for free. You print the forms and post them yourself: it can't send them online.",
+  "says": [
+    {
+      "quote": "It is provided to all international scholars and students who were nonresident aliens for federal tax purposes during the most recent tax year (the year prior to the current calendar year).",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/taxes.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Students or Scholars who received payment from UC San Diego and had a complete UC San Diego Glacier record as of December 31 will receive an email from Glacier around mid-February.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/taxes.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "E-filing is not permitted through GTP—you must print and mail your completed forms.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/taxes.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Most individuals in F or J status, including dependents, must submit Form 8843 (ISEO Guide for Form 8843).",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/taxes.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Glacier Tax Prep (GTP) does not prepare state tax returns.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/taxes.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "SDSU VITA primarily aids international students with their non-resident income tax compliance.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/taxes.html",
+      "source": "UC San Diego international office (ISEO)"
+    }
+  ],
+  "gives": "The federal return only. San Diego State's volunteers (VITA) help international students with a low income for free",
+  "needs": [
+    "No income? You most likely still have to send Form 8843",
+    "The California return is separate"
+  ],
+  "first": "Paid by the university? Have your Glacier record complete by December 31. The email with your access comes in the middle of February; if it doesn't, ask.",
+  "ask": [
+    "UC San Diego international office (ISEO)"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

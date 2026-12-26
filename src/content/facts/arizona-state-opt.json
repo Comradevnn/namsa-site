@@ -1,0 +1,92 @@
+{
+  "slug": "arizona-state-opt",
+  "title": "OPT at ASU: US$200, then US$300 for STEM",
+  "org": "ASU International Students and Scholars Center (ISSC)",
+  "topic": "work",
+  "campus": "arizona-state",
+  "answer": "yes",
+  "who": "Students finishing a degree, and again for the STEM extension",
+  "rule": "The office charges US$200 for OPT and US$300 for the STEM extension; the government's own fee comes on top. Ask from 97 days before you finish, for STEM from 97 days before your OPT card ends.",
+  "says": [
+    {
+      "quote": "Copy of $200 OPT Case Management Payment receipt email notification (NOT a screenshot of your “cart”).",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/off-campus-after",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "The Case Management Payment must be paid by the student.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/off-campus-after",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "To allow for the 7-business day ISSC processing time, 2 to 5 day academic advisor approval process and the USCIS processing time, ISSC will accept applications up to 97 days prior to your program completion date.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/off-campus-after",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "USCIS must receive your application within 30 days of the date your I-20 was issued AND before the end of your grace period.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/off-campus-after",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "Copy of $300 OPT Case Management Payment receipt email notification (NOT a screenshot of your “cart”).",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/stem",
+      "source": "ASU International Students and Scholars Center (ISSC), STEM OPT"
+    },
+    {
+      "quote": "This means that each job must be related to your major area of study, at least 20 hours a week, with a company that participates in E-Verify, and it must be a paid position.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/stem",
+      "source": "ASU International Students and Scholars Center (ISSC), STEM OPT"
+    },
+    {
+      "quote": "F-1 students may not engage in practical training that is unpaid/volunteer work or self-employment.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/stem",
+      "source": "ASU International Students and Scholars Center (ISSC), STEM OPT"
+    },
+    {
+      "quote": "If you plan on applying for Post-OPT, please note that you must be in the U.S. in order to apply.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/traveling",
+      "source": "ASU International Students and Scholars Center (ISSC)"
+    },
+    {
+      "quote": "Submit your application materials to the ISSC through the ISSC eForms Portal (not to be confused with the SEVP Portal) no more than 97 days prior to the end date listed on your Post-OPT EAD card.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/stem",
+      "source": "ASU International Students and Scholars Center (ISSC), STEM OPT"
+    },
+    {
+      "quote": "STEM extension applications must be received by USCIS before the end date listed on the Post-OPT EAD card or the STEM extension will be forfeited.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/stem",
+      "source": "ASU International Students and Scholars Center (ISSC), STEM OPT"
+    },
+    {
+      "quote": "Once the ISSC issues your I-20 with the STEM OPT recommendation, USCIS must receive your application within 60 days of the date your I-20 was issued.",
+      "lang": "en",
+      "url": "https://issc.asu.edu/f-1j-1-students/employment/stem",
+      "source": "ASU International Students and Scholars Center (ISSC), STEM OPT"
+    }
+  ],
+  "gives": "The I-20 you need for OPT or the STEM extension. Your adviser and the office need up to 12 working days, and it never comes before the 90th day",
+  "needs": [
+    "Paid with your own card, or a written explanation why not",
+    "First OPT: at USCIS within 30 days of the new I-20, and before the 60 days after your completion date are over",
+    "STEM extension: a paid job of at least 20 hours a week with an employer in E-Verify, not your own business or a contractor's job (1099), and a training plan (Form I-983); at USCIS before your OPT card ends, and within 60 days of the new I-20",
+    "You, in the US, when you file"
+  ],
+  "first": "Send it to USCIS at least a day early: its clock isn't on Arizona time.",
+  "ask": [
+    "ASU International Students and Scholars Center (ISSC)"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

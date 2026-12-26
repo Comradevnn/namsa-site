@@ -1,0 +1,42 @@
+{
+  "slug": "uc-san-diego-extension",
+  "title": "More time on your I-20: ask weeks before it ends",
+  "org": "UC San Diego international office (ISEO)",
+  "topic": "papers",
+  "campus": "uc-san-diego",
+  "answer": "yes",
+  "who": "F-1 students whose adviser confirms that they need more time for the degree",
+  "rule": "The new end date must be on your I-20 before the old one passes; after that the office can't extend it. The last day to ask is 10 working days before.",
+  "says": [
+    {
+      "quote": "Students must submit their request at least 10 business days before the program end date on their I-20 to maintain status.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/changes-to-enrollment/extension.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "If you do not have your program end date extended before the current end date of your I-20, ISEO will not be able to process the extension anymore and you will enter your 60 day grace period.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/changes-to-enrollment/extension.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "ISEO has an average processing time of 10 business days.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/changes-to-enrollment/extension.html",
+      "source": "UC San Diego international office (ISEO)"
+    }
+  ],
+  "gives": "A new I-20 with a later end date",
+  "needs": [
+    "Your college's or department's yes: the request goes to them first"
+  ],
+  "first": "Allow a month, because two offices look at it.",
+  "ask": [
+    "Your college or department",
+    "UC San Diego international office (ISEO)"
+  ],
+  "rank": 19,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

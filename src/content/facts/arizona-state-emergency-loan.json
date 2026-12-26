@@ -1,0 +1,45 @@
+{
+  "slug": "arizona-state-emergency-loan",
+  "title": "An emergency loan, and the crisis fund",
+  "org": "Arizona State University",
+  "topic": "money",
+  "campus": "arizona-state",
+  "answer": "ask",
+  "who": "Students in an emergency. Neither page says whether F-1 students may: ask",
+  "rule": "ASU lends students usually US$500 a semester in an emergency, and you pay it back. The Dean of Students may help with food, rent or a doctor's bill when you could otherwise not go on.",
+  "says": [
+    {
+      "quote": "Loans are typically $500 per semester and can be used for things like books when other financial aid is delayed.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/financial-aid/loans/emergency-loans",
+      "source": "ASU Financial Aid"
+    },
+    {
+      "quote": "Your emergency loan will appear as a charge in My ASU that you will need to pay back, along with any other tuition and fees.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/financial-aid/loans/emergency-loans",
+      "source": "ASU Financial Aid"
+    },
+    {
+      "quote": "If you have experienced an emergency that has created an urgent financial concern directly affecting your ability to participate in required academic activities or remain enrolled in your current classes, you may qualify for assistance.",
+      "lang": "en",
+      "url": "https://eoss.asu.edu/dos/student-advocacy-and-assistance",
+      "source": "ASU Dean of Students"
+    },
+    {
+      "quote": "For approved emergency short-term loan applications submitted before 2:30 p.m., you will receive an email from Student Business Services to your ASU email address within three business days.",
+      "lang": "en",
+      "url": "https://tuition.asu.edu/financial-aid/loans/emergency-loans",
+      "source": "ASU Financial Aid"
+    }
+  ],
+  "gives": "For the loan, an email within three working days once it is approved. If you need more than US$500, they look at your case",
+  "ask": [
+    "The Dean of Students",
+    "ASU Financial Aid",
+    "ASU International Students and Scholars Center (ISSC)"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

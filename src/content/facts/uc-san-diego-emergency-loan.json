@@ -1,0 +1,74 @@
+{
+  "slug": "uc-san-diego-emergency-loan",
+  "title": "Two small loans for an emergency",
+  "org": "UC San Diego international office (ISEO)",
+  "topic": "money",
+  "campus": "uc-san-diego",
+  "answer": "ask",
+  "who": "Students with a job at the university (first loan). The second one's page doesn't say whether F-1 students may: ask",
+  "rule": "The international office may lend you up to US$2,000 to US$3,000 if you work for the university. You must pay all of it back in the same quarter.",
+  "says": [
+    {
+      "quote": "Small personal loans of up to $2,000 - $3,000 may be available to students – depending upon funding available.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/emergency-funding.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Full repayment is due the same quarter in which the loan is taken and the student must be currently employed by the university in some capacity.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/emergency-funding.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "Loans for tuition and medical purposes are not available.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/resources/financial-resources/emergency-funding.html",
+      "source": "UC San Diego international office (ISEO)"
+    },
+    {
+      "quote": "UC San Diego students registered and currently enrolled in undergraduate, graduate and professional programs are welcome to apply.",
+      "lang": "en",
+      "url": "https://basicneeds.ucsd.edu/financial-security/basic-needs-emergency-grant.html",
+      "source": "UC San Diego Basic Needs"
+    },
+    {
+      "quote": "Range in amounts from $500–$1,000.",
+      "lang": "en",
+      "url": "https://fas.ucsd.edu/types/loans/short-term-emergency-loans.html",
+      "source": "UC San Diego Financial Aid"
+    },
+    {
+      "quote": "Usually must be repaid within 30 days with a documented source of repayment.",
+      "lang": "en",
+      "url": "https://fas.ucsd.edu/types/loans/short-term-emergency-loans.html",
+      "source": "UC San Diego Financial Aid"
+    },
+    {
+      "quote": "Are subject to a $20 service charge per emergency loan.",
+      "lang": "en",
+      "url": "https://fas.ucsd.edu/types/loans/short-term-emergency-loans.html",
+      "source": "UC San Diego Financial Aid"
+    },
+    {
+      "quote": "Cannot be used to pay registration and tuition fees.",
+      "lang": "en",
+      "url": "https://fas.ucsd.edu/types/loans/short-term-emergency-loans.html",
+      "source": "UC San Diego Financial Aid"
+    }
+  ],
+  "gives": "The aid office's own loan: US$500 to US$1,000 for about 30 days, once a quarter, with a charge of US$20",
+  "needs": [
+    "Not for tuition or, at the international office, a doctor's bill",
+    "For the aid office's loan: at least 6 units, your fees paid, no hold on your account, and proof of how you'll pay it back"
+  ],
+  "first": "Before you borrow, ask the Basic Needs center about its emergency grant. Its page says enrolled students may apply and doesn't mention F-1.",
+  "ask": [
+    "UC San Diego international office (ISEO)",
+    "Financial Aid",
+    "Basic Needs center"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "uc-san-diego-opt",
+  "title": "OPT at UC San Diego: US$250, then US$595 for STEM",
+  "org": "UC San Diego international office (ISEO)",
+  "topic": "work",
+  "campus": "uc-san-diego",
+  "answer": "yes",
+  "who": "Students finishing a degree, and again for the STEM extension",
+  "rule": "The office charges US$250 for OPT and US$595 for the STEM extension, plus 2.75%. The government's own fee comes on top. Your college or department looks first, then the office takes about 10 working days.",
+  "says": [
+    {
+      "quote": "The fee is $250.00",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/initial.html",
+      "source": "UC San Diego international office (ISEO), OPT"
+    },
+    {
+      "quote": "ISEO has an average processing time of 10 business days.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/initial.html",
+      "source": "UC San Diego international office (ISEO), OPT"
+    },
+    {
+      "quote": "No later than 60 days after your program end date/expected completion date.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/initial.html",
+      "source": "UC San Diego international office (ISEO), OPT"
+    },
+    {
+      "quote": "No later than 30 days after the “Date Issued” on your OPT I-20.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/initial.html",
+      "source": "UC San Diego international office (ISEO), OPT"
+    },
+    {
+      "quote": "Your true Program End Date is the last day of your final quarter of predominantly in-person enrollment.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/initial.html",
+      "source": "UC San Diego international office (ISEO), OPT"
+    },
+    {
+      "quote": "You must be enrolled in at least 1 in-person or hybrid course in your final term; you cannot be fully remote in your final term, even if your final term is a Summer term.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/initial.html",
+      "source": "UC San Diego international office (ISEO), OPT"
+    },
+    {
+      "quote": "Your true Program End Date may be different depending on enrollment or employment in your final graduating quarter.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/initial.html",
+      "source": "UC San Diego international office (ISEO), OPT"
+    },
+    {
+      "quote": "The fee is $595.00",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/stem-extension.html",
+      "source": "UC San Diego international office (ISEO), STEM OPT"
+    },
+    {
+      "quote": "The Training Plan (the first four pages of the I-983) must be completed before applying for the STEM OPT.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/stem-extension.html",
+      "source": "UC San Diego international office (ISEO), STEM OPT"
+    },
+    {
+      "quote": "The employer must be registered in the E-Verify Program (https://ww.we-verify.gov/)",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/stem-extension.html",
+      "source": "UC San Diego international office (ISEO), STEM OPT"
+    },
+    {
+      "quote": "USCIS must receive your application no later than the end date that is printed on your OPT EAD card and no earlier than 90 days before that date.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/stem-extension.html",
+      "source": "UC San Diego international office (ISEO), STEM OPT"
+    },
+    {
+      "quote": "No later than 60 days after the “Date Issued” on your STEM OPT I-20.",
+      "lang": "en",
+      "url": "https://iseo.ucsd.edu/student-services/working-in-us/f1-opt/stem-extension.html",
+      "source": "UC San Diego international office (ISEO), STEM OPT"
+    }
+  ],
+  "gives": "The I-20 you need for OPT or the STEM extension. If you work here as a postdoc, your department deals with the fee",
+  "needs": [
+    "In your last term: at least one class in person or hybrid",
+    "First OPT: at USCIS from 90 days before to 60 days after your end date, and within 30 days of the new I-20",
+    "STEM extension: a paid job of at least 20 hours a week with an employer in E-Verify, and the training plan (Form I-983) filled in before you ask; at USCIS in the last 90 days of your OPT card, and within 60 days of the new I-20",
+    "You, in the US, when you file"
+  ],
+  "first": "Find your real end date. For undergraduates it is the last day of the last quarter in person, whatever the I-20 says; for graduate students it can be later: ask.",
+  "ask": [
+    "UC San Diego international office (ISEO)"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

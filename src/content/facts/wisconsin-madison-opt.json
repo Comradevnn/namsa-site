@@ -1,0 +1,99 @@
+{
+  "slug": "wisconsin-madison-opt",
+  "title": "OPT at Wisconsin: allow 15 working days",
+  "org": "Wisconsin International Student Services",
+  "topic": "work",
+  "campus": "wisconsin-madison",
+  "answer": "yes",
+  "who": "Students finishing a degree, and again for the STEM extension",
+  "rule": "You can ask the office for the OPT I-20 from 115 days before you finish. It takes up to 15 working days, with no rush service. Send USCIS nothing before you have that I-20.",
+  "says": [
+    {
+      "quote": "For post-completion OPT, the earliest date to submit this form is 115 days before your date of completion.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "ISS has a mandatory workshop for students to complete prior to applying for OPT.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "USCIS must receive your OPT application no later than 30 days from the date your new I-20 was issued by ISS.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "The earliest date USCIS can receive your OPT application is 90 days before your date of program completion.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "The latest date USCIS can receive your OPT application is 60 days after your date of program completion.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Applying without the OPT I-20 will result in your OPT being denied by USCIS.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "You can apply for the STEM I-20 up to 115 days before your EAD expires.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/f1-employment/f-1-opt-stem-extension/",
+      "source": "Wisconsin International Student Services, STEM OPT"
+    },
+    {
+      "quote": "If you make changes in your SEVP Portal, you still need to report the changes directly to ISS.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/opt/",
+      "source": "Wisconsin International Student Services"
+    },
+    {
+      "quote": "Completed & signed Form I-983",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/f1-employment/f-1-opt-stem-extension/",
+      "source": "Wisconsin International Student Services, STEM OPT"
+    },
+    {
+      "quote": "Employer must be enrolled in E-Verify",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/f1-employment/f-1-opt-stem-extension/",
+      "source": "Wisconsin International Student Services, STEM OPT"
+    },
+    {
+      "quote": "USCIS must receive your I-20 for OPT STEM Extension within 60 days of it being issued by ISS.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/f1-employment/f-1-opt-stem-extension/",
+      "source": "Wisconsin International Student Services, STEM OPT"
+    },
+    {
+      "quote": "Note: UW–Madison cannot employ F-1 OPT STEM Extension participants, because UW–Madison does not meet the E-Verify employer requirement EXCEPT for SMPH.",
+      "lang": "en",
+      "url": "https://iss.wisc.edu/employment/f1-employment/f-1-opt-stem-extension/",
+      "source": "Wisconsin International Student Services, STEM OPT"
+    }
+  ],
+  "gives": "The I-20 you need for OPT or the STEM extension. A job at UW–Madison itself doesn't work for the STEM extension, except at the medical school (SMPH)",
+  "needs": [
+    "The office's own OPT workshop: about 50 minutes of videos and a quiz",
+    "First OPT: at USCIS from 90 days before to 60 days after you finish, and within 30 days of the new I-20",
+    "STEM extension: a paid job with an employer in E-Verify, over 20 hours a week by the office's page (other schools say at least 20: ask), and the signed training plan (Form I-983); at USCIS in the last 90 days of your OPT card, and within 60 days of the new I-20",
+    "You, in the US, when you file",
+    "On OPT: every new job or address reported to the office within 10 days. The government's SEVP Portal alone isn't enough"
+  ],
+  "first": "Watch the workshop before the 115 days begin.",
+  "ask": [
+    "Wisconsin International Student Services"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

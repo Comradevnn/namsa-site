@@ -1,0 +1,78 @@
+{
+  "slug": "penn-state-cpt",
+  "title": "CPT at Penn State: a new form every semester",
+  "org": "Penn State International Student and Scholar Advising (ISSA)",
+  "topic": "work",
+  "campus": "penn-state",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "F-1 students after one full-time academic year. Some graduate programs let you start earlier",
+  "rule": "If your degree doesn't require the internship, you need an internship class in your department in the same semester. Every semester needs its own CPT form in iStart.",
+  "says": [
+    {
+      "quote": "As a result of the November 17 preliminary injunction issued by a federal judge issued, eligible students may once again receive CPT authorization for optional off-campus experiential learning opportunities that are considered integral to, and enhance classroom learning.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-curricular-practical-training-cpt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "You need to be enrolled in an internship class through your department for the semester or term when you are working at the internship.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-curricular-practical-training-cpt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "CPT is only authorized for one semester at a time, and a new CPT form must be completed in iStart for each semester.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-curricular-practical-training-cpt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "CPT requires a signed cooperative agreement or a letter from your employer.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-curricular-practical-training-cpt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "If you are using CPT to collect data for a paper or thesis, the employment must finish at least one month before your oral defense or paper submission to give enough time to incorporate your research into your academic work.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-curricular-practical-training-cpt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "If you have not finished all your coursework yet, you cannot request a Reduced Course Load just to participate in CPT.",
+      "lang": "en",
+      "url": "https://global.psu.edu/page/f-1-curricular-practical-training-cpt",
+      "source": "Penn State International Student and Scholar Advising (ISSA)"
+    },
+    {
+      "quote": "Please be aware that CPT rules are subject to change again at any time.",
+      "lang": "en",
+      "url": "https://career.engr.psu.edu/students/international/cpt.aspx",
+      "source": "Penn State Engineering"
+    },
+    {
+      "quote": "Approval usually takes 12–15 business days after the academic recommendation is received, though delays can happen during busy periods.",
+      "lang": "en",
+      "url": "https://career.engr.psu.edu/students/international/cpt.aspx",
+      "source": "Penn State Engineering"
+    }
+  ],
+  "gives": "Permission for one semester. Internships that your degree doesn't require, but that are a key part of it, are allowed again since the court order of November 17, 2026, and the College of Engineering warns that this can change at any time",
+  "needs": [
+    "A signed agreement or a letter from the employer",
+    "Full-time study every fall and spring: CPT is no reason to take fewer classes",
+    "The work has to end before you finish your classes, and before the end date on your I-20",
+    "Graduate students with only the thesis left: only for data that you can't get at Penn State, and over a month before you defend or hand it in"
+  ],
+  "first": "Allow three weeks: the College of Engineering counts 12 to 15 working days once your adviser has agreed.",
+  "ask": [
+    "Your department",
+    "Penn State International Student and Scholar Advising (ISSA)"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -40,7 +40,7 @@ test("campus/ gives each university its own section, reached from its name", asy
   await page.goto(BASE + "campus/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("On your campus");
   const ids = await page.locator(".reading h2[id]").evaluateAll((all) => all.map((h) => h.id));
-  expect(ids).toEqual(["harvard", "iowa-state", "ohio-state", "purdue", "uc-berkeley", "ucla"]);
+  expect(ids).toEqual(["arizona-state", "harvard", "iowa-state", "ohio-state", "penn-state", "purdue", "uc-berkeley", "uc-san-diego", "ucla", "wisconsin-madison"]);
   for (const id of ids) await expect(page.locator(`#${id} ~ .facts`).first().locator(`[id^="f-${id}-"]`).first()).toBeVisible();
   await page.getByRole("navigation", { name: "On this page" }).getByRole("link", { name: "Purdue" }).click();
   await expect(page.locator("#purdue")).toBeInViewport();

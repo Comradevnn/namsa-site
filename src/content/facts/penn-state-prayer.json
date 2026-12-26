@@ -1,0 +1,41 @@
+{
+  "slug": "penn-state-prayer",
+  "title": "Quiet rooms, and halal food at University Park",
+  "org": "Penn State Spiritual and Ethical Development",
+  "topic": "campus",
+  "campus": "penn-state",
+  "answer": "yes",
+  "who": "Everyone at University Park",
+  "rule": "The Pasquerilla Spiritual Center is open every day from 8 am to 10:30 pm while classes are on. Room 325H in the Boucke Building is a meditation room.",
+  "says": [
+    {
+      "quote": "Open daily from 8:00 a.m. to 10:30 p.m. when classes are in session.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/community-belonging/spiritual-faith",
+      "source": "Penn State Spiritual and Ethical Development"
+    },
+    {
+      "quote": "The Center for Spiritual and Ethical Development provides a safe environment for reflection, worship, meditation, and celebration.",
+      "lang": "en",
+      "url": "https://studentaffairs.psu.edu/community-belonging/spiritual-faith",
+      "source": "Penn State Spiritual and Ethical Development"
+    },
+    {
+      "quote": "The meditation room can be found in Boucke 325H.",
+      "lang": "en",
+      "url": "https://www.psu.edu/news/student-affairs/story/new-meditation-room-opens-boucke-building",
+      "source": "Penn State News, January 2023"
+    },
+    {
+      "quote": "Brandywine is now the fourth Penn State campus to offer halal-based dishes, joining Harrisburg, Behrend and University Park.",
+      "lang": "en",
+      "url": "https://www.psu.edu/news/brandywine/story/brandywines-blue-apple-cafe-serves-new-flavors-more-inclusive-menu",
+      "source": "Penn State News, October 2026"
+    }
+  ],
+  "gives": "Four campuses have halal dishes: University Park, Harrisburg, Behrend and Brandywine. No page we could read says at which counter",
+  "first": "Ask the center where Muslim students pray: no page names a room.",
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

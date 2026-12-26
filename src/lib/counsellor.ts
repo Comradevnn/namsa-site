@@ -87,10 +87,12 @@ export function buildList<F extends Sortable>(facts: F[], answers: Answers, toda
   for (const f of wanted) {
     if (f.slug === rule) continue;
     const why = mismatch(f, answers);
+    // An award for people nobody sponsors is no sponsor's rule: a sponsored student reads why it isn't for them.
+    const sponsorsRule = f.for.sponsor !== undefined && !f.for.sponsor.includes("self");
     // Another sponsor's rules and another state's office are no news to anyone.
-    if (why === "sponsor" || why === "state") continue;
+    if ((why === "sponsor" && sponsorsRule) || why === "state") continue;
     // Without an answer about the sponsor, its rules only show to those who asked for them.
-    if (f.for.sponsor && !sponsor && after !== "sponsor") continue;
+    if (sponsorsRule && !sponsor && after !== "sponsor") continue;
     if (why || f.answer === "no") {
       if (after !== "closing") notForYou.push(f);
     } else if (f.campus) atCampus.push(f);
