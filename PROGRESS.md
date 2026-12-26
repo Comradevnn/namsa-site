@@ -102,7 +102,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 
 ### M12: Every campus with a Malaysian group (from 2026-12-26)
 - [x] M12.0 (54847d9) A page for each campus, `/resources/campus/<id>/`, and a way in that names them all with their state and finds one by a few letters. The page they shared had 480 KB; the way in has 16, a campus 40 to 80. Its old addresses still arrive. A campus is one line in `src/lib/campuses.ts`; its page, the way in, the counsellor's question, the search and the tests follow from it and its facts
-- [x] M12.1 (this commit) Cornell, Illinois, Michigan and Washington: 37 facts, each read by a second and a third reader, and an award for new students at Michigan on the transfer page. Ohio State's and Harvard's cards now begin with the rule in plain words
+- [x] M12.1 (4acb060) Cornell, Illinois, Michigan and Washington: 37 facts, each read by a second and a third reader, and an award for new students at Michigan on the transfer page. Ohio State's and Harvard's cards now begin with the rule in plain words
+- [x] M12.2 (this commit) Lighter cards: the counsellor's page is 633 KB instead of 980, with the same cards on it, and a campus's page a third smaller
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
@@ -260,6 +261,7 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-26: **Michigan's page says plainly what is missing.** Its International Center, housing and admissions pages don't let our reader in, so its rules on CPT, OPT, insurance, halal food and winter rooms aren't there. Two of its departments describe CPT, one of them as it was before the court's order, so neither is used.
 - 2026-12-26: **No OPT after a year of full-time CPT** stands in the sentence at the top of every campus page, with the other rules that hold everywhere, and not on the cards.
 - 2026-12-26: **A campus nobody has read again says so by itself:** its page after 60 days ("Due for a re-check since"), counted from the oldest of its facts, and each card after 120 ("check the page first"). Both are worked out when the site is built, and the daily policy check's commit builds it every day.
+- 2026-12-26: **The arrow beside a link is drawn once per page** (in `BaseLayout`), and `Icon` points to it; it was a third of the counsellor's page. The styles of a card are global, each rule under `.fact`, so its elements carry no style marks: another eighth. Pictures of six pages before and after, at two widths with every quote open, have the same size to the pixel; only the edges of the arrows changed, too faintly to see. A new campus now adds about 30 KB to the counsellor's page instead of 50.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

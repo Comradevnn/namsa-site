@@ -101,6 +101,9 @@ test("the home page's eight answers open the list with that answer given", async
   // Folded away on a phone, but still set to "Skip".
   await expect(page.locator("input[name='stage'][value='']")).toBeChecked();
   await expectList(page, { after: "summer" });
+  // The arrow beside a link is drawn once, in the layout: a card taken out of the template has to find it.
+  const arrow = page.locator("#your-list .fact h3 a use").first();
+  expect(await arrow.evaluate((use) => (use as SVGUseElement).getBBox().width)).toBeGreaterThan(10);
 });
 
 test("works by keyboard alone", async ({ page }) => {

@@ -46,6 +46,12 @@ const csp =
     <meta name="twitter:card" content="summary" />
   </head>
   <body>
+    {/* Drawn once for every Icon "external" on the page. It takes no room, and it isn't `hidden`, or nothing could point to it. */}
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <symbol id="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />
+      </symbol>
+    </svg>
     <a class="skip-link" href="#main">
       Skip to main content
     </a>

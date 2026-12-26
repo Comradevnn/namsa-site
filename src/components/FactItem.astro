@@ -88,8 +88,10 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
   </div>
 </li>
 
-<style>
-  .fact {
+<style is:global>
+  /* Global, and every rule under .fact: the counsellor's page holds each card there is, and a mark on every element of
+     them made a seventh of it. The class stands twice so that a page's own text styles don't win. */
+  .fact.fact {
     margin: 0;
     padding: var(--s-3) 0;
     border-top: 1px solid var(--rule-strong);
@@ -97,85 +99,85 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
     line-height: 1.45;
     scroll-margin-top: var(--s-4);
   }
-  .dated {
+  .fact.dated {
     display: grid;
     grid-template-columns: 7rem minmax(0, 1fr);
     column-gap: var(--s-5);
   }
-  .fact:target {
+  .fact.fact:target {
     background: var(--pen-tint);
   }
-  .fact p {
+  .fact.fact p {
     margin: 0;
   }
-  .when {
+  .fact.fact .when {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
     padding-top: 3px;
     text-align: right;
   }
-  .date {
+  .fact.fact .date {
     font-weight: 650;
     color: var(--pen);
   }
-  .rel {
+  .fact.fact .rel {
     font-size: var(--fs-label);
     font-weight: 650;
     color: var(--ink-2);
   }
-  .label {
+  .fact.fact .label {
     margin-top: 2px;
     font-size: var(--fs-sm);
     line-height: 1.3;
   }
-  .no-date {
+  .fact.fact .no-date {
     font-size: var(--fs-sm);
     font-weight: 650;
     color: var(--ink-2);
   }
-  .what {
+  .fact.fact .what {
     min-width: 0;
   }
   /* 60 of this face's wide zeros are about 80 characters, the most a line should hold (DESIGN.md). */
-  .what p {
+  .fact.fact .what p {
     max-width: 60ch;
   }
-  .head {
+  .fact.fact .head {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: var(--s-1) var(--s-3);
     margin-bottom: 2px;
   }
-  .fact h3 {
+  .fact.fact h3 {
     margin: 0;
     font-size: 1.25rem;
     letter-spacing: 0;
     line-height: 1.3;
   }
   /* In the line of text, so on a wrapped link the icon follows the last word. */
-  .fact a :global(svg) {
+  .fact.fact a svg {
     display: inline;
     margin-left: 5px;
     vertical-align: -0.1em;
   }
-  .who {
+  .fact.fact .who {
     color: var(--ink-2);
   }
-  .rule {
+  .fact.fact .rule {
     margin-bottom: var(--s-1) !important;
     font-size: 1.0625rem;
   }
-  .k,
-  .first {
+  .fact.fact .k,
+  .fact.fact .first {
     font-weight: 650;
   }
-  .later {
+  .fact.fact .later {
     font-weight: 650;
     color: var(--pen);
   }
-  .mark {
+  .fact.fact .mark {
     display: inline-flex;
     flex: none;
     align-items: center;
@@ -187,38 +189,38 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
     font-weight: 650;
     line-height: 1.3;
   }
-  .ask {
+  .fact.fact .ask {
     color: var(--depends-fg);
     background: var(--depends-bg);
   }
-  .no {
+  .fact.fact .no {
     color: var(--restricted-fg);
     background: var(--restricted-bg);
   }
-  .origin {
+  .fact.fact .origin {
     margin-top: 2px;
     font-size: var(--fs-sm);
     color: var(--ink-2);
   }
   /* The source floats beside the summary, so opening the quotes moves nothing. */
-  .source {
+  .fact.fact .source {
     float: left;
     margin-right: var(--s-4) !important;
     line-height: 32px;
   }
-  .stale {
+  .fact.fact .stale {
     padding: 2px 6px;
     border-radius: 4px;
     background: var(--depends-bg);
     color: var(--depends-fg);
     font-weight: 650;
   }
-  .stale :global(svg) {
+  .fact.fact .stale svg {
     display: inline;
     margin-right: 4px;
     vertical-align: -0.2em;
   }
-  summary {
+  .fact.fact summary {
     display: inline-block;
     line-height: 32px;
     color: var(--pen);
@@ -228,7 +230,7 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
     text-decoration-thickness: 1px;
     text-underline-offset: 0.2em;
   }
-  .quotes {
+  .fact.fact .quotes {
     clear: both;
     display: grid;
     gap: var(--s-3);
@@ -238,28 +240,28 @@ const note = when.kind === "date" || (when.kind === "rolling" && fact.dates.leng
     font-size: 1rem;
     color: var(--ink);
   }
-  .quotes li {
+  .fact.fact .quotes li {
     margin: 0;
     padding: 0;
     overflow-wrap: break-word;
   }
-  .quotes a {
+  .fact.fact .quotes a {
     font-size: var(--fs-sm);
   }
-  .english,
-  .ours {
+  .fact.fact .english,
+  .fact.fact .ours {
     color: var(--ink-2);
   }
   @media (max-width: 599px) {
     /* Lines wrap here, so a little air shows where each one starts. */
-    .what > p + p {
+    .fact.fact .what > p + p {
       margin-top: var(--s-1);
     }
-    .dated {
+    .fact.dated {
       grid-template-columns: minmax(0, 1fr);
       row-gap: 2px;
     }
-    .when {
+    .fact.fact .when {
       flex-flow: row wrap;
       align-items: baseline;
       gap: 0 var(--s-3);

@@ -102,7 +102,7 @@ describe("ProgramFacts", () => {
     const html = await facts(p);
     expect(html).toContain(`href="${p.officialUrl}"`);
     expect(html).toContain("Official page");
-    expect(html).toContain("M14 4h6v6");
+    expect(html).toContain("#icon-external");
   });
 
   it("shows cost, stipend, location and format when present", async () => {
