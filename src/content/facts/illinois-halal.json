@@ -1,0 +1,43 @@
+{
+  "slug": "illinois-halal",
+  "title": "Halal in every dining hall, and rooms to pray",
+  "org": "Illinois University Housing",
+  "topic": "campus",
+  "campus": "illinois",
+  "answer": "yes",
+  "who": "Everybody who eats in the halls; the rooms are open to all",
+  "rule": "Every dining hall has certified halal meat or fish, marked on the cards and in the Illinois App. To pray there are rooms in the Illini Union (254), the Main Library (438) and Grainger (229).",
+  "says": [
+    {
+      "quote": "Certified halal protein options are available to our residents at each of our dining hall locations.",
+      "lang": "en",
+      "url": "https://housing.illinois.edu/dine/nutrition/dietary-considerations",
+      "source": "Illinois University Housing"
+    },
+    {
+      "quote": "There are several designated public reflection rooms for prayer, meditation, or contemplation.",
+      "lang": "en",
+      "url": "https://access.illinois.edu/education-outreach/religious-inclusion/prayer-reflection-spaces/",
+      "source": "Illinois, list of February 2026"
+    },
+    {
+      "quote": "A foot washing station is located inside the reflection room.",
+      "lang": "en",
+      "url": "https://access.illinois.edu/education-outreach/religious-inclusion/prayer-reflection-spaces/",
+      "source": "Illinois, list of February 2026"
+    },
+    {
+      "quote": "These rooms are first come, first served, and individuals are asked to limit their usage to 15 minutes.",
+      "lang": "en",
+      "url": "https://access.illinois.edu/education-outreach/religious-inclusion/prayer-reflection-spaces/",
+      "source": "Illinois, list of February 2026"
+    }
+  ],
+  "gives": "The room in the Main Library has a place to wash your feet",
+  "needs": [
+    "About 15 minutes each, while the building is open"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

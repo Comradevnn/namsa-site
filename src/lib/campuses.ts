@@ -14,14 +14,18 @@ interface CampusLine {
 /** By name. The key stands in the address and in front of the campus's facts: `ohio-state` has `ohio-state-grant.json`. */
 export const CAMPUSES = {
   "arizona-state": { name: "Arizona State", state: "AZ", place: "Tempe", also: ["ASU"] },
+  cornell: { name: "Cornell", state: "NY", place: "Ithaca" },
   harvard: { name: "Harvard", state: "MA" },
+  illinois: { name: "Illinois", state: "IL", place: "Urbana-Champaign", also: ["UIUC", "U of I"] },
   "iowa-state": { name: "Iowa State", state: "IA", place: "Ames", also: ["ISU"] },
+  michigan: { name: "Michigan", state: "MI", place: "Ann Arbor", also: ["UMich", "U-M"] },
   "ohio-state": { name: "Ohio State", state: "OH", place: "Columbus", also: ["OSU"] },
   "penn-state": { name: "Penn State", state: "PA", also: ["PSU", "Pennsylvania State"] },
   purdue: { name: "Purdue", state: "IN", place: "West Lafayette" },
   "uc-berkeley": { name: "UC Berkeley", state: "CA", also: ["Cal", "UCB"] },
   "uc-san-diego": { name: "UC San Diego", state: "CA", also: ["UCSD"] },
   ucla: { name: "UCLA", state: "CA", also: ["UC Los Angeles"] },
+  washington: { name: "Washington", state: "WA", place: "Seattle", also: ["UW", "UDub"] },
   "wisconsin-madison": { name: "Wisconsin-Madison", state: "WI", also: ["UW-Madison", "UW"] },
 } as const satisfies Record<string, CampusLine>;
 

@@ -9,6 +9,7 @@
   ],
   "answer": "ask",
   "who": "Graduate students who come back to Harvard for a term afterwards. The page names no citizenship rule, so ask",
+  "rule": "The Asia Center gives summer money for research that compares Asian countries. A topic on Malaysia alone can be considered too.",
   "for": {
     "stage": [
       "graduate"
@@ -28,7 +29,7 @@
       "source": "Harvard University Asia Center"
     }
   ],
-  "gives": "Money for research that compares Asian countries; Malaysia alone can be considered. The amount isn't stated",
+  "gives": "The amount isn't stated",
   "needs": [
     "One letter of recommendation",
     "A statement with a research plan, transcript and CV"

@@ -1,0 +1,53 @@
+{
+  "slug": "washington-a-level",
+  "title": "15 credits for an A Level, 7.5 for an AS",
+  "org": "UW Admissions",
+  "topic": "campus",
+  "campus": "washington",
+  "answer": "yes",
+  "who": "Students with A or AS Levels. STPM, UEC and Malaysian colleges aren't named",
+  "rule": "A pass at A Level earns 15 quarter credits and at AS Level 7.5, but only with the exam board's certificate. The statement of results isn't enough.",
+  "says": [
+    {
+      "quote": "In general, 15 quarter credits will be granted for A Level exams with a passing grade and 7.5 quarter credits for AS level exams with a passing grade.",
+      "lang": "en",
+      "url": "https://admit.washington.edu/apply/transfer/exams-for-credit/a-as-level/",
+      "source": "UW Admissions"
+    },
+    {
+      "quote": "The UW awards credit only when an official A Level or AS Level exam certificate is submitted to the Office of Admissions.",
+      "lang": "en",
+      "url": "https://admit.washington.edu/apply/transfer/exams-for-credit/a-as-level/",
+      "source": "UW Admissions"
+    },
+    {
+      "quote": "Preliminary results, Statement of Results, or unofficial photocopies cannot be used to grant credit.",
+      "lang": "en",
+      "url": "https://admit.washington.edu/apply/transfer/exams-for-credit/a-as-level/",
+      "source": "UW Admissions"
+    },
+    {
+      "quote": "For students entering the UW autumn 2025 or later, credits awarded for A level and AS level exams are included in the overall transfer credit limitation which allows a maximum of 90 lower-division transfer credits to be applied toward a UW degree.",
+      "lang": "en",
+      "url": "https://admit.washington.edu/apply/transfer/exams-for-credit/a-as-level/",
+      "source": "UW Admissions"
+    },
+    {
+      "quote": "No world language credit is awarded when it is the student’s first language.",
+      "lang": "en",
+      "url": "https://admit.washington.edu/apply/transfer/exams-for-credit/a-as-level/",
+      "source": "UW Admissions"
+    }
+  ],
+  "needs": [
+    "At most 90 credits from exams and lower-level college classes together",
+    "Nothing for a language that is your mother tongue, and nothing twice for one subject"
+  ],
+  "first": "Bring the certificate itself from Malaysia.",
+  "ask": [
+    "UW Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

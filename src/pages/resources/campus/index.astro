@@ -65,7 +65,7 @@ const after = await Promise.all(sections.map(async (s) => ({ ...s, html: await r
   .lead,
   .text,
   .find {
-    max-width: 66ch;
+    max-width: 58ch; /* about 78 characters of this face */
   }
   .lead :global(p),
   .text :global(p) {

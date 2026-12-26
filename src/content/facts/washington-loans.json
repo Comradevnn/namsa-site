@@ -1,0 +1,78 @@
+{
+  "slug": "washington-loans",
+  "title": "Two loans, one only for international students",
+  "org": "UW International Student Services (ISS)",
+  "topic": "money",
+  "campus": "washington",
+  "answer": "ask",
+  "who": "International students. The short-term loan's page doesn't name them, so ask",
+  "rule": "The Jeff Shih loan lends international students up to US$15,000 in all, at 4% interest, to pay back within ten years. A short-term loan of up to US$2,500, or US$3,200 for graduates, costs US$30 and is due by the next quarter.",
+  "says": [
+    {
+      "quote": "UW international graduate and undergraduate students are eligible to apply for the Jeff Shih Student Loan.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/jeff-shih-loan-25-26/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "The total amount a student may borrow in this program throughout the course of his or her graduate/undergraduate career is $15,000.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/jeff-shih-loan-25-26/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "The terms of the loan include a 4% interest rate.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/jeff-shih-loan-25-26/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "The total amount of the loan must be repaid within ten years.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/jeff-shih-loan-25-26/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "The Jeff Shih Student Loan application is closed for the 2025-2026 academic year.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/jeff-shih-loan-25-26/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "Have a means of repayment by the next quarter",
+      "lang": "en",
+      "url": "https://www.washington.edu/financialaid/loans/",
+      "source": "UW Student Financial Aid"
+    },
+    {
+      "quote": "Repayment is due by the next quarter, or whenever additional funds such as financial aid arrive on account, whichever comes first.",
+      "lang": "en",
+      "url": "https://www.washington.edu/financialaid/loans/",
+      "source": "UW Student Financial Aid"
+    },
+    {
+      "quote": "Late penalties and collection costs will be assessed if not paid by the due date.",
+      "lang": "en",
+      "url": "https://www.washington.edu/financialaid/loans/",
+      "source": "UW Student Financial Aid"
+    },
+    {
+      "quote": "There is no interest, but a service charge of $30 will be added to the repayment amount for each loan.",
+      "lang": "en",
+      "url": "https://www.washington.edu/financialaid/loans/",
+      "source": "UW Student Financial Aid"
+    }
+  ],
+  "needs": [
+    "Jeff Shih: 6 credits in that quarter, 5 for graduates, and good progress",
+    "Short-term: registered now, no other such loan open, and a way to pay it back by the next quarter, or sooner if other money such as aid reaches your account. Late payment brings penalties and collection costs"
+  ],
+  "nextRound": "The Jeff Shih page still shows last year's round, which is closed. Ask when the next one opens.",
+  "first": "Ask the Office of Student Financial Aid about both.",
+  "ask": [
+    "UW Student Financial Aid"
+  ],
+  "rank": 6,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

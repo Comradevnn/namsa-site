@@ -18,6 +18,8 @@ sources:
   - { label: "UC San Diego: CPT", url: "https://iseo.ucsd.edu/student-services/working-in-us/f1-cpt.html" }
   - { label: "Wisconsin-Madison: CPT update of Dec 1, 2026", url: "https://iss.wisc.edu/december-1-2026-curricular-practical-training-cpt-updates/" }
   - { label: "UC Berkeley: CPT", url: "https://internationaloffice.berkeley.edu/node/27" }
+  - { label: "Cornell: CPT applications open again", url: "https://international.globallearning.cornell.edu/alerts/update-cpt-applications-now-open" }
+  - { label: "Washington: CPT after the court's decision", url: "https://iss.washington.edu/update-to-cpt-lawsuit-uw-policies/" }
   - { label: "UCLA: OPT workshop (30 days from the I-20)", url: "https://internationalcenter.ucla.edu/OPT__Workshop" }
   - { label: "UCLA: CPT workshop", url: "https://internationalcenter.ucla.edu/cptworkshop" }
   - { label: "Federal Register: proposed OPT fees (Oct 8, 2026)", url: "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees" }
@@ -47,7 +49,7 @@ Campus jobs (library, dining, research assistant paid by your school) don't need
 - A year or more of full-time CPT makes you ineligible for OPT.
 
 > [!CAUTION]
-> **CPT policy has been in flux.** In August 2026 the government told schools to approve CPT only where the degree requires the training. As of Dec 26, 2026, eight universities (Arizona State, Iowa State, Ohio State, Penn State, UC Berkeley, UC San Diego, UCLA and Wisconsin-Madison) say on their pages that a federal court has paused this guidance and that they handle CPT requests again. The case isn't over: at Wisconsin-Madison a CPT given now can be shortened or taken back if the rules change. We haven't read the order itself, and your school may handle it differently. Ask your DSO what your school is doing now before you accept an offer that depends on CPT. The [tracker](/resources/immigration/) lists each policy change once it's confirmed at an official source.
+> **CPT policy has been in flux.** In August 2026 the government told schools to approve CPT only where the degree requires the training. As of Dec 26, 2026, ten universities (Arizona State, Cornell, Iowa State, Ohio State, Penn State, UC Berkeley, UC San Diego, UCLA, Washington and Wisconsin-Madison) say on their pages that a federal court has paused this guidance and that they handle CPT requests again. The case isn't over: at Wisconsin-Madison a CPT given now can be shortened or taken back if the rules change. We haven't read the order itself, and your school may handle it differently. Ask your DSO what your school is doing now before you accept an offer that depends on CPT. The [tracker](/resources/immigration/) lists each policy change once it's confirmed at an official source.
 
 ## OPT
 - Your DSO recommends you in SEVIS, then you file Form I-765 with USCIS within the window they give you. Post-completion OPT can be filed up to 90 days before your program end date and up to 60 days after. It also has to reach USCIS within 30 days of the date on your new OPT I-20, or it is denied.

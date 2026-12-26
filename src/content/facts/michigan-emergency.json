@@ -1,0 +1,39 @@
+{
+  "slug": "michigan-emergency",
+  "title": "Emergency money: not LSA's own fund",
+  "org": "U-M LSA Scholarships",
+  "topic": "money",
+  "campus": "michigan",
+  "answer": "ask",
+  "who": "International students at Michigan in trouble with money",
+  "rule": "The LSA college's emergency fund is only for US citizens and green card holders. Its page names another one, the International Center Emergency Fund, for international students.",
+  "says": [
+    {
+      "quote": "Be a U.S. Citizen or Permanent Resident (i.e., possess a green card).",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/current-students/emergency-scholarship.html",
+      "source": "U-M LSA Scholarships"
+    },
+    {
+      "quote": "International Center Emergency Fund (For International Students)",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/current-students/emergency-scholarship.html",
+      "source": "U-M LSA Scholarships"
+    },
+    {
+      "quote": "Dean of Students Emergency Funding",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/current-students/emergency-scholarship.html",
+      "source": "U-M LSA Scholarships"
+    }
+  ],
+  "gives": "We couldn't open that fund's page, so we don't know what it pays or asks for. The Dean of Students has emergency money too, the same list says",
+  "first": "Ask the International Center for its emergency fund, and the Dean of Students whether you may use theirs.",
+  "ask": [
+    "The International Center",
+    "The Dean of Students"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

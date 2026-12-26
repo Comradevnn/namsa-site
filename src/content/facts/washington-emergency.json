@@ -1,0 +1,61 @@
+{
+  "slug": "washington-emergency",
+  "title": "Up to US$1,500, only for international students",
+  "org": "UW CIRCLE",
+  "topic": "money",
+  "campus": "washington",
+  "answer": "yes",
+  "who": "International students enrolled for a degree at UW Seattle",
+  "rule": "CIRCLE gives a grant once for a bill you already owe: up to US$1,500 for tuition or a doctor, US$750 for rent, US$500 for other study costs. You needn't prove hardship. Ask at the very start of the quarter.",
+  "says": [
+    {
+      "quote": "Any currently enrolled, degree-seeking international student at UW Seattle is eligible to petition for this aid.",
+      "lang": "en",
+      "url": "https://www.washington.edu/circle/resources/circle-emergency-aid/",
+      "source": "UW CIRCLE"
+    },
+    {
+      "quote": "Students will be eligible for a maximum award of $1500 to help cover tuition or medical expenses based on funding available.",
+      "lang": "en",
+      "url": "https://www.washington.edu/circle/resources/circle-emergency-aid/",
+      "source": "UW CIRCLE"
+    },
+    {
+      "quote": "Housing would be eligible for a maximum award of $750.",
+      "lang": "en",
+      "url": "https://www.washington.edu/circle/resources/circle-emergency-aid/",
+      "source": "UW CIRCLE"
+    },
+    {
+      "quote": "When a student is seeking aid, the expense must be currently owed as the program is not able to provide help for future expenses (e.g. next quarter’s tuition).",
+      "lang": "en",
+      "url": "https://www.washington.edu/circle/resources/circle-emergency-aid/",
+      "source": "UW CIRCLE"
+    },
+    {
+      "quote": "Students do not need to provide proof of financial hardship, but they do need to be eligible and specify the amount they need.",
+      "lang": "en",
+      "url": "https://www.washington.edu/circle/resources/circle-emergency-aid/",
+      "source": "UW CIRCLE"
+    },
+    {
+      "quote": "Expenditure must occur before the administrative graduation of the student from the university.",
+      "lang": "en",
+      "url": "https://www.washington.edu/circle/resources/circle-emergency-aid/",
+      "source": "UW CIRCLE"
+    }
+  ],
+  "gives": "There is only about US$4,500 for everybody in a quarter, US$1,500 in the summer. Last summer's was all given out",
+  "needs": [
+    "Something sudden that you couldn't help",
+    "A bill due now, not next quarter's tuition",
+    "Less, if you get money from somewhere else"
+  ],
+  "first": "Write to CIRCLE with the amount and the bill. The address is on its page.",
+  "ask": [
+    "UW CIRCLE"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "cornell-halal",
+  "title": "A halal station every day, and a center for Muslim life",
+  "org": "Cornell Dining",
+  "topic": "campus",
+  "campus": "cornell",
+  "answer": "yes",
+  "who": "Everybody who eats on campus; the rooms are open to all",
+  "rule": "Morrison Dining has a halal station at lunch and dinner, every day but some holidays. Keeton House cooks halal if you ask, at dinner, and on weekends at lunch too. The Diwan Center in Anabel Taylor Hall has prayer rooms on the third floor.",
+  "says": [
+    {
+      "quote": "There is a dedicated Halal station at Morrison Dining in Toni Morrison Hall on north campus, open for lunch and dinner daily. (Holidays might affect the station's operations.)",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/residential-life/dining/eateries-menus/nutrition-special-diets/halal-resources",
+      "source": "Cornell Dining"
+    },
+    {
+      "quote": "Halal meals are available upon request at Keeton House Dining Room, at dinner seven days a week and at lunch and brunch on Saturday and Sunday.",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/residential-life/dining/eateries-menus/nutrition-special-diets/halal-resources",
+      "source": "Cornell Dining"
+    },
+    {
+      "quote": "Diwan Center for Muslim Life: prayer rooms, community room, ATH third floor",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/belonging-support-services/centers-student-equity-empowerment-and-belonging/office-spirituality-and-meaning-making/support-resources/restorative-spaces",
+      "source": "Cornell, places to be quiet"
+    },
+    {
+      "quote": "Interfaith prayer and meditation rooms in ATH 112C, Mann Library 282, and Olin Library B14",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/belonging-support-services/centers-student-equity-empowerment-and-belonging/office-spirituality-and-meaning-making/support-resources/restorative-spaces",
+      "source": "Cornell, places to be quiet"
+    },
+    {
+      "quote": "During Ramadan each year, we offer extended hours in select dining rooms, take-out containers, and pre-fast meal boxes available for pickup the night before.",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/residential-life/dining/eateries-menus/nutrition-special-diets/halal-resources",
+      "source": "Cornell Dining"
+    }
+  ],
+  "gives": "In Ramadan some dining rooms open longer, and you can fetch a box for sahur the evening before. More rooms to pray: Anabel Taylor 112C, Mann Library 282, Olin Library B14",
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

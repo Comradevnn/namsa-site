@@ -1,0 +1,77 @@
+{
+  "slug": "washington-insurance",
+  "title": "Health insurance: your own policy doesn't replace it",
+  "org": "UW International Student Insurance (ISHIP)",
+  "topic": "papers",
+  "campus": "washington",
+  "also": [
+    "money"
+  ],
+  "answer": "yes",
+  "who": "F-1 and J-1 students at all three UW campuses",
+  "rule": "UW bills you for its insurance, ISHIP, with every quarter's classes. A policy you bought yourself doesn't get you out. Only five cases do, such as a government that pays for your studies or a parent's US employer.",
+  "says": [
+    {
+      "quote": "Only international students who fit into one of the following categories are eligible for a health insurance/ISHIP waiver:",
+      "lang": "en",
+      "url": "https://iship.washington.edu/insurance-program/insurance-waiver/",
+      "source": "UW International Student Insurance (ISHIP)"
+    },
+    {
+      "quote": "Government-funded Students Those students funded by their government, or the U.S. government",
+      "lang": "en",
+      "url": "https://iship.washington.edu/insurance-program/insurance-waiver/",
+      "source": "UW International Student Insurance (ISHIP)"
+    },
+    {
+      "quote": "Alternate Insurance: Student is receiving health insurance benefits provided by the U.S. employer of a parent, spouse, or domestic partner",
+      "lang": "en",
+      "url": "https://iship.washington.edu/insurance-program/insurance-waiver/",
+      "source": "UW International Student Insurance (ISHIP)"
+    },
+    {
+      "quote": "To request a health insurance/ISHIP waiver, the student must submit an online ISHIP Waiver Request by 1pm of the tuition deadline date – the third Friday of the quarter.",
+      "lang": "en",
+      "url": "https://iship.washington.edu/insurance-program/insurance-waiver/",
+      "source": "UW International Student Insurance (ISHIP)"
+    },
+    {
+      "quote": "Please note you may not change your coverage to quarterly during a later quarter.",
+      "lang": "en",
+      "url": "https://iship.washington.edu/before-arriving-at-uw/new-student-checklist/",
+      "source": "UW International Student Insurance (ISHIP)"
+    },
+    {
+      "quote": "There are no late waiver exemption periods.",
+      "lang": "en",
+      "url": "https://iship.washington.edu/insurance-program/insurance-waiver/",
+      "source": "UW International Student Insurance (ISHIP)"
+    },
+    {
+      "quote": "Students who graduate at the end of Autumn, Winter, or Spring quarters, may enroll in the Annual ISHIP coverage during the registration period which will extend medical coverage to the end of summer quarter regardless of early graduated status.",
+      "lang": "en",
+      "url": "https://iship.washington.edu/leaving-uw/",
+      "source": "UW International Student Insurance (ISHIP)"
+    },
+    {
+      "quote": "If you are not registered for classes, you will not be eligible for quarterly health insurance.",
+      "lang": "en",
+      "url": "https://iship.washington.edu/",
+      "source": "UW International Student Insurance (ISHIP)"
+    }
+  ],
+  "gives": "About US$537 a quarter in 2026-27, by the international office's estimate",
+  "needs": [
+    "For a waiver: register for classes first, then ask by 1 pm on the third Friday of the quarter, with a plan that pays at least what the page lists",
+    "The other cases: exchange students, study from outside the US, and insurance from your own US employer",
+    "A quarter without classes, often the summer, has no cover unless you bought the annual plan. After you graduate that plan runs to the end of the summer quarter at most. You can change to it until about the start of spring quarter, but not back",
+    "A teaching or research assistant? You may have the graduate plan (GAIP) instead"
+  ],
+  "first": "Does JPA or MARA pay for you? Ask the insurance office whether that counts as funded by your government.",
+  "ask": [
+    "UW International Student Insurance (ISHIP)"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -9,6 +9,7 @@
   ],
   "answer": "ask",
   "who": "Undergraduates who come back to Harvard for a term afterwards. The page names no citizenship rule, so ask",
+  "rule": "The Asia Center gives summer money for research that compares Asian countries. A topic on Malaysia alone can be considered too. A second grant is for learning a Southeast Asian language.",
   "for": {
     "stage": [
       "university"
@@ -40,7 +41,7 @@
       "source": "Harvard University Asia Center, language grants"
     }
   ],
-  "gives": "Money for research that compares Asian countries; Malaysia alone can be considered. A second grant is for learning a Southeast Asian language, first for those who take one at Harvard. The amounts aren't stated",
+  "gives": "The language grant goes first to those who take one at Harvard. The amounts aren't stated",
   "needs": [
     "One letter of recommendation",
     "A statement of 1 to 2 pages, transcript and CV"

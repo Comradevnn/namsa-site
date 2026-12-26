@@ -6,6 +6,7 @@
   "campus": "ohio-state",
   "answer": "yes",
   "who": "Students in a hall with an academic-year contract",
+  "rule": "Only the halls with an academic-year contract stay open in the winter. If you live in one and stay, even for a few days, you have to tell the housing office.",
   "says": [
     {
       "quote": "During winter break, only academic year buildings* will remain open.",
@@ -27,9 +28,6 @@
     }
   ],
   "gives": "Your room over the break, for US$125 more a year. And a free shuttle to Columbus airport in every break",
-  "needs": [
-    "A notice to the housing office if you stay, even for a few days"
-  ],
   "first": "Choose one of these halls when you sign up: the page names them.",
   "ask": [
     "Housing and Residence Education"

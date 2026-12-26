@@ -6,6 +6,7 @@
   "campus": "harvard",
   "answer": "yes",
   "who": "Undergraduates at Harvard College, whatever their passport",
+  "rule": "At Harvard College you get exactly the same aid as an American student, by need.",
   "for": {
     "stage": [
       "university"
@@ -25,7 +26,7 @@
       "source": "Harvard College Financial Aid"
     }
   ],
-  "gives": "Aid by need. If you have a Harvard Scholarship, you can also ask for Beneficiary Aid when a doctor's or dentist's bill in term time is more than your family can bear",
+  "gives": "If you have a Harvard Scholarship, you can also ask for Beneficiary Aid: it pays part of a sudden, one-off cost, such as a doctor's or dentist's bill in term time",
   "ask": [
     "Harvard College Financial Aid Office"
   ],

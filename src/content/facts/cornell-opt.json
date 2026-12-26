@@ -1,0 +1,67 @@
+{
+  "slug": "cornell-opt",
+  "title": "OPT at Cornell: US$225, then US$325 for STEM",
+  "org": "Cornell International Services",
+  "topic": "work",
+  "campus": "cornell",
+  "answer": "yes",
+  "who": "Students finishing a degree after two semesters or more. The STEM extension only with a US degree in a field on the STEM list",
+  "rule": "Cornell charges US$225 for OPT and US$325 for the STEM extension, and gives neither back. Apply before you leave the US after graduation, even for a short trip: afterwards you can't.",
+  "says": [
+    {
+      "quote": "To support services for the growing population of international students on F-1 OPT and OPT STEM extension, a service fee is charged: $225 to apply for post-completion OPT, and $325 to apply for OPT STEM extension.",
+      "lang": "en",
+      "url": "https://international.globallearning.cornell.edu/employment-and-taxes/f-1-opt",
+      "source": "Cornell International Services"
+    },
+    {
+      "quote": "If you intend to leave the United States even for a short time after graduation, you must apply for OPT before exiting the country.",
+      "lang": "en",
+      "url": "https://international.globallearning.cornell.edu/employment-and-taxes/f-1-opt",
+      "source": "Cornell International Services"
+    },
+    {
+      "quote": "If you submit your application to USCIS before receiving the OPT I-20, your application will be denied.",
+      "lang": "en",
+      "url": "https://international.globallearning.cornell.edu/employment-and-taxes/f-1-opt",
+      "source": "Cornell International Services"
+    },
+    {
+      "quote": "We process these requests and create the form in five business days.",
+      "lang": "en",
+      "url": "https://international.globallearning.cornell.edu/employment-and-taxes/f-1-opt",
+      "source": "Cornell International Services"
+    },
+    {
+      "quote": "Make sure your OPT application reaches USCIS no more than 60 days after your graduation date for post-completion OPT and no more than 30 days after the date on which International Services created your 1-20 with the OPT recommendation.",
+      "lang": "en",
+      "url": "https://international.globallearning.cornell.edu/employment-and-taxes/f-1-opt",
+      "source": "Cornell International Services"
+    },
+    {
+      "quote": "USCIS must receive and receipt your STEM OPT application before your current post-completion OPT ends.",
+      "lang": "en",
+      "url": "https://international.globallearning.cornell.edu/employment-and-taxes/opt-stem-extension",
+      "source": "Cornell International Services"
+    },
+    {
+      "quote": "Self-employment is not an option.",
+      "lang": "en",
+      "url": "https://international.globallearning.cornell.edu/employment-and-taxes/opt-stem-extension",
+      "source": "Cornell International Services"
+    }
+  ],
+  "gives": "The I-20 for it, in five working days. The government's own fee comes on top",
+  "needs": [
+    "From 90 days before your program ends. At USCIS within 30 days of the new I-20, and at most 60 days after you graduate",
+    "The office advises you not to travel until you have the card",
+    "STEM: a paid job of at least 20 hours a week with an employer in E-Verify, not through a staffing agency and not your own business, and a training plan (Form I-983). Ask in the last 90 days of your OPT: USCIS must have it, and have sent a receipt, before the OPT ends"
+  ],
+  "first": "Pay the fee and keep the receipt: the form asks for it.",
+  "ask": [
+    "Cornell International Services"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

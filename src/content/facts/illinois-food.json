@@ -1,0 +1,41 @@
+{
+  "slug": "illinois-food",
+  "title": "Free food, but read one page first",
+  "org": "Illinois Campus Recreation",
+  "topic": "money",
+  "campus": "illinois",
+  "answer": "yes",
+  "who": "Students registered for at least 6 credits in the fall or spring",
+  "rule": "The pantry in the ARC gives free food once a week. It asks international students to read the international office's page on \"public charge\" first.",
+  "says": [
+    {
+      "quote": "All actively enrolled Illinois students (register for 6 credits during fall/spring semesters) can use the pantry.",
+      "lang": "en",
+      "url": "https://campusrec.illinois.edu/wellness/food-assistance/faq",
+      "source": "Illinois Campus Recreation"
+    },
+    {
+      "quote": "International students and scholars wanting to utilize these services should first review the public charge page on the ISSS website.",
+      "lang": "en",
+      "url": "https://campusrec.illinois.edu/wellness/food-assistance",
+      "source": "Illinois Campus Recreation"
+    },
+    {
+      "quote": "If you have questions after reviewing the page, please contact ISSS.",
+      "lang": "en",
+      "url": "https://campusrec.illinois.edu/wellness/food-assistance",
+      "source": "Illinois Campus Recreation"
+    }
+  ],
+  "gives": "Fresh food, tins, grains and things for washing. It is behind the teaching kitchen in the Activities and Recreation Center (ARC)",
+  "needs": [
+    "Your i-card"
+  ],
+  "first": "Read that page, or ask ISSS whether it matters for you.",
+  "ask": [
+    "Illinois International Student and Scholar Services (ISSS)"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

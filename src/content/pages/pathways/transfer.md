@@ -6,7 +6,7 @@ description: "American degree transfer programmes in Malaysia, the award for the
 order: 5
 pillar: transfer
 lastVerified: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-26
 reviewEveryDays: 120
 contact: "To be announced"
 sources:
@@ -47,7 +47,7 @@ HELP University's 2026 fee list no longer has an American programme. We couldn't
 
 ## Money for these transfers
 
-<!-- facts: iowa-state-adtp, asu-transfer-award, iowa-state-merit -->
+<!-- facts: iowa-state-adtp, asu-transfer-award, michigan-new-students, iowa-state-merit -->
 
 **On Iowa State's automatic award:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
 

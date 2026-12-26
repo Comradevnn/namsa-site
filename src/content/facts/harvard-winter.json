@@ -1,11 +1,12 @@
 {
   "slug": "harvard-winter",
-  "title": "Winter housing: apply by the middle of October",
+  "title": "Winter housing: apply in the fall",
   "org": "Harvard College Housing",
   "topic": "campus",
   "campus": "harvard",
   "answer": "yes",
   "who": "Undergraduates who live on campus in both terms",
+  "rule": "To stay in your own room over the winter you have to apply in the fall. Without a yes you can't get in until the halls open for Wintersession, this time on January 15, 2027.",
   "says": [
     {
       "quote": "If your application is approved, you will be able to access your room and House during winter recess.",
@@ -26,9 +27,9 @@
       "source": "Harvard College Housing"
     }
   ],
-  "gives": "Your own room over the winter recess, if they approve it. Each case is looked at",
+  "gives": "Each case is looked at",
   "needs": [
-    "This year: no application fee until October 19, then US$50 until November 16. From January 2 only for listed reasons, such as a thesis or a job nearby"
+    "This year: no application fee until October 19, then US$50 until November 16. From January 2 only for listed reasons, such as a thesis or a job nearby, and often with proof from your adviser or employer"
   ],
   "first": "Look in the Residential Portal in September.",
   "ask": [

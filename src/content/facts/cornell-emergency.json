@@ -1,0 +1,60 @@
+{
+  "slug": "cornell-emergency",
+  "title": "Emergency money, some of it for international students",
+  "org": "Cornell Financial Aid",
+  "topic": "money",
+  "campus": "cornell",
+  "answer": "yes",
+  "who": "Students enrolled this term",
+  "rule": "International students can ask the Office of Global Learning for help with a flight when close family is gravely ill or has died, with a medical emergency that insurance doesn't pay, and with a dentist who can't wait.",
+  "says": [
+    {
+      "quote": "Limited funding support may be available to international students experiencing a health care or family emergency.",
+      "lang": "en",
+      "url": "https://global.cornell.edu/about/support",
+      "source": "Cornell Global Learning"
+    },
+    {
+      "quote": "International travel expenses due to serious illness or death in the immediate family",
+      "lang": "en",
+      "url": "https://global.cornell.edu/about/support",
+      "source": "Cornell Global Learning"
+    },
+    {
+      "quote": "Emergency medical expenses not covered by insurance",
+      "lang": "en",
+      "url": "https://global.cornell.edu/about/support",
+      "source": "Cornell Global Learning"
+    },
+    {
+      "quote": "Essential and emergency dental work",
+      "lang": "en",
+      "url": "https://global.cornell.edu/about/support",
+      "source": "Cornell Global Learning"
+    },
+    {
+      "quote": "Typically grants will be limited to $500 per academic year and priority will be given to students with significant financial need as determined by the Office of Financial Aid.",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/emergency-funds",
+      "source": "Cornell Financial Aid"
+    },
+    {
+      "quote": "Funding availability is limited to expenses incurred during terms in which the student is enrolled.",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/emergency-funds",
+      "source": "Cornell Financial Aid"
+    }
+  ],
+  "gives": "The university's own emergency fund usually gives at most US$500 a year. Undergraduates have a third one, Students Helping Students, for example for a flight after a death in the family or for stolen things",
+  "needs": [
+    "A cost that is new and urgent, not part of the usual cost of a year"
+  ],
+  "first": "Email the Office of Global Learning. Its address is on the page.",
+  "ask": [
+    "Cornell Global Learning",
+    "Cornell Financial Aid"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

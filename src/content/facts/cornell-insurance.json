@@ -1,0 +1,78 @@
+{
+  "slug": "cornell-insurance",
+  "title": "Health insurance: automatic, and hard to leave",
+  "org": "Cornell Student Health Benefits",
+  "topic": "papers",
+  "campus": "cornell",
+  "also": [
+    "money"
+  ],
+  "answer": "yes",
+  "who": "International students, undergraduate and graduate",
+  "rule": "Cornell puts international students on its health plan, US$4,092 for twelve months, and generally doesn't let them out. An exception is possible with a plan from a US employer or an embassy.",
+  "says": [
+    {
+      "quote": "International students (undergraduate, graduate, and professional) are automatically enrolled in SHP and are generally not eligible to waive this coverage.",
+      "lang": "en",
+      "url": "https://studenthealthbenefits.cornell.edu/keep-your-own-health-insurance/can-you-opt-out-shp",
+      "source": "Cornell Student Health Benefits"
+    },
+    {
+      "quote": "Exceptions may be granted to international students who are covered by a US-based employer or embassy health insurance plan.",
+      "lang": "en",
+      "url": "https://studenthealthbenefits.cornell.edu/keep-your-own-health-insurance/can-you-opt-out-shp",
+      "source": "Cornell Student Health Benefits"
+    },
+    {
+      "quote": "Please contact studentbenefits@cornell.edu for details no later than July 31st for the upcoming academic year.",
+      "lang": "en",
+      "url": "https://studenthealthbenefits.cornell.edu/keep-your-own-health-insurance/can-you-opt-out-shp",
+      "source": "Cornell Student Health Benefits"
+    },
+    {
+      "quote": "Your waiver must be approved every academic semester you are an active student.",
+      "lang": "en",
+      "url": "https://studenthealthbenefits.cornell.edu/shp-costs-billing-dates-waiver-deadlines/waiveropt-out-deadlines",
+      "source": "Cornell Student Health Benefits"
+    },
+    {
+      "quote": "SHP insurance costs $4,092 for 12 months of coverage.",
+      "lang": "en",
+      "url": "https://studenthealthbenefits.cornell.edu/shp-costs-billing-dates-waiver-deadlines/shp-costs-billing-dates/shp-costs-dates-2026-27",
+      "source": "Cornell Student Health Benefits"
+    },
+    {
+      "quote": "Spring Waiver Reverification of Fall Approved Waivers (Active Coverage Check) 1/31/2027",
+      "lang": "en",
+      "url": "https://studenthealthbenefits.cornell.edu/shp-costs-billing-dates-waiver-deadlines/waiveropt-out-deadlines",
+      "source": "Cornell Student Health Benefits"
+    }
+  ],
+  "gives": "It is billed by term, not by month",
+  "needs": [
+    "For an exception: write to the office by July 31, before the school year",
+    "Such a plan has to meet all of Cornell's rules for a waiver, and also pay outside its own network, in every county, and for bringing a body home (repatriation). A plan that only pays you back doesn't count",
+    "The waiver again every semester"
+  ],
+  "dates": [
+    {
+      "label": "Waiver for students who start or come back in the spring",
+      "date": "2027-01-21",
+      "quote": "Spring New Matriculated Students and students returning from leave with no waiver or an expired waiver 1/21/2027",
+      "url": "https://studenthealthbenefits.cornell.edu/shp-costs-billing-dates-waiver-deadlines/waiveropt-out-deadlines"
+    },
+    {
+      "label": "Had a waiver in the fall? Confirm it by now",
+      "date": "2027-01-31",
+      "quote": "Spring Waiver Reverification of Fall Approved Waivers (Active Coverage Check) 1/31/2027",
+      "url": "https://studenthealthbenefits.cornell.edu/shp-costs-billing-dates-waiver-deadlines/waiveropt-out-deadlines"
+    }
+  ],
+  "first": "Does JPA or MARA insure you? Ask the office whether that counts as an embassy's plan.",
+  "ask": [
+    "Cornell Student Health Benefits"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

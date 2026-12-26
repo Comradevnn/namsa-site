@@ -1,0 +1,76 @@
+{
+  "slug": "michigan-new-students",
+  "title": "Michigan: a scholarship for new international students in LSA",
+  "org": "University of Michigan LSA",
+  "topic": "transfer",
+  "also": [
+    "money"
+  ],
+  "answer": "ask",
+  "who": "Newly admitted students, first-year or transfer, for a first degree in LSA (arts and sciences, not engineering). Not for those already there",
+  "rule": "Once you are admitted to LSA, you can apply for a scholarship that is renewed every fall, for four years, or two for transfers. How much depends on your family's need, your grades and the money there is.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "NOT be a U.S. Citizen or Permanent Resident.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/prospective-students/international-students.html",
+      "source": "Michigan LSA"
+    },
+    {
+      "quote": "Be a prospective international (first-year or transfer) student who is accepted into a degree program in the College of LSA for the Fall term.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/prospective-students/international-students.html",
+      "source": "Michigan LSA"
+    },
+    {
+      "quote": "The amount of each scholarship varies, depending on students' cost of attendance and available funding.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/prospective-students/international-students.html",
+      "source": "Michigan LSA"
+    },
+    {
+      "quote": "All International Student Scholarships can be renewed for four consecutive years (or two years' transfer) of undergraduate study.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/prospective-students/international-students.html",
+      "source": "Michigan LSA"
+    },
+    {
+      "quote": "Applying early increases your chances of being matched with a scholarship.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/scholarships/prospective-students/international-students.html",
+      "source": "Michigan LSA"
+    },
+    {
+      "quote": "The University of Michigan does not offer any scholarships or financial aid for incoming students studying in the U.S. on a student Visa.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/transfer/prospective-students/faqs.html",
+      "source": "Michigan LSA, questions of transfer students"
+    }
+  ],
+  "needs": [
+    "Admission to LSA first",
+    "At least 12 credits every term"
+  ],
+  "dates": [
+    {
+      "label": "Closes, for the fall of 2027",
+      "date": "2027-04-09",
+      "quote": "The 2027-28 application deadline is April 9, 2027, at 11:59 pm EST.",
+      "url": "https://prod.lsa.umich.edu/scholarships/prospective-students/international-students.html"
+    }
+  ],
+  "first": "Transferring? Another page of LSA says that there is no money for transfers on a student visa. Ask LSA Scholarships which one holds.",
+  "ask": [
+    "LSA Scholarships"
+  ],
+  "rank": 6,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

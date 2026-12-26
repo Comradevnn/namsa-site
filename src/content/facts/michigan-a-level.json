@@ -1,0 +1,44 @@
+{
+  "slug": "michigan-a-level",
+  "title": "At most 60 credits from elsewhere count",
+  "org": "U-M LSA Transfer Student Center",
+  "topic": "campus",
+  "campus": "michigan",
+  "answer": "yes",
+  "who": "Everybody in LSA, the college of arts and sciences, who transfers or brings credit from exams. A-Level, STPM and UEC aren't named there",
+  "rule": "In LSA at most 60 of your 120 credits can come from another college or from exams, and only courses with a C or better.",
+  "says": [
+    {
+      "quote": "This means that up to 60 out-of-residence credit hours can count toward the 120 credit hour minimum required to earn an LSA degree.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/transfer/prospective-students/mapping-your-transfer-plan/transfer-credits.html",
+      "source": "U-M LSA Transfer Student Center"
+    },
+    {
+      "quote": "Out-of-residence credit includes credit transferred from another institution and credit awarded by exam such as AP and IB exams.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/transfer/prospective-students/mapping-your-transfer-plan/transfer-credits.html",
+      "source": "U-M LSA Transfer Student Center"
+    },
+    {
+      "quote": "A student must have earned a grade of C or higher in a class in order for it to transfer.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/transfer/prospective-students/mapping-your-transfer-plan/transfer-credits.html",
+      "source": "U-M LSA Transfer Student Center"
+    },
+    {
+      "quote": "For classes taken on a non-graded basis (i.e. Pass/Fail, Credit/No Credit) Credit Evaluation requires a confirmation that the student earned at least a C for the class for it to transfer.",
+      "lang": "en",
+      "url": "https://prod.lsa.umich.edu/transfer/prospective-students/mapping-your-transfer-plan/transfer-credits.html",
+      "source": "U-M LSA Transfer Student Center"
+    }
+  ],
+  "gives": "The Admissions Office decides on A-Levels. We couldn't open its page",
+  "first": "Ask Admissions what your A-Levels count for before you choose classes.",
+  "ask": [
+    "U-M Undergraduate Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

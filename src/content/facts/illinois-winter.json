@@ -1,0 +1,61 @@
+{
+  "slug": "illinois-winter",
+  "title": "Staying in the breaks: US$40 a night, no meals",
+  "org": "Illinois University Housing",
+  "topic": "campus",
+  "campus": "illinois",
+  "answer": "yes",
+  "who": "Students in undergraduate halls. Sherman and Daniels, the graduate and upper-division halls, stay open for whoever lives there",
+  "rule": "Undergraduate halls close in every break. To stay you sign a break contract: US$40 a night, without meals. After this winter they open on January 17; from January 13 you can come back early at that price.",
+  "says": [
+    {
+      "quote": "If you are staying in an undergraduate residence hall during a break period, regardless of location, you will be required to complete a break housing contract.",
+      "lang": "en",
+      "url": "https://housing.illinois.edu/MyHousing/Break-Housing-Options",
+      "source": "Illinois University Housing"
+    },
+    {
+      "quote": "The rate for break housing is $40 per night, and meals will not be available.",
+      "lang": "en",
+      "url": "https://housing.illinois.edu/MyHousing/Break-Housing-Options",
+      "source": "Illinois University Housing"
+    },
+    {
+      "quote": "Undergraduate halls will close for winter break at 3 p.m. on December 18, 2026 and reopen at 8 a.m. on January 17, 2027.",
+      "lang": "en",
+      "url": "https://housing.illinois.edu/MyHousing/Break-Housing-Options",
+      "source": "Illinois University Housing"
+    },
+    {
+      "quote": "Students needing to arrive before January 17 will be able to return beginning at noon on January 13 (early arrival fees of $40/night will apply, no meals available).",
+      "lang": "en",
+      "url": "https://housing.illinois.edu/MyHousing/Break-Housing-Options",
+      "source": "Illinois University Housing"
+    },
+    {
+      "quote": "After 10 a.m., students should visit the ISR, PAR or Snyder front desks to complete a break housing contract.",
+      "lang": "en",
+      "url": "https://housing.illinois.edu/MyHousing/Break-Housing-Options",
+      "source": "Illinois University Housing"
+    }
+  ],
+  "gives": "The page doesn't say in which building you sleep in the winter",
+  "needs": [
+    "Changed your mind? Cancel the contract for the spring break by March 11"
+  ],
+  "dates": [
+    {
+      "label": "Apply by 10 am for the spring break",
+      "date": "2027-03-12",
+      "quote": "Students must apply for spring break housing by 10 a.m. on March 12.",
+      "url": "https://housing.illinois.edu/MyHousing/Break-Housing-Options"
+    }
+  ],
+  "first": "Missed the day? Ask at the front desk of ISR, PAR or Snyder.",
+  "ask": [
+    "Illinois University Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

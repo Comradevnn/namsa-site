@@ -1,0 +1,71 @@
+{
+  "slug": "cornell-college-aid",
+  "title": "Financial aid: ask when you apply, or never",
+  "org": "Cornell Financial Aid",
+  "topic": "money",
+  "campus": "cornell",
+  "answer": "yes",
+  "who": "International undergraduates, first-year and transfer",
+  "rule": "If you don't ask for aid when you apply for admission, you can't get any Cornell aid as an undergraduate later. If you do and are admitted, Cornell covers what it works out that you need, partly with a campus job and maybe a loan.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "If you don't apply for aid by the posted deadline, you will not be eligible to apply for financial aid at any time as an undergraduate at Cornell.",
+      "lang": "en",
+      "url": "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+      "source": "Cornell Admissions"
+    },
+    {
+      "quote": "All first-year and transfer undergraduate international applicants* seeking Cornell grant or scholarship aid at any point during their undergraduate course of study must complete the CSS Profile when they apply for admission.",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "source": "Cornell Financial Aid"
+    },
+    {
+      "quote": "Cornell meets 100 percent of admitted international undergraduates’ demonstrated financial need with annual aid offers that include Cornell grants, an annual work-study award, and reasonable student loans depending on total family income.",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "source": "Cornell Financial Aid"
+    },
+    {
+      "quote": "Cornell’s undergraduate admission process for international students* is \"need-aware\", meaning interest in or need for financial aid is one factor amongst many considered when making admission decisions.",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "source": "Cornell Financial Aid"
+    },
+    {
+      "quote": "Regular Decision: January 2, 2027– UPDATED to March 1 for Fall 2027 applicants",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "source": "Cornell Financial Aid"
+    },
+    {
+      "quote": "Transfer: March 15, 2027",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "source": "Cornell Financial Aid"
+    },
+    {
+      "quote": "Cornell is required to withhold 14 percent of any grant or scholarship aid greater than tuition and mandatory fees to pay U.S. tax, if you do not qualify for exemption under a tax treaty.",
+      "lang": "en",
+      "url": "https://finaid.cornell.edu/first-year-and-transfer-students-international",
+      "source": "Cornell Financial Aid"
+    }
+  ],
+  "gives": "Already here without it? The emergency money below is still open to you",
+  "needs": [
+    "To start in fall 2027: the application itself, with your wish for aid, by January 2 (first-year), then the CSS Profile by March 1, or by March 15 for transfers. You pay its fee yourself",
+    "Asking for aid can count when they decide whom to admit",
+    "14% tax on the part of a grant that is more than tuition and fees"
+  ],
+  "ask": [
+    "Cornell Financial Aid"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

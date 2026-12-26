@@ -6,6 +6,7 @@
   "campus": "harvard",
   "answer": "yes",
   "who": "Singaporeans, Indonesians, Malaysians and friends",
+  "rule": "Malaysians share a group at Harvard with Singaporeans and Indonesians: SIAMA.",
   "says": [
     {
       "quote": "To provide a network and community for Singaporeans, Indonesians and Malaysians, and anyone connected to these countries, on campus.",
@@ -14,7 +15,7 @@
       "source": "Harvard College, student groups"
     }
   ],
-  "gives": "People from home. The College lists it, with a button to join",
+  "gives": "The College lists it, with a button to join",
   "rank": 24,
   "readOn": "2026-12-25",
   "status": "published"

@@ -1,0 +1,60 @@
+{
+  "slug": "cornell-a-level",
+  "title": "A-Levels count, subject by subject",
+  "org": "Cornell catalog",
+  "topic": "campus",
+  "campus": "cornell",
+  "answer": "yes",
+  "who": "Students with A-Levels. AS Level, STPM and UEC aren't named",
+  "rule": "A-Levels earn credit by subject and grade, and only with the original certificate or a certified copy. Mathematics counts from a C, Chemistry from a B, Economics from an A.",
+  "says": [
+    {
+      "quote": "Students must present the original or a certified copy of their examination certificate to receive credit.",
+      "lang": "en",
+      "url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
+      "source": "Cornell catalog"
+    },
+    {
+      "quote": "Mathematics A*, A, B, or C 4 credits and placement out of Calculus I (MATH 1110).",
+      "lang": "en",
+      "url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
+      "source": "Cornell catalog"
+    },
+    {
+      "quote": "Chemistry A* or A 8 credits (CHEM 2070 & CHEM 2071 or CHEM 2090 & CHEM 2091 and CHEM 2080 & CHEM 2081)",
+      "lang": "en",
+      "url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
+      "source": "Cornell catalog"
+    },
+    {
+      "quote": "Chemistry B 4 credits (CHEM 2070 & CHEM 2071 or CHEM 2090 & CHEM 2091)",
+      "lang": "en",
+      "url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
+      "source": "Cornell catalog"
+    },
+    {
+      "quote": "Economics A* or A 6 credits (ECON 1110 and ECON 1120)",
+      "lang": "en",
+      "url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
+      "source": "Cornell catalog"
+    },
+    {
+      "quote": "Students in the College of Engineering should refer to the engineering registrar for credit and placement information.",
+      "lang": "en",
+      "url": "https://catalog.cornell.edu/enrollment-credit-requirements/advanced-placement-standing/",
+      "source": "Cornell catalog"
+    }
+  ],
+  "gives": "Four credits for Mathematics, eight for an A in Chemistry and four for a B, six for Economics. The page lists the other subjects",
+  "needs": [
+    "Engineering has rules of its own: ask its registrar",
+    "The extra credit for Mathematics is only for A-Levels taken in Singapore"
+  ],
+  "first": "Bring the certificate itself from Malaysia.",
+  "ask": [
+    "Your college's registrar"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

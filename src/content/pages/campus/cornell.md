@@ -1,0 +1,1 @@
+There is a Cornell Malaysian Association. [The Southeast Asia Program's page](https://einaudi.cornell.edu/programs/southeast-asia-program/academics/student-groups) says what it does and links to it. We couldn't see whether it is active this year.

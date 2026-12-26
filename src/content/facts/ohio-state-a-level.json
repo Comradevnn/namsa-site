@@ -6,6 +6,7 @@
   "campus": "ohio-state",
   "answer": "yes",
   "who": "Students with A or AS Levels. STPM and UEC aren't named",
+  "rule": "A Levels earn credit and AS Levels a part of it, but not on a Statement of Results.",
   "says": [
     {
       "quote": "Ohio State will award credit for official results sent to the Undergraduate Admissions office.",
@@ -28,7 +29,7 @@
   ],
   "gives": "Credit for grades A to D. The page lists the course for each subject",
   "needs": [
-    "Sent to Undergraduate Admissions: the General Certificate of Education itself, or a copy certified by the exam board or your old school. The Statement of Results isn't accepted"
+    "Sent to Undergraduate Admissions: the General Certificate of Education itself, or a copy certified by the exam board or your old school"
   ],
   "ask": [
     "International Undergraduate Admissions"

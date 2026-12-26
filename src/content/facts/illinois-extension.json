@@ -1,0 +1,61 @@
+{
+  "slug": "illinois-extension",
+  "title": "More time on your I-20: start a month ahead",
+  "org": "Illinois International Student and Scholar Services (ISSS)",
+  "topic": "papers",
+  "campus": "illinois",
+  "answer": "yes",
+  "who": "F-1 students who can't finish by the end date on the I-20",
+  "rule": "The office must have said yes by the end date on your I-20, not only have your form. Afterwards it is impossible. Ask at least a month before.",
+  "says": [
+    {
+      "quote": "Extension of I-20/Extension of DS-2019 e-forms must be approved by ISSS by the Program End Date listed on the I-20/DS-2019.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/f1j1-nonimmstatus/i20-ds2019-extension/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "I-20/DS-2019 Program Extensions CANNOT be done after the Program End Date listed on the I-20/DS-2019.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/f1j1-nonimmstatus/i20-ds2019-extension/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "Give yourself a month or more before your Program End Date to submit the Extension of I-20/DS-2019 request form and have it approved by both your academic department/college and ISSS.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/f1j1-nonimmstatus/i20-ds2019-extension/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "Change of research topic or advisor.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/f1j1-nonimmstatus/i20-ds2019-extension/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "Expedite requests: Due to the high volume of applications our office receives, ISSS cannot expedite requests.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/student-forms/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "Document processing times: Up to ten (10) business days after receiving a complete application, if all information in the e-form is correct.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/student-forms/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    }
+  ],
+  "gives": "A new I-20 with a later end date. Any new I-20 takes up to ten working days, and nobody can be served faster",
+  "needs": [
+    "Your department's yes first",
+    "Proof of the money for the extra time",
+    "An academic reason, such as another major, topic or adviser, or a thesis that takes longer"
+  ],
+  "ask": [
+    "Your academic adviser",
+    "Illinois International Student and Scholar Services (ISSS)"
+  ],
+  "rank": 19,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "illinois-a-level",
+  "title": "A-Levels count from a C; AS Levels don't",
+  "org": "Illinois Undergraduate Admissions",
+  "topic": "campus",
+  "campus": "illinois",
+  "answer": "yes",
+  "who": "Students with A-Levels. STPM and UEC aren't named",
+  "rule": "Most A-Levels earn credit with a C or better, subject by subject. Law earns none, and neither do AS Levels.",
+  "says": [
+    {
+      "quote": "Check the chart below to see what you can earn with a grade of C or higher.",
+      "lang": "en",
+      "url": "https://www.admissions.illinois.edu/advanced-level-courses/",
+      "source": "Illinois Undergraduate Admissions"
+    },
+    {
+      "quote": "AS Level exams do not qualify for credit or placement.",
+      "lang": "en",
+      "url": "https://www.admissions.illinois.edu/advanced-level-courses/",
+      "source": "Illinois Undergraduate Admissions"
+    },
+    {
+      "quote": "Official results are required to receive credit; emailed copies are not accepted.",
+      "lang": "en",
+      "url": "https://www.admissions.illinois.edu/advanced-level-courses/",
+      "source": "Illinois Undergraduate Admissions"
+    },
+    {
+      "quote": "To submit Cambridge exam results, email international-admissions@illinois.edu with:",
+      "lang": "en",
+      "url": "https://www.admissions.illinois.edu/advanced-level-courses/",
+      "source": "Illinois Undergraduate Admissions"
+    }
+  ],
+  "gives": "For example five credits for Mathematics and eight for Physics",
+  "needs": [
+    "Cambridge: an email with your name, UIN, candidate number, date of birth, centre number and exam series",
+    "Another board: results sent by the board itself, not by you"
+  ],
+  "ask": [
+    "Illinois Undergraduate Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

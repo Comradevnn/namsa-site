@@ -6,6 +6,7 @@
   "campus": "ohio-state",
   "answer": "yes",
   "who": "Any student at Ohio State",
+  "rule": "Malaysians at Ohio State have a group, MASA. Any student may join.",
   "says": [
     {
       "quote": "Membership is open to all currently enrolled students at The Ohio State University who support the purpose of MASA.",
@@ -14,7 +15,7 @@
       "source": "MASA, its rules for 2025-2026"
     }
   ],
-  "gives": "Malaysians on campus, and help for new students. Dues, if any, are at most US$10 a semester",
+  "gives": "It helps new students. Dues, if any, are at most US$10 a semester",
   "rank": 24,
   "readOn": "2026-12-25",
   "status": "published"

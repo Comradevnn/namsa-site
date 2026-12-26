@@ -6,6 +6,7 @@
   "campus": "harvard",
   "answer": "yes",
   "who": "Muslims at Harvard. The Law School's room is for all faiths",
+  "rule": "There is a room for Muslims to pray on the second floor of the Smith Campus Center, and another in the basement of Canaday E.",
   "says": [
     {
       "quote": "A room on the Smith Campus Center’s second floor was designated as a permanent musallah, a prayer space for Muslim affiliates to gather for daily worship and reflection.",
@@ -20,7 +21,7 @@
       "source": "Harvard Library"
     }
   ],
-  "gives": "A room on the second floor. There is another in the basement of Canaday E (ask the Harvard Islamic Society how to get in), and the Law School's is in Wasserstein Hall",
+  "gives": "For Canaday E, ask the Harvard Islamic Society how to get in. The Law School has a room for all faiths in Wasserstein Hall",
   "rank": 23,
   "readOn": "2026-12-25",
   "status": "published"

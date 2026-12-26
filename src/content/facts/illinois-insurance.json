@@ -1,0 +1,90 @@
+{
+  "slug": "illinois-insurance",
+  "title": "Health insurance: a few weeks to opt out",
+  "org": "Illinois Student Insurance",
+  "topic": "papers",
+  "campus": "illinois",
+  "also": [
+    "money"
+  ],
+  "answer": "yes",
+  "who": "Registered students, international students the same as Americans",
+  "rule": "You are in the university's insurance unless you opt out in the first weeks of the semester. For the spring that is January 16 to February 19, 2027. Did you opt out in the fall? Then you needn't do it again until next fall.",
+  "says": [
+    {
+      "quote": "All eligible students billed the Student Insurance (medical) fee each semester will be automatically enrolled in the Student Insurance Plan once the Enrollment/Waiver Period closes, unless they successfully opt out.",
+      "lang": "en",
+      "url": "https://si.illinois.edu/forms/waiveropting-out-form",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Spring 2027 01/16/2027 - 02/19/2027 01/16/2027 5/14/2027",
+      "lang": "en",
+      "url": "https://si.illinois.edu/important-dates",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Must be a US-based plan with a US phone number.",
+      "lang": "en",
+      "url": "https://si.illinois.edu/forms/waiveropting-out-form",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Must provide access to in-Network emergent AND non-emergent care at one or more of the following health centers.",
+      "lang": "en",
+      "url": "https://si.illinois.edu/forms/waiveropting-out-form",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Must be compliant with the Affordable Care Act (ACA).",
+      "lang": "en",
+      "url": "https://si.illinois.edu/forms/waiveropting-out-form",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Note: Approved waivers apply only to the Academic Year during which they were approved.",
+      "lang": "en",
+      "url": "https://si.illinois.edu/forms/waiveropting-out-form",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Failure to respond to a request for additional information may impact the status of your waiver request.",
+      "lang": "en",
+      "url": "https://si.illinois.edu/forms/waiveropting-out-form",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Student - $876",
+      "lang": "en",
+      "url": "https://si.illinois.edu/fees/undergraduate-medical-fees",
+      "source": "Illinois Student Insurance"
+    },
+    {
+      "quote": "Student - $1,125",
+      "lang": "en",
+      "url": "https://si.illinois.edu/fees/medical-graduate-fees",
+      "source": "Illinois Student Insurance"
+    }
+  ],
+  "gives": "The university's plan costs undergraduates US$876 and graduates US$1,125 a semester in 2026-27",
+  "needs": [
+    "To opt out: a US plan with a US phone number, as good as the law on health insurance (ACA) asks. A hospital on the university's list must be in its network, for everyday visits and specialists too, not only for emergencies",
+    "It must run from the Saturday before classes to the end of the school year",
+    "A plan paid by a government, or one for people working abroad, can count if the insurer proves in writing that it can pay",
+    "Answers to the insurer's emails: look at your university email"
+  ],
+  "dates": [
+    {
+      "label": "Last day to opt out for the spring",
+      "date": "2027-02-19",
+      "quote": "Spring 2027 01/16/2027 - 02/19/2027 01/16/2027 5/14/2027",
+      "url": "https://si.illinois.edu/important-dates"
+    }
+  ],
+  "ask": [
+    "Illinois Student Insurance"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

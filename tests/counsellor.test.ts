@@ -45,19 +45,23 @@ describe("three invented students", () => {
 
 describe("what a list never does", () => {
   const some = <T,>(values: readonly T[]): (T | undefined)[] => [undefined, ...values];
-  it("puts a closed fact among the open ones, loses one, or shows it twice, for any answers", () => {
-    for (const after of [...FACT_TOPICS, "closing" as const])
-      for (const stage of some(FACT_STAGES))
-        for (const year of some(FACT_YEARS))
-          for (const field of some(FACT_FIELDS))
-            for (const sponsor of some(FACT_SPONSORS)) {
-              const list = ask({ after, stage, year, field, sponsor });
-              const open = [...list.first, ...list.coming, ...list.anyTime];
-              if (open.some((f) => f.answer === "no")) throw new Error(`closed fact shown as open: ${JSON.stringify({ after, stage, year, field, sponsor })}`);
-              const all = slugs([...open, ...list.notForYou]);
-              if (new Set(all).size !== all.length) throw new Error(`shown twice: ${JSON.stringify({ after, stage, year, field, sponsor })}`);
-              for (const f of [...list.coming, ...list.anyTime]) if (mismatch(f, { stage, year, field, sponsor })) throw new Error(`${f.slug} doesn't fit`);
-            }
+  // Without a campus among the answers no campus's facts can come in (below, "a campus of their own"), and there are more of those with every batch.
+  const general = facts.filter((f) => !f.campus);
+  it("leaves out the campuses' facts for whoever names no campus", () => {
+    for (const after of [...FACT_TOPICS, "closing" as const]) expect(buildList(general, { after }, today)).toEqual(ask({ after }));
+  });
+  it.each([...FACT_TOPICS, "closing" as const])("puts a closed fact among the open ones, loses one, or shows it twice, for any answers after %s", (after) => {
+    for (const stage of some(FACT_STAGES))
+      for (const year of some(FACT_YEARS))
+        for (const field of some(FACT_FIELDS))
+          for (const sponsor of some(FACT_SPONSORS)) {
+            const list = buildList(general, { after, stage, year, field, sponsor }, today);
+            const open = [...list.first, ...list.coming, ...list.anyTime];
+            if (open.some((f) => f.answer === "no")) throw new Error(`closed fact shown as open: ${JSON.stringify({ after, stage, year, field, sponsor })}`);
+            const all = slugs([...open, ...list.notForYou]);
+            if (new Set(all).size !== all.length) throw new Error(`shown twice: ${JSON.stringify({ after, stage, year, field, sponsor })}`);
+            for (const f of [...list.coming, ...list.anyTime]) if (mismatch(f, { stage, year, field, sponsor })) throw new Error(`${f.slug} doesn't fit`);
+          }
   });
 
   it("shows a date that is over as coming", () => {

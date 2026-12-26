@@ -6,6 +6,7 @@
   "campus": "ohio-state",
   "answer": "yes",
   "who": "F-1 students past their first year who are close to graduating, or hit by an emergency. General need alone isn't enough",
+  "rule": "Every semester the international office gives small grants, once for each degree. More than two semesters away from graduating? Then only for an emergency that nobody could foresee.",
   "for": {
     "year": [
       "second",
@@ -39,7 +40,7 @@
       "source": "Ohio State International Affairs"
     }
   ],
-  "gives": "A small grant, once in each degree. Requests over US$5,000 aren't read",
+  "gives": "Requests over US$5,000 aren't read",
   "needs": [
     "GPA 2.5, or 3.0 for graduate students",
     "Proof of need, and that you tried other ways first"

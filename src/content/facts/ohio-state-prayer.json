@@ -6,6 +6,7 @@
   "campus": "ohio-state",
   "answer": "yes",
   "who": "Everyone on campus",
+  "rule": "Room 3020C in the Ohio Union is for prayer and quiet, with two rooms to wash.",
   "says": [
     {
       "quote": "Interfaith Prayer and Reflection Room, 3020C Ohio Union (contains two ablution rooms)",
@@ -20,7 +21,7 @@
       "source": "Ohio Union"
     }
   ],
-  "gives": "Room 3020C in the Ohio Union. Another prayer room is 246 Atwell Hall. Events can book the Union's room, so look before you count on it",
+  "gives": "Another prayer room is 246 Atwell Hall. Events can book the Union's room, so look before you count on it",
   "rank": 23,
   "readOn": "2026-12-25",
   "status": "published"

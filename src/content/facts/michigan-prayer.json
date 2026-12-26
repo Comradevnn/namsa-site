@@ -1,0 +1,33 @@
+{
+  "slug": "michigan-prayer",
+  "title": "Two rooms to pray, in the libraries",
+  "org": "U-M Library",
+  "topic": "campus",
+  "campus": "michigan",
+  "answer": "yes",
+  "who": "Everybody with an MCard",
+  "rule": "The Shapiro Library (basement, B144) and Hatcher South (fourth floor, 4026) each have a carpeted room with rugs for prayer and quiet.",
+  "says": [
+    {
+      "quote": "Find space for quiet reflection, prayer, and meditation.",
+      "lang": "en",
+      "url": "https://lib.umich.edu/visit-and-study/cafes-and-well-being/reflection-rooms/",
+      "source": "U-M Library"
+    },
+    {
+      "quote": "Must use your MCard for entry to the room.",
+      "lang": "en",
+      "url": "https://lib.umich.edu/visit-and-study/cafes-and-well-being/reflection-rooms/",
+      "source": "U-M Library"
+    },
+    {
+      "quote": "Open during building hours.",
+      "lang": "en",
+      "url": "https://lib.umich.edu/visit-and-study/cafes-and-well-being/reflection-rooms/",
+      "source": "U-M Library"
+    }
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

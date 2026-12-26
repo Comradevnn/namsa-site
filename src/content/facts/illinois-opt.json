@@ -1,0 +1,78 @@
+{
+  "slug": "illinois-opt",
+  "title": "OPT at Illinois: US$100, and 30 days to file",
+  "org": "Illinois International Student and Scholar Services (ISSS)",
+  "topic": "work",
+  "campus": "illinois",
+  "answer": "yes",
+  "who": "Students finishing a degree, after at least a fall and a spring of study",
+  "rule": "The office charges US$100 before it makes your OPT I-20. USCIS must then have your application within 30 days, or it is refused.",
+  "says": [
+    {
+      "quote": "You will also need to pay the $100 OPT Management Fee before your new I-20 can be processed.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "You may apply up to 90 days before your program end date.*",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "The deadline to apply is the 60th day after your program end date.*",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "The application MUST be received by USCIS within 30 days of ISSS creating a new I-20 or OPT will be denied.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "You MUST apply from within the U.S.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "Do not withdraw your registration after you apply for or receive OPT. If you do, ISSS must terminate your F-1 record.",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "Check with ISSS prior to international travel – travel endorsements need renewing every six months while on OPT",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    },
+    {
+      "quote": "Submit OPT Employer Information Update e-form within 10 days of employment (including reporting unemployment).",
+      "lang": "en",
+      "url": "https://isss.illinois.edu/students/employment/f1-opt/",
+      "source": "Illinois International Student and Scholar Services (ISSS)"
+    }
+  ],
+  "gives": "The I-20 for OPT. The government's own fee comes on top",
+  "needs": [
+    "From 90 days before your program ends, and at most 60 days after",
+    "A first day within 60 days after your program ends",
+    "You, in the US, when you file",
+    "Missed the 30 days? Don't file: write to ISSS, which cancels the request, and you ask again. The 60 days don't move",
+    "Writing a thesis? Your end date can move, so ask ISSS. With an assistantship or a tuition waiver, read the Graduate College's rule before you end your program early",
+    "Your campus job ends with your program",
+    "Stay registered once you have applied: whoever withdraws loses their F-1 record",
+    "On OPT: tell ISSS within ten days of starting a job, or of having none. For a trip abroad you need a new travel signature every six months"
+  ],
+  "first": "Allow ten working days for the I-20.",
+  "ask": [
+    "Illinois International Student and Scholar Services (ISSS)"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -6,6 +6,7 @@
   "campus": "harvard",
   "answer": "yes",
   "who": "Extension School students who want to study on campus",
+  "rule": "The Extension School can't give you an I-20 or an F-1 visa. To study on campus on F-1 you come for a summer, full-time, through Harvard Summer School.",
   "says": [
     {
       "quote": "Harvard Extension School is a part-time school and does not sponsor F-1 student visas or issue the Form I-20.",
@@ -20,7 +21,6 @@
       "source": "Harvard Extension School"
     }
   ],
-  "gives": "On F-1 you can come for a summer only: full-time at Harvard Summer School, with its I-20",
   "ask": [
     "Harvard Summer School"
   ],

@@ -1,0 +1,80 @@
+{
+  "slug": "washington-opt",
+  "title": "OPT at UW: US$85, then US$200 for STEM",
+  "org": "UW International Student Services (ISS)",
+  "topic": "work",
+  "campus": "washington",
+  "answer": "yes",
+  "who": "Students finishing a degree. The STEM extension only with a degree in a field on the STEM list",
+  "rule": "The office charges US$85 for the OPT I-20 and US$200 for the STEM one, and takes about three weeks. For the first OPT ask from 90 days before your program ends, and well before the 40th day after it.",
+  "says": [
+    {
+      "quote": "You can request your I-20 from ISS as early as 90 days before program completion and as late as 40 days after you’ve completed your program.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/f1-employment/post-completion/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "It takes UW ISS about 3 weeks to process OPT I-20 requests.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/f1-employment/post-completion/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "Pay the required ISS $85 Post-Completion Training fee and save a copy of the receipt/payment confirmation.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/f1-employment/post-completion/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "USCIS must receive your OPT application within 30 days of the Date Issued on the OPT I-20.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/f1-employment/post-completion/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "Note: ISS will dismiss OPT I-20 requests that are submitted more than 100 days before graduation dates since they will be denied by USCIS for being submitted so early.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/f1-employment/post-completion/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "Once you depart, you will not be allowed to re-enter under the F-1 status or apply for OPT.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/academics-f-1/final-checklist/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "Pay the $200 STEM Post-Completion Training fee and save a copy of the receipt/payment confirmation.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/stem-opt-extension/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "You can request your STEM OPT Extension I-20 from ISS as early as 90 days before your current 12-month OPT Employment Authorization Document (EAD) Card expiration date.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/stem-opt-extension/",
+      "source": "UW International Student Services (ISS)"
+    },
+    {
+      "quote": "USCIS must receive your STEM OPT extension application before your current 12-month OPT EAD Card expiration date.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/stem-opt-extension/",
+      "source": "UW International Student Services (ISS)"
+    }
+  ],
+  "gives": "The I-20 for OPT or for the STEM extension. The government's own fee comes on top of both",
+  "needs": [
+    "First OPT: at USCIS within 30 days of the date on the new I-20, and within 60 days after you finish. Whoever asks the office on the 40th day may be too late. File only once you have the I-20, signed",
+    "A first day within 60 days after you finish. You can't change it afterwards",
+    "Apply before you leave the US after you finish, even for a short trip: afterwards you can't",
+    "STEM: a paid job of at least 20 hours a week with an employer in E-Verify, not a temp agency and not your own business, and a training plan (Form I-983). Ask from 90 days before your OPT card ends: USCIS must have it before that day"
+  ],
+  "first": "Pay the fee and keep the receipt: the request needs it.",
+  "ask": [
+    "UW International Student Services (ISS)"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

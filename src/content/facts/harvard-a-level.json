@@ -5,7 +5,8 @@
   "topic": "campus",
   "campus": "harvard",
   "answer": "yes",
-  "who": "Undergraduates at Harvard College. STPM and UEC aren't named",
+  "who": "Undergraduates at Harvard College. The page speaks of foreign school exams and doesn't name A-Level, STPM or UEC",
+  "rule": "Your A-Levels earn no credit towards a degree at Harvard College. They can place you in a higher course, and some cover the language requirement.",
   "says": [
     {
       "quote": "Harvard College does not grant degree credit for these kinds of pre-matriculation credentials.",
@@ -20,7 +21,6 @@
       "source": "Harvard College"
     }
   ],
-  "gives": "They can place you in a higher course, and some cover the language requirement",
   "rank": 20,
   "readOn": "2026-12-25",
   "status": "published"

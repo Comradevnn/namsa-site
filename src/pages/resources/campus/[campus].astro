@@ -35,8 +35,8 @@ const { parts } = await renderBody(own?.body ?? "", `campus/${campus}.md`, []);
 >
   <h1 data-also={campusAlso(campus).join(", ") || undefined} data-pagefind-index-attrs="data-also">{campusTitle(campus)}</h1>
   <p>
-    Only what is <strong>different here</strong> for a Malaysian student. What holds everywhere, such as no work before the card comes and at
-    most 90 days without a job on OPT, is in <a href={withBase("/resources/immigration/working-on-f1/")}>Working on F-1</a>.
+    Only what is <strong>different here</strong> for a Malaysian student. What holds everywhere, such as no work before the card comes, at most
+    90 days without a job on OPT, and no OPT after a year of full-time CPT, is in <a href={withBase("/resources/immigration/working-on-f1/")}>Working on F-1</a>.
   </p>
   <h2 class="visually-hidden">What is different here</h2>
   <FactList facts={facts} today={today} asWritten />

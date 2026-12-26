@@ -1,0 +1,34 @@
+{
+  "slug": "washington-prayer",
+  "title": "Rooms to pray, and halal groceries",
+  "org": "University of Washington",
+  "topic": "campus",
+  "campus": "washington",
+  "answer": "yes",
+  "who": "Everybody at UW. The HUB's room only with a Husky Card of the Seattle campus",
+  "rule": "The HUB has a room to pray and be quiet (252, in the sub-basement), open with your Husky Card. The Ethnic Cultural Center has another, with prayer mats, on its third floor.",
+  "says": [
+    {
+      "quote": "This room may not be reserved and is accessible via Husky Card during HUB building hours.",
+      "lang": "en",
+      "url": "https://hub.washington.edu/about/in-the-hub/hub-meditation-room/",
+      "source": "The HUB"
+    },
+    {
+      "quote": "The Serenity Space on the 3rd floor aims to support the health and wellbeing of individuals on campus and acknowledge the diverse faiths representing the UW community.",
+      "lang": "en",
+      "url": "https://depts.washington.edu/ecc/serenity-space/",
+      "source": "Ethnic Cultural Center"
+    },
+    {
+      "quote": "Choose from a variety of allergen-free, gluten-free, vegan, vegetarian, halal and kosher items.",
+      "lang": "en",
+      "url": "https://hfs.uw.edu/eat/nutrition/",
+      "source": "UW Housing & Food"
+    }
+  ],
+  "gives": "The District Markets, the shops on campus, sell some halal food. We found no page that says a dining hall cooks it",
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

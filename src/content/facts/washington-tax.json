@@ -1,0 +1,63 @@
+{
+  "slug": "washington-tax",
+  "title": "Free help with the nonresident tax return",
+  "org": "UW VITA, linked from the international office",
+  "topic": "papers",
+  "campus": "washington",
+  "answer": "yes",
+  "who": "Whoever earned at most US$80,000 and is single (US$96,000 for others)",
+  "rule": "UW's volunteers prepare nonresident returns for international students, free, in Dempsey Hall 212, from January 26 to April 16, 2027.",
+  "says": [
+    {
+      "quote": "We also prepare nonresident tax returns for international students.",
+      "lang": "en",
+      "url": "https://philquinnresearch.com/uw-vita",
+      "source": "UW VITA, linked from the international office"
+    },
+    {
+      "quote": "January 26 – April 16, 2027",
+      "lang": "en",
+      "url": "https://philquinnresearch.com/uw-vita",
+      "source": "UW VITA, linked from the international office"
+    },
+    {
+      "quote": "Taxpayers are served on a first-come, first-served basis.",
+      "lang": "en",
+      "url": "https://philquinnresearch.com/uw-vita",
+      "source": "UW VITA, linked from the international office"
+    },
+    {
+      "quote": "Please arrive no later than 3:15 p.m. to allow sufficient time for tax preparation.",
+      "lang": "en",
+      "url": "https://philquinnresearch.com/uw-vita",
+      "source": "UW VITA, linked from the international office"
+    },
+    {
+      "quote": "We will be closed March 13–28 for finals week and spring break.",
+      "lang": "en",
+      "url": "https://philquinnresearch.com/uw-vita",
+      "source": "UW VITA, linked from the international office"
+    }
+  ],
+  "gives": "Tuesdays and Thursdays from 1 to 4 pm, Fridays from 10 am to 4 pm. Be there by 3:15 pm. Closed from March 13 to 28. Tax returns are usually due on April 15, so don't wait for the last day",
+  "needs": [
+    "A photo ID, your Social Security card or ITIN letter, and every income form (W-2 and the like)"
+  ],
+  "dates": [
+    {
+      "label": "Opens",
+      "date": "2027-01-26",
+      "quote": "January 26 – April 16, 2027",
+      "url": "https://philquinnresearch.com/uw-vita"
+    },
+    {
+      "label": "Last day",
+      "date": "2027-04-16",
+      "quote": "January 26 – April 16, 2027",
+      "url": "https://philquinnresearch.com/uw-vita"
+    }
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "cornell-winter",
+  "title": "Winter break: apply by December 1",
+  "org": "Cornell Housing",
+  "topic": "campus",
+  "campus": "cornell",
+  "answer": "yes",
+  "who": "Students who live on campus again in the spring",
+  "rule": "About ten halls stay open in the winter, but you have to apply between October 1 and December 1, even for your own room. The whole break costs US$500 in most of them, its first or its last week US$125.",
+  "says": [
+    {
+      "quote": "*To be eligible for Winter Break housing, you must be returning as a student to on-campus housing for spring semester.",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/sub/sub/residential-life/housing/campus-housing/winter-break-housing",
+      "source": "Cornell Housing"
+    },
+    {
+      "quote": "The application will be available starting October 1, and must be completed by December 1.",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/sub/sub/residential-life/housing/campus-housing/winter-break-housing",
+      "source": "Cornell Housing"
+    },
+    {
+      "quote": "Residents of Holland International Living Center HILC/Low Rise 8 and Loving House may stay in their current room at no additional cost, thanks to the generosity of individual gifts to those communities.",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/sub/sub/residential-life/housing/campus-housing/winter-break-housing",
+      "source": "Cornell Housing"
+    },
+    {
+      "quote": "The cost for the entire break is $500.",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/sub/sub/residential-life/housing/campus-housing/winter-break-housing",
+      "source": "Cornell Housing"
+    },
+    {
+      "quote": "Cornell Dining traditionally closes all operations during the week of Winter Break when the University is closed",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/sub/sub/residential-life/housing/campus-housing/winter-break-housing",
+      "source": "Cornell Housing"
+    },
+    {
+      "quote": "Fall meal plans end with the close of the fall semester, and they cannot be carried into Winter Break.",
+      "lang": "en",
+      "url": "https://scl.cornell.edu/sub/sub/residential-life/housing/campus-housing/winter-break-housing",
+      "source": "Cornell Housing"
+    }
+  ],
+  "gives": "Holland International Living Center and Loving House cost nothing extra. If your hall closes, there are only a few places elsewhere",
+  "needs": [
+    "Food of your own: the fall meal plan ends with the semester, and for one week every dining hall is closed"
+  ],
+  "nextRound": "This winter's day has passed. Missed it? Ask Housing today.",
+  "ask": [
+    "Cornell Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
