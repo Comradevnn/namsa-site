@@ -5,8 +5,14 @@ import { questionsFor, type Answers, type Question, type Sortable, type StudentL
 import type { Fact } from "./schemas";
 import { STATE_NAMES } from "./us-states";
 
-/** What the page hands to the browser for each fact; the words themselves stand in the page's template. */
+/** What the page hands to the browser for each fact; the words themselves stand in the page's template, a campus's in CAMPUS_CARDS. */
 export type ListFact = Sortable & Pick<Fact, "org" | "nextRound" | "readOn" | "verifiedAt">;
+
+/** The facts for a worry, and a campus's food and prayer rooms, answer no wish, so they stay on their own pages. */
+export const onList = (f: Pick<Fact, "topic">): boolean => f.topic !== "worry" && f.topic !== "campus";
+
+/** The campuses' cards, for the list's script only. */
+export const CAMPUS_CARDS = "/resources/counsellor/campus-cards/";
 
 export function toListFact(f: Fact): ListFact {
   return {

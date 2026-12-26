@@ -1,20 +1,20 @@
 ---
-// "Your list", the counsellor (HANDOFF §8). Every published fact stands once in a <template>; the script picks the ones
-// that fit the answers (rules: lib/counsellor.ts) and shows them. No server, nothing sent, nothing stored.
+// "Your list", the counsellor (HANDOFF §8). Every published fact stands once in a <template>, a campus's in a file of its
+// own (counsellor/campus-cards.astro); the script picks the ones that fit the answers (rules: lib/counsellor.ts) and shows
+// them. No server, nothing sent, nothing stored.
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import CounsellorQuestions from "../../components/CounsellorQuestions.astro";
 import FactItem from "../../components/FactItem.astro";
 import Icon from "../../components/Icon.astro";
 import { site } from "../../config/site";
 import { CAMPUS_INDEX } from "../../lib/campuses";
-import { MORE, toListFact } from "../../lib/counsellor-page";
+import { CAMPUS_CARDS, MORE, onList, toListFact } from "../../lib/counsellor-page";
 import { loadLive } from "../../lib/live-data";
 import { withBase } from "../../lib/paths";
 import { splitPhones, telHref } from "../../lib/rehype-phones";
 
 const { facts: all, today, index, titles } = await loadLive();
-/** The facts for a worry, and a campus's food and prayer rooms, answer no wish, so they stay on their own pages. */
-const facts = all.filter((f) => f.topic !== "worry" && f.topic !== "campus");
+const facts = all.filter(onList);
 const offices = facts.filter((f) => f.slug.startsWith("office-"));
 /** An internal link as it reads on paper. */
 const address = (href: string) => new URL(withBase(href), Astro.site).href;
@@ -62,7 +62,7 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
       <a class="worry-door" href={withBase("/resources/worries/")}>Something is worrying me <Icon name="arrow-right" size={18} /></a>
     </div>
 
-    <div id="your-list" class="results" data-app data-today={today} data-facts={JSON.stringify(facts.map(toListFact))} data-pagefind-ignore hidden>
+    <div id="your-list" class="results" data-app data-today={today} data-facts={JSON.stringify(facts.map(toListFact))} data-campus-cards={withBase(CAMPUS_CARDS)} data-pagefind-ignore hidden>
       <p id="print-answers" class="print-answers"></p>
       <p id="list-count" class="count" role="status"></p>
       <div id="actions" class="actions" hidden>
@@ -126,6 +126,8 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
         <section id="s-campus" aria-labelledby="h-campus" hidden>
           <h2 id="h-campus">At <span data-campus-name></span></h2>
           <ul class="lines" role="list"></ul>
+          <p id="campus-wait" class="more" hidden>One moment, these lines are still loading.</p>
+          <p id="campus-lost" class="more" hidden>These lines didn't load. The link below leads to all of them.</p>
           <p class="more">
             <a id="campus-link" href={withBase(CAMPUS_INDEX)} data-address={address(CAMPUS_INDEX)}>All we found at <span data-campus-name></span></a>: food, prayer rooms, winter housing and more
           </p>
@@ -196,7 +198,7 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
       </div>
 
       <template id="all-facts">
-        {facts.map((fact) => <FactItem fact={fact} today={today} dated />)}
+        {facts.filter((f) => !f.campus).map((fact) => <FactItem fact={fact} today={today} dated />)}
       </template>
       <template id="not-line">
         <li><a rel="noopener"></a> <span></span></li>

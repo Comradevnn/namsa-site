@@ -1,0 +1,16 @@
+---
+// The campuses' cards for "Your list", all of them in one file. The list's script loads it for every visitor, before any
+// answer is given: a file for each campus would tell the server which university somebody picked.
+import FactItem from "../../../components/FactItem.astro";
+import { onList } from "../../../lib/counsellor-page";
+import { loadLive } from "../../../lib/live-data";
+
+/** Only the cards: no head, no menu. Nobody opens this address, and no page links to it. */
+export const partial = true;
+
+const { facts, today } = await loadLive();
+---
+
+<ul data-pagefind-ignore>
+  {facts.filter((f) => onList(f) && f.campus).map((fact) => <FactItem fact={fact} today={today} dated />)}
+</ul>

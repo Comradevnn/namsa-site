@@ -38,6 +38,8 @@ async function expectList(page: Page, answers: Answers) {
     const built = root.dataset.today!;
     return local > built ? local : built;
   });
+  // The campuses' cards come in a file of their own, a moment after the page.
+  await expect(page.locator("#your-list")).toHaveAttribute("data-campus-state", "here");
   const list = buildList(facts, answers, today);
   const of = (items: Fact[]) => items.map((f) => f.slug);
   expect(await slugs(page, "s-first")).toEqual(of(list.first));
@@ -185,6 +187,42 @@ test("nothing leaves the browser and nothing is stored while answering", async (
   expect(sent).toEqual([]);
   expect(await page.evaluate(() => [localStorage.length, sessionStorage.length, document.cookie])).toEqual([0, 0, ""]);
   expect(await context.cookies()).toEqual([]);
+});
+
+test("the campuses' cards: one file for everybody, asked for before any answer", async ({ page }) => {
+  const asked: string[][] = [];
+  for (const hash of ["", "#after=money&stage=university&state=CA&campus=ucla", "#after=money&stage=graduate&state=MA&campus=mit"]) {
+    const urls: string[] = [];
+    const note = (r: { url(): string }) => urls.push(r.url());
+    page.on("request", note);
+    await page.goto("about:blank");
+    await page.goto(`${URL_}${hash}`);
+    await expect(page.locator("#your-list")).toHaveAttribute("data-campus-state", "here");
+    page.off("request", note);
+    asked.push(urls.map((u) => u.replace(/#.*$/, "")).filter((u) => u.includes("/resources/")));
+  }
+  expect(asked[0]!.filter((u) => u.endsWith("/resources/counsellor/campus-cards/"))).toHaveLength(1);
+  // The same requests whoever asks: nothing in them says which university.
+  expect(asked[1]).toEqual(asked[0]);
+  expect(asked[2]).toEqual(asked[0]);
+  await expect(page.locator("#s-campus #f-mit-insurance")).toBeVisible();
+});
+
+test("the campuses' cards don't load: the list stands, and the campus's own page is a tap away", async ({ page }) => {
+  await page.route("**/campus-cards/", (route) => route.abort());
+  await page.goto(`${URL_}#after=money&stage=university&state=CA&campus=ucla`);
+  await expect(page.locator("#campus-lost")).toBeVisible();
+  await expect(page.locator("#campus-wait")).toBeHidden();
+  await expect(page.locator("#s-campus .fact")).toHaveCount(0);
+  await expect(page.locator("#s-campus").getByRole("link", { name: "All we found at UCLA" })).toBeVisible();
+  await expect(page.locator("#s-coming .fact").first()).toBeVisible();
+});
+
+test("a campus's cards aren't in the page itself, so it stays light", () => {
+  const html = readFileSync("dist/resources/counsellor/index.html", "utf8");
+  expect(html).not.toContain("f-ucla-emergency-loan");
+  expect(html.length).toBeLessThan(700_000);
+  expect(readFileSync("dist/sitemap-0.xml", "utf8")).not.toContain("campus-cards");
 });
 
 test("a sponsor we don't know, and nothing to show, still says whom to ask", async ({ page }) => {

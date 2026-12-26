@@ -1,6 +1,7 @@
 // The counsellor's page: reads the answers, sorts the facts by the rules in lib/counsellor.ts and puts the page's own
 // rendered facts in place. The answers live only in the address after "#", which a browser never sends. Nothing is
-// fetched or stored, and no HTML is built from text.
+// stored, and no HTML is built from a visitor's words. One file is fetched, the campuses' cards: by everybody, once, before
+// any answer, so the request is the same whoever asks and whatever they pick.
 import { CAMPUSES } from "../lib/campuses";
 import { buildList, officeFor, questionsFor, type Answers } from "../lib/counsellor";
 import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, writeAnswers, type ListFact } from "../lib/counsellor-page";
@@ -26,6 +27,13 @@ function start(root: HTMLElement) {
   const wayIn = { href: campusLink.href, address: campusLink.dataset.address! };
   const notLine = el<HTMLTemplateElement>("not-line").content.querySelector("li")!;
 
+  /** The campuses' cards, once their file is here. */
+  let campusCards: Document | undefined;
+  let campusLost = false;
+  /** A fact's card as the site rendered it, or null while a campus's isn't here. */
+  const cardOf = (slug: string) => rendered.getElementById(`f-${slug}`) ?? campusCards?.getElementById(`f-${slug}`) ?? null;
+  const hasCard = (fact: ListFact) => cardOf(fact.slug) !== null;
+
   /** The visitor's own day, and never one before the page was built (a clock can be wrong). */
   const dayNow = () => (localDay() > root.dataset.today! ? localDay() : root.dataset.today!);
   let today = dayNow();
@@ -38,7 +46,7 @@ function start(root: HTMLElement) {
   function nodeOf(fact: ListFact) {
     let node = nodes.get(fact.slug);
     if (!node) {
-      const li = rendered.getElementById(`f-${fact.slug}`)!.cloneNode(true) as HTMLElement;
+      const li = document.importNode(cardOf(fact.slug)!, true);
       const when = li.querySelector<HTMLElement>(".when")!;
       setDates(li, when, fact);
       node = { li, when };
@@ -97,7 +105,7 @@ function start(root: HTMLElement) {
   function fill(list: HTMLElement, items: ListFact[]) {
     const dated = items.some((f) => factWhen(f, today).kind !== "none");
     list.replaceChildren(
-      ...items.map((fact) => {
+      ...items.filter(hasCard).map((fact) => {
         const { li, when } = nodeOf(fact);
         li.classList.toggle("dated", dated);
         if (dated) li.prepend(when);
@@ -108,7 +116,7 @@ function start(root: HTMLElement) {
   }
 
   function notFor(fact: ListFact): HTMLElement {
-    const row = rendered.getElementById(`f-${fact.slug}`)!;
+    const row = document.importNode(cardOf(fact.slug)!, true);
     const link = row.querySelector<HTMLAnchorElement>("h3 a")!;
     const line = notLine.cloneNode(true) as HTMLElement;
     const a = line.querySelector("a")!;
@@ -167,6 +175,9 @@ function start(root: HTMLElement) {
     fill(linesOf("s-coming"), coming);
     el("s-coming").hidden = coming.length === 0;
     fill(linesOf("s-campus"), atCampus);
+    const waiting = atCampus.some((f) => !hasCard(f));
+    el("campus-wait").hidden = !waiting || campusLost;
+    el("campus-lost").hidden = !waiting || !campusLost;
     const { campus } = answers;
     el("s-campus").hidden = campus === undefined;
     if (campus) {
@@ -180,12 +191,13 @@ function start(root: HTMLElement) {
     const order = papers ? ["s-campus", "s-any", "s-coming"] : ["s-coming", "s-campus", "s-any"];
     el("nothing").after(...order.map((id) => el(id)));
 
-    const rest = notForYou.slice(NOT_SHOWN);
-    linesOf("s-not").replaceChildren(...notForYou.slice(0, NOT_SHOWN).map(notFor));
+    const barred = notForYou.filter(hasCard);
+    const rest = barred.slice(NOT_SHOWN);
+    linesOf("s-not").replaceChildren(...barred.slice(0, NOT_SHOWN).map(notFor));
     linesOf("not-more").replaceChildren(...rest.map(notFor));
     document.querySelector("#not-more > summary")!.textContent = `${rest.length} more that ${rest.length === 1 ? "isn't" : "aren't"} for you`;
     el("not-more").hidden = rest.length === 0;
-    el("s-not").hidden = notForYou.length === 0;
+    el("s-not").hidden = barred.length === 0;
 
     const sponsor = answers.sponsor && SPONSOR_NAMES[answers.sponsor];
     el("sponsor-name").textContent = sponsor ?? "";
@@ -253,7 +265,20 @@ function start(root: HTMLElement) {
   place();
   wide.addEventListener("change", place);
 
+  async function loadCampusCards() {
+    try {
+      const answer = await fetch(root.dataset.campusCards!);
+      if (!answer.ok) throw new Error(`${answer.status}`);
+      campusCards = new DOMParser().parseFromString(await answer.text(), "text/html");
+    } catch {
+      campusLost = true;
+    }
+    root.dataset.campusState = campusLost ? "lost" : "here";
+    show();
+  }
+
   fromAddress();
+  void loadCampusCards();
   for (const part of document.querySelectorAll<HTMLElement>("[data-app]")) part.hidden = false;
 }
 

@@ -301,7 +301,7 @@ All routes go through a base-path helper, because the site is served from `/<rep
 |---|---|
 | `/` | **Placeholder** NAMSA landing: "NAMSA's new home is being built. Visit mynamsa.org", with a big link to the Resource Hub |
 | `/resources/` | Hub home from `pages/home.md`; the counsellor's first question; "Closing next" (the six soonest dates); all pages (from each page's `hook` and `order`); "What changed recently"; tracker teaser; subscribe call-to-action |
-| `/resources/counsellor/` | "Your list", the counsellor. The answers stand in the address after `#`, which never leaves the browser |
+| `/resources/counsellor/` | "Your list", the counsellor. The answers stand in the address after `#`, which never leaves the browser. The campuses' cards come in one file, `/resources/counsellor/campus-cards/`, that the page loads for everybody before any answer: never a file for each campus, because the request would say which one |
 | `/resources/sponsors/`, `/resources/work-at-home/`, `/resources/malaysian-offices/` | Pages built from the research facts (§6): money and sponsors' rules; internships, first jobs and degree recognition; offices by state, passports, emergencies, voting and tax |
 | `/resources/campus/` and `/resources/campus/<id>/` | "On your campus": the way in, with every university we have read by name and state and a field to find it (the whole list without scripts), and one page for each, with only what is different there. The addresses of the one page they used to share (`#ohio-state`, `#f-ohio-state-grant`) still arrive |
 | `/resources/worries/` and `/resources/worries/<slug>/` | "Something is worrying me": one page per worry, in a student's own words (third round). See "Worry pages" below |
