@@ -1,0 +1,67 @@
+{
+  "slug": "nyu-a-level",
+  "title": "A-Levels with a B or better: 8 credits for each",
+  "org": "NYU Bulletins",
+  "topic": "campus",
+  "campus": "nyu",
+  "answer": "yes",
+  "who": "Undergraduates who came as first-years with A-Levels. STPM, AS Levels and UEC aren't named",
+  "rule": "Eight credits for each A-Level from B up, at most 32 in all. Some of NYU's schools leave subjects out, and there is nothing for English Language. Ask Admissions to have your results counted: it doesn't happen by itself.",
+  "says": [
+    {
+      "quote": "For students who matriculate at NYU as first years, the maximum number of transfer credits that can be awarded towards the baccalaureate degree is 32.",
+      "lang": "en",
+      "url": "https://bulletins.nyu.edu/nyu/policies/transfer/",
+      "source": "NYU Bulletins"
+    },
+    {
+      "quote": "As noted above, New York University awards credit for qualifying scores on designated standardized tests taken prior to graduation from high school.",
+      "lang": "en",
+      "url": "https://bulletins.nyu.edu/nyu/policies/transfer/",
+      "source": "NYU Bulletins"
+    },
+    {
+      "quote": "Please note that some NYU schools do not award advanced standing credit for certain subject area examinations.",
+      "lang": "en",
+      "url": "https://bulletins.nyu.edu/nyu/policies/transfer/",
+      "source": "NYU Bulletins"
+    },
+    {
+      "quote": "Students must request that standardized test scores be sent to the NYU Office of Admissions for transfer credit to be awarded towards the NYU degree.",
+      "lang": "en",
+      "url": "https://bulletins.nyu.edu/nyu/policies/transfer/",
+      "source": "NYU Bulletins"
+    },
+    {
+      "quote": "NYU does not award credit for subject area examinations in English language or English composition.",
+      "lang": "en",
+      "url": "https://bulletins.nyu.edu/nyu/policies/transfer/",
+      "source": "NYU Bulletins"
+    },
+    {
+      "quote": "Official documents from educational institutions (high schools and/or universities) located outside of the United States must be submitted to Educational Credential Evaluators (ECE) for confirmation of authenticity.",
+      "lang": "en",
+      "url": "https://bulletins.nyu.edu/nyu/policies/transfer/",
+      "source": "NYU Bulletins"
+    },
+    {
+      "quote": "In general, credit awarded for international examinations is limited to maturity certificate examinations.",
+      "lang": "en",
+      "url": "https://bulletins.nyu.edu/nyu/policies/transfer/",
+      "source": "NYU Bulletins"
+    }
+  ],
+  "needs": [
+    "Ask your school at NYU which course your subject counts for. Two exams in one subject count once",
+    "The exams have to be from before you finished school",
+    "Papers from a school or college abroad go through ECE, a service that checks them",
+    "STPM or UEC? Ask your own school at NYU"
+  ],
+  "ask": [
+    "Your academic adviser",
+    "NYU Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

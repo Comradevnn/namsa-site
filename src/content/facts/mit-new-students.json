@@ -1,0 +1,92 @@
+{
+  "slug": "mit-new-students",
+  "title": "MIT: aid for the whole need, with papers by February 15",
+  "org": "MIT Student Financial Services",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "New undergraduates from every country, first-year and transfer",
+  "rule": "MIT meets all the need it works out, for international students as for Americans. It wants the CSS Profile and your parents' tax return or income papers by February 15, from first-years and from transfers.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "We are committed to meeting 100% of demonstrated financial need for international students, just as we are for domestic students.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "To apply for financial aid, all students must submit the CSS Profile and parental tax returns or income documentation through IDOC by the following deadlines.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "Application deadlines are the same for both domestic and international students.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "Transfer February 15 After admission decisions",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "There are no penalties for late applications.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "It can take up to two weeks for the tax returns to be received by MIT.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "Your parents’ income tax returns or wage statements from two years ago",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "If your parents are separated or divorced, each parent will need to complete their own CSS Profile application.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "Professional translation is not required, documents may be translated by you, your family, or someone you know.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "source": "MIT Student Financial Services"
+    }
+  ],
+  "needs": [
+    "The CSS Profile is closed until about January 15. Get your parents' income papers for 2025 and an English version ready meanwhile: MIT lets you translate them yourself",
+    "Fill in the Profile as soon as it opens, then send the papers to IDOC, not to MIT: they take up to two weeks",
+    "Parents apart? Each fills in a Profile and sends papers",
+    "The admission is a thing of its own. We couldn't read MIT Admissions' pages, so look up its day there today"
+  ],
+  "dates": [
+    {
+      "label": "The CSS Profile and your parents' papers",
+      "date": "2027-02-15",
+      "quote": "Regular Action February 15 Mid-March",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/"
+    }
+  ],
+  "ask": [
+    "MIT Student Financial Services"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

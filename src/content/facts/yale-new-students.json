@@ -1,0 +1,131 @@
+{
+  "slug": "yale-new-students",
+  "title": "Yale: aid for the whole need, also for transfers",
+  "org": "Yale Financial Aid",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "New undergraduates from every country, first-year and transfer. Not for a Master's",
+  "rule": "Say in the application that you want aid. Yale doesn't look at your money when it chooses, and then meets all the need it works out, with two trips home a year in the sum. International students need no CSS Profile unless Yale asks.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "All applicants are evaluated without regard to their ability to pay and all admitted students and are eligible for need-based financial aid.",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/international",
+      "source": "Yale Admissions"
+    },
+    {
+      "quote": "Yale’s financial aid offers for international students include allowances for housing, meals, and travel to and from campus twice each year.",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/international",
+      "source": "Yale Admissions"
+    },
+    {
+      "quote": "International students who are interested in applying for need-based financial aid should indicate their interest on their admissions application (Common App, Coalition App, or QuestBridge application).",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/apply/prospective",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "For international applicants, submission of the CSS Profile is not required for the admissions nor financial aid evaluation processes, unless requested by our office.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/faq",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "If you express interest, Undergraduate Financial Aid will contact you directly with next steps and provide detailed information about the required documents and application materials needed to be considered for a need-based scholarship.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/apply/prospective",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "Families whose aid applications are incomplete when admissions decisions are released are still eligible for financial aid, and offers will not be reduced because of late submission.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/apply/prospective",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "International students apply for financial aid only once at the time of admission.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/policies",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "Yale welcomes a small group of transfer students to enroll as sophomores or juniors.",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/transfer",
+      "source": "Yale Admissions"
+    },
+    {
+      "quote": "Submit the Transfer Common Application by March 1.",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/transfer",
+      "source": "Yale Admissions"
+    },
+    {
+      "quote": "April 1 Deadline for financial aid documents and standardized testing",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/transfer-timeline",
+      "source": "Yale Admissions"
+    },
+    {
+      "quote": "Non-native English-speakers who have not taken at least two years of secondary education where English is the medium of instruction are required to submit results from any of the proficiency tests below.",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/international",
+      "source": "Yale Admissions"
+    },
+    {
+      "quote": "We are not able to accept any documents that you have translated yourself.",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/international",
+      "source": "Yale Admissions"
+    },
+    {
+      "quote": "Applicants are required to submit financial information for both parents, even if they are divorced or separated.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/apply/prospective",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "First-year and transfer applicants must submit scores from the SAT or ACT.",
+      "lang": "en",
+      "url": "https://admissions.yale.edu/international",
+      "source": "Yale Admissions"
+    }
+  ],
+  "needs": [
+    "Ask with the application, because international students apply for aid only then. Forgot? Write to undergrad.fa@yale.edu at once",
+    "The SAT or the ACT. A-Levels or STPM don't replace it",
+    "An English test, unless two years of your secondary school were in English. Papers in Malay need a certified translation, not your own",
+    "Transfers: only in the fall, into year two or three, for at least two more years",
+    "Parents apart? Yale wants the papers of both, or a petition",
+    "First-years: the pages about aid don't name the last day for the admission. Look it up at Yale Admissions today",
+    "Yale writes to you about the papers it wants, among them your family's income for 2025"
+  ],
+  "dates": [
+    {
+      "label": "First-years: the papers for aid",
+      "date": "2027-02-15",
+      "quote": "Regular Decision: February 15, 2027",
+      "url": "https://finaid.yale.edu/apply/prospective"
+    },
+    {
+      "label": "Transfers: the application. The papers for aid and the test scores by April 1",
+      "date": "2027-03-01",
+      "quote": "Submit the Transfer Common Application by March 1.",
+      "url": "https://admissions.yale.edu/transfer"
+    }
+  ],
+  "ask": [
+    "Yale Financial Aid"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

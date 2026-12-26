@@ -24,6 +24,8 @@ export const CAMPUSES = {
   "iowa-state": { name: "Iowa State", state: "IA", place: "Ames", also: ["ISU"] },
   michigan: { name: "Michigan", state: "MI", place: "Ann Arbor", also: ["UMich", "U-M"] },
   minnesota: { name: "Minnesota", state: "MN", place: "Twin Cities", also: ["UMN", "Minneapolis", "St. Paul"] },
+  mit: { name: "MIT", state: "MA", place: "Cambridge", also: ["Massachusetts Institute of Technology"] },
+  nyu: { name: "NYU (New York University)", state: "NY", place: "New York" },
   "ohio-state": { name: "Ohio State", state: "OH", place: "Columbus", also: ["OSU"] },
   oregon: { name: "Oregon", state: "OR", place: "Eugene", also: ["UO", "University of Oregon"] },
   "oregon-state": { name: "Oregon State", state: "OR", place: "Corvallis", also: ["OSU"] },
@@ -40,6 +42,7 @@ export const CAMPUSES = {
   "western-michigan": { name: "Western Michigan", state: "MI", place: "Kalamazoo", also: ["WMU"] },
   "wichita-state": { name: "Wichita State", state: "KS", also: ["WSU"] },
   "wisconsin-madison": { name: "Wisconsin-Madison", state: "WI", also: ["UW-Madison", "UW"] },
+  yale: { name: "Yale", state: "CT", place: "New Haven" },
 } as const satisfies Record<string, CampusLine>;
 
 export type Campus = keyof typeof CAMPUSES;

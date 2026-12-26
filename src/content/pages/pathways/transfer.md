@@ -45,9 +45,9 @@ HELP University's 2026 fee list no longer has an American programme. We couldn't
 > [!NOTE]
 > Some colleges use "ADP" for a **4+0** programme, where you finish an American degree without leaving Malaysia. If you want to finish in the US, check that it is the transfer version.
 
-## Money for these transfers
+## Money for new students, first-year or transfer
 
-<!-- facts: css-profile-closed, caltech-first-years, oregon-new-students, oregon-state-new-students, iowa-state-adtp, asu-transfer-award, michigan-new-students, minnesota-new-students, wichita-state-new-students, western-michigan-new-students, iowa-state-merit -->
+<!-- facts: css-profile-closed, caltech-first-years, nyu-first-years, yale-new-students, mit-new-students, oregon-new-students, oregon-state-new-students, iowa-state-adtp, asu-transfer-award, michigan-new-students, minnesota-new-students, wichita-state-new-students, western-michigan-new-students, iowa-state-merit -->
 
 **On Iowa State's automatic award:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
 

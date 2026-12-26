@@ -1,0 +1,58 @@
+{
+  "slug": "yale-college-aid",
+  "title": "Aid at Yale College: asked for once, then it goes on",
+  "org": "Yale Financial Aid",
+  "topic": "money",
+  "campus": "yale",
+  "answer": "ask",
+  "who": "International undergraduates at Yale College",
+  "rule": "International students ask for aid only once, with the admission. It is then renewed each year. Has your family lost much of its income? Then you may ask again. Never asked? Write to the office before you count on anything.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students apply for financial aid only once at the time of admission.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/policies",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "The financial aid offered at that time is renewed in subsequent years, provided no changes to the number of children enrolled in an undergraduate degree seeking program.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/policies",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "However, if a family’s financial circumstances change significantly (e.g., loss of income), students may reapply for aid by following the instructions provided at Apply for Aid.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/policies",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "Financial Aid from Yale may have tax implications for international students",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/coa",
+      "source": "Yale Financial Aid"
+    },
+    {
+      "quote": "Financial Aid to support the cost of Yale Health Hospitalization & Specialty Care Coverage is offered for our highest need students and international citizens and will be included in qualifying students’ offers.",
+      "lang": "en",
+      "url": "https://finaid.yale.edu/faq",
+      "source": "Yale Financial Aid"
+    }
+  ],
+  "gives": "The aid can also pay for Yale's health insurance: look for it in your offer",
+  "needs": [
+    "The sum changes when a brother or sister starts or finishes a first degree: tell the office",
+    "A part of the aid can be taxed"
+  ],
+  "ask": [
+    "Yale Financial Aid"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

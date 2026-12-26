@@ -1,0 +1,30 @@
+{
+  "slug": "mit-malaysian-group",
+  "title": "MYSA, the Malaysian Student Association, new in 2026",
+  "org": "MYSA at MIT",
+  "topic": "campus",
+  "campus": "mit",
+  "answer": "yes",
+  "who": "Everyone at MIT",
+  "rule": "MIT has had a Malaysian group of its own since 2026. Any member of MIT can join. Its page has a mailing list and its events.",
+  "says": [
+    {
+      "quote": "Founded in 2026, the Malaysian Student Association (MYSA) at MIT is a community for students to connect, share, and celebrate Malaysian culture.",
+      "lang": "en",
+      "url": "https://mysa.mit.edu/",
+      "source": "MYSA at MIT"
+    },
+    {
+      "quote": "Any member of the MIT community is eligible to become a member of this organization.",
+      "lang": "en",
+      "url": "https://mysa.mit.edu/constitution.html",
+      "source": "MYSA at MIT"
+    }
+  ],
+  "ask": [
+    "MYSA, mysa.mit.edu"
+  ],
+  "rank": 24,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

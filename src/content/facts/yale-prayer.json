@@ -1,0 +1,47 @@
+{
+  "slug": "yale-prayer",
+  "title": "The Musalla in Bingham Hall, and halal meat in the residential dining halls",
+  "org": "Muslim Life at Yale",
+  "topic": "campus",
+  "campus": "yale",
+  "answer": "yes",
+  "who": "Everyone at Yale",
+  "rule": "The Musalla is in the basement of Bingham Hall, room 012, open day and night with your card and a key. In the residential dining halls all chicken, beef and lamb is halal, unless a sign says something else.",
+  "says": [
+    {
+      "quote": "It is located in the basement of Bingham Hall, Room 012.",
+      "lang": "en",
+      "url": "https://muslimlife.yale.edu/prayer-spaces/musalla",
+      "source": "Muslim Life at Yale"
+    },
+    {
+      "quote": "All chicken, beef, and lamb served within our residential dining halls are sourced as Halal, unless otherwise specified.",
+      "lang": "en",
+      "url": "https://hospitality.yale.edu/about/food-philosophy/dietary-accommodations",
+      "source": "Yale Hospitality"
+    },
+    {
+      "quote": "We currently do not label soy sauce, extracts (like vanilla, coconut, etc.), or wine vinegars as containing alcohol.",
+      "lang": "en",
+      "url": "https://hospitality.yale.edu/about/food-philosophy/dietary-accommodations",
+      "source": "Yale Hospitality"
+    },
+    {
+      "quote": "Please note that these guidelines pertain exclusively to our residential dining halls and are not applicable to our retail spaces.",
+      "lang": "en",
+      "url": "https://hospitality.yale.edu/about/food-philosophy/dietary-accommodations",
+      "source": "Yale Hospitality"
+    }
+  ],
+  "gives": "The key is at Breathing Space, in the basement of Welch C: bring your Yale ID and US$10, which you get back when you graduate",
+  "needs": [
+    "In Yale's cafés and shops the rule for the meat doesn't hold: ask there",
+    "It is about the meat only. Soy sauce, vanilla and wine vinegar aren't marked for alcohol, and stock can come from other meat: ask the dining hall's manager"
+  ],
+  "ask": [
+    "The Chaplain's Office"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

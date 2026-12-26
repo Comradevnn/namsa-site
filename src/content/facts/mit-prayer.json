@@ -1,0 +1,71 @@
+{
+  "slug": "mit-prayer",
+  "title": "The Musalla in W11, three more rooms to pray in, and halal meals at Maseeh",
+  "org": "MIT Student Life",
+  "topic": "campus",
+  "campus": "mit",
+  "answer": "yes",
+  "who": "Students at MIT",
+  "rule": "The main Muslim prayer room is W11-110. There are others in E38 (6th floor), 45-204 and E52-112. Maseeh Dining Hall has halal stations at lunch and dinner, with certified beef and chicken.",
+  "says": [
+    {
+      "quote": "The main Muslim prayer room on MIT’s campus, on the west side of campus.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/quiet-spaces/",
+      "source": "MIT Student Life"
+    },
+    {
+      "quote": "A quiet prayer space open to all members of the MIT community and equipped with the necessary items for Muslim prayer.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/quiet-spaces/",
+      "source": "MIT Student Life"
+    },
+    {
+      "quote": "E52-112 is designated for Muslim prayer",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/quiet-spaces/",
+      "source": "MIT Student Life"
+    },
+    {
+      "quote": "The Student Life Office can grant keycard access to any of these rooms by request.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/quiet-spaces/",
+      "source": "MIT Student Life"
+    },
+    {
+      "quote": "The MIT Chapel is open via card access to all members of the MIT community for quiet observances outside of regularly scheduled events.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/quiet-spaces/",
+      "source": "MIT Student Life"
+    },
+    {
+      "quote": "Maseeh Dining Hall at the Oasis & Global stations during lunch & dinner.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/dining/meal-plans/",
+      "source": "MIT Dining"
+    },
+    {
+      "quote": "In conjunction with our operations partner, Bon Appetit, we have conduced extensive training with Maseeh Dining staff to assure food products are handled correctly, there are no pork products or alcohol used in any recipe and that all served beef & chicken is halal-certified & comes from trusted, documented suppliers.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/dining/meal-plans/",
+      "source": "MIT Dining"
+    },
+    {
+      "quote": "We work closely with the MSA to assure all students observing Ramadan are fed during appropriate hours.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/dining/meal-plans/",
+      "source": "MIT Dining"
+    }
+  ],
+  "gives": "In Ramadan Maseeh feeds you at the right hours: tell the Muslim Students' Association (MSA) that you want to take part",
+  "needs": [
+    "For E52-112 at Sloan you ask its Student Life Office for access with your card"
+  ],
+  "ask": [
+    "MIT Muslim Students' Association",
+    "MIT Dining"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

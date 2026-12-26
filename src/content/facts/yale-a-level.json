@@ -1,0 +1,65 @@
+{
+  "slug": "yale-a-level",
+  "title": "A-Levels can count, if you took them before you came. The sciences beyond Physics don't",
+  "org": "Yale College Programs of Study",
+  "topic": "campus",
+  "campus": "yale",
+  "answer": "yes",
+  "who": "Yale College students with A-Levels. STPM, AS Levels and UEC aren't named",
+  "rule": "English and a few languages want an A, Physics an A and a good result in Mathematics too. In Mathematics a B may do. At most two credits in a subject, and a lower course in it later makes you lose them.",
+  "says": [
+    {
+      "quote": "To qualify for acceleration credit, these exams must be taken prior to matriculation in Yale College.",
+      "lang": "en",
+      "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/",
+      "source": "Yale College Programs of Study"
+    },
+    {
+      "quote": "Two is the maximum number of acceleration credits that can be earned in any subject.",
+      "lang": "en",
+      "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/",
+      "source": "Yale College Programs of Study"
+    },
+    {
+      "quote": "in subjects that require an AP score of 5 for acceleration credit, a score of 7 on the IB higher-level or an A on the A-level is required.",
+      "lang": "en",
+      "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/",
+      "source": "Yale College Programs of Study"
+    },
+    {
+      "quote": "Regardless of the availability of AP tests, only the departments listed below award acceleration credit.",
+      "lang": "en",
+      "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/",
+      "source": "Yale College Programs of Study"
+    },
+    {
+      "quote": "All other languages: None.",
+      "lang": "en",
+      "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/",
+      "source": "Yale College Programs of Study"
+    },
+    {
+      "quote": "In general, acceleration credit in a subject is forfeited by completing any course (other than a laboratory) with a lower number than the lowest-numbered course earning acceleration credit in the subject.",
+      "lang": "en",
+      "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/",
+      "source": "Yale College Programs of Study"
+    },
+    {
+      "quote": "The information in this table pertains to the Class of 2030.",
+      "lang": "en",
+      "url": "https://catalog.yale.edu/ycps/table-of-acceleration-credit/",
+      "source": "Yale College Programs of Study"
+    }
+  ],
+  "gives": "The languages with credit are Chinese, French, German, Italian, Japanese, Latin and Spanish. Economics and Computer Science give none, and Biology isn't in the table",
+  "needs": [
+    "Look in the table before you choose your first courses: it says which ones cost you the credit",
+    "The table is for the Class of 2030. Earlier or later? Ask your college dean"
+  ],
+  "ask": [
+    "Your residential college dean"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

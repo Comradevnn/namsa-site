@@ -1,0 +1,74 @@
+{
+  "slug": "mit-emergency",
+  "title": "The Undergraduate Emergency Fund: a flight, a winter coat, food",
+  "org": "Student Support Services (S3), MIT",
+  "topic": "money",
+  "campus": "mit",
+  "answer": "ask",
+  "who": "Undergraduates at MIT. Citizenship isn't mentioned. Graduate students have funds of their own",
+  "rule": "For a cost you couldn't foresee or do without, S3 buys it or pays you back. Speak to a dean at S3 first, then send the form. At night, at the weekend and when MIT is closed: MIT Police, +1 617 253 1212, ask for the Dean on Call.",
+  "says": [
+    {
+      "quote": "The Undergraduate Emergency Fund is a resource to help undergraduate students cover unforeseen, essential expenses, such as emergency travel, winter clothing, or food.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/undergraduate-emergency-support-request/",
+      "source": "Student Support Services (S3), MIT"
+    },
+    {
+      "quote": "To reach the Dean on Call, call MIT Police (617-253-1212) then ask to speak to the Dean on Call.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/campus-communities/community-stories/resources-and-reminders-for-winter-break/",
+      "source": "MIT Student Life"
+    },
+    {
+      "quote": "Students who need support should make an appointment to discuss their situation with an S3 dean before submitting the Emergency Fund Request Form.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/undergraduate-emergency-support-request/",
+      "source": "Student Support Services (S3), MIT"
+    },
+    {
+      "quote": "If you are requesting funds for an expense you already paid, you will need to provide an itemized receipt – credit card or bank account statements will not be accepted.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/undergraduate-emergency-support-request/",
+      "source": "Student Support Services (S3), MIT"
+    },
+    {
+      "quote": "Non-emergency travel, including travel to/from MIT at the start or end of a semester.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/undergraduate-emergency-support-request/",
+      "source": "Student Support Services (S3), MIT"
+    },
+    {
+      "quote": "Please note that reimbursements are subject to federal regulations and will be treated as taxable income.",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/undergraduate-emergency-support-request/",
+      "source": "Student Support Services (S3), MIT"
+    },
+    {
+      "quote": "The Miller Fund for unexpected or emergent medical expenses – contact your S3 dean for more information",
+      "lang": "en",
+      "url": "https://studentlife.mit.edu/policies-and-resources/undergraduate-emergency-support-request/",
+      "source": "Student Support Services (S3), MIT"
+    },
+    {
+      "quote": "These resources are not loans, and do not need to be repaid.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/graduate-students/funding-and-aid/support-for-graduate-students-in-need/",
+      "source": "MIT Student Financial Services"
+    }
+  ],
+  "gives": "A doctor's bill? Ask the same dean about the Miller Fund. Graduate students: MIT names a Short-Term Emergency Fund, help for doctoral students in long trouble and a grant for those with children. None is a loan, but they count as income for tax. We couldn't read their conditions",
+  "needs": [
+    "For something already paid: the receipt with every item, not a bank statement",
+    "Not for tuition, housing on campus or anything else that aid can cover, computers, or the usual flight home",
+    "What you are paid back counts as income for tax"
+  ],
+  "rolling": true,
+  "ask": [
+    "Student Support Services (S3), MIT",
+    "Office of Graduate Education (graduate students)"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

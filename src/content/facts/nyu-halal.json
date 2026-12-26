@@ -1,0 +1,49 @@
+{
+  "slug": "nyu-halal",
+  "title": "Halal meals at Lipton, Kimmel and Jasper Kane",
+  "org": "NYU Dining",
+  "topic": "campus",
+  "campus": "nyu",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "Lipton Dining Hall is halal-certified, the Marketplace at Kimmel serves halal meals from Lipton's kitchen, and Jasper Kane Café in Brooklyn has a certified station. All go by the Halal Food Standards Alliance of America.",
+  "says": [
+    {
+      "quote": "NYU Dining provides Halal certified meals at 3 locations across campus:",
+      "lang": "en",
+      "url": "https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/dining/nyu-halal-dining-program1.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Dining"
+    },
+    {
+      "quote": "Lipton is certified at the highest level of Halal certification through Halal Food Standards Alliance of America",
+      "lang": "en",
+      "url": "https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/dining/nyu-halal-dining-program1.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Dining"
+    },
+    {
+      "quote": "The Marketplace at Kimmel features Halal meals catered by Lipton Dining Hall.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/dining/nyu-halal-dining-program1.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Dining"
+    },
+    {
+      "quote": "Jasper Kane Cafe features a dedicated station certified by the Halal Food Standards Alliance of America",
+      "lang": "en",
+      "url": "https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/dining/nyu-halal-dining-program1.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Dining"
+    },
+    {
+      "quote": "Grab & Go items approved by the Halal Food Standards Alliance of America (HFSAA) are available in these locations:",
+      "lang": "en",
+      "url": "https://www.nyu.edu/students/student-information-and-resources/housing-and-dining/dining/nyu-halal-dining-program1.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Dining"
+    }
+  ],
+  "gives": "Halal food to take away is at Café 370, the Market at Sidestein, the Lipton C-Store and three more places",
+  "ask": [
+    "NYU Dining"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

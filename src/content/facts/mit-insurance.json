@@ -1,0 +1,79 @@
+{
+  "slug": "mit-insurance",
+  "title": "Insurance: US$5,148 a year, and a waiver only in certain weeks",
+  "org": "MIT Student Health Insurance Plan (MIT SHIP)",
+  "topic": "money",
+  "campus": "mit",
+  "answer": "yes",
+  "who": "Students at MIT",
+  "rule": "You are in MIT's plan (MIT SHIP) unless you send a waiver between July 15 and August 15, every year again. New this spring? Until January 15. Your own plan must meet US and Massachusetts rules.",
+  "says": [
+    {
+      "quote": "The annual open enrollment and waiver period for MIT SHIP is July 15–August 15 before each fall semester, and it covers the following fall, spring, and summer (September 1–August 31).",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/help/faq/how-do-i-submit-a-health-insurance-waiver/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "You cannot waive MIT SHIP outside of the open enrollment and waiver period.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/help/faq/how-do-i-submit-a-health-insurance-waiver/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "You must submit a waiver each year you wish to opt out of MIT SHIP.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/help/faq/how-do-i-submit-a-health-insurance-waiver/",
+      "source": "MIT Student Financial Services"
+    },
+    {
+      "quote": "Plan must be ACA-Compliant Plan must include the Minimum Essential Health benefits.",
+      "lang": "en",
+      "url": "https://mit.myahpcare.com/waiver",
+      "source": "MIT Student Health Insurance Plan (MIT SHIP)"
+    },
+    {
+      "quote": "If you have obtained other coverage for yourself and/or your dependents since the Open Enrollment Period, click the button below to submit a request to drop coverage.",
+      "lang": "en",
+      "url": "https://mit.myahpcare.com/waiver",
+      "source": "MIT Student Health Insurance Plan (MIT SHIP)"
+    },
+    {
+      "quote": "Must provide coverage in the Massachusetts area.",
+      "lang": "en",
+      "url": "https://mit.myahpcare.com/waiver",
+      "source": "MIT Student Health Insurance Plan (MIT SHIP)"
+    },
+    {
+      "quote": "Student $5,148.00",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/MIT_PHF-26-27.pdf",
+      "source": "MIT Student Health Insurance Plan (MIT SHIP)"
+    },
+    {
+      "quote": "We cover the costs of the MIT Student Health Insurance Plan (MIT SHIP) for our highest-need undergraduates who do not otherwise have adequate health insurance to meet the MIT SHIP waiver requirements.",
+      "lang": "en",
+      "url": "https://sfs.mit.edu/undergraduate-students/types-of-aid/mit-scholarships-grants/",
+      "source": "MIT Student Financial Services"
+    }
+  ],
+  "gives": "For undergraduates with the highest need and no other good plan MIT pays it. Another cover since August? One of MIT's pages has a request to drop the plan, another says that it isn't possible: ask",
+  "needs": [
+    "A plan of your own that follows the US health law (ACA), covers you around Boston, and pays for hospital, births, mental health and medicine among other things. Ask before you rely on a plan from Malaysia"
+  ],
+  "dates": [
+    {
+      "label": "Last day of the waiver, only for students who start this spring",
+      "date": "2027-01-15",
+      "quote": "Spring/Summer 12/15/2026 - 01/15/2027",
+      "url": "https://mit.myahpcare.com/waiver"
+    }
+  ],
+  "ask": [
+    "MIT Student Health Insurance Plan (MIT SHIP)",
+    "MIT Student Financial Services"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

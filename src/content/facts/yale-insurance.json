@@ -1,0 +1,97 @@
+{
+  "slug": "yale-insurance",
+  "title": "Insurance: a plan from abroad can't replace Yale's. Waiver by January 31",
+  "org": "Yale Health",
+  "topic": "money",
+  "campus": "yale",
+  "answer": "yes",
+  "who": "Students in a degree program at least half-time",
+  "rule": "You are put into Yale Health's hospital plan and charged. Out only with a plan by US law (ACA), without limits in New Haven and valid in the whole US, and by January 31 for the spring. International plans and late waivers aren't accepted.",
+  "says": [
+    {
+      "quote": "Each year, eligible students are automatically enrolled in and charged for the Yale Health Hospitalization & Specialty Care Coverage (“Yale Health coverage”).",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "International insurance plans",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "Any plan lacking full coverage in New Haven",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "Nationwide coverage for all Essential Health Benefits, which are:",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "Waivers must be completed each academic year that a student wishes to waive Yale Health coverage.",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "The deadline to waive for the Fall term or full year is 11:59pm on September 15th.",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "Late waivers are not accepted.",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "We do not prorate the cost of Yale Health coverage, even if you enroll mid-term.",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "All degree‐seeking students enrolled at least half‐time receive Basic Student Health Services with no copays or cost share.",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "This is not insurance coverage.",
+      "lang": "en",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage",
+      "source": "Yale Health"
+    },
+    {
+      "quote": "Every PhD student receives a fellowship for the full cost of tuition, a stipend for living expenses, and paid health coverage, though the details of your funding package will differ depending on your academic program.",
+      "lang": "en",
+      "url": "https://gsas.yale.edu/graduate-financial-support-fellowships/funding-phd-students",
+      "source": "Yale Graduate School of Arts and Sciences"
+    }
+  ],
+  "gives": "Simple visits at Yale Health are free for every degree student at least half-time, with or without the plan. Specialists, the hospital and medicine aren't part of that: they need the plan or your other insurance. PhD students have the plan paid. The price isn't on the pages we read: look at your bill",
+  "needs": [
+    "A new waiver every academic year: by September 15 for the fall or the whole year",
+    "Your other plan ends or changes? Tell Yale Health's Member Services within 30 days"
+  ],
+  "dates": [
+    {
+      "label": "Last day of the waiver for the spring, 11:59 pm",
+      "date": "2027-01-31",
+      "quote": "The deadline to waive for the Spring term is 11:59pm on January 31st.",
+      "url": "https://yalehealth.yale.edu/topic/waiving-yale-health-hospitalization-specialty-care-coverage"
+    }
+  ],
+  "ask": [
+    "Yale Health"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

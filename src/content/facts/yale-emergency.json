@@ -1,0 +1,79 @@
+{
+  "slug": "yale-emergency",
+  "title": "Safety Net for the College, the Dean's fund for the Graduate School",
+  "org": "Yale College Safety Net",
+  "topic": "money",
+  "campus": "yale",
+  "answer": "ask",
+  "who": "Yale College students whose parents' share is under US$10,000, international students named; and full-time master's and PhD students of the Graduate School",
+  "rule": "College: Safety Net pays one-time costs you couldn't foresee, a doctor, a winter coat, a flight after a death, in the term they happen. Graduate School: up to US$2,000 from the Dean's Emergency Fund, not paid back.",
+  "says": [
+    {
+      "quote": "All currently enrolled high-need Yale College students experiencing financial hardship. This includes international students, undocumented, and DACA students as well.",
+      "lang": "en",
+      "url": "https://safetynet.yale.edu/hc/en-us/articles/39101053912596-Safety-Net-FAQ",
+      "source": "Yale College Safety Net"
+    },
+    {
+      "quote": "High-need is defined as having a parent share below $10,000.",
+      "lang": "en",
+      "url": "https://safetynet.yale.edu/hc/en-us/articles/39101053912596-Safety-Net-FAQ",
+      "source": "Yale College Safety Net"
+    },
+    {
+      "quote": "Funding can be received for unexpected, one-time expenses, such as medical expenses, winter clothing, emergency bereavement travel, technology, and books and academic supplies.",
+      "lang": "en",
+      "url": "https://safetynet.yale.edu/hc/en-us/articles/39101053912596-Safety-Net-FAQ",
+      "source": "Yale College Safety Net"
+    },
+    {
+      "quote": "Safety Net is not open during the university-wide winter recess or summer, and does not fund expenses incurred during times that Safety Net is closed.",
+      "lang": "en",
+      "url": "https://safetynet.yale.edu/hc/en-us/articles/39101053912596-Safety-Net-FAQ",
+      "source": "Yale College Safety Net"
+    },
+    {
+      "quote": "When making a request, it must be while you are an enrolled student, and during the term in which the expense occurred.",
+      "lang": "en",
+      "url": "https://safetynet.yale.edu/hc/en-us/articles/39101053912596-Safety-Net-FAQ",
+      "source": "Yale College Safety Net"
+    },
+    {
+      "quote": "Some students are offered monetary loans or loaner equipment.",
+      "lang": "en",
+      "url": "https://safetynet.yale.edu/hc/en-us/articles/39101053912596-Safety-Net-FAQ",
+      "source": "Yale College Safety Net"
+    },
+    {
+      "quote": "Terminal Master’s and PhD students registered full-time in one of the degree programs of the Graduate School of Arts and Sciences are eligible to apply for emergency funding.",
+      "lang": "en",
+      "url": "https://gsas.yale.edu/deans-emergency-fund",
+      "source": "Yale Graduate School of Arts and Sciences"
+    },
+    {
+      "quote": "The maximum award for eligible requests is $2,000.",
+      "lang": "en",
+      "url": "https://gsas.yale.edu/deans-emergency-fund",
+      "source": "Yale Graduate School of Arts and Sciences"
+    },
+    {
+      "quote": "Emergency fund awards do not require repayment.",
+      "lang": "en",
+      "url": "https://gsas.yale.edu/deans-emergency-fund",
+      "source": "Yale Graduate School of Arts and Sciences"
+    }
+  ],
+  "gives": "Safety Net sometimes gives a loan or lends equipment instead: ask which it is. The other schools of Yale have deans of their own to ask",
+  "needs": [
+    "Safety Net: ask in the same term in which the cost came. It doesn't pay the health insurance",
+    "Safety Net is closed over the winter and in the summer, and doesn't pay for what happens then",
+    "The Dean's fund doesn't pay rent, regular bills, a visa or a visit home"
+  ],
+  "ask": [
+    "Your college dean",
+    "Yale Graduate School of Arts and Sciences"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "yale-food",
+  "title": "Up to US$1,000 a term for food: master's students, January 4 to 15",
+  "org": "Yale Graduate School of Arts and Sciences",
+  "topic": "money",
+  "campus": "yale",
+  "answer": "ask",
+  "who": "Master's students of the Graduate School of Arts and Sciences whose income is less than nine months of living costs",
+  "rule": "A trial this year: the Graduate School gives master's students who are short of money up to US$1,000 a term for food. For the spring you can ask only from January 4 to 15. How much depends on how many ask.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Eligible students may receive up to $1,000 per term, with the final award amount dependent on overall demand.",
+      "lang": "en",
+      "url": "https://gsas.yale.edu/food-assistance-fund-application",
+      "source": "Yale Graduate School of Arts and Sciences"
+    },
+    {
+      "quote": "Currently enrolled as a GSAS Master’s student",
+      "lang": "en",
+      "url": "https://gsas.yale.edu/food-assistance-fund-application",
+      "source": "Yale Graduate School of Arts and Sciences"
+    },
+    {
+      "quote": "Have a documented income (including loans) less than the 9-month cost of living cost.",
+      "lang": "en",
+      "url": "https://gsas.yale.edu/food-assistance-fund-application",
+      "source": "Yale Graduate School of Arts and Sciences"
+    },
+    {
+      "quote": "The food pantry, located in the McDougal Common Room, was launched in 2022 and has continued to be a resource to address food insecurity amongst graduate students.",
+      "lang": "en",
+      "url": "https://gsa.yale.edu/food-pantry",
+      "source": "Yale Graduate Student Assembly"
+    }
+  ],
+  "gives": "All graduate students can also go to the food pantry in the McDougal Common Room",
+  "needs": [
+    "Papers that show your income, loans counted in"
+  ],
+  "dates": [
+    {
+      "label": "Last day to ask for the spring",
+      "date": "2027-01-15",
+      "quote": "Spring 2027 Application Window: January 4–15, 2027.",
+      "url": "https://gsas.yale.edu/food-assistance-fund-application"
+    }
+  ],
+  "ask": [
+    "Yale Graduate School of Arts and Sciences"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

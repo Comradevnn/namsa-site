@@ -1,0 +1,86 @@
+{
+  "slug": "nyu-emergency",
+  "title": "The Student Emergency Fund: usually up to US$500, looked at within two working days",
+  "org": "NYU Financial Aid",
+  "topic": "money",
+  "campus": "nyu",
+  "answer": "ask",
+  "who": "Students of the New York campus, in a degree program and at least half-time. Citizenship isn't mentioned",
+  "rule": "For a sudden cost you couldn't foresee: an illness, a fire, a flight home because somebody in the family is ill or has died. You don't pay it back. Ask only when aid, family, friends and loans can't cover it.",
+  "says": [
+    {
+      "quote": "Amounts do not generally exceed $500, though requests will be reviewed on a case-by-case basis.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Currently enrolled students may apply for funds when they have exhausted all other resources (e.g., additional student financial aid, payment plansopens in a new tab, assistance from family/friends, and other personal resources).",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "This funding is not intended to reimburse for expenses that have already been paid, to support pre-existing conditions, or to replace or supplement existing financial aid.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "If Student Emergency Funds are granted, they do not have to be repaid, but they do have to be included in a student’s financial aid package.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Travel costs related to a death or illness of a family member.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Tuition, fees, health insurance, study abroad costs, and child care.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Applicants must be currently enrolled at least half time and in a degree-granting program.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Applicants must not have received NYU Student Emergency Funds.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Depending upon circumstances, if basic eligibility criteria are not met, a short-term emergency loan may be offered.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "All Emergency Funding requests will be reviewed within two (2) business days of submission.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/aid-for-current-students/additional-funding-and-procedures/nyu-student-emergency-fund.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    }
+  ],
+  "gives": "It is counted in your aid package. No for the fund? A short loan is sometimes possible: ask",
+  "needs": [
+    "The form, with papers for every cost, before you pay: what is already paid isn't paid back",
+    "Not for tuition, fees, health insurance, rent as usual, or an illness you already had",
+    "Only once. A second emergency that has nothing to do with the first: speak to Financial Aid"
+  ],
+  "rolling": true,
+  "ask": [
+    "NYU Financial Aid",
+    "Office of Global Services (OGS), NYU"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

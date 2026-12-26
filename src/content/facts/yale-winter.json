@@ -1,0 +1,55 @@
+{
+  "slug": "yale-winter",
+  "title": "The College's halls are closed from December 23 to January 15",
+  "org": "Yale Housing",
+  "topic": "campus",
+  "campus": "yale",
+  "answer": "yes",
+  "who": "Undergraduates in Yale housing",
+  "rule": "Every undergraduate had to be out by noon on December 23, and comes back from January 15. Nobody may leave late, says Yale. So plan another bed for about three weeks. The dining halls close too.",
+  "says": [
+    {
+      "quote": "Students must vacate campus by the published deadlines.",
+      "lang": "en",
+      "url": "https://housing.yale.edu/undergraduate-housing/move-in-move-out/faqs",
+      "source": "Yale Housing"
+    },
+    {
+      "quote": "Late departures cannot be accommodated and there are no exceptions.",
+      "lang": "en",
+      "url": "https://housing.yale.edu/undergraduate-housing/move-in-move-out/faqs",
+      "source": "Yale Housing"
+    },
+    {
+      "quote": "Wednesday, December 23rd at 12:00pm noon",
+      "lang": "en",
+      "url": "https://housing.yale.edu/undergraduate-housing/move-in-move-out/faqs",
+      "source": "Yale Housing"
+    },
+    {
+      "quote": "Thu Dec 24, 2026—Thu Jan 14, 2027 All day",
+      "lang": "en",
+      "url": "https://hospitality.yale.edu/hours-locations/2026-12-24-winter-recess-all-residential-dining-halls-closed",
+      "source": "Yale Hospitality"
+    }
+  ],
+  "gives": "Nowhere to go? Speak to your college dean or your Head of College early in the fall. The page names no way to stay",
+  "needs": [
+    "We didn't find the rule for graduate housing: ask there"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again for everybody who comes back",
+      "date": "2027-01-15",
+      "quote": "Friday, January 15 for all returning students",
+      "url": "https://housing.yale.edu/undergraduate-housing/move-in-move-out/faqs"
+    }
+  ],
+  "ask": [
+    "Yale Housing",
+    "Your residential college dean"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

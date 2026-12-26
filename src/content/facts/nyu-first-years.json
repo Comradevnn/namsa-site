@@ -1,0 +1,78 @@
+{
+  "slug": "nyu-first-years",
+  "title": "NYU: aid for first-years, with the application by January 5",
+  "org": "NYU Financial Aid",
+  "topic": "transfer",
+  "answer": "ask",
+  "who": "First-years for the New York campus, for the first time at a university. Transfers get no scholarships or grants from NYU",
+  "rule": "NYU says it meets the whole need of first-years in New York, and tells international students to send the CSS Profile for it. It doesn't say in so many words that the promise covers them, so ask before you apply Early Decision.",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "For first-time, first-year undergraduate students admitted to the New York campus, NYU will meet 100% demonstrated need, and families with income less than $100,000 and typical assets will not have to pay tuition.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "International and Non-US Citizens should complete the CSS Profile (+ NY State TAP if you are a NY resident)",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Filing late–or not at all–can impact if and how much aid you receive in future years.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Transfer students are not eligible for NYU scholarships and grants.",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Early Decision II Applicants: updated to January 22",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    },
+    {
+      "quote": "Regular Decision Applicants: February 1",
+      "lang": "en",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1",
+      "source": "NYU Financial Aid"
+    }
+  ],
+  "needs": [
+    "The CSS Profile, open again from about January 15: by January 22 for Early Decision II, by February 1 for Regular Decision",
+    "Late, or not at all, can mean less aid in every later year",
+    "Parents apart? Each fills in a Profile, or you ask for a waiver by the same day",
+    "You have done a diploma or some university already? Ask whether you count as a transfer, because then there is no NYU grant"
+  ],
+  "dates": [
+    {
+      "label": "The application, Regular Decision (Early Decision II: January 1)",
+      "date": "2027-01-05",
+      "quote": "Key application deadlines: January 1 for Early Decision II; January 5 for Regular Decision.",
+      "url": "https://www.nyu.edu/"
+    },
+    {
+      "label": "The CSS Profile, for Regular Decision",
+      "date": "2027-02-01",
+      "quote": "Regular Decision Applicants: February 1",
+      "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/applying-as-a-prospective-undergraduate-student/first-year-applicants.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1"
+    }
+  ],
+  "ask": [
+    "NYU Financial Aid"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

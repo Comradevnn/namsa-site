@@ -1,0 +1,76 @@
+{
+  "slug": "mit-a-level",
+  "title": "A-Levels: only an A or A* counts, and nothing for Biology or Chemistry",
+  "org": "MIT Office of the First Year",
+  "topic": "campus",
+  "campus": "mit",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels. STPM and UEC aren't named, and AS Levels seem to give nothing",
+  "rule": "An A or A* in Mathematics frees you from 18.01, in Physics from 8.01. Subjects in the humanities, arts and social sciences give 9 free units each, Geography 3. Biology, Chemistry and Computer Science give nothing.",
+  "says": [
+    {
+      "quote": "Mathematics: A grade of A* or A will grant you credit for 18.01.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "Physics: A grade of A* or A will grant you credit for 8.01.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "Humanities, Arts, and Social Sciences: A grade of A* or A on applicable exams will grant you 9 units of unrestricted elective credit for each exam",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "Geography: A grade of A* or A will grant you 3 units of unrestricted elective credit.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "Biology: No credit is given for the A-Level Biology exam.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "Chemistry: No credit is given for the A-Level Chemistry exam.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "Computer Science: No credit is given for the A-Level Computer Science exam.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "Staff can record preliminary credit, but final credit cannot be applied to your degree requirements until staff see the original, final, printed Certificate.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    },
+    {
+      "quote": "For exams not listed here, consult Advanced Placement staff for help in contacting appropriate academic departments.",
+      "lang": "en",
+      "url": "https://firstyear.mit.edu/academics-exploration/ap-transfer-credit/international-examinations/",
+      "source": "MIT Office of the First Year"
+    }
+  ],
+  "needs": [
+    "The printed certificate, scanned to ap@mit.edu. A results slip is only enough for a first entry",
+    "Another exam, STPM for example? Ask the office which department decides"
+  ],
+  "ask": [
+    "MIT Office of the First Year"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
