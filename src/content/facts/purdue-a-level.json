@@ -6,6 +6,7 @@
   "campus": "purdue",
   "answer": "yes",
   "who": "Students with A or AS Levels. STPM and UEC aren't named for credit",
+  "rule": "The A and AS subjects on Purdue's list earn credit, with Cambridge even an E. With a B or better it can be the course itself; below that your adviser says what the credit is good for.",
   "says": [
     {
       "quote": "Undistributed credit will be granted for grades of e/E and higher on qualifying Cambridge International Exams.",
@@ -26,7 +27,6 @@
       "source": "Purdue Admissions"
     }
   ],
-  "gives": "Credit in the subject; with a B or better, the course itself where Purdue has one",
   "needs": [
     "Cambridge: its score report or a copy of the certificate. Other boards: the certificate or a certified copy"
   ],

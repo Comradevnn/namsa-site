@@ -1,0 +1,82 @@
+{
+  "slug": "penn-research-grant",
+  "title": "PURM: US$5,000 for a summer of research",
+  "org": "Penn CURF, undergraduate research",
+  "topic": "money",
+  "campus": "penn",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "Undergraduates in their first or second year, full-time, of any citizenship",
+  "rule": "You work with a professor for ten weeks in the summer and get US$5,000. You choose up to three projects, and the professors choose among those who ask.",
+  "for": {
+    "stage": [
+      "university"
+    ],
+    "year": [
+      "first",
+      "second"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Open to US citizens and non US citizens",
+      "lang": "en",
+      "url": "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm",
+      "source": "Penn CURF, undergraduate research"
+    },
+    {
+      "quote": "PURM students will receive $5000 to support their participation in the program.",
+      "lang": "en",
+      "url": "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm",
+      "source": "Penn CURF, undergraduate research"
+    },
+    {
+      "quote": "International students must verify with Penn’s Office of International Student and Scholar Services that participation in PURM will not conflict with their visa status.",
+      "lang": "en",
+      "url": "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm",
+      "source": "Penn CURF, undergraduate research"
+    },
+    {
+      "quote": "Students must be available to fully engage in their PURM project for ten weeks during the summer.",
+      "lang": "en",
+      "url": "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm",
+      "source": "Penn CURF, undergraduate research"
+    },
+    {
+      "quote": "Students may participate in PURM only once.",
+      "lang": "en",
+      "url": "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm",
+      "source": "Penn CURF, undergraduate research"
+    },
+    {
+      "quote": "Students are asked NOT to email potential PURM mentors until contacted for an interview or until the PURM selection process has been completed.",
+      "lang": "en",
+      "url": "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm",
+      "source": "Penn CURF, undergraduate research"
+    }
+  ],
+  "needs": [
+    "The international office's word that it fits your visa status",
+    "Ten full weeks: no job, internship or class beside it",
+    "Not if you are in a program that already gives you a mentor or research money, such as University Scholars, Rachleff, Clark or Vagelos",
+    "Don't write to the professors yourself before they invite you"
+  ],
+  "dates": [
+    {
+      "label": "Closes. Penn calls this date tentative",
+      "date": "2027-02-17",
+      "quote": "Wednesday, February 17, 2027 at 11:59PM (tentative)– Student applications due electronically to CURF",
+      "url": "https://curf.upenn.edu/content/penn-undergraduate-research-mentoring-program-purm"
+    }
+  ],
+  "first": "Look at the list of projects at the end of January.",
+  "ask": [
+    "Penn CURF, undergraduate research",
+    "The international office (ISSS)"
+  ],
+  "rank": 10,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

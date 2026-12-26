@@ -1,0 +1,46 @@
+{
+  "slug": "penn-prayer",
+  "title": "Where to pray, and one shop with halal food",
+  "org": "Penn, Office of the Chaplain",
+  "topic": "campus",
+  "campus": "penn",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "On weekdays you can pray in SPARC, 240 Houston Hall. Friday prayers are in ARCH 208, at 12.15 and 1.15 pm, while classes are on.",
+  "says": [
+    {
+      "quote": "On weekdays prayer space is available in the SPARC space at 240 Houston Hall.",
+      "lang": "en",
+      "url": "https://chaplain.upenn.edu/holidays/weekdayworship/",
+      "source": "Penn, Office of the Chaplain"
+    },
+    {
+      "quote": "Each Friday during the academic year Jummah prayer will be held in ARCH 208",
+      "lang": "en",
+      "url": "https://chaplain.upenn.edu/holidays/weekdayworship/",
+      "source": "Penn, Office of the Chaplain"
+    },
+    {
+      "quote": "The Muslims Students Association (MSA) hosts Friday (Jummah) Prayer services each week while school is in session at 12:15pm and 1:15pm.",
+      "lang": "en",
+      "url": "https://chaplain.upenn.edu/holidays/weekdayworship/",
+      "source": "Penn, Office of the Chaplain"
+    },
+    {
+      "quote": "SPARC hours are 10-9 M-Th and 10-5 F.",
+      "lang": "en",
+      "url": "https://chaplain.upenn.edu/holidays/weekdayworship/",
+      "source": "Penn, Office of the Chaplain"
+    },
+    {
+      "quote": "Open from morning through late night, it offers fresh food, snacks, produce, meal exchange options, and a range of kosher and halal selections.",
+      "lang": "en",
+      "url": "https://dining.business-services.upenn.edu/locations-hours-menus/locations/gourmet-grocer",
+      "source": "Penn Dining"
+    }
+  ],
+  "gives": "SPARC is open from 10 am to 9 pm, on Fridays to 5 pm. Gourmet Grocer at 3800 Locust Walk sells some halal food",
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

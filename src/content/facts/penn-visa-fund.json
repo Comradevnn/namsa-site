@@ -1,0 +1,78 @@
+{
+  "slug": "penn-visa-fund",
+  "title": "Out of status through no fault of yours: help with the costs",
+  "org": "Penn Graduate Student Center",
+  "topic": "money",
+  "campus": "penn",
+  "answer": "yes",
+  "who": "Graduate workers on F-1 or J-1 whom the contract with the union GETUP-UAW covers",
+  "rule": "A fund may pay fees and other costs of getting your F-1 or J-1 status back, if you lost it through no fault of your own. Apply within 30 days of being told. Nothing is guaranteed.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The Graduate Worker International Assistance Fund (IAF) provides grants to assist with unexpected fees and out-of-pocket expenses required for students to extend or reinstate a F-1 or J-1 visa in cases where they have become out of status through no fault of their own.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "The student must apply within 30 days of notification of visa status change.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Students are encouraged to apply to the fund prior to incurring costs related to restoring their visa status.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Students should meet with ISSS to understand the impact that being out of status has on their ability to work, study, and remain in the United States.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "This program is not intended to cover costs associated with new or initial visas, routine visa renewals, or costs related to post-graduation employment or education, including OPT fees, etc.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "This program cannot assist with costs associated with efforts to challenge a legal determination of visa status due to changes in federal regulations and legal guidelines.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Grants are not guaranteed.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Failure to provide requested documentation will result in the grant amount being charged to your student account.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    }
+  ],
+  "needs": [
+    "Proof that it wasn't your doing: a disaster, an illness, a mistake by the government or the office",
+    "Bills or an estimate. For costs still to come: receipts within 30 days, or you owe the money",
+    "Not for a first visa, a normal renewal, OPT fees, or a case against a change in the rules"
+  ],
+  "first": "See the international office the same day, then apply before you pay.",
+  "ask": [
+    "The international office (ISSS)",
+    "Penn Graduate Student Center"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "uc-davis-transfer",
+  "title": "Coming straight from a college in Malaysia",
+  "org": "UC Davis Undergraduate Admissions",
+  "topic": "campus",
+  "campus": "uc-davis",
+  "answer": "yes",
+  "who": "Transfers from a college abroad. The pages name no Malaysian college and no ADTP",
+  "rule": "The rules are the same as for everybody: at least 60 semester units that count at the University of California, and a GPA of 2.80 or more. Some majors want more.",
+  "says": [
+    {
+      "quote": "Transfer applicants with international records are considered using the same admission requirements and are included in the same selection process as all transfer applicants.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/international-records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "Complete at least 60 semester or 90 quarter UC transferable units by the end of the spring term prior to fall enrollment.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/requirements",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "Complete the following 7-course pattern by the end of spring term prior to enrollment with C grades or better.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/requirements",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "UC Davis requires a minimum 2.80 GPA for admission.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/requirements",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "Do not convert international grades to United States grades, use a credential evaluation service or the evaluation of another institution on your application.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/international-records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "We only consider transferable credit from officially recognized schools.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/international-records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "If you apply to transfer directly from an international college or university where English is not the language of instruction, it is very unlikely that any of your English courses will transfer to UC Davis.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/international-records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "Students need to complete all required course work — this includes selective major prerequisites — by end of spring, prior to fall enrollment.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/requirements",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "However, UC Davis generally does not grant transfer credit from junior and community college programs that are technical or vocational in nature, or that do not lead to advanced standing in a bachelor’s level program at university.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/international-records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "No final decisions on transfer credit are made until you officially apply and enroll at UC Davis.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/international-records",
+      "source": "UC Davis Undergraduate Admissions"
+    }
+  ],
+  "needs": [
+    "All of it done by the end of the spring before you start, also the courses your major asks for",
+    "Seven courses with a C or better, two of them in English composition",
+    "If your college doesn't teach in English: an English test. Its English courses will hardly count",
+    "Your grades as they stand on your papers: don't convert them, and don't use an evaluation service",
+    "Every college you went to and every course, also those that won't count",
+    "A college its own country recognizes, and subjects like those taught at the University of California. Technical and vocational programs, and diplomas that don't lead into a bachelor's, mostly don't count"
+  ],
+  "first": "Send your list of courses to the admissions office and ask, before you pay a fee.",
+  "ask": [
+    "UC Davis Undergraduate Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

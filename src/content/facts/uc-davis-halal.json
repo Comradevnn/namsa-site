@@ -1,0 +1,37 @@
+{
+  "slug": "uc-davis-halal",
+  "title": "Halal food: ask the chefs",
+  "org": "UC Davis Student Housing and Dining Services",
+  "topic": "campus",
+  "campus": "uc-davis",
+  "answer": "yes",
+  "who": "Everybody who eats in the dining commons. The diet program is for those who live in student housing",
+  "rule": "Davis's page on halal food names no dish. It says: ask the chefs for what you need, and they change a dish when they can. If you live on campus, you can apply for other food because of your diet.",
+  "says": [
+    {
+      "quote": "Approach our platform chefs with your specific requests, and they'll work their magic to modify dishes according to your preferences.",
+      "lang": "en",
+      "url": "https://housing.ucdavis.edu/dining/nutrition/halal-and-kosher-dining-options/",
+      "source": "UC Davis Student Housing and Dining Services"
+    },
+    {
+      "quote": "Apply for our Residential Dining Dietary Support Program to access alternative dining options in residential dining.",
+      "lang": "en",
+      "url": "https://housing.ucdavis.edu/dining/nutrition/halal-and-kosher-dining-options/",
+      "source": "UC Davis Student Housing and Dining Services"
+    },
+    {
+      "quote": "We partner with Miller's Craft Meats for halal hot dogs for Olive & Vine Catering and our residential and retail dining locations.",
+      "lang": "en",
+      "url": "https://housing.ucdavis.edu/dining/meet-our-partners/",
+      "source": "UC Davis Student Housing and Dining Services"
+    }
+  ],
+  "gives": "The one halal product its pages name is a hot dog",
+  "ask": [
+    "UC Davis Student Housing and Dining Services"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

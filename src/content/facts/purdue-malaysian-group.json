@@ -6,6 +6,7 @@
   "campus": "purdue",
   "answer": "yes",
   "who": "Malaysians at Purdue. Indianapolis has a group of its own",
+  "rule": "Malaysians at Purdue have a group, the Malaysian Students Association.",
   "says": [
     {
       "quote": "Malaysian Students Association",
@@ -14,7 +15,7 @@
       "source": "Purdue, list of student groups"
     }
   ],
-  "gives": "Malaysians on campus. The list gives only the name, so search for it",
+  "gives": "The university's list has only the name, so search for it",
   "rank": 24,
   "readOn": "2026-12-25",
   "status": "published"

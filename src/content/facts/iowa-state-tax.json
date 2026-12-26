@@ -6,6 +6,7 @@
   "campus": "iowa-state",
   "answer": "yes",
   "who": "Nonresident international students who were at Iowa State during the tax year",
+  "rule": "For the tax year 2025 Iowa State paid for Sprintax, the program for a nonresident's federal return. Ask whether it does so again.",
   "says": [
     {
       "quote": "All nonresident international students and scholars who were at Iowa State University at some time during 2025 may use Sprintax to prepare their 2025 U.S. nonresident income tax return free of charge.",
@@ -20,7 +21,7 @@
       "source": "Ivy College of Business"
     }
   ],
-  "gives": "Sprintax for the federal return. A free tax clinic on campus ran from February to April, for household incomes up to US$68,675: by appointment, and with a Social Security card or number letter",
+  "gives": "A free tax clinic on campus ran from February to April, for household incomes up to US$68,675: by appointment, and with a Social Security card or number letter",
   "nextRound": "This was last season's offer. The code came by email from issotax@iastate.edu.",
   "ask": [
     "Your International Student Advisor"

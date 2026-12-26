@@ -1,0 +1,62 @@
+{
+  "slug": "usc-insurance",
+  "title": "You are in USC's insurance, however few units you take",
+  "org": "USC Student Health",
+  "topic": "money",
+  "campus": "usc",
+  "answer": "yes",
+  "who": "All international students",
+  "rule": "USC puts every international student into its plan (SHIP). To leave it you must ask, and your own insurance must meet USC's rules. If you miss the last day, you stay in the plan and pay for it.",
+  "says": [
+    {
+      "quote": "Students in health profession programs, international students, and PhD students are automatically enrolled in SHIP regardless of the number of units they take.",
+      "lang": "en",
+      "url": "https://sites.usc.edu/new-student-health-requirements/costs/health-insurance-requirement/",
+      "source": "USC Student Health"
+    },
+    {
+      "quote": "If you have employer-based insurance (through a parent/guardian/spouse/partner) that meets the minimum requirements of the university, or have Medi-Cal, or federal health benefits as a veteran of the U.S. armed forces, you may opt to waive the Aetna plan.",
+      "lang": "en",
+      "url": "https://sites.usc.edu/new-student-health-requirements/costs/health-insurance-requirement/",
+      "source": "USC Student Health"
+    },
+    {
+      "quote": "Students who have their own health insurance plan may request a waiver on MySHR Patient Portal, provided their plan meets USC’s minimum requirements, including regional coverage in Southern California.",
+      "lang": "en",
+      "url": "https://sites.usc.edu/ship/",
+      "source": "USC Student Health"
+    },
+    {
+      "quote": "Enrolled students who did not submit a waiver are automatically enrolled in SHIP/Aetna for health insurance coverage after this date.",
+      "lang": "en",
+      "url": "https://sites.usc.edu/new-student-health-requirements/costs/health-insurance-requirement/",
+      "source": "USC Student Health"
+    },
+    {
+      "quote": "If you are starting as a new student in the spring semester, submit the waiver before the third week of the spring semester in your first year, and then annually each fall.",
+      "lang": "en",
+      "url": "https://sites.usc.edu/new-student-health-requirements/costs/health-insurance-requirement/",
+      "source": "USC Student Health"
+    }
+  ],
+  "gives": "USC's pages differ. One names only insurance through the job of a parent, spouse or partner, Medi-Cal, and US veterans. Another says any plan that meets the rules and covers you in Southern California",
+  "needs": [
+    "A new request every year, in the fall",
+    "In the fall and the spring: a referral from Student Health before you see another doctor, except in an emergency"
+  ],
+  "dates": [
+    {
+      "label": "Last day to ask to leave the plan, for whoever starts in the spring",
+      "date": "2027-01-29",
+      "quote": "Spring 2027 Semester: Jan 29, 2027",
+      "url": "https://studenthealth.usc.edu/fees-deadlines/"
+    }
+  ],
+  "first": "Ask Student Health whether your own plan is enough, before you buy or end one.",
+  "ask": [
+    "USC Student Health"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

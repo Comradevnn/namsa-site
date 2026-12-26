@@ -1,0 +1,59 @@
+{
+  "slug": "usc-a-level",
+  "title": "8 units for each A-Level with a B or better",
+  "org": "USC Academic Records and Registrar",
+  "topic": "campus",
+  "campus": "usc",
+  "answer": "yes",
+  "who": "Students with A-Levels. STPM and UEC aren't named",
+  "rule": "An A-Level with a B or better earns 8 elective units. It doesn't replace a course. AS Levels and O-Levels earn nothing.",
+  "says": [
+    {
+      "quote": "USC awards 8 semester units of elective credit for A-level exams, as well as H2 exams from Singapore, with a score of B or better.",
+      "lang": "en",
+      "url": "https://arr.usc.edu/a-level-exam-credit-at-usc/",
+      "source": "USC Academic Records and Registrar"
+    },
+    {
+      "quote": "No credit is given for O-level and AS-level exams from any country, nor for H1 exams from Singapore.",
+      "lang": "en",
+      "url": "https://arr.usc.edu/a-level-exam-credit-at-usc/",
+      "source": "USC Academic Records and Registrar"
+    },
+    {
+      "quote": "A-level scores do not earn course equivalence.",
+      "lang": "en",
+      "url": "https://arr.usc.edu/a-level-exam-credit-at-usc/",
+      "source": "USC Academic Records and Registrar"
+    },
+    {
+      "quote": "No credit is given for subjects not taught at USC.",
+      "lang": "en",
+      "url": "https://arr.usc.edu/a-level-exam-credit-at-usc/",
+      "source": "USC Academic Records and Registrar"
+    },
+    {
+      "quote": "No credit is given for photocopied certificates, scores printed from the internet, or official statements of results delivered by hand, or from the student’s school, even with the school’s seal and an officer’s signature.",
+      "lang": "en",
+      "url": "https://arr.usc.edu/a-level-exam-credit-at-usc/",
+      "source": "USC Academic Records and Registrar"
+    },
+    {
+      "quote": "Students may receive a combined maximum of 32 elective units for college courses taken before high school graduation and/or examinations (e.g., AP, IB, or other international exams) taken before matriculation at a two-year or four-year college.",
+      "lang": "en",
+      "url": "https://arr.usc.edu/a-level-exam-credit-at-usc/",
+      "source": "USC Academic Records and Registrar"
+    }
+  ],
+  "needs": [
+    "Final results. No copies, no prints from the internet, nothing from your school or by hand",
+    "A subject that USC teaches",
+    "At most 32 units from exams and college courses before you began"
+  ],
+  "ask": [
+    "USC Academic Records and Registrar"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

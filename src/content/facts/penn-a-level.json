@@ -1,0 +1,58 @@
+{
+  "slug": "penn-a-level",
+  "title": "Only a few A-Levels earn credit",
+  "org": "Penn Admissions",
+  "topic": "campus",
+  "campus": "penn",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels. STPM and UEC aren't named, but an exam that a country runs for itself earns none",
+  "rule": "Physics earns credit with a B or better, French and Spanish with an A, chemistry with an A for engineers only. An A in economics frees you from two courses. A C earns nothing.",
+  "says": [
+    {
+      "quote": "Physics A* or A = Physics 0150 (1.5 c.u.) and Physics 0151 (1.5 c.u.)",
+      "lang": "en",
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
+      "source": "Penn Admissions"
+    },
+    {
+      "quote": "Chemistry A* or A = EAS 091 (1 c.u.), for Engineering students only",
+      "lang": "en",
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
+      "source": "Penn Admissions"
+    },
+    {
+      "quote": "Economics A* or A = Waiver Econ 0100 & 0200",
+      "lang": "en",
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
+      "source": "Penn Admissions"
+    },
+    {
+      "quote": "Unfortunately, credit is not awarded for localized examinations.",
+      "lang": "en",
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
+      "source": "Penn Admissions"
+    },
+    {
+      "quote": "If you are a matriculating student seeking credit for A-Level exams, you must have your scores sent to us via the examining body or other official body (e.g. your secondary school) in order to have your scores evaluated for credit.",
+      "lang": "en",
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
+      "source": "Penn Admissions"
+    },
+    {
+      "quote": "Credit is not awarded for college-level coursework undertaken at other institutions while a student is enrolled in high school or in the summer after high school.",
+      "lang": "en",
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants/pre-college-credits",
+      "source": "Penn Admissions"
+    }
+  ],
+  "gives": "Nothing for biology, English, history, accounting and Latin, nor in the chart's one line for mathematics",
+  "needs": [
+    "The scores sent by the exam board or your old school"
+  ],
+  "ask": [
+    "Penn Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

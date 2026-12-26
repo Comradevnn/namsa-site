@@ -6,6 +6,7 @@
   "campus": "iowa-state",
   "answer": "yes",
   "who": "Students on international tuition, after two semesters in a row at Iowa State at their present level (undergraduate or graduate). Not for graduate assistants",
+  "rule": "If something unexpected keeps you from paying this term's tuition and fees, the international office has a scholarship to help you for a while.",
   "for": {
     "year": [
       "second",
@@ -39,7 +40,7 @@
       "source": "Iowa State International Students and Scholars"
     }
   ],
-  "gives": "Help with this term's tuition and fees; the amount isn't stated",
+  "gives": "The amount isn't stated",
   "needs": [
     "GPA 2.0, or 3.0 for graduate students",
     "A campus job, or a good reason why not",

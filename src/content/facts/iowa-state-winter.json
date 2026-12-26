@@ -6,6 +6,7 @@
   "campus": "iowa-state",
   "answer": "yes",
   "who": "Students in the residence halls and apartments",
+  "rule": "The halls and apartments stay open over the winter break, with staff day and night. Most dining places close.",
   "says": [
     {
       "quote": "The residence halls and apartments are open, and staff are available 24/7.",
@@ -18,9 +19,15 @@
       "lang": "en",
       "url": "https://www.housing.iastate.edu/guide/breaks/",
       "source": "Iowa State, winter break"
+    },
+    {
+      "quote": "Exterior building doors will be locked at 7 p.m. on Saturday, Dec. 19, and will unlock at 7 a.m. on Thursday, Jan. 14.",
+      "lang": "en",
+      "url": "https://www.housing.iastate.edu/guide/breaks/",
+      "source": "Iowa State, winter break"
     }
   ],
-  "gives": "Your room until classes start on January 19, 2027. Outside doors are locked, so carry your ISUCard",
+  "gives": "Outside doors are locked from December 19 to 7 am on January 14, so carry your ISUCard and your keys. Classes start on January 19, 2027",
   "first": "Buy food before the break.",
   "rank": 21,
   "readOn": "2026-12-25",

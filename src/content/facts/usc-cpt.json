@@ -1,0 +1,99 @@
+{
+  "slug": "usc-cpt",
+  "title": "CPT only for what everybody in the program must do",
+  "org": "USC Office of International Services (OIS)",
+  "topic": "work",
+  "campus": "usc",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "F-1 students with an offer that fits, usually after one academic year (some programs and transfers sooner). Not at the International Academy",
+  "rule": "USC approves CPT only if the program asks every student in it for practical work. An optional internship or an elective course isn't enough.",
+  "says": [
+    {
+      "quote": "CPT may be authorized only when practical training is an integral and required part of an established curriculum, is directly related to the student’s major area of study and is required for all students — regardless of citizenship — participating in that program.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Optional internships and elective courses do not qualify for CPT.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "CPT authorization is granted on a semester basis and is valid only for the dates of that semester.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Additionally, successful completion of all internship courses is required for both current and future CPT authorization eligibility.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Students who were granted CPT but subsequently drop below the full course load must stop working immediately and notify OIS of this change.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "A student may not begin working until they have received the CPT I-20 from OIS and the employment start date has been reached.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "If summer is the final semester, the half-time enrollment rules below apply.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "CPT cannot be issued to employers without a physical presence in the United States.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "The CPT application deadline is the last add/drop date of each semester, unless the student can add the required internship course with special permission granted at the discretion of their academic department.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "OIS will email you an electronically signed I-20 reflecting your CPT authorization within four business days.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/curricular-practical-training-cpt/",
+      "source": "USC Office of International Services (OIS)"
+    }
+  ],
+  "gives": "Permission for one semester and one employer, in about 4 working days. On December 26 the page didn't mention the court's order of November 17",
+  "needs": [
+    "The course that goes with the work, passed: a failed one also blocks later CPT",
+    "Full-time studies. If you fall below, stop working at once and tell OIS",
+    "At most 20 hours a week in the fall and the spring. Full-time only in a summer that isn't your last semester, or in a last semester of half-time studies or less",
+    "No work before you have the CPT I-20 and its first day has come",
+    "An employer with an office in the US"
+  ],
+  "dates": [
+    {
+      "label": "Last day to ask for CPT for the spring",
+      "date": "2027-01-29",
+      "quote": "January 29, 2027: Last day to add or drop classes for spring semester",
+      "url": "https://financialaid.usc.edu/undergraduate-financial-aid/admitted-and-continuing-students/dates-and-deadlines/"
+    }
+  ],
+  "first": "Ask OIS whether this still holds after the court's order, before you accept an offer.",
+  "ask": [
+    "USC Office of International Services (OIS)",
+    "Your department's adviser"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

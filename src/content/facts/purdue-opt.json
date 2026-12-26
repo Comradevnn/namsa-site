@@ -6,6 +6,7 @@
   "campus": "purdue",
   "answer": "yes",
   "who": "Students finishing a degree",
+  "rule": "The international office wants your request for the OPT I-20 at least 21 days before your 60 days after the program are over. Your department has to fill in a part first, so tell it early.",
   "says": [
     {
       "quote": "The priority deadline for ISS submission to request an OPT I-20 is 21 days before the end of your 60-day grace period.",
@@ -20,11 +21,7 @@
       "source": "Purdue International Students and Scholars"
     }
   ],
-  "gives": "The I-20 you need for OPT, up to 14 days after your department has done its part",
-  "needs": [
-    "Your department fills in a part, so tell it early"
-  ],
-  "first": "Ask before you finish. The last day is 21 days before your 60-day grace period ends.",
+  "gives": "The I-20 comes up to 14 days after your department has done its part. The immigration service (USCIS) then has to get your application within 30 days of the date on it, and before the 60 days are over",
   "ask": [
     "Purdue International Students and Scholars"
   ],

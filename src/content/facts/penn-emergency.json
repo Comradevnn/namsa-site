@@ -1,0 +1,73 @@
+{
+  "slug": "penn-emergency",
+  "title": "Emergency money for graduate students",
+  "org": "Penn Graduate Student Center",
+  "topic": "money",
+  "campus": "penn",
+  "answer": "ask",
+  "who": "Graduate and professional students in a degree program on campus. The page names no citizenship rule, so ask",
+  "rule": "Up to US$1,000, on average US$500, for something urgent that you couldn't foresee. You don't pay it back.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Grants are awarded in amounts up to $1000. The average award is $500.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "The award does not require repayment.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Documentation of actual or estimated expenses is required.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Students may not apply more than twice per academic year to the Emergency Fund.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "This program is not intended to replace financial aid and cannot be used for tuition/fees or other costs which would fall within the regular cost of attendance.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Grants may be taxable.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    },
+    {
+      "quote": "Unanticipated or emergency medical expenses (up to 50% of out-of-pocket cost for allowable expenses excluding insurance co-pays and deductibles)",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    }
+  ],
+  "needs": [
+    "Bills, or an estimate",
+    "You have tried grants, loans and work first",
+    "You live in or near Philadelphia",
+    "Not for tuition, fees, rent or books. Of a doctor's bill half at most, and nothing of what your insurance leaves to you",
+    "At most twice a year. It may be taxed"
+  ],
+  "rolling": true,
+  "ask": [
+    "Penn Graduate Student Center"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

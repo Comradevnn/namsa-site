@@ -1,0 +1,51 @@
+{
+  "slug": "uc-davis-winter",
+  "title": "The halls close in the winter break, for everybody",
+  "org": "UC Davis Student Housing and Dining Services",
+  "topic": "campus",
+  "campus": "uc-davis",
+  "answer": "yes",
+  "who": "Whoever lives in a residence hall",
+  "rule": "The residence halls close at noon on the first day of the winter break, December 12 this year, and nobody may stay. The Green, the apartments, stays open. In the spring break both stay open. There are no meals in either.",
+  "says": [
+    {
+      "quote": "December 12 — Winter break begins; residence halls close at noon; residents may not stay in the residence halls over winter break; The Green remains open; no meals served",
+      "lang": "en",
+      "url": "https://housing.ucdavis.edu/calendar/2026-27/",
+      "source": "UC Davis Student Housing and Dining Services"
+    },
+    {
+      "quote": "January 2 — Residence halls open at 8 AM",
+      "lang": "en",
+      "url": "https://housing.ucdavis.edu/calendar/2026-27/",
+      "source": "UC Davis Student Housing and Dining Services"
+    },
+    {
+      "quote": "January 2 — Meals resume with dinner at Segundo from 5–8 PM",
+      "lang": "en",
+      "url": "https://housing.ucdavis.edu/calendar/2026-27/",
+      "source": "UC Davis Student Housing and Dining Services"
+    },
+    {
+      "quote": "March 20 — Spring break begins; residence halls and The Green remain open; no meals served during spring break",
+      "lang": "en",
+      "url": "https://housing.ucdavis.edu/calendar/2026-27/",
+      "source": "UC Davis Student Housing and Dining Services"
+    }
+  ],
+  "dates": [
+    {
+      "label": "The halls open again at 8 am. The first meal is dinner at Segundo",
+      "date": "2027-01-02",
+      "quote": "January 2 — Residence halls open at 8 AM",
+      "url": "https://housing.ucdavis.edu/calendar/2026-27/"
+    }
+  ],
+  "first": "If you can't go home next December, find a place to stay before you book anything.",
+  "ask": [
+    "UC Davis Student Housing and Dining Services"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

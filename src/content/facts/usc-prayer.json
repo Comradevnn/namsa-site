@@ -1,0 +1,46 @@
+{
+  "slug": "usc-prayer",
+  "title": "A prayer room, and what halal means in the dining halls",
+  "org": "USC Office of Religious and Spiritual Life",
+  "topic": "campus",
+  "campus": "usc",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "The Muslim prayer room is in the University Religious Center, room 204, open every day from 6 am to 10 pm, with a place to wash. The dining halls have halal dishes, but the chicken is slaughtered by machine.",
+  "says": [
+    {
+      "quote": "You can find the Muslim Prayer Space on the second floor of the University Religious Center (room 204).",
+      "lang": "en",
+      "url": "https://orsl.usc.edu/life/places/",
+      "source": "USC Office of Religious and Spiritual Life"
+    },
+    {
+      "quote": "The prayer space is accessible every day of the week from 6:00 AM to 10:00 PM.",
+      "lang": "en",
+      "url": "https://orsl.usc.edu/life/places/",
+      "source": "USC Office of Religious and Spiritual Life"
+    },
+    {
+      "quote": "The campus dining halls (USC Village, Everybody’s Kitchen, and Parkside Restaurant & Grill) serve a variety of halal-friendly dishes.",
+      "lang": "en",
+      "url": "https://orsl.usc.edu/life/dining/",
+      "source": "USC Office of Religious and Spiritual Life"
+    },
+    {
+      "quote": "Note: USC’s halal chicken is machine-slaughtered and would not meet the needs of students who require hand-slaughtered “dhabiha/zabiha” meat.",
+      "lang": "en",
+      "url": "https://orsl.usc.edu/life/dining/",
+      "source": "USC Office of Religious and Spiritual Life"
+    },
+    {
+      "quote": "The Muslim Student Union provides free iftar dinners during Ramadan on both the University Park Campus and the Health Sciences Campus.",
+      "lang": "en",
+      "url": "https://orsl.usc.edu/life/dining/",
+      "source": "USC Office of Religious and Spiritual Life"
+    }
+  ],
+  "gives": "Halal dishes at USC Village, Everybody's Kitchen and Parkside. In Ramadan the Muslim Student Union gives free iftar dinners",
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

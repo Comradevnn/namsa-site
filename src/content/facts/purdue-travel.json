@@ -6,6 +6,7 @@
   "campus": "purdue",
   "answer": "yes",
   "who": "F-1 students who leave the US and come back",
+  "rule": "Ask for the travel signature two weeks before you fly: at busy times it takes up to 14 days.",
   "says": [
     {
       "quote": "Please be aware that travel signature processing can take a maximum of 14 calendar days in very busy times, but typically takes much less time.",
@@ -14,7 +15,7 @@
       "source": "Purdue International Students and Scholars"
     }
   ],
-  "gives": "The signature on your I-20 for coming back. It lasts a year, or 6 months on OPT",
+  "gives": "It lasts a year, or 6 months on OPT",
   "ask": [
     "Purdue International Students and Scholars"
   ],

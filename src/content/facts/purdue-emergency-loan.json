@@ -6,6 +6,7 @@
   "campus": "purdue",
   "answer": "ask",
   "who": "Registered students. The pages don't mention F-1, so ask. The fund is for undergraduates",
+  "rule": "Purdue lends you up to US$1,000 for costs of your studies, without interest for 30 days.",
   "says": [
     {
       "quote": "Emergency loans are interest-free for thirty (30) days and are available to Purdue University students who are registered in the current semester.",
@@ -32,7 +33,7 @@
       "source": "Purdue, Critical Need Fund"
     }
   ],
-  "gives": "Up to US$1,000 for costs of your studies, paid back in 30 days without interest. Or a grant of about US$500 at most, which may be taxed",
+  "gives": "The paper you sign says when you have to pay it back. When nothing else is left there is a fund: a grant of about US$500 at most, which may be taxed",
   "needs": [
     "No hold of US$100 or more on your account"
   ],

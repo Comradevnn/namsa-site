@@ -1,0 +1,40 @@
+{
+  "slug": "usc-winter",
+  "title": "Halls and suites close in the winter, apartments don't",
+  "org": "USC Housing",
+  "topic": "campus",
+  "campus": "usc",
+  "answer": "yes",
+  "who": "Whoever lives in USC Housing",
+  "rule": "This winter the residence halls and suites are closed from December 16 to January 7. The USC apartments stay open. To stay in a hall or suite you need the housing office's yes.",
+  "says": [
+    {
+      "quote": "USC Housing Residence Halls and Suites close for the Winter Recess period: Wednesday 12/16/2026 to Thursday 1/7/2027.",
+      "lang": "en",
+      "url": "https://housing.usc.edu/index.php/announcements/winter-recess/",
+      "source": "USC Housing"
+    },
+    {
+      "quote": "USC Housing apartment facilities do not close for the Winter Recess.",
+      "lang": "en",
+      "url": "https://housing.usc.edu/index.php/announcements/winter-recess/",
+      "source": "USC Housing"
+    }
+  ],
+  "gives": "The page names no price",
+  "dates": [
+    {
+      "label": "Halls and suites open again",
+      "date": "2027-01-07",
+      "quote": "USC Housing Residence Halls and Suites close for the Winter Recess period: Wednesday 12/16/2026 to Thursday 1/7/2027.",
+      "url": "https://housing.usc.edu/index.php/announcements/winter-recess/"
+    }
+  ],
+  "first": "Go to your building's customer service center, or write to it.",
+  "ask": [
+    "USC Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "usc-opt",
+  "title": "STEM extension: US$200 to the office, and an early last day",
+  "org": "USC Office of International Services (OIS)",
+  "topic": "work",
+  "campus": "usc",
+  "answer": "yes",
+  "who": "Graduates on OPT with a STEM degree",
+  "rule": "You must ask OIS for the I-20 at least 15 working days before your OPT card ends. The first day is 90 days before. OIS takes US$200 for it, and up to 10 working days.",
+  "says": [
+    {
+      "quote": "Students are required to pay a $200 administrative processing fee* to OIS before completing the rest of the form.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/stem-opt-extension/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "The hard deadline for students to request a STEM OPT I-20 from OIS is 15 business days before their Post-Completion OPT EAD end date.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/stem-opt-extension/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "OIS takes up to 10 business days to process the STEM OPT Extension I-20 Request.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/stem-opt-extension/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Students and their employers must complete and sign Form I-983 before students can request their STEM OPT Extension I-20 from OIS.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/stem-opt-extension/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Employer must be enrolled in the Department of Homeland Security’s E-Verify system.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/stem-opt-extension/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Students must be paid for their practical training.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/stem-opt-extension/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "USCIS will deny any application received more than 60 days after the Form I-20 issue date or after the Post-Completion OPT EAD end date without exception.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/employment/stem-opt-extension/",
+      "source": "USC Office of International Services (OIS)"
+    }
+  ],
+  "needs": [
+    "Form I-983, signed by you and your employer, before you ask",
+    "A paid job with an employer in E-Verify",
+    "The immigration service (USCIS) has your application within 60 days of the date on the new I-20, and before the card ends, whichever comes first"
+  ],
+  "ask": [
+    "USC Office of International Services (OIS)"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

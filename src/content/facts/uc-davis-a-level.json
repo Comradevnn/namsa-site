@@ -1,0 +1,43 @@
+{
+  "slug": "uc-davis-a-level",
+  "title": "A-Levels with an A, B or C can count",
+  "org": "UC Davis Undergraduate Admissions",
+  "topic": "campus",
+  "campus": "uc-davis",
+  "answer": "yes",
+  "who": "Whoever has A-Levels. STPM is named for admission only, and UEC isn't named",
+  "rule": "A-Levels with an A, B or C are considered for credit towards your degree. How much, Davis decides after it has admitted you and has your official certificate.",
+  "says": [
+    {
+      "quote": "A-Level exams with letter grades of A, B or C are considered for transfer credit toward your bachelor's degree.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/international/records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "The exact credit amount is determined after you are formally admitted and provide your official results certificate.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/international/records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "Malaysia: Complete your SPM and STPM or A Levels for admission consideration.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/international/records",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
+      "quote": "We do grant credit for some Advanced Placement, or AP, International Baccalaureate, or IB, and Advanced-Level, or A-level, exams.",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/international-records",
+      "source": "UC Davis Undergraduate Admissions"
+    }
+  ],
+  "first": "Send the official certificate as soon as you are admitted.",
+  "ask": [
+    "UC Davis Undergraduate Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

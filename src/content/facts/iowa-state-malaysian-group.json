@@ -5,7 +5,8 @@
   "topic": "campus",
   "campus": "iowa-state",
   "answer": "yes",
-  "who": "Any registered student in good standing",
+  "who": "Malaysians at Iowa State, and their friends",
+  "rule": "Malaysians in Ames have a group of their own, ASAM. Any registered student in good standing may join.",
   "says": [
     {
       "quote": "Membership shall be open to all registered students in good standing at Iowa State University.",
@@ -14,7 +15,7 @@
       "source": "ASAM, its rules of 2026"
     }
   ],
-  "gives": "Malaysians in Ames. Dues are at most US$20 a semester",
+  "gives": "Dues are at most US$20 a semester",
   "rank": 24,
   "readOn": "2026-12-25",
   "status": "published"

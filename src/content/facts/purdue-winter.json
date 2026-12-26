@@ -6,6 +6,7 @@
   "campus": "purdue",
   "answer": "yes",
   "who": "Students in the residence halls who come back in spring",
+  "rule": "A room over the winter break costs US$650 extra, even for a few days and without meals. The University Residences apartments cost nothing extra.",
   "says": [
     {
       "quote": "Room-only-interim housing is available to students wishing to stay during the winter break for an additional charge, as contracted room and board charges do not cover this scheduled vacation period (with the exception of University Residences apartments).",
@@ -26,7 +27,7 @@
       "source": "Purdue University Residences"
     }
   ],
-  "gives": "A room without meals, December 21 to January 6: US$650, even for a few days. The University Residences apartments cost nothing extra",
+  "gives": "From December 21 to January 6",
   "needs": [
     "Your registration. This winter the form opened on November 20 and closed on December 14"
   ],

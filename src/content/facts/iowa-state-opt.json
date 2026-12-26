@@ -6,6 +6,7 @@
   "campus": "iowa-state",
   "answer": "yes",
   "who": "Students finishing a degree",
+  "rule": "The last day to ask for the OPT I-20 is 45 days after you have met every requirement of your degree, not 60. The first is 100 days before your program ends. A test comes before that, with every answer right.",
   "says": [
     {
       "quote": "Students can request their OPT Recommendation I-20 up to 100 days prior to their program completion date but no later than 45 days following the date all degree requirements are completed to allow time for ISSO processing.",
@@ -28,10 +29,10 @@
   ],
   "gives": "The I-20 you need for OPT, up to 10 working days after your adviser has answered",
   "needs": [
-    "Its online workshop, with every answer right",
-    "Your academic adviser's part of the form"
+    "Its online workshop",
+    "Your academic adviser's part of the form",
+    "The immigration service (USCIS) has your application by day 60 after your program ends, and within 30 days of the date on the new I-20"
   ],
-  "first": "Ask up to 100 days before you finish.",
   "ask": [
     "Your International Student Advisor"
   ],

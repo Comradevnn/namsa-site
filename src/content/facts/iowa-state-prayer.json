@@ -6,6 +6,7 @@
   "campus": "iowa-state",
   "answer": "yes",
   "who": "Everyone on campus",
+  "rule": "Muslim students often pray in the Mindfulness Room in Parks Library.",
   "says": [
     {
       "quote": "This place is mainly used by Muslim students for prayer.",
@@ -20,7 +21,7 @@
       "source": "ISU Muslim Student Association"
     }
   ],
-  "gives": "The Mindfulness Room in Parks Library, where students often pray together; the chapel and the Multicultural Center in the Memorial Union, in their opening hours",
+  "gives": "The chapel and the Multicultural Center in the Memorial Union are there too, in their opening hours",
   "rank": 23,
   "readOn": "2026-12-25",
   "status": "published"

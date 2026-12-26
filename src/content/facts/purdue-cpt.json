@@ -8,7 +8,8 @@
     "summer"
   ],
   "answer": "yes",
-  "who": "F-1 students after one full academic year, with a job offer",
+  "who": "F-1 students after one full academic year at their present level, with a job offer. Undergraduates need a declared major",
+  "rule": "You have to apply for CPT at least 21 working days before you start. It is given for one semester at a time.",
   "says": [
     {
       "quote": "You must apply no later than 21 business days prior to your intended start date to give your academic advisor and ISS sufficient time to process your request.",
@@ -35,13 +36,11 @@
       "source": "Purdue International Students and Scholars"
     }
   ],
-  "gives": "Permission for one semester at a time",
   "needs": [
     "A course or research credit that you pay for and finish with a grade",
     "Purdue's health insurance for as long as you work",
     "Undergraduates and Master's without a thesis: not in your last semester, unless everyone in your program must"
   ],
-  "first": "Apply at least 21 working days before you start.",
   "ask": [
     "Purdue International Students and Scholars",
     "Your academic adviser"

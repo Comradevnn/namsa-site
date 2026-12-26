@@ -1,0 +1,62 @@
+{
+  "slug": "penn-winter",
+  "title": "Five houses stay open in the winter break",
+  "org": "Penn Residential Services",
+  "topic": "campus",
+  "campus": "penn",
+  "answer": "yes",
+  "who": "Undergraduates in the College Houses",
+  "rule": "Gutmann, Harnwell, Harrison, Rodin and Stouffer-Mayer stay open. All the others close at noon on the last day of the fall. To stay in any of them you need the Winter Break Form, from the middle of November.",
+  "says": [
+    {
+      "quote": "First-Year and Four-Year College Houses and Gregory College House will close at 12 noon on Friday, December 18, 2026.",
+      "lang": "en",
+      "url": "https://residential-services.business-services.upenn.edu/semester-breaks",
+      "source": "Penn Residential Services"
+    },
+    {
+      "quote": "Any undergraduate student needing to remain in on-campus housing during Winter Break (December 18, 2026 – January 16, 2027) must complete the Winter Break Form, available in MyHomeAtPenn on Tuesday, November 17, 2026.",
+      "lang": "en",
+      "url": "https://residential-services.business-services.upenn.edu/semester-breaks",
+      "source": "Penn Residential Services"
+    },
+    {
+      "quote": "Requests from students that live in one of our closed buildings will be reviewed by a committee for approval.",
+      "lang": "en",
+      "url": "https://residential-services.business-services.upenn.edu/semester-breaks",
+      "source": "Penn Residential Services"
+    },
+    {
+      "quote": "Approved students living in closed buildings will not be able to remain in their room in their closed building.",
+      "lang": "en",
+      "url": "https://residential-services.business-services.upenn.edu/semester-breaks",
+      "source": "Penn Residential Services"
+    },
+    {
+      "quote": "Requests for extensions to stay past the end of the fall semester, but not for the full break will be denied.",
+      "lang": "en",
+      "url": "https://residential-services.business-services.upenn.edu/semester-breaks",
+      "source": "Penn Residential Services"
+    }
+  ],
+  "gives": "The page names no price",
+  "needs": [
+    "If your house closes: the form by December 8 this year. A committee decides, and you move to another room, probably a shared one",
+    "If it stays open: the form by noon on December 18 this year, or your key stops working",
+    "The whole break. A few days more aren't given"
+  ],
+  "dates": [
+    {
+      "label": "All houses open for the spring, at 9 am",
+      "date": "2027-01-16",
+      "quote": "Spring occupancy begins at 9AM, Saturday, January 16, 2027.",
+      "url": "https://residential-services.business-services.upenn.edu/semester-breaks"
+    }
+  ],
+  "ask": [
+    "Penn Residential Services"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -6,6 +6,7 @@
   "campus": "iowa-state",
   "answer": "yes",
   "who": "Enrolled international students hit by an illness, theft, a disaster, a scam or a housing emergency",
+  "rule": "The international office can give you money once, in a sudden emergency. You don't pay it back.",
   "says": [
     {
       "quote": "This funding source is designed to assist international students with immediate, emergency financial need.",
@@ -26,7 +27,7 @@
       "source": "Iowa State, basic needs"
     }
   ],
-  "gives": "One award that you don't pay back. And free food at The SHOP, 1306 Beyer Hall: nobody asks about your income",
+  "gives": "Free food too, at The SHOP, 1306 Beyer Hall: for every student, and nobody asks about your income",
   "needs": [
     "Good progress in your studies",
     "A campus job, or why you can't have one",

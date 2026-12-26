@@ -299,6 +299,21 @@ describe("invented students at a campus we have read", () => {
     expect(own[0]).toBe("cornell-malaysia-scholarship");
     expect(own).toContain("cornell-asia-grant");
   });
+  it("Aiman, second year at Penn, wants a summer that costs nothing: the place abroad with its date, then the ten weeks with a professor", () => {
+    const { own, not } = atCampus({ after: "summer", stage: "university", year: "second", field: "engineering", sponsor: "self", state: "PA", campus: "penn" });
+    expect(own).toEqual(["penn-summer-abroad", "penn-research-grant"]);
+    expect(not.filter((s) => s.startsWith("penn-"))).toEqual([]);
+  });
+  it("Yi Xuan, PhD at Penn, short of money: the graduates' grants and the insurance; the first years' research is not for her", () => {
+    const { own, not } = atCampus({ after: "money", stage: "graduate", field: "science", sponsor: "self", state: "PA", campus: "penn" });
+    expect(own).toEqual(expect.arrayContaining(["penn-conference-grant", "penn-emergency", "penn-visa-fund", "penn-insurance"]));
+    expect(not).toContain("penn-research-grant");
+    expect(own.filter((s) => s.startsWith("penn-state"))).toEqual([]);
+  });
+  it("Hana, a Master's at USC, has an offer for the spring: when CPT is possible there, with its last day, then the STEM extension", () => {
+    const { own } = atCampus({ after: "work", stage: "graduate", field: "engineering", sponsor: "self", state: "CA", campus: "usc" });
+    expect(own).toEqual(["usc-cpt", "usc-opt"]);
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });

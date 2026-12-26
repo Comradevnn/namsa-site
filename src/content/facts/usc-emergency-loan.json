@@ -1,0 +1,47 @@
+{
+  "slug": "usc-emergency-loan",
+  "title": "Emergency loan of up to US$1,000",
+  "org": "USC Office of International Services (OIS)",
+  "topic": "money",
+  "campus": "usc",
+  "answer": "yes",
+  "who": "F-1 and J-1 students with a Social Security number",
+  "rule": "USC lends you up to US$1,000 in an emergency. You pay it back within 90 days.",
+  "says": [
+    {
+      "quote": "Students may apply for an emergency loan of up to $1,000 from USC Campus Support and Intervention (CSI).",
+      "lang": "en",
+      "url": "https://ois.usc.edu/getting-started/living-in-united-states-students/safety-support-resources/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Must be repaid within 90 days.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/getting-started/living-in-united-states-students/safety-support-resources/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Is available to F-1 or J-1 students with a Social Security number.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/getting-started/living-in-united-states-students/safety-support-resources/",
+      "source": "USC Office of International Services (OIS)"
+    },
+    {
+      "quote": "Has strict documentation requirements for the application.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/getting-started/living-in-united-states-students/safety-support-resources/",
+      "source": "USC Office of International Services (OIS)"
+    }
+  ],
+  "needs": [
+    "A Social Security number",
+    "Papers that prove what happened. USC is strict about them"
+  ],
+  "rolling": true,
+  "ask": [
+    "USC Campus Support and Intervention"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

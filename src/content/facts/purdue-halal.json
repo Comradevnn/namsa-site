@@ -6,6 +6,7 @@
   "campus": "purdue",
   "answer": "yes",
   "who": "Anyone who eats on campus",
+  "rule": "Windsor Dining Court has a counter with halal-certified meat.",
   "says": [
     {
       "quote": "Windsor also has a Halal station which serves halal-certified meat and vegetarian choices.",
@@ -14,7 +15,6 @@
       "source": "Purdue Dining"
     }
   ],
-  "gives": "Halal-certified meat at Windsor Dining Court",
   "rank": 22,
   "readOn": "2026-12-25",
   "status": "published"

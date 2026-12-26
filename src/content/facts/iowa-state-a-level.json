@@ -6,6 +6,7 @@
   "campus": "iowa-state",
   "answer": "yes",
   "who": "Students with Cambridge A or AS Levels, also after a college in Malaysia. Ask about other boards",
+  "rule": "The exam board has to send your A or AS certificates straight to Iowa State, even if a college in Malaysia gave you credit for them already. At most 32 credits can come from exams.",
   "says": [
     {
       "quote": "Official AS- and A-Level examination certificates must be sent directly to the Office of Admissions.",
@@ -26,7 +27,6 @@
       "source": "Iowa State Admissions"
     }
   ],
-  "gives": "Credit for A and AS Levels, up to 32 credits by exam",
   "needs": [
     "The certificates, sent by the exam board. A line on your college's transcript doesn't count"
   ],

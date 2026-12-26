@@ -1,0 +1,70 @@
+{
+  "slug": "usc-emergency",
+  "title": "Graduates: up to US$1,000, also for a visa renewal",
+  "org": "USC Graduate Student Government",
+  "topic": "money",
+  "campus": "usc",
+  "answer": "yes",
+  "who": "Enrolled graduate students who have paid the student programming fee",
+  "rule": "The graduate students' government gives up to US$1,000 a year for a sudden crisis. The fee for a new visa can count. You can only apply when a round is open.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The funding limit is $1,000 per student per academic year.",
+      "lang": "en",
+      "url": "https://engage.usc.edu/gsg/er-fund/",
+      "source": "USC Graduate Student Government"
+    },
+    {
+      "quote": "Be a USC graduate student (post-doctoral fellows and undergraduate students are not eligible).",
+      "lang": "en",
+      "url": "https://engage.usc.edu/gsg/er-fund/",
+      "source": "USC Graduate Student Government"
+    },
+    {
+      "quote": "Have paid the Graduate Student Programming Fee for the semester they are applying.",
+      "lang": "en",
+      "url": "https://engage.usc.edu/gsg/er-fund/",
+      "source": "USC Graduate Student Government"
+    },
+    {
+      "quote": "Applicants can expect either selection of their application for award, deferment to the next round's randomized selection, or changes to make to their application to ensure eligibility.",
+      "lang": "en",
+      "url": "https://engage.usc.edu/gsg/er-fund/",
+      "source": "USC Graduate Student Government"
+    },
+    {
+      "quote": "International Students should anticipate up to 3 months to receive a grant.",
+      "lang": "en",
+      "url": "https://engage.usc.edu/gsg/er-fund/",
+      "source": "USC Graduate Student Government"
+    },
+    {
+      "quote": "GSG Emergency Fund applications are open September 9-30.",
+      "lang": "en",
+      "url": "https://engage.usc.edu/gsg/er-fund/",
+      "source": "USC Graduate Student Government"
+    },
+    {
+      "quote": "Application cycles open each semester.",
+      "lang": "en",
+      "url": "https://ois.usc.edu/getting-started/living-in-united-states-students/safety-support-resources/",
+      "source": "USC Office of International Services (OIS)"
+    }
+  ],
+  "needs": [
+    "Not for tuition, insurance fees, food or rent",
+    "Patience: up to 3 months for international students. You may be put off to the next round, where chance decides"
+  ],
+  "nextRound": "The last round was open from September 9 to 30. There is one each semester; the spring dates aren't on the page yet",
+  "ask": [
+    "USC Graduate Student Government"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

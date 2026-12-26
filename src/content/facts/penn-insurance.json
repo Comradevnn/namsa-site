@@ -1,0 +1,88 @@
+{
+  "slug": "penn-insurance",
+  "title": "Health insurance: choose every year",
+  "org": "Penn Wellness",
+  "topic": "money",
+  "campus": "penn",
+  "answer": "yes",
+  "who": "All full-time students, those writing a dissertation, and exchange students here for a semester or more",
+  "rule": "You must have health insurance that meets Penn's list. Every year you either join Penn's plan (PSIP) or ask to stay out and show your own. Whoever starts in the spring has until January 31.",
+  "says": [
+    {
+      "quote": "All full-time and dissertation-status students, and exchange students here for a semester or more, must carry comprehensive health insurance as a condition of student enrollment at the University of Pennsylvania.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "Students must enroll into or waive out of the Penn Student Insurance Plan (PSIP) every year.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "Your insurance plan must be provided by a company licensed to do business in the United States, with a U.S. claims payment office and a U.S. telephone number.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "Your insurance plan must offer an annual maximum benefit of at least $2,000,000.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "A policy that provides only emergency or urgent medical care in this area does not meet this requirement.*",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "Please note that all waiver requests must be approved by the University.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "Any care received within 25 miles of Student Health and Counseling without a prior Student Health and Counseling referral will be payable subject to the Non-Preferred Benefit, including the $1,500 Deductible.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "July 1 - August 31 for Fall semester and annual plan enrollees",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
+      "quote": "All full-time students, including those who are enrolled in the Penn Student Insurance Plan (PSIP), will be charged the Clinical Fee.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    }
+  ],
+  "gives": "Every full-time student also pays the Clinical Fee, US$385 a semester, whatever the insurance. On Penn's plan go to Student Health first: near campus, without its referral, you may have to pay the first US$1,500 yourself",
+  "needs": [
+    "Your own plan: from a company licensed in the US, with an office for claims and a phone number there",
+    "It pays at least US$2,000,000 a year, and for illnesses you already have",
+    "It pays for normal visits, tests, hospital and mental health care in Philadelphia, not only for emergencies",
+    "Penn's yes to your request"
+  ],
+  "dates": [
+    {
+      "label": "Last day to choose, for whoever starts in the spring",
+      "date": "2027-01-31",
+      "quote": "December 15 - January 31 for Spring semester enrollees",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance"
+    }
+  ],
+  "first": "Call the insurance office at +1 215 746 4200 if the portal doesn't let you in.",
+  "ask": [
+    "Penn Wellness"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
