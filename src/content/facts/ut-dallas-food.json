@@ -1,0 +1,45 @@
+{
+  "slug": "ut-dallas-food",
+  "title": "No money for food: the Comet Cupboard, open on weekdays in term",
+  "org": "Comet Cupboard, UT Dallas",
+  "topic": "money",
+  "campus": "ut-dallas",
+  "answer": "yes",
+  "who": "All UT Dallas students, with the Comet Card",
+  "rule": "Free food in the basement of the McDermott Library, room MC 1.608. Monday, Wednesday and Friday 10 a.m. to 4 p.m., Tuesday and Thursday 11 a.m. to 5 p.m. Before the first visit in each academic year: a short video and an agreement online.",
+  "says": [
+    {
+      "quote": "All UT Dallas students who plan to use the Comet Cupboard must complete the User Orientation Video and User Program Agreement before visiting the pantry.",
+      "lang": "en",
+      "url": "https://cometcupboard.utdallas.edu/",
+      "source": "Comet Cupboard, UT Dallas"
+    },
+    {
+      "quote": "Students must bring their Comet Card to every visit in order to access the Comet Cupboard.",
+      "lang": "en",
+      "url": "https://cometcupboard.utdallas.edu/",
+      "source": "Comet Cupboard, UT Dallas"
+    },
+    {
+      "quote": "The Comet Cupboard is a free service located on the basement level of the Eugene McDermott Library, in MC 1.608.",
+      "lang": "en",
+      "url": "https://cometcupboard.utdallas.edu/",
+      "source": "Comet Cupboard, UT Dallas"
+    },
+    {
+      "quote": "Hours may vary during university holidays, academic breaks, inclement weather, or campus closures.",
+      "lang": "en",
+      "url": "https://cometcupboard.utdallas.edu/",
+      "source": "Comet Cupboard, UT Dallas"
+    }
+  ],
+  "needs": [
+    "In the breaks look at its page first: the hours change"
+  ],
+  "ask": [
+    "Comet Cupboard, UT Dallas"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

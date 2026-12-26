@@ -1,0 +1,37 @@
+{
+  "slug": "ut-dallas-winter",
+  "title": "Some housing closes in the winter break, and your card stops working",
+  "org": "University Housing, UT Dallas",
+  "topic": "campus",
+  "campus": "ut-dallas",
+  "answer": "ask",
+  "who": "Students in University Housing at UT Dallas",
+  "rule": "Which buildings close, and from when to when, is published only in the fall, a few weeks before. In a closed building nobody gets in. To stay over a break you may need Housing's yes and may pay extra, so ask before you skip a flight home.",
+  "says": [
+    {
+      "quote": "Some University Housing may be closed during the winter break recognized by The University of Texas at Dallas.",
+      "lang": "en",
+      "url": "https://bpb-us-e2.wpmucdn.com/sites.utdallas.edu/dist/c/1062/files/2026/03/housing-agreement-2026-2027-2.pdf",
+      "source": "University Housing, UT Dallas"
+    },
+    {
+      "quote": "The dates of closure will be published during the fall semester in the weeks prior to closing.",
+      "lang": "en",
+      "url": "https://bpb-us-e2.wpmucdn.com/sites.utdallas.edu/dist/c/1062/files/2026/03/housing-agreement-2026-2027-2.pdf",
+      "source": "University Housing, UT Dallas"
+    },
+    {
+      "quote": "The buildings will be closed, and access will be removed during this period.",
+      "lang": "en",
+      "url": "https://bpb-us-e2.wpmucdn.com/sites.utdallas.edu/dist/c/1062/files/2026/03/housing-agreement-2026-2027-2.pdf",
+      "source": "University Housing, UT Dallas"
+    }
+  ],
+  "gives": "Housing has a sheet with this winter's hours on its site",
+  "ask": [
+    "University Housing, UT Dallas"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

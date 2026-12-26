@@ -460,6 +460,11 @@ describe("invented students at a campus we have read", () => {
     expect(atCampus({ after: "work", ...aisyah }).own).toEqual(expect.arrayContaining(["ut-austin-cpt", "ut-austin-opt"]));
     expect(atCampus({ after: "papers", ...aisyah }).own).toEqual(expect.arrayContaining(["ut-austin-extension", "ut-austin-tax"]));
   });
+  it("Wei Han, Master's student at UT Dallas, finished in December: OPT with its day in February, and the check-in under papers", () => {
+    const han = { stage: "graduate", field: "business", sponsor: "self", state: "TX", campus: "ut-dallas" } as const;
+    expect(atCampus({ after: "work", ...han }).own).toEqual(expect.arrayContaining(["ut-dallas-opt", "ut-dallas-cpt"]));
+    expect(atCampus({ after: "papers", ...han }).own).toContain("ut-dallas-travel");
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });

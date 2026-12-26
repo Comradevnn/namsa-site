@@ -1,0 +1,60 @@
+{
+  "slug": "ut-dallas-a-level",
+  "title": "A-Levels and AS Levels both count. The list has points, not grades",
+  "org": "Transfer Credit, UT Dallas",
+  "topic": "campus",
+  "campus": "ut-dallas",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels or AS Levels",
+  "rule": "The list gives credit from 3 points up: maths, further maths, physics, chemistry, biology, economics, computer science and more. It doesn't say which grade is 3, 4 or 5, so ask. STPM and UEC aren't on it.",
+  "says": [
+    {
+      "quote": "ECNA Economics A Level 4-5 ECON 2301†, 2302† PRINCIPLES OF MACROECONOMICS, MICROECONOMICS 6.00",
+      "lang": "en",
+      "url": "https://transfercredit.utdallas.edu/search-by-test/a-as-level-credit/",
+      "source": "Transfer Credit, UT Dallas"
+    },
+    {
+      "quote": "MTHA Mathematics A Level 5 MATH 1325†, 1326 APPLIED CALCULUS I & II 6.00",
+      "lang": "en",
+      "url": "https://transfercredit.utdallas.edu/search-by-test/a-as-level-credit/",
+      "source": "Transfer Credit, UT Dallas"
+    },
+    {
+      "quote": "To petition for UT Dallas course credit, you’ll need to send us an official score report from the testing agency that gave the exam.",
+      "lang": "en",
+      "url": "https://transfercredit.utdallas.edu/search-by-test/a-as-level-credit/",
+      "source": "Transfer Credit, UT Dallas"
+    },
+    {
+      "quote": "We recommend submitting a petition for A & AS credit during your first semester at UT Dallas, but no later than the first day of your graduating term.",
+      "lang": "en",
+      "url": "https://transfercredit.utdallas.edu/search-by-test/a-as-level-credit/",
+      "source": "Transfer Credit, UT Dallas"
+    },
+    {
+      "quote": "Any academic credits earned through the A & AS exam will be permanently added to your official UT Dallas transcript and cannot be removed.",
+      "lang": "en",
+      "url": "https://transfercredit.utdallas.edu/search-by-test/a-as-level-credit/",
+      "source": "Transfer Credit, UT Dallas"
+    },
+    {
+      "quote": "Official scores must be sent directly to UT Dallas from the testing agency, and only scores from exams taken within the past ten years will be considered for credit.",
+      "lang": "en",
+      "url": "https://enroll.utdallas.edu/transfer/transferring-credits/",
+      "source": "UT Dallas Admission"
+    }
+  ],
+  "gives": "Up to 8 credit hours for the best points in a full A-Level in biology or chemistry, 6 in maths or economics. Maths counts as Applied Calculus: ask whether your major takes that",
+  "needs": [
+    "You have to ask for it, best in your first semester and at the latest on the first day of your last one. The results come straight from the exam board, and from the last ten years",
+    "Credit stays for good. Ask your adviser first whether you want it: it can change which courses come next"
+  ],
+  "ask": [
+    "Transfer Credit, UT Dallas",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

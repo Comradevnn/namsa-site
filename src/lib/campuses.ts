@@ -49,6 +49,7 @@ export const CAMPUSES = {
   ucla: { name: "UCLA", state: "CA", also: ["UC Los Angeles"] },
   usc: { name: "USC", state: "CA", place: "Los Angeles", also: ["Southern California", "SC"] },
   "ut-austin": { name: "UT Austin", state: "TX", also: ["University of Texas at Austin", "UT", "Texas"] },
+  "ut-dallas": { name: "UT Dallas", state: "TX", place: "Richardson", also: ["University of Texas at Dallas", "UTD"] },
   washington: { name: "Washington", state: "WA", place: "Seattle", also: ["UW", "UDub"] },
   "western-michigan": { name: "Western Michigan", state: "MI", place: "Kalamazoo", also: ["WMU"] },
   "wichita-state": { name: "Wichita State", state: "KS", also: ["WSU"] },

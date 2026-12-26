@@ -1,0 +1,84 @@
+{
+  "slug": "ut-dallas-insurance",
+  "title": "Insurance: US$1,534 for the spring. Waiver by February 3, for five cases only",
+  "org": "Student Health Insurance, UT Dallas",
+  "topic": "money",
+  "campus": "ut-dallas",
+  "answer": "yes",
+  "who": "Students in F-1, F-2, J-1 or J-2 status at UT Dallas",
+  "rule": "The plan (UT SHIP) goes on your tuition bill by itself. You can leave it for a government sponsor's plan, a US employer's or one from healthcare.gov, if it follows the American health law. A plan bought abroad isn't on the list.",
+  "says": [
+    {
+      "quote": "Jan. 1 – May 31 $1,534 $1,534 $2,460",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/policies/",
+      "source": "Student Health Insurance, UT Dallas"
+    },
+    {
+      "quote": "Sponsored by the U.S. government, a foreign government recognized by the U.S., or certain international, government sponsored organizations, if: the sponsor has guaranteed payment of all health care expenses in writing and has provided coverage through a PPACA-compliant plan.",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/waiver/",
+      "source": "Student Health Insurance, UT Dallas"
+    },
+    {
+      "quote": "Enrolled in another PPACA-compliant U.S. employer-provided plan.",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/waiver/",
+      "source": "Student Health Insurance, UT Dallas"
+    },
+    {
+      "quote": "Enrolled in a PPACA-compliant individual plan purchased from the exchange at healthcare.gov.",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/waiver/",
+      "source": "Student Health Insurance, UT Dallas"
+    },
+    {
+      "quote": "Only waiver applications submitted through the electronic waiver system during the posted waiver period will be considered for a waiver for each respective semester.",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/waiver/",
+      "source": "Student Health Insurance, UT Dallas"
+    },
+    {
+      "quote": "Please note that insurance waiver requests granted in the past may not meet the requirements of the federal PPACA.",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/waiver/",
+      "source": "Student Health Insurance, UT Dallas"
+    },
+    {
+      "quote": "$500 or less deductible.",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/waiver/",
+      "source": "Student Health Insurance, UT Dallas"
+    },
+    {
+      "quote": "The spring repatriation/evacuation fee is $40.",
+      "lang": "en",
+      "url": "https://insurance.utdallas.edu/waiver/",
+      "source": "Student Health Insurance, UT Dallas"
+    }
+  ],
+  "gives": "Your bill may show US$40 more, for bringing you home. The other two cases: the health plan for employees of the UT System, and only online classes from outside the US",
+  "needs": [
+    "JPA or MARA behind you? The sponsor has to guarantee all health costs in writing, and its plan has to follow the American law. Ask it for that letter now",
+    "The other plan runs from January 1 to May 31, has no upper limit, leaves out no illness you had before, with a deductible of at most US$500 and a co-insurance of at most 25%",
+    "It pays US$50,000 to bring you home when ill and US$25,000 to bring your body home. If not, you buy that part for US$40 by February 3, or the waiver fails",
+    "All papers in English, the money in US dollars",
+    "Send the waiver well before the last day: the link to pay for a missing part comes only afterwards, by email",
+    "No email that it arrived? Send it again. Then wait for a second one with the answer. And ask anew each semester"
+  ],
+  "dates": [
+    {
+      "label": "Last day to ask for the spring waiver, by 11:59 p.m.",
+      "date": "2027-02-03",
+      "quote": "The spring waiver period starts on December 07, 2026 and ends February 03, 2027.",
+      "url": "https://insurance.utdallas.edu/waiver/"
+    }
+  ],
+  "ask": [
+    "Student Health Insurance, UT Dallas",
+    "International Students and Scholars Office (ISSO), UT Dallas"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
