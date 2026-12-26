@@ -1,0 +1,90 @@
+{
+  "slug": "texas-am-insurance",
+  "title": "Insurance: US$2,095 on your bill, unless you get a waiver by February 1",
+  "org": "Texas A&M Student Health Insurance Plan (AHP)",
+  "topic": "money",
+  "campus": "texas-am",
+  "answer": "yes",
+  "who": "F-1 and J-1 students at Texas A&M",
+  "rule": "You are put into the plan by yourself: US$2,095 for January to August. A waiver is only for a few cases, for example a sponsor that is a foreign government, and the other plan must follow the American health law (ACA).",
+  "says": [
+    {
+      "quote": "Student $ 262.50 $ 1,051.00 $ 2,095.00 $ 1,060.00 $ 930.00 $ 534.00",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/TAMU_PC_INTL_26-27.pdf",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "F1 and J1 students will be bursar billed and automatically enrolled in the Student Health Insurance Plan.",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/enrollment",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "You may only opt-out of coverage during the following Waiver Periods:",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/waiver",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "Student is sponsored by a foreign government recognized by the United States or certain international, government-sponsored, or non-governmental organizations, and covered under a health plan that is compliant with the Affordable Care Act (ACA).",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/waiver",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "Student is enrolled in an employer-provided group health plan that is compliant with the ACA.",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/waiver",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "Alternative coverage for the Spring/Summer semester must be effective 01/01/27 – 08/31/27.",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/waiver",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "Travel Plans are not acceptable plans to waive the insurance coverage unless sponsored by US Employer or Foreign Government.",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/waiver",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "Policy contains no exclusions for pre-existing conditions.",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/waiver",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    },
+    {
+      "quote": "Medical benefits of at least $100,000 per accident or illness.",
+      "lang": "en",
+      "url": "https://tamu.myahpcare.com/waiver",
+      "source": "Texas A&M Student Health Insurance Plan (AHP)"
+    }
+  ],
+  "gives": "The other cases: a group plan from an employer, only distance learning, a team in college sports. A private plan you bought yourself isn't on the list",
+  "needs": [
+    "JPA or MARA behind you? Ask your sponsor whether its plan follows the ACA, before you count on the waiver",
+    "The other plan runs from January 1 to August 31, pays at least US$100,000 for each illness or accident, has no yearly limit and leaves out no illness you had before. What you pay yourself first each year (the deductible) is at most US$500 (not asked of employer plans)",
+    "It pays at least US$50,000 to bring you home when ill and US$25,000 to bring you home in case of death. If not, buy that part on top, with the same limits as the university's plan",
+    "Scan both sides of the insurance card and the whole policy, with its exclusions, before you begin",
+    "The price is for you alone. A husband, wife or children cost extra",
+    "Graduate assistant? The university has another plan for its employees: ask at once when you are hired"
+  ],
+  "dates": [
+    {
+      "label": "Last day to ask for the waiver, spring and summer",
+      "date": "2027-02-01",
+      "quote": "Spring/Summer 12/07/2026 - 02/01/2027",
+      "url": "https://tamu.myahpcare.com/waiver"
+    }
+  ],
+  "ask": [
+    "International Student and Scholar Services (ISSS)",
+    "Texas A&M Student Health Insurance Plan (AHP)"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "georgia-tech-opt",
+  "title": "OPT: OIE takes 8 working days, then you have 30 to file, from inside the US",
+  "org": "Office of International Education (OIE), Georgia Tech",
+  "topic": "work",
+  "campus": "georgia-tech",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree after a full academic year of study, and again for the STEM extension",
+  "rule": "The government must have your form at the latest 60 days after the term in which you finish, and within 30 days of OIE's new I-20. So ask OIE in iStart early, from 90 days before that term ends. Be in the US when you file.",
+  "says": [
+    {
+      "quote": "Students can apply for the post-completion OPT benefit up to 90 days before the end of the term in which they will satisfy all degree requirements and no later than 60 days after the end of term in which they meet all degree requirements.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/optional-practical-training",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "Student must be present and inside the U.S. to file their OPT application with USCIS.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/optional-practical-training",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "USCIS must receive your application within 30 of OIE making the recommendation for OPT.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/optional-practical-training",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "OPT participants that do not report their employment information will be seen as unemployed within their immigration record.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/optional-practical-training",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "You are permitted up to 90 days of unemployment during your post-completion OPT benefit.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/optional-practical-training",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "Employed at least 20 hours a week in a paid position by an E-Verify employer",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/stem-opt-extension",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "Do not use OIE's address as your mailing address on the I-765 application.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/optional-practical-training",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "F-1 Post Completion OPT: I-20 Request 8",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/istart-e-form-processing-times",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "F-1 STEM OPT Recommendation I-20 Form Request 10",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/istart-e-form-processing-times",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "You must file your OPT STEM Extension application with USCIS within 60 days of receiving your I-20 form with the 24 Month OPT STEM Extension recommendation from OIE and before your post-completion OPT end date.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/stem-opt-extension",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "The proposed rule is not currently in effect and is subject to a 30-day public comment period before a final rule is issued.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/optional-practical-training",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "Valid I-20 form with a travel signature no older than one year",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/isss/travel",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    }
+  ],
+  "gives": "STEM extension: OIE takes 10 working days, then you have 60 days to file, but always before your OPT ends. In October 2026 the government proposed new fees for OPT. They weren't in force when we read the page: look at the fee on its site the day you file",
+  "needs": [
+    "First OPT: no work, not even unpaid, before you hold the card and its start date has come. At most 90 days without a job",
+    "Report your job and every change within 10 days, or you count as without work",
+    "OIE's own fee of US$35 as well",
+    "STEM extension: a STEM degree and a paid job of at least 20 hours a week, with an employer in E-Verify",
+    "An address where you really get post, never OIE's",
+    "Travel: the signature on your I-20 may be a year old at most, on OPT six months. OIE takes 4 working days for a new one"
+  ],
+  "ask": [
+    "Office of International Education (OIE), Georgia Tech"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

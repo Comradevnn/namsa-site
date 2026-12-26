@@ -1,0 +1,66 @@
+{
+  "slug": "texas-am-cpt",
+  "title": "CPT: ask your department before you choose the program. One Master's has none",
+  "org": "Texas A&M Engineering",
+  "topic": "work",
+  "campus": "texas-am",
+  "also": [
+    "summer"
+  ],
+  "answer": "ask",
+  "who": "F-1 students at Texas A&M. We couldn't open the international office's own page on CPT",
+  "rule": "It depends on the department. Master's and PhD students in computer science need the one-credit course CSCE 684, on the degree plan and taken, in every semester of CPT. The Master's and the certificate in Energy have no CPT.",
+  "says": [
+    {
+      "quote": "You need to have one credit hour of computer science and computer engineering (CSCE) 684 listed on your approved degree plan for every semester you will be on CPT.",
+      "lang": "en",
+      "url": "https://engineering.tamu.edu/cse/academics/degrees/graduate/how-to-submit-forms-to-international-student-services.html",
+      "source": "Texas A&M Engineering"
+    },
+    {
+      "quote": "You need to register for one credit hour of CSCE 684 in the semester(s) you will be on your internship.",
+      "lang": "en",
+      "url": "https://engineering.tamu.edu/cse/academics/degrees/graduate/how-to-submit-forms-to-international-student-services.html",
+      "source": "Texas A&M Engineering"
+    },
+    {
+      "quote": "You will need to be registered in the semester you submit the OPT request.",
+      "lang": "en",
+      "url": "https://engineering.tamu.edu/cse/academics/degrees/graduate/how-to-submit-forms-to-international-student-services.html",
+      "source": "Texas A&M Engineering"
+    },
+    {
+      "quote": "International students on F-1 visas will not be eligible for Curricular Practical Training (CPT) through the Master of Science in Energy (MSE) or Certificate in Energy.",
+      "lang": "en",
+      "url": "https://energy.tamu.edu/education/frequently-asked-questions/",
+      "source": "Texas A&M Energy Institute"
+    },
+    {
+      "quote": "STEM OPT Extension: Not Eligible",
+      "lang": "en",
+      "url": "https://energy.tamu.edu/education/frequently-asked-questions/",
+      "source": "Texas A&M Energy Institute"
+    },
+    {
+      "quote": "Within the applicable requests, the student will be required to upload evidence that they have paid the required fee.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/",
+      "source": "Texas A&M Catalog"
+    }
+  ],
+  "gives": "In computer science the papers go to the department first: its form, the employer's, your own, the offer letter and the agreement. Then you ask ISSS in its online system",
+  "needs": [
+    "Is the course not on your degree plan yet? First ask for the change, then for CPT",
+    "Computer science, OPT: apply for graduation before you ask, and be registered that semester. With a thesis, or for a PhD, send the request for the final exam first",
+    "The Master's in Energy takes 10 months. OPT remains, says the institute, but no STEM extension after it",
+    "For OPT and the STEM extension the university takes a fee of its own"
+  ],
+  "first": "Read ISSS's page on CPT yourself, or ask there for its days and forms, before you sign an offer.",
+  "ask": [
+    "ISSS",
+    "Your department's adviser"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

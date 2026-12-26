@@ -1,0 +1,61 @@
+{
+  "slug": "ut-austin-winter",
+  "title": "The halls are closed until January 8. Staying needs a contract of its own",
+  "org": "University Housing and Dining, UT Austin",
+  "topic": "campus",
+  "campus": "ut-austin",
+  "answer": "yes",
+  "who": "Students in a UT residence hall",
+  "rule": "The halls closed on December 15 and open again on January 8 at 9 a.m. Until then you can't get into your room. To stay over a winter break you need a Winter Break Housing contract, in the housing portal.",
+  "says": [
+    {
+      "quote": "Residents who wish to remain on campus during winter break must fill out a Winter Break Housing contract in the housing portal.",
+      "lang": "en",
+      "url": "https://housing.utexas.edu/housing/residence-halls/residence-hall-resources/residence-hall-checkout-processes/residence-hall",
+      "source": "University Housing and Dining, UT Austin"
+    },
+    {
+      "quote": "The residence halls close on Tuesday, Dec. 15, 2026 at 9 a.m.",
+      "lang": "en",
+      "url": "https://housing.utexas.edu/housing/residence-halls/residence-hall-resources/residence-hall-checkout-processes/residence-hall",
+      "source": "University Housing and Dining, UT Austin"
+    },
+    {
+      "quote": "They reopen on Friday, Jan. 8, 2027 at 9 a.m.",
+      "lang": "en",
+      "url": "https://housing.utexas.edu/housing/residence-halls/residence-hall-resources/residence-hall-checkout-processes/residence-hall",
+      "source": "University Housing and Dining, UT Austin"
+    },
+    {
+      "quote": "Once the residence halls close, you cannot return to your room until the residence halls reopen.",
+      "lang": "en",
+      "url": "https://housing.utexas.edu/housing/residence-halls/residence-hall-resources/residence-hall-checkout-processes/residence-hall",
+      "source": "University Housing and Dining, UT Austin"
+    },
+    {
+      "quote": "There will be a fee starting at $50 per hour if you do not vacate by 9 a.m.",
+      "lang": "en",
+      "url": "https://housing.utexas.edu/housing/residence-halls/residence-hall-resources/residence-hall-checkout-processes/residence-hall",
+      "source": "University Housing and Dining, UT Austin"
+    }
+  ],
+  "gives": "The page names no price, no last day for that contract and no building: ask Housing in the fall. Without a bed now? Ask Housing, or ISSS",
+  "needs": [
+    "Before you leave: the checklist in the portal, and papers, medicine and passport in your bag",
+    "Leaving for good in December? The form for that was due on November 15"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again, 9 a.m.",
+      "date": "2027-01-08",
+      "quote": "They reopen on Friday, Jan. 8, 2027 at 9 a.m.",
+      "url": "https://housing.utexas.edu/housing/residence-halls/residence-hall-resources/residence-hall-checkout-processes/residence-hall"
+    }
+  ],
+  "ask": [
+    "University Housing and Dining, UT Austin"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

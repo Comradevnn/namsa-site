@@ -1,0 +1,52 @@
+{
+  "slug": "georgia-tech-prayer",
+  "title": "A room for prayer in the Student Center, every day from 10 a.m. to 9 p.m.",
+  "org": "Student Center, Georgia Tech",
+  "topic": "campus",
+  "campus": "georgia-tech",
+  "answer": "yes",
+  "who": "Everybody at Georgia Tech, with the BuzzCard",
+  "rule": "The Beth Cabrera Reflection Space is for prayer, meditation and quiet, with room for 75. If the door is locked or nobody is there, your BuzzCard opens it. No food inside. Ten people or more have to book, three weeks ahead.",
+  "says": [
+    {
+      "quote": "This quiet room with a beautiful view of campus is a place for students, staff, and faculty to spend time in quiet contemplation, reflection, prayer, or meditation.",
+      "lang": "en",
+      "url": "https://studentcenter.gatech.edu/beth-cabrera-reflection-room",
+      "source": "Student Center, Georgia Tech"
+    },
+    {
+      "quote": "The Beth Cabrera Reflection Space is accessible to the entire GT community with your BuzzCard when it is not staffed or when doors are locked.",
+      "lang": "en",
+      "url": "https://studentcenter.gatech.edu/beth-cabrera-reflection-room",
+      "source": "Student Center, Georgia Tech"
+    },
+    {
+      "quote": "Events with 10 or more people require a reservation.",
+      "lang": "en",
+      "url": "https://studentcenter.gatech.edu/beth-cabrera-reflection-room",
+      "source": "Student Center, Georgia Tech"
+    },
+    {
+      "quote": "Organized to comfortably accommodate a single person, the room is well-suited to serve a variety of self-care needs.",
+      "lang": "en",
+      "url": "https://library.gatech.edu/spaces-technology/reserve/wellness-room",
+      "source": "Georgia Tech Library"
+    },
+    {
+      "quote": "You may book up to one hour per session (in 30 minute increments).",
+      "lang": "en",
+      "url": "https://library.gatech.edu/spaces-technology/reserve/wellness-room",
+      "source": "Georgia Tech Library"
+    }
+  ],
+  "gives": "Alone and undisturbed: the Wellness Room of the library, Crosland Tower, 4th floor, up to an hour at a time. Book it up to 48 hours ahead or just walk up",
+  "needs": [
+    "The pages name no place to wash and no Friday prayer"
+  ],
+  "ask": [
+    "Student Center, Georgia Tech"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

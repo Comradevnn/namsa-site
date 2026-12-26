@@ -1,0 +1,59 @@
+{
+  "slug": "georgia-tech-a-level",
+  "title": "A-Levels: credit for an A or B, by a list. AS and O-Levels give none",
+  "org": "Georgia Tech Catalog",
+  "topic": "campus",
+  "campus": "georgia-tech",
+  "answer": "yes",
+  "who": "Undergraduates with Cambridge A-Levels or another board's",
+  "rule": "With Cambridge papers: an A or B in maths or chemistry, an A in physics, biology or economics brings credit. English brings none, and neither do AS and O-Levels. STPM and UEC aren't on the list.",
+  "says": [
+    {
+      "quote": "Georgia Tech does not grant credit for AS-Level or O-Level examination results.",
+      "lang": "en",
+      "url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/a-levels/",
+      "source": "Georgia Tech Catalog"
+    },
+    {
+      "quote": "All examinations must be completed prior to the student's enrollment date.",
+      "lang": "en",
+      "url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/a-levels/",
+      "source": "Georgia Tech Catalog"
+    },
+    {
+      "quote": "Math (9709 and 9231) Grade: A or B = MATH 1551 2",
+      "lang": "en",
+      "url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/a-levels/",
+      "source": "Georgia Tech Catalog"
+    },
+    {
+      "quote": "Chemistry (9701) Grade: A or B = CHEM 1310 4",
+      "lang": "en",
+      "url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/a-levels/",
+      "source": "Georgia Tech Catalog"
+    },
+    {
+      "quote": "Physics (9702) Grade: A = PHYS 1111K 4",
+      "lang": "en",
+      "url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/a-levels/",
+      "source": "Georgia Tech Catalog"
+    },
+    {
+      "quote": "Economics (9708) Grade: A = ECON 2105/ECON 2106 6",
+      "lang": "en",
+      "url": "https://catalog.gatech.edu/academics/undergraduate/credit-tests-scores/a-levels/",
+      "source": "Georgia Tech Catalog"
+    }
+  ],
+  "gives": "From 2 credits (maths) to 6 (economics). Other boards have a list of their own on the same page, with other courses: look up yours",
+  "needs": [
+    "Take all exams before your first day at Georgia Tech"
+  ],
+  "ask": [
+    "Georgia Tech Registrar",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

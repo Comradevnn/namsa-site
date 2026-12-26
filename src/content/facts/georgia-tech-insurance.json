@@ -1,0 +1,81 @@
+{
+  "slug": "georgia-tech-insurance",
+  "title": "Insurance: PGH and plans like it no longer count. Waiver by February 19",
+  "org": "Georgia Tech student health insurance",
+  "topic": "money",
+  "campus": "georgia-tech",
+  "answer": "yes",
+  "who": "International students who are billed for the mandatory plan",
+  "rule": "The mandatory plan costs US$1,910.66 from January to July. New this year: you can only leave it with a plan that follows the American health law (ACA) and has Georgia Tech's minimum benefits. PGH doesn't. Ask every semester.",
+  "says": [
+    {
+      "quote": "Starting this year, international students at Georgia Tech cannot waive with PGH or any non-ACA compliant plan.",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    },
+    {
+      "quote": "International students must either enroll in the Mandatory SHIP or waive with an ACA-compliant plan.",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    },
+    {
+      "quote": "Mandatory students who have an existing health insurance coverage that meets/exceeds insurance requirements can receive a waiver.",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    },
+    {
+      "quote": "Student $1,378.82 $1,910.66 $4,549.48 $1,906.82 $2,642.66",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    },
+    {
+      "quote": "You must request a waiver during the open enrollment period and the waiver process can take up to 10 days.",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    },
+    {
+      "quote": "You must waive in both fall and spring semesters.",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    },
+    {
+      "quote": "Eligible students MUST enroll during the open enrollment period each new policy year as the coverage does NOT auto enroll.",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    },
+    {
+      "quote": "GRA/GTA students receive a subsidized rate.",
+      "lang": "en",
+      "url": "https://health.gatech.edu/student-health-insurance/",
+      "source": "Georgia Tech student health insurance"
+    }
+  ],
+  "gives": "The charge comes by itself on your bill, but the insurance only works after you have enrolled yourself. Graduate assistants (GRA, GTA) pay less",
+  "needs": [
+    "Enroll or waive each semester, within the same days",
+    "Your name isn't found when you try? Try again each day, says the page: the list goes over daily",
+    "JPA or MARA behind you? The page names no exception for sponsors: ask whether the sponsor's plan follows the ACA"
+  ],
+  "dates": [
+    {
+      "label": "Last day to enroll or ask for the waiver, spring and summer",
+      "date": "2027-02-19",
+      "quote": "Enrollment/waiver: 12/7/2026 – 2/19/2027",
+      "url": "https://health.gatech.edu/student-health-insurance/"
+    }
+  ],
+  "ask": [
+    "Georgia Tech student health insurance",
+    "Office of International Education (OIE), Georgia Tech"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

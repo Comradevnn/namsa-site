@@ -1,0 +1,42 @@
+{
+  "slug": "texas-am-loans",
+  "title": "Short of money for a while: loans from the university itself",
+  "org": "Scholarships & Financial Aid, Texas A&M",
+  "topic": "money",
+  "campus": "texas-am",
+  "answer": "ask",
+  "who": "For the short-term loan: students in a degree program, enrolled at least half-time. The page names no rule on citizenship",
+  "rule": "Two loans: a short-term one for costs of your studies, and an emergency one that goes straight to your tuition bill. Both have to be paid back. The page names no amount, fee or term, so read those before you sign.",
+  "says": [
+    {
+      "quote": "Short-term loans are available to assist students who experience temporary financial difficulties with educationally-related expenses.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Students must be degree-seeking and enrolled at least half-time to be eligible for short-term loans.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "The Emergency Tuition and Required Fees loan program is available to help students pay their Texas A&M tuition and required fees.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "The loan is applied directly to the student’s tuition and fee account.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    }
+  ],
+  "ask": [
+    "Scholarships & Financial Aid, Texas A&M"
+  ],
+  "rank": 6,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

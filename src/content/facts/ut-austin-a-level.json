@@ -1,0 +1,61 @@
+{
+  "slug": "ut-austin-a-level",
+  "title": "A-Levels and AS Levels both count, by a list. STPM isn't named",
+  "org": "UT Austin Admissions",
+  "topic": "campus",
+  "campus": "ut-austin",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels, or with credits from a college before",
+  "rule": "UT has a list that says which AS and A-Level gives which course: chemistry and economics already at AS. We could read only the first page of four, without maths and physics, and saw no grade that you need. STPM and UEC aren't named.",
+  "says": [
+    {
+      "quote": "See credit equivalencies for General Certificate of Education A-Level courses.",
+      "lang": "en",
+      "url": "https://admissions.utexas.edu/apply/transfer-students/transfer-credit-resources/",
+      "source": "UT Austin Admissions"
+    },
+    {
+      "quote": "Economics ECO 304K ECO 304K, ECO 304L",
+      "lang": "en",
+      "url": "https://utexas.app.box.com/s/co1o5pm3pq97sq2i3p7df2t9q4om3eun",
+      "source": "UT Austin Admissions"
+    },
+    {
+      "quote": "Engineering N/C N/C",
+      "lang": "en",
+      "url": "https://utexas.app.box.com/s/co1o5pm3pq97sq2i3p7df2t9q4om3eun",
+      "source": "UT Austin Admissions"
+    },
+    {
+      "quote": "All programs require completion of at least 60 semester hours in residence at UT.",
+      "lang": "en",
+      "url": "https://admissions.utexas.edu/apply/transfer-students/transfer-credit-resources/",
+      "source": "UT Austin Admissions"
+    },
+    {
+      "quote": "Courses with grades lower than C- do not transfer.",
+      "lang": "en",
+      "url": "https://admissions.utexas.edu/apply/transfer-students/transfer-credit-resources/",
+      "source": "UT Austin Admissions"
+    },
+    {
+      "quote": "You should also include copies of your official final examinations taken at the end of the secondary school program, including external exams such as the General Certificate of Education (GCE) “O” and “A” level examinations, school leaving certificates and matriculation exams.",
+      "lang": "en",
+      "url": "https://admissions.utexas.edu/apply/application-materials/transcript-info/",
+      "source": "UT Austin Admissions"
+    }
+  ],
+  "gives": "Open the list itself for your subjects. \"N/C\" in it means no credit",
+  "needs": [
+    "From a college before: only grades from a C- up",
+    "At least 60 credit hours have to be done at UT, whatever you bring",
+    "Send your O and A-Level results along when you apply"
+  ],
+  "ask": [
+    "UT Austin Admissions",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

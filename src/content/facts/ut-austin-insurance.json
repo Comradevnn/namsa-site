@@ -1,0 +1,84 @@
+{
+  "slug": "ut-austin-insurance",
+  "title": "Insurance: US$1,622.25 for the spring. A plan from abroad is refused",
+  "org": "International Student and Scholar Services (ISSS), UT Austin",
+  "topic": "money",
+  "campus": "ut-austin",
+  "answer": "yes",
+  "who": "Students in F-1, F-2, J-1 or J-2 status at UT Austin",
+  "rule": "The plan (UT SHIP) goes on your tuition bill when you register. To leave it you need a plan of an insurer in the US that follows the American health law. No travel, international or short-term plan. Last day: January 25, 5 p.m.",
+  "says": [
+    {
+      "quote": "Spring 01/01/2027 - 5/31/2027 $1,505 $40.00 $1,545 $77.25 $1,622.25",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/costs",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Spring + Summer 01/01/2027 - 8/31/2027 $2,408 $64.00 $2,472 $123.60 $2,595.60",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/costs",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "No travel, international, or short-term plans of any kind are accepted; only policies underwritten by PPACA-compliant, U.S.-based insurance providers will be considered.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/waivers",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Deductible cannot exceed $500.00",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/waivers",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Coinsurance cannot exceed 25%",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/waivers",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Medical evacuation and repatriation insurance cannot be waived.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/waivers",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "If you are graduating at the end of the spring semester, you must submit the Graduating in Spring waiver as detailed below to waive enrollment in the summer student health insurance plan coverage.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/waivers",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "If your assistantship ends before the semester concludes, you will be responsible for the cost of UT SHIP coverage for the remaining months of the semester.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/waivers",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    }
+  ],
+  "gives": "Spring and summer together: US$2,595.60. The summer comes on the bill by itself",
+  "needs": [
+    "You finish in May? Hand in a waiver for the summer, signed by your department, by June 3 at 5 p.m., or you pay for it",
+    "Another plan: from January 1 to May 31 without a gap, your own share at most US$500 and 25%",
+    "The part that brings you home when ill (evacuation and repatriation) you always pay, unless your plan has it",
+    "Teaching or research assistant with staff insurance? Ask for the waiver too, and again for the summer. If your department hasn't begun your appointment by the 10th day of classes, the waiver ends and you pay",
+    "J-1 exchange students can't leave the plan at all",
+    "JPA or MARA behind you? The page has no line for sponsors: ask ISSS",
+    "Allow two weeks for the answer"
+  ],
+  "dates": [
+    {
+      "label": "Last day to ask for the waiver, by 5 p.m.",
+      "date": "2027-01-25",
+      "quote": "Deadline Sept. 4 by 5 p.m. Jan. 25 by 5 p.m. June 3 by 5 p.m.",
+      "url": "https://global.utexas.edu/isss/advising-services/insurance/waivers"
+    }
+  ],
+  "ask": [
+    "International Student and Scholar Services (ISSS), UT Austin"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

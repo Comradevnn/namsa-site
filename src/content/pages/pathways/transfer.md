@@ -53,6 +53,8 @@ HELP University's 2026 fee list no longer has an American programme. We couldn't
 
 **Sunway to Arizona State:** "students can transfer up to 60 credits for all programs and up to 90 credits for specific programs, ensuring a seamless transition to ASU." [Sunway's page](https://sunwayuniversity.edu.my/school-of-american-education/courses/asu-pathway-program)
 
+**Georgia Tech** names our programmes: whoever has done university coursework after school applies as a transfer, and "this does include students enrolled in a Malaysian ADTP." You need [at least 30 credit hours](https://admission.gatech.edu/international/transfer) and, for the fall of 2027, an application between [January 18 and March 1](https://admission.gatech.edu/transfer/deadlines-fees). It gives international transfers [no aid](https://catalog.gatech.edu/admissions/ugrad/transfer/international/). [Georgia Tech's page](https://admission.gatech.edu/international/first-year)
+
 ## Before you choose your courses
 
 1. **Ask your college for the equivalency table** of the US university you want. It shows which course counts as what.

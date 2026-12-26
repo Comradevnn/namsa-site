@@ -1,0 +1,67 @@
+{
+  "slug": "texas-am-a-level",
+  "title": "A-Levels count from a C. Form 6 is named for getting in, not for credit",
+  "org": "Texas A&M Catalog",
+  "topic": "campus",
+  "campus": "texas-am",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels, or with credits from a college before",
+  "rule": "An A-Level with a C or better brings credit. AS Levels, STPM and UEC aren't named. Credits from a college outside the US are looked at one by one, and only if the authority at home, such as the ministry, recognises the college.",
+  "says": [
+    {
+      "quote": "A-level examinations with a grade of C or better will result in the award of transfer credit.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Transfer work from institutions that do not follow the United States educational system with instruction in English will be evaluated on an individual basis.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Credit will not be awarded from international institutions which are not academically accredited by the Ministry of Education or other appropriate authority in the home country.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Examples include the completion of Grade 13, Form 6 or 3 A-level exams following the General Certificate of Secondary Education (GCSE).",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Examination results should be sent directly from the examination agency.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "American history and American political science (government) courses will not transfer from foreign institutions.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Courses must be equivalent in character and content to courses offered at Texas A&M.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    }
+  ],
+  "gives": "The page doesn't say how many credits an A-Level brings, nor for which course: ask your adviser",
+  "needs": [
+    "A-Level results come straight from the exam board, papers from a college straight from the college",
+    "From a college abroad never: American history and government. From a country where English isn't the main language, no English composition either",
+    "Keep every syllabus: a course has to match one at Texas A&M"
+  ],
+  "ask": [
+    "Texas A&M Admissions",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

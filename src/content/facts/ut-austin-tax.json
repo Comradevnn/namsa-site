@@ -1,0 +1,59 @@
+{
+  "slug": "ut-austin-tax",
+  "title": "A free code for your federal tax return, but only from late February",
+  "org": "International Student and Scholar Services (ISSS), UT Austin",
+  "topic": "papers",
+  "campus": "ut-austin",
+  "answer": "yes",
+  "who": "F-1 and J-1 students at UT who count as nonresidents for tax, also on OPT, as long as myIO is open to you",
+  "rule": "ISSS gives you a code for Sprintax: one simple federal return and Form 8843. It works only after UT has sent out its Form 1042-S, late in February or by March 15. One page says the codes are limited, so ask early.",
+  "says": [
+    {
+      "quote": "The Sprintax access code is good for one simple federal income tax filing and Form 8843.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/taxes/nonresident-tax-preparation-software",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "The code will not be available for use until UT Austin Tax Services issues Form 1042-S, generally in late February but no later than March 15.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/taxes/nonresident-tax-preparation-software",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "ISSS provides a limited number of codes each tax season that allows for one free tax filing (1040-NR and 8843).",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/taxes/filing-taxes",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "If you did not earn income, you are only required to submit Form 8843 no later than June 15 or the following weekday if June 15 falls on a weekend.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/taxes/filing-taxes",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Fees for additional tax services and forms are the responsibility of the student or scholar.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/taxes/nonresident-tax-preparation-software",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    }
+  ],
+  "needs": [
+    "No income in the US in 2026? Then only Form 8843, by June 15. A scholarship from the US counts as income"
+  ],
+  "dates": [
+    {
+      "label": "Last day for the federal return, with Form 8843",
+      "date": "2027-04-15",
+      "quote": "Deadline: The deadline to file your federal income tax return and Form 8843 is April 15 or the following weekday if April 15 falls on a weekend.",
+      "url": "https://global.utexas.edu/isss/advising-services/taxes/filing-taxes"
+    }
+  ],
+  "ask": [
+    "International Student and Scholar Services (ISSS), UT Austin"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

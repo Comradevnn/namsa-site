@@ -1,0 +1,73 @@
+{
+  "slug": "texas-am-food",
+  "title": "No money for food: 9 to 11 kilos free, no proof of income or citizenship",
+  "org": "The 12th Can, Texas A&M",
+  "topic": "money",
+  "campus": "texas-am",
+  "answer": "yes",
+  "who": "Every student of Texas A&M, with the university's ID card",
+  "rule": "The pantry, The 12th Can, gives 20 to 25 pounds of food at each visit, twice a month at most. Book a time and choose yourself, or come without one for a packed bag. No money left on your meal plan? Student Life can give you three meals.",
+  "says": [
+    {
+      "quote": "The pantry is open every other Wednesday through Friday from 10 AM to 4:30 PM and provides 20–25 lbs of food per visit at no cost.",
+      "lang": "en",
+      "url": "https://12thcan.tamu.edu/plan-your-pantry-visit/",
+      "source": "The 12th Can, Texas A&M"
+    },
+    {
+      "quote": "No proof of income or citizenship is required; however, a Texas A&M-affiliated ID is needed.",
+      "lang": "en",
+      "url": "https://12thcan.tamu.edu/plan-your-pantry-visit/",
+      "source": "The 12th Can, Texas A&M"
+    },
+    {
+      "quote": "Those without an appointment are still welcome come to the pantry when we are open to receive a vegetarian or non-vegetarian prepackaged bag.",
+      "lang": "en",
+      "url": "https://12thcan.tamu.edu/plan-your-pantry-visit/",
+      "source": "The 12th Can, Texas A&M"
+    },
+    {
+      "quote": "This program allows students to receive meal swipes when they are struggling to afford food.",
+      "lang": "en",
+      "url": "https://studentlife.tamu.edu/support/food-resources/",
+      "source": "Student Life, Texas A&M"
+    },
+    {
+      "quote": "Students may receive (3) initial swipes to begin.",
+      "lang": "en",
+      "url": "https://studentlife.tamu.edu/support/food-resources/",
+      "source": "Student Life, Texas A&M"
+    },
+    {
+      "quote": "Please note that meals may only be distributed to students who have run out of meal swipes and dining dollars.",
+      "lang": "en",
+      "url": "https://studentlife.tamu.edu/support/food-resources/",
+      "source": "Student Life, Texas A&M"
+    },
+    {
+      "quote": "The form will open at the beginning of each semester and remain available until swipes are depleted.",
+      "lang": "en",
+      "url": "https://studentlife.tamu.edu/support/food-resources/",
+      "source": "Student Life, Texas A&M"
+    }
+  ],
+  "gives": "Mail Services Building, office 119, 330 Agronomy Road. The packed bag comes with or without meat; halal isn't named, so take the one without",
+  "needs": [
+    "Meals: only when your own meal swipes and dining dollars are used up. Fill in the Swipe Out Hunger form early in the semester, or call 979-845-3113"
+  ],
+  "dates": [
+    {
+      "label": "The pantry opens again (until January 29)",
+      "date": "2027-01-27",
+      "quote": "January 27th – 29th, 2027",
+      "url": "https://12thcan.tamu.edu/"
+    }
+  ],
+  "ask": [
+    "The 12th Can, Texas A&M",
+    "Student Life, Texas A&M"
+  ],
+  "rank": 13,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

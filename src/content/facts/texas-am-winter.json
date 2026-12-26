@@ -1,0 +1,60 @@
+{
+  "slug": "texas-am-winter",
+  "title": "The halls are locked for the whole winter break. The Gardens Apartments aren't",
+  "org": "Residence Life, Texas A&M",
+  "topic": "campus",
+  "campus": "texas-am",
+  "answer": "yes",
+  "who": "Students in a residence hall in College Station",
+  "rule": "The halls close at 6 p.m. on the Saturday after finals, and your card opens no door until they open again. Your things may stay if you come back, but not you. The Gardens Apartments don't close, but there you need a contract.",
+  "says": [
+    {
+      "quote": "For the Fall semester, residence halls generally close at 6 p.m., on the Saturday after finals, and remain closed over the winter break.",
+      "lang": "en",
+      "url": "https://reslife.tamu.edu/moveout/",
+      "source": "Residence Life, Texas A&M"
+    },
+    {
+      "quote": "During this time the buildings will be locked with no available swipe card access.",
+      "lang": "en",
+      "url": "https://reslife.tamu.edu/moveout/",
+      "source": "Residence Life, Texas A&M"
+    },
+    {
+      "quote": "Residents do not have to remove their belongings if returning to housing, but we advise them to take any valuables with them during the break.",
+      "lang": "en",
+      "url": "https://reslife.tamu.edu/moveout/",
+      "source": "Residence Life, Texas A&M"
+    },
+    {
+      "quote": "The Gardens Apartments do not close and are open to students year-round.",
+      "lang": "en",
+      "url": "https://reslife.tamu.edu/moveout/",
+      "source": "Residence Life, Texas A&M"
+    },
+    {
+      "quote": "Residents in residence halls and White Creek Apartments will be allowed to stay until the closing dates and times shown in the events calendar. No exceptions will be made.",
+      "lang": "en",
+      "url": "https://reslife.tamu.edu/moveout/",
+      "source": "Residence Life, Texas A&M"
+    },
+    {
+      "quote": "The Gardens Apartments are available for graduate students, students with dependent children, veterans, international students, married students or single undergraduate students without children who are sophomores, juniors, seniors or non-traditional first year students.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/services/",
+      "source": "Texas A&M Catalog"
+    }
+  ],
+  "gives": "The Gardens Apartments take international students. No page names a room for the break for people from the halls: ask Residence Life",
+  "needs": [
+    "Nobody stays past closing time, not even for a late flight: book one before it",
+    "Before you go: the checklist \"Winter Break Departure\". Leave without it, and you may be charged"
+  ],
+  "first": "Can't fly home next winter? Ask Residence Life early in the fall where you can stay.",
+  "ask": [
+    "Residence Life, Texas A&M"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

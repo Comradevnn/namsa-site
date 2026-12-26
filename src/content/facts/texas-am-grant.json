@@ -1,0 +1,68 @@
+{
+  "slug": "texas-am-grant",
+  "title": "Already there for a semester: one application for many scholarships, by February 1",
+  "org": "Scholarships & Financial Aid, Texas A&M",
+  "topic": "money",
+  "campus": "texas-am",
+  "answer": "ask",
+  "who": "Students with at least one semester finished at Texas A&M, at every level",
+  "rule": "One form, the University Scholarship Application, counts for awards from the university, many colleges and departments. Fill it in from October; it closes on February 1, for the school year after. The page has no word on citizenship: ask.",
+  "says": [
+    {
+      "quote": "The University Scholarship Application is available to students with at least one semester completed at Texas A&M.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Awards range in value from $500 to $7,500 and are available to undergraduate, graduate and professional students currently enrolled at Texas A&M.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Students who do not meet the citizenship eligibility requirements to complete the FAFSA may be eligible to submit the Texas Application for State Financial Aid (TASFA) or the International Student Financial Aid Application (ISFAA).",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "There are a limited number of scholarships, fellowships, grants and loans available to international students, both in the admission process and throughout their enrollment.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Awards range in value from $500 to $1,500 and are available to undergraduate, graduate and professional students currently enrolled at Texas A&M.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/graduate/tuition-fees-financial-information/financial-assistance/",
+      "source": "Texas A&M Graduate Catalog"
+    },
+    {
+      "quote": "This form must be resubmitted annually for continued consideration for aid.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/general-information/admission/",
+      "source": "Texas A&M Catalog"
+    }
+  ],
+  "gives": "US$500 to US$7,500 by the catalog for undergraduates, US$500 to US$1,500 by the one for graduates. Some look at need, some only at certain fields. Aid by need has a form of its own. One page of the catalog names the TASFA for international students, another the TASFA or the ISFAA: ask which one is yours",
+  "needs": [
+    "Colleges and departments may have last days of their own: ask yours",
+    "The form for aid by need has to be sent again every year"
+  ],
+  "dates": [
+    {
+      "label": "Last day, for the school year 2027-28",
+      "date": "2027-02-01",
+      "quote": "The deadline for submitting applications is February 1, prior to the academic year for which the student will be awarded.",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/"
+    }
+  ],
+  "ask": [
+    "Scholarships & Financial Aid, Texas A&M",
+    "ISSS"
+  ],
+  "rank": 8,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

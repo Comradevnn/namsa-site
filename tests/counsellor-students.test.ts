@@ -445,6 +445,21 @@ describe("invented students at a campus we have read", () => {
     const { own } = atCampus({ after: "money", stage: "university", year: "first", field: "life", sponsor: "self", state: "MD", campus: "johns-hopkins" });
     expect([...own].sort()).toEqual(["johns-hopkins-college-aid", "johns-hopkins-grant", "johns-hopkins-insurance"]);
   });
+  it("Iman, second year at Texas A&M with a parent's plan from home: the insurance, the form by February 1, and no CPT promise", () => {
+    const iman = { stage: "university", year: "second", field: "engineering", sponsor: "self", state: "TX", campus: "texas-am" } as const;
+    expect(atCampus({ after: "money", ...iman }).own).toEqual(expect.arrayContaining(["texas-am-insurance", "texas-am-grant", "texas-am-tuition-help"]));
+    expect(atCampus({ after: "work", ...iman }).own).toContain("texas-am-cpt");
+  });
+  it("Jia Wen, third year at Georgia Tech, whose father has lost his job: the waiver first, and the summer's CPT", () => {
+    const wen = { stage: "university", year: "third", field: "engineering", sponsor: "self", state: "GA", campus: "georgia-tech" } as const;
+    expect(atCampus({ after: "money", ...wen }).own).toEqual(expect.arrayContaining(["georgia-tech-tuition-help", "georgia-tech-emergency", "georgia-tech-insurance"]));
+    expect(atCampus({ after: "summer", ...wen }).own).toEqual(expect.arrayContaining(["georgia-tech-cpt", "georgia-tech-research-grant"]));
+  });
+  it("Aisyah, with JPA behind her at UT Austin: the CPT that wants her sponsor's yes, and the extension that does too", () => {
+    const aisyah = { stage: "university", year: "third", field: "science", sponsor: "jpa", state: "TX", campus: "ut-austin" } as const;
+    expect(atCampus({ after: "work", ...aisyah }).own).toEqual(expect.arrayContaining(["ut-austin-cpt", "ut-austin-opt"]));
+    expect(atCampus({ after: "papers", ...aisyah }).own).toEqual(expect.arrayContaining(["ut-austin-extension", "ut-austin-tax"]));
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });

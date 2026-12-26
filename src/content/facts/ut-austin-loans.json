@@ -1,0 +1,72 @@
+{
+  "slug": "ut-austin-loans",
+  "title": "Short of money: up to US$5,000 for tuition, up to US$500 in cash, for a short time",
+  "org": "International Student and Scholar Services (ISSS), UT Austin",
+  "topic": "money",
+  "campus": "ut-austin",
+  "answer": "yes",
+  "who": "International students at UT Austin with at least six credit hours this semester, no overdue debt to UT and no unpaid loan of this kind",
+  "rule": "ISSS lends at 4% a year. The cash comes in about two working days and must be back within a month. The tuition loan is due in 90 days or less, late in the semester in as few as 30. More time isn't given.",
+  "says": [
+    {
+      "quote": "Tuition Loan ($5,000 maximum)",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Emergency Cash Loan ($500 maximum)",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "The interest rate for emergency cash loans and tuition loans is 4.00% APR.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Emergency Cash Loans must be paid back to the University within one month of taking out the loan.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Tuition Loans are due in 90 days or less.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Depending on when in the semester you take out the loan, this could be as little as 30 days.",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "Extensions for loan repayment cannot be requested",
+      "lang": "en",
+      "url": "https://global.utexas.edu/isss/advising-services/scholarships",
+      "source": "International Student and Scholar Services (ISSS), UT Austin"
+    },
+    {
+      "quote": "You cannot have an outstanding emergency cash loan or have borrowed one within the past 30 days.",
+      "lang": "en",
+      "url": "https://onestop.utexas.edu/managing-costs/scholarships-financial-aid/types-of-financial-aid/loans/",
+      "source": "Texas One Stop, UT Austin"
+    }
+  ],
+  "gives": "The university's Student Emergency Fund, money you don't pay back, closed on December 7. When we read its page, no new day was named",
+  "needs": [
+    "Pay late, and a hold stops your registration and your diploma. Four months overdue, and a collection agency gets it, with 25% on top",
+    "No cash loan in the 30 days before",
+    "Borrow only what you know you can pay back in time"
+  ],
+  "ask": [
+    "International Student and Scholar Services (ISSS), UT Austin"
+  ],
+  "rank": 6,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

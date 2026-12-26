@@ -1,0 +1,68 @@
+{
+  "slug": "ut-austin-tuition-help",
+  "title": "A competitive UT scholarship can bring the tuition that Texans pay. Few get it",
+  "org": "UT Austin Catalog",
+  "topic": "money",
+  "campus": "ut-austin",
+  "answer": "ask",
+  "who": "Undergraduates and graduates from outside Texas, international students too, who won a competitive UT scholarship",
+  "rule": "Win a scholarship that you competed for with Texans, given by a UT committee, and the school may take off the extra tuition for people from outside. By law from US$1,000 a year. Few get it, and undergraduates in engineering rarely.",
+  "says": [
+    {
+      "quote": "A limited number of nonresident and international students who have received a competitive scholarship.",
+      "lang": "en",
+      "url": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tuition-waivers/",
+      "source": "UT Austin Catalog"
+    },
+    {
+      "quote": "The scholarship must be administered by a school-recognized scholarship committee",
+      "lang": "en",
+      "url": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tuition-waivers/",
+      "source": "UT Austin Catalog"
+    },
+    {
+      "quote": "Waivers are issued only for the period in which a student is currently enrolled; therefore, applications must be submitted no later than the date of commencement at the end of the spring semester or the official graduation date at the end of the summer semester or fall semester.",
+      "lang": "en",
+      "url": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tuition-waivers/",
+      "source": "UT Austin Catalog"
+    },
+    {
+      "quote": "An institution of higher education may charge a nonresident student who holds a competitive scholarship of at least $1,000 for the academic year or summer term for which the student is enrolled resident tuition and fees without regard to the length of time the student has resided in Texas.",
+      "lang": "en",
+      "url": "https://statutes.capitol.texas.gov/?tab=1&code=ED&chapter=ED.54&artSec=",
+      "source": "Texas Education Code, Section 54.213"
+    },
+    {
+      "quote": "The award must come from Cockrell School of Engineering or UT Austin resources, not an external source such as a student’s high school or home country.",
+      "lang": "en",
+      "url": "https://cockrell.utexas.edu/admissions/financial-support/tuition-waivers/",
+      "source": "Cockrell School of Engineering, UT Austin"
+    },
+    {
+      "quote": "Undergraduate students meeting the eligibility criteria rarely receive a tuition waiver.",
+      "lang": "en",
+      "url": "https://cockrell.utexas.edu/admissions/financial-support/tuition-waivers/",
+      "source": "Cockrell School of Engineering, UT Austin"
+    },
+    {
+      "quote": "If you were not offered a tuition waiver in your scholarship award letter, then we will not be able to offer you a waiver now or in the future.",
+      "lang": "en",
+      "url": "https://cockrell.utexas.edu/admissions/financial-support/tuition-waivers/",
+      "source": "Cockrell School of Engineering, UT Austin"
+    }
+  ],
+  "gives": "You still pay what Texans pay",
+  "needs": [
+    "Engineering: no waiver in the letter that gives you the scholarship means never",
+    "Engineering says that money from home doesn't count. So don't expect the waiver for a scholarship from JPA or MARA",
+    "Ask before the graduation day of the semester it is for: afterwards it is too late. And keep your grades up (\"Satisfactory Academic Progress\")"
+  ],
+  "first": "Offered a scholarship? Look for the words \"tuition waiver\" in the letter, and ask before you accept.",
+  "ask": [
+    "Your school's scholarship office",
+    "International Student and Scholar Services (ISSS), UT Austin"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

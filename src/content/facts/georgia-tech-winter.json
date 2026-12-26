@@ -1,0 +1,40 @@
+{
+  "slug": "georgia-tech-winter",
+  "title": "The halls stay open in the winter break. The dining halls don't",
+  "org": "Housing and Residence Life, Georgia Tech",
+  "topic": "campus",
+  "campus": "georgia-tech",
+  "answer": "ask",
+  "who": "Students in a Georgia Tech residence hall",
+  "rule": "All halls are open during the breaks, says the paper for the staff who live there, with somebody on duty. For residents we found no page of their own, so ask Housing whether you must sign up and whether it costs anything.",
+  "says": [
+    {
+      "quote": "All residence halls are open during holiday breaks (Fall Break, Thanksgiving Break, Winter Break, Spring Break, etc.), and some RAs must serve on duty to ensure coverage during breaks.",
+      "lang": "en",
+      "url": "https://housing.gatech.edu/wp-content/uploads/2025/10/Conditions-of-Employment.pdf",
+      "source": "Housing and Residence Life, Georgia Tech"
+    },
+    {
+      "quote": "All dining halls will be closed after the last day of exams.",
+      "lang": "en",
+      "url": "https://dining.gatech.edu/breaks",
+      "source": "Georgia Tech Dining"
+    },
+    {
+      "quote": "The last meal of the semester will be served for dinner on Dec. 17.",
+      "lang": "en",
+      "url": "https://dining.gatech.edu/breaks",
+      "source": "Georgia Tech Dining"
+    }
+  ],
+  "gives": "For food you are on your own: the last meal in the dining halls was on December 17, the first is on January 8",
+  "needs": [
+    "Moving out in December, or in January to another room? Then ask for your own days"
+  ],
+  "ask": [
+    "Housing and Residence Life, Georgia Tech"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

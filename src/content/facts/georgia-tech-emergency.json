@@ -1,0 +1,91 @@
+{
+  "slug": "georgia-tech-emergency",
+  "title": "Sudden need: money from donors, a tuition loan, a loan without interest",
+  "org": "Office of International Education (OIE), Georgia Tech",
+  "topic": "money",
+  "campus": "georgia-tech",
+  "answer": "ask",
+  "who": "Students on a visa, after a full-time fall and spring at Georgia Tech, who are in the US that semester. The loans have rules of their own",
+  "rule": "Ask OIE in iStart for one-time help from donors. It opens with the academic year and closes when the money is gone. OIE says its agreements with donors are under review, so ask whether anything is left before you count on it.",
+  "says": [
+    {
+      "quote": "Student visa holders who would like to be considered for funding can submit a request using the International Student Emergency Funding e-form for 1) one-time funding to attend conferences and 2) one-time funding due to unforeseen financial need.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/isss/financial-assistance-international-students",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "Students must be enrolled full-time at Georgia Tech for at least two semesters (fall and spring) before being eligible.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/isss/financial-assistance-international-students",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "This application opens at the start of each academic year, and will close when all funds run out.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/isss/financial-assistance-international-students",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "Note that, as of AY 2025-26, funding agreements are currently under review.",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/isss/financial-assistance-international-students",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "International students who have an unforeseen financial situation may be eligible for an Emergency Tuition Loan administered by OSFA.",
+      "lang": "en",
+      "url": "https://finaid.gatech.edu/apply/international",
+      "source": "Scholarships and Financial Aid (OSFA), Georgia Tech"
+    },
+    {
+      "quote": "These loans are available on a first come, first-served basis.",
+      "lang": "en",
+      "url": "https://finaid.gatech.edu/apply/international",
+      "source": "Scholarships and Financial Aid (OSFA), Georgia Tech"
+    },
+    {
+      "quote": "F-1 & J-1 International Student Emergency Funding & Scholarships 10",
+      "lang": "en",
+      "url": "https://isss.oie.gatech.edu/content/istart-e-form-processing-times",
+      "source": "Office of International Education (OIE), Georgia Tech"
+    },
+    {
+      "quote": "The Institute offers emergency, short-term notes to students who need assistance in paying tuition and fees, or cash loans up to $1,500 (not both).",
+      "lang": "en",
+      "url": "https://finaid.gatech.edu/undergraduate-types-aid/loans/institutional-loans",
+      "source": "Scholarships and Financial Aid (OSFA), Georgia Tech"
+    },
+    {
+      "quote": "Students may not borrow in successive terms of enrollment.",
+      "lang": "en",
+      "url": "https://finaid.gatech.edu/undergraduate-types-aid/loans/institutional-loans",
+      "source": "Scholarships and Financial Aid (OSFA), Georgia Tech"
+    },
+    {
+      "quote": "The Dean Griffin Hip Pocket Fund offers interest-free emergency loans to students for academic or personal matters.",
+      "lang": "en",
+      "url": "https://star.studentlife.gatech.edu/",
+      "source": "STAR Services, Georgia Tech"
+    },
+    {
+      "quote": "Georgia Tech offers temporary housing to students who become unexpectedly displaced or put under financial stress.",
+      "lang": "en",
+      "url": "https://star.studentlife.gatech.edu/",
+      "source": "STAR Services, Georgia Tech"
+    }
+  ],
+  "gives": "The Emergency Tuition Loan comes from the aid office at the start of a semester, first come, first served. STAR Services lends for emergencies without interest, has a food pantry (Klemis Kitchen) and a bed for a time when you have none. STAR's page names no rule on citizenship",
+  "needs": [
+    "OIE takes about 10 working days for the donors' money, so ask at once. Not for people on OPT after their degree",
+    "The aid office's page on loans for undergraduates names tuition or up to US$1,500 in cash, never both, with a fee and never two semesters running. It also asks for the FAFSA, the form for the US government's aid, which international students don't get: ask whether you need it"
+  ],
+  "ask": [
+    "Office of International Education (OIE), Georgia Tech",
+    "STAR Services, Georgia Tech",
+    "Scholarships and Financial Aid (OSFA), Georgia Tech"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

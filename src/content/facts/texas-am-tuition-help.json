@@ -1,0 +1,70 @@
+{
+  "slug": "texas-am-tuition-help",
+  "title": "A scholarship of US$4,000 can bring you the tuition that Texans pay",
+  "org": "Texas A&M Student Business Services",
+  "topic": "money",
+  "campus": "texas-am",
+  "answer": "ask",
+  "who": "Students in a degree program who win a competitive Texas A&M scholarship. Master's and PhD students: US$1,000 is enough",
+  "rule": "Win competitive Texas A&M scholarships of US$4,000 for the year, and the extra tuition for people from outside Texas may be taken off as well. Only for that academic year. It isn't automatic: the department and the aid office must agree.",
+  "says": [
+    {
+      "quote": "College Station/HSC/McAllen Undergraduates - $4,000",
+      "lang": "en",
+      "url": "https://sbs.tamu.edu/billing-payments/waivers-and-exemptions/index.html",
+      "source": "Texas A&M Student Business Services"
+    },
+    {
+      "quote": "College Station/HSC/McAllen Graduates - $1,000",
+      "lang": "en",
+      "url": "https://sbs.tamu.edu/billing-payments/waivers-and-exemptions/index.html",
+      "source": "Texas A&M Student Business Services"
+    },
+    {
+      "quote": "In this, an eligible non-resident student who holds competitive scholarships of a specified minimum dollar amount may be eligible to pay the fees and charges required of Texas residents without regard to the length of time the student has resided in Texas.",
+      "lang": "en",
+      "url": "https://catalog.tamu.edu/undergraduate/tuition-fees-financial-information/financial-assistance-scholarships/",
+      "source": "Texas A&M Catalog"
+    },
+    {
+      "quote": "Scholarships that require recipients be from a specific high school, county, state, or country do not qualify for a non-resident tuition waiver.",
+      "lang": "en",
+      "url": "https://rules-saps.tamu.edu/PDFs/13.03.99.M0.03.pdf",
+      "source": "Texas A&M rules, 13.03.99.M0.03"
+    },
+    {
+      "quote": "Waivers cannot be applied retroactively.",
+      "lang": "en",
+      "url": "https://rules-saps.tamu.edu/PDFs/13.03.99.M0.03.pdf",
+      "source": "Texas A&M rules, 13.03.99.M0.03"
+    },
+    {
+      "quote": "The waiver of non-resident tuition shall be for the same academic year as that of the competitive scholarship.",
+      "lang": "en",
+      "url": "https://rules-saps.tamu.edu/PDFs/13.03.99.M0.03.pdf",
+      "source": "Texas A&M rules, 13.03.99.M0.03"
+    },
+    {
+      "quote": "The deadline for Waivers and Exemptions is the 12th class day for the fall and spring semesters and the 4th class day for the Summer semester.",
+      "lang": "en",
+      "url": "https://sbs.tamu.edu/billing-payments/waivers-and-exemptions/index.html",
+      "source": "Texas A&M Student Business Services"
+    }
+  ],
+  "gives": "The university's estimate for an undergraduate's nine months, everything included, is US$62,272 for people from outside and US$33,180 for Texans",
+  "needs": [
+    "You competed for it with others, Texans too, and a Texas A&M committee chose you",
+    "A scholarship only for people from one country doesn't count, and by the rule only a university scholarship does. So don't expect it for money from JPA or MARA",
+    "A scholarship cut below the minimum ends the waiver after that term",
+    "Look at your bill before the 12th day of classes (in summer the 4th): that is the last day, and nothing is taken off afterwards",
+    "At Galveston US$1,000 is enough at every level"
+  ],
+  "first": "Offered a scholarship? Ask the department in writing whether it brings the \"non-resident tuition waiver\".",
+  "ask": [
+    "Scholarships & Financial Aid, Texas A&M",
+    "Your department"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
