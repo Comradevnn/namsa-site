@@ -5,13 +5,14 @@ hook: "Which office is yours, passports, emergencies, voting and tax."
 description: "Which Malaysian office serves your US state, how each one renews passports, what to do if you lose yours, and voting and tax from the US."
 order: 6
 lastVerified: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 reviewEveryDays: 60
 contact: "To be announced"
 sources:
   - { label: "Embassy of Malaysia, Washington: passports, and which office serves which state", url: "https://www.kln.gov.my/web/usa_washington/passport_renewal" }
   - { label: "Consulate General of Malaysia, New York: passports", url: "https://www.kln.gov.my/web/usa_new-york/passport_renewal" }
   - { label: "Consulate General of Malaysia, Los Angeles: passports", url: "https://www.kln.gov.my/web/usa_los-angeles/passport_renewal" }
+  - { label: "Malaysian Foreign Ministry: emergency line", url: "https://www.kln.gov.my/" }
 verify: []
 ---
 
@@ -27,11 +28,13 @@ Read on December 24, 2026. Call or write before you go: all three see people by 
 |---|---|---|---|
 | Your state | AL, DC, FL, GA, IL, IN, KY, LA, MD, MS, NC, OH, SC, TN, TX, VA, WV | AR, CT, DE, IA, MA, ME, MI, MN, MO, NH, NJ, NY, OK, PA, RI, VT, WI | AK, AZ, CA, CO, HI, ID, KS, MT, ND, NE, NM, NV, OR, SD, UT, WA, WY |
 | Phone | +1 202 572 9700 | +1 212 490 2722 | +1 213 892 1238 |
-| Emergency | +1 202 375 4396 | +1 929 428 0794 | Not found |
+| Emergency | +1 202 375 4396 | +1 929 428 0794 | +1 213 892 1238 |
 | Passport | By post only | In person only | In person or by post |
 | How long | Up to 2 months | Within a day, says Washington's page | 6 to 9 weeks |
 | Price | US$70 | US$70 for 5 years, US$123 for 10 | US$70 |
 | Official page | [Embassy](https://www.kln.gov.my/web/usa_washington/home) | [Consulate General](https://www.kln.gov.my/web/usa_new-york/home) | [Consulate General](https://www.kln.gov.my/web/usa_los-angeles/home) |
+
+- **An emergency, and nobody answers?** The [foreign ministry's emergency line](https://www.kln.gov.my/) in Malaysia: +603 8000 8000 from 8.30 am to 5.30 pm there (evening and night in the US), +603 8887 4570 at all other times.
 
 ## Renew your passport
 

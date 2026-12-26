@@ -1,7 +1,7 @@
-// Keeps US phone numbers ("+1 202 572 9700") and short codes with a hyphen on one line: "F-1", "H-1B", "I-983", "DS-2019" and "E-Verify" read badly when a line
+// Keeps phone numbers ("+1 202 572 9700", "+603 8000 8000") and short codes with a hyphen on one line: "F-1", "H-1B", "I-983", "DS-2019" and "E-Verify" read badly when a line
 // breaks after the hyphen. The text itself is unchanged (no special hyphen), so search and copying still work.
 
-const CODES = /\b(?:[A-Z]{1,3}-\d+[A-Z]?|E-Verify)\b|\+1 \d{3} \d{3} \d{4}\b/g;
+const CODES = /\b(?:[A-Z]{1,3}-\d+[A-Z]?|E-Verify)\b|\+1 \d{3} \d{3} \d{4}\b|\+603 \d{4} \d{4}\b/g;
 
 export interface TextPart {
   text: string;

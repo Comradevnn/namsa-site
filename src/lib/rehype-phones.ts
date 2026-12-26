@@ -1,4 +1,4 @@
-// US phone numbers in a table or a list ("+1 202 572 9700", "800-656-4673") become tel: links, so a phone can call them.
+// Phone numbers in a table or a list ("+1 202 572 9700", "800-656-4673", "+603 8000 8000") become tel: links, so a phone can call them.
 // So do 911, 988 and 211 when they stand in bold. The copy stays as it is.
 
 interface HastNode {
@@ -9,7 +9,7 @@ interface HastNode {
   children?: HastNode[];
 }
 
-const PHONE = /(\+1 \d{3} \d{3} \d{4}|(?<![\d-])(?:1-)?\d{3}-\d{3}-\d{4})(?![\d-])/;
+const PHONE = /(\+1 \d{3} \d{3} \d{4}|\+603 \d{4} \d{4}|(?<![\d-])(?:1-)?\d{3}-\d{3}-\d{4})(?![\d-])/;
 const SHORT = /^(911|988|211)([.,]?)$/;
 
 /** The text cut at its phone numbers: splitting on a group keeps the numbers, at the odd places. */

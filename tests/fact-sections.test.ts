@@ -103,11 +103,11 @@ describe("renderBody", () => {
     expect(await renderMarkdown("Call +1 202 572 9700.")).not.toContain("tel:");
   });
   it("links them in a list, with the country in front, and 911, 988 and 211 in bold", async () => {
-    const html = (await renderMarkdown("1. **911**, or text **988.** Not 911.\n2. Call 1-866-487-9243 or **800-656-4673.**\n- The Embassy, +1 202 375 4396.")).replace(/<\/?span[^>]*>/g, "");
-    for (const [href, text] of [["911", "911"], ["988", "988"], ["+18664879243", "1-866-487-9243"], ["+18006564673", "800-656-4673"], ["+12023754396", "+1 202 375 4396"]])
+    const html = (await renderMarkdown("1. **911**, or text **988.** Not 911.\n2. Call 1-866-487-9243 or **800-656-4673.**\n- The Embassy, +1 202 375 4396. The ministry: +603 8000 8000.")).replace(/<\/?span[^>]*>/g, "");
+    for (const [href, text] of [["911", "911"], ["988", "988"], ["+18664879243", "1-866-487-9243"], ["+18006564673", "800-656-4673"], ["+12023754396", "+1 202 375 4396"], ["+60380008000", "+603 8000 8000"]])
       expect(html).toContain(`<a href="tel:${href}">${text}</a>`);
     expect(html).toContain("Not 911.");
-    expect(html.match(/tel:/g)).toHaveLength(5);
+    expect(html.match(/tel:/g)).toHaveLength(6);
   });
   it("leaves dates, amounts and longer numbers alone", async () => {
     expect(await renderMarkdown("- 2026-12-25, I-94, 1-800-985-30599, 123-456-7890-1, US$800")).not.toContain("tel:");

@@ -86,8 +86,10 @@ test("the offices' phone numbers can be called and never break", async ({ page }
     await page.setViewportSize({ width, height: 900 });
     await page.goto(BASE + "malaysian-offices/");
     const phones = page.locator("table a[href^='tel:+1']");
-    await expect(phones).toHaveCount(5);
-    for (const phone of await phones.all()) expect((await phone.boundingBox())!.height, String(width)).toBeLessThan(30);
+    await expect(phones).toHaveCount(6);
+    const ministry = page.locator("main li a[href^='tel:+603']");
+    await expect(ministry).toHaveCount(2);
+    for (const phone of [...(await phones.all()), ...(await ministry.all())]) expect((await phone.boundingBox())!.height, String(width)).toBeLessThan(30);
   }
 });
 

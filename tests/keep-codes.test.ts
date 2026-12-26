@@ -9,8 +9,9 @@ describe("splitCodes", () => {
     expect(kept("From F-1 to H-1B: Form I-983, DS-2019, the I-20 and E-Verify.")).toEqual(["F-1", "H-1B", "I-983", "DS-2019", "I-20", "E-Verify"]);
   });
 
-  it("finds US phone numbers", () => {
+  it("finds US phone numbers, and the ministry's in Malaysia", () => {
     expect(kept("Call +1 202 375 4396.")).toEqual(["+1 202 375 4396"]);
+    expect(kept("At night +603 8887 4570.")).toEqual(["+603 8887 4570"]);
   });
 
   it("leaves ordinary hyphens, years and ranges alone", () => {
