@@ -115,9 +115,9 @@ With the project on a computer, you can instead run `npm run new:program -- --sl
 
 Only what is **different there**, at most ten lines, each with the page's own sentence. What every campus has stays out.
 
-1. In `src/lib/campuses.ts`, add its short name to both lists, with its state.
-2. In `src/content/facts/`, copy a file of a campus that is already there, such as `ohio-state-grant.json`, once for each line. Change everything in it, `campus` too. Start with `rule`: the rule itself in one or two plain sentences. `answer` is `ask` when the page doesn't say whether international students may.
-3. In `src/content/pages/topics/campus.md`, add a section with the same short name in `{#...}`, and list the new files in it. The green tick only comes when each line stands in its own university's section.
+1. In `src/lib/campuses.ts`, add one line, in its place by name: its short name, its name and its state. Everything that lists the universities follows.
+2. In `src/content/facts/`, copy a file of a campus that is already there, such as `ohio-state-grant.json`, once for each line. Name it after the university's short name. Change everything in it, `campus` too. Start with `rule`: the rule itself in one or two plain sentences. `answer` is `ask` when the page doesn't say whether international students may.
+3. The page, `/resources/campus/<short name>/`, makes itself. Is there something to say that is no fact, such as a page nobody could open? Write it in `src/content/pages/campus/<short name>.md`. The green tick only comes with four to ten files for each university.
 
 ## Fix wording on a page
 

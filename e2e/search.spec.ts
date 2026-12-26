@@ -33,6 +33,11 @@ test("a word from a fact finds its page", async ({ page }) => {
   await expect(page.locator('#search a[href^="/namsa-site/resources/sponsors/"]').first()).toBeVisible();
 });
 
+test("what students call their university finds its page", async ({ page }) => {
+  await page.goto(`${SEARCH}?q=UCSD`);
+  await expect(page.locator('#search a[href^="/namsa-site/resources/campus/uc-san-diego/"]').first()).toBeVisible();
+});
+
 for (const size of sizes) {
   test(`search page at ${size.width}x${size.height}: no overflow, axe clean`, async ({ page }) => {
     await page.setViewportSize(size);

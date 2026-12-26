@@ -84,6 +84,9 @@ export const pageSchema = z.strictObject({
 });
 export type PageData = z.infer<typeof pageSchema>;
 
+/** Plain sentences without a head: the title and the dates come from the campus list and its facts. */
+export const campusNotesSchema = z.strictObject({});
+
 const moneySchema = z.strictObject({
   text: z.string().min(1),
   amount: z.number().optional(),

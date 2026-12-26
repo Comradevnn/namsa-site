@@ -21,6 +21,9 @@ function start(root: HTMLElement) {
   const narrow = el<HTMLDetailsElement>("narrow");
   const rendered = el<HTMLTemplateElement>("all-facts").content;
   const askSponsor = [...document.querySelectorAll<HTMLElement>("[data-ask]")];
+  /** The way in to the campuses, on screen and on paper: a campus's own page is right behind it. */
+  const campusLink = el<HTMLAnchorElement>("campus-link");
+  const wayIn = { href: campusLink.href, address: campusLink.dataset.address! };
   const notLine = el<HTMLTemplateElement>("not-line").content.querySelector("li")!;
 
   /** The visitor's own day, and never one before the page was built (a clock can be wrong). */
@@ -168,9 +171,8 @@ function start(root: HTMLElement) {
     el("s-campus").hidden = campus === undefined;
     if (campus) {
       for (const name of document.querySelectorAll("[data-campus-name]")) name.textContent = CAMPUSES[campus].name;
-      const link = el<HTMLAnchorElement>("campus-link");
-      link.hash = campus;
-      link.dataset.address = link.dataset.address!.replace(/#.*|$/, `#${campus}`); // as it reads on paper
+      campusLink.href = `${wayIn.href}${campus}/`;
+      campusLink.dataset.address = `${wayIn.address}${campus}/`;
     }
     fill(linesOf("s-any"), list.anyTime);
     el("s-any").hidden = list.anyTime.length === 0;

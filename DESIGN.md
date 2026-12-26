@@ -223,6 +223,10 @@ Gently rounded and consistent: 4px for inline code and table cells, 8px for butt
 - The last line is quiet: the source, "Read on 24 Dec 2026" and "In the page's own words", which opens the quotes. Our English of a Malay quote says "(our words)".
 - Marks only for the exceptions: "Ask first" in the Depends pair, "Not for us" in the US-citizens pair. A plain yes has none.
 
+### Campus pages
+- **The way in:** a field in the worry search's form, then every campus as a ruled index, the name on the left and the state in Faded Ink on the right, in three columns from 1024px, two from 700 and one below. The names run down each column, so the alphabet stays readable.
+- **A campus:** the guides' three columns; "On this page" lists the cards by their titles, and "Checked" is the day of the oldest reading.
+
 ### Worry pages
 - One order for all: title in the student's words, a lead of two or three sentences, then "Right now" as the only filled panel (Cover Wash, 1.5px Cover Green, 12px corners, steps at Medium size). Everything after it is quiet prose and ruled rows.
 - **Help now** (911, 988): a Cover Green outlined panel, above the title where somebody may be in danger, after the last section elsewhere. The numbers are the largest thing in it.

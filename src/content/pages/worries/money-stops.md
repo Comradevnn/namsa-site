@@ -50,4 +50,4 @@ Tell the school **before the bill is late.** It can do most while you're still e
 ## What we don't know
 
 - When a late allowance will come. JPA's handbook gives one reason, missing results. We found nothing from MARA.
-- Whether your school has emergency money for international students, unless it is one of [the six we have read](/resources/campus/). Ask the dean of students; some funds are for all students, some aren't.
+- Whether your school has emergency money for international students, unless it is one of [those we have read](/resources/campus/). Ask the dean of students; some funds are for all students, some aren't.

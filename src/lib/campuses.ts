@@ -1,18 +1,65 @@
-// The campuses we have read (HANDOFF §6). A fact that names one shows only for that campus: in its section of
-// /resources/campus/ and in the list of a student who picked it. Free of zod, so the browser can load it.
+// The campuses we have read (HANDOFF §6), one line each: everything that lists them is made from here. A fact that names one
+// shows only on that campus's page and in the list of a student who picked it. Free of zod, so the browser can load it.
+import { STATE_NAMES } from "./us-states";
 
-export const CAMPUS_IDS = ["arizona-state", "harvard", "iowa-state", "ohio-state", "penn-state", "purdue", "uc-berkeley", "uc-san-diego", "ucla", "wisconsin-madison"] as const;
-export type Campus = (typeof CAMPUS_IDS)[number];
+interface CampusLine {
+  name: string;
+  state: string;
+  /** The town, where the name alone doesn't say which campus is meant. */
+  place?: string;
+  /** What students call it, for the field on the way in and for the search. */
+  also?: readonly string[];
+}
 
-export const CAMPUSES: Readonly<Record<Campus, { name: string; state: string }>> = {
-  "arizona-state": { name: "Arizona State", state: "AZ" },
+/** By name. The key stands in the address and in front of the campus's facts: `ohio-state` has `ohio-state-grant.json`. */
+export const CAMPUSES = {
+  "arizona-state": { name: "Arizona State", state: "AZ", place: "Tempe", also: ["ASU"] },
   harvard: { name: "Harvard", state: "MA" },
-  "iowa-state": { name: "Iowa State", state: "IA" },
-  "ohio-state": { name: "Ohio State", state: "OH" },
-  "penn-state": { name: "Penn State", state: "PA" },
-  purdue: { name: "Purdue", state: "IN" },
-  "uc-berkeley": { name: "UC Berkeley", state: "CA" },
-  "uc-san-diego": { name: "UC San Diego", state: "CA" },
-  ucla: { name: "UCLA", state: "CA" },
-  "wisconsin-madison": { name: "Wisconsin-Madison", state: "WI" },
-};
+  "iowa-state": { name: "Iowa State", state: "IA", place: "Ames", also: ["ISU"] },
+  "ohio-state": { name: "Ohio State", state: "OH", place: "Columbus", also: ["OSU"] },
+  "penn-state": { name: "Penn State", state: "PA", also: ["PSU", "Pennsylvania State"] },
+  purdue: { name: "Purdue", state: "IN", place: "West Lafayette" },
+  "uc-berkeley": { name: "UC Berkeley", state: "CA", also: ["Cal", "UCB"] },
+  "uc-san-diego": { name: "UC San Diego", state: "CA", also: ["UCSD"] },
+  ucla: { name: "UCLA", state: "CA", also: ["UC Los Angeles"] },
+  "wisconsin-madison": { name: "Wisconsin-Madison", state: "WI", also: ["UW-Madison", "UW"] },
+} as const satisfies Record<string, CampusLine>;
+
+export type Campus = keyof typeof CAMPUSES;
+export const CAMPUS_IDS = Object.keys(CAMPUSES) as [Campus, ...Campus[]];
+
+const line = (id: Campus): CampusLine => CAMPUSES[id];
+
+/** The way in, with every campus by name. */
+export const CAMPUS_INDEX = "/resources/campus/";
+export const campusRoute = (id: Campus): string => `${CAMPUS_INDEX}${id}/`;
+
+/** "Ohio State, Columbus": the title of its page. */
+export const campusTitle = (id: Campus): string => [line(id).name, line(id).place].filter(Boolean).join(", ");
+export const campusState = (id: Campus): string => STATE_NAMES[line(id).state]!;
+export const campusAlso = (id: Campus): readonly string[] => line(id).also ?? [];
+
+/**
+ * Until December 2026 all campuses stood on one page: `#ohio-state`, and `#f-ohio-state-grant` for one card. Where such an
+ * address leads now, seen from the way in, or undefined. The longest name wins, so `#f-penn-state-…` is never Penn's.
+ */
+export function movedTo(hash: string): string | undefined {
+  const place = hash.replace(/^#/, "");
+  const id = CAMPUS_IDS.filter((c) => place === c || place.startsWith(`f-${c}-`)).sort((a, b) => b.length - a.length)[0];
+  return id && `${id}/${place === id ? "" : `#${place}`}`;
+}
+
+const words = (text: string): string[] => text.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+/** Words that nearly every university has in its name. */
+const EVERYWHERE = new Set(["university", "univ", "uni", "college", "of", "the", "at", "in", "campus"]);
+
+/** The campuses whose name, town, state or nickname begins with every word typed. Undefined when nothing was asked. */
+export function findCampuses(typed: string): Campus[] | undefined {
+  const asked = words(typed).filter((w) => !EVERYWHERE.has(w));
+  if (asked.length === 0) return undefined;
+  return CAMPUS_IDS.filter((id) => {
+    const { name, place = "", state, also = [] } = line(id);
+    const has = words([name, place, state, campusState(id), ...also].join(" "));
+    return asked.every((w) => has.some((h) => h.startsWith(w)));
+  });
+}

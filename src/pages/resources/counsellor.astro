@@ -6,6 +6,7 @@ import CounsellorQuestions from "../../components/CounsellorQuestions.astro";
 import FactItem from "../../components/FactItem.astro";
 import Icon from "../../components/Icon.astro";
 import { site } from "../../config/site";
+import { CAMPUS_INDEX } from "../../lib/campuses";
 import { MORE, toListFact } from "../../lib/counsellor-page";
 import { loadLive } from "../../lib/live-data";
 import { withBase } from "../../lib/paths";
@@ -14,7 +15,6 @@ import { splitPhones, telHref } from "../../lib/rehype-phones";
 const { facts: all, today, index, titles } = await loadLive();
 /** The facts for a worry, and a campus's food and prayer rooms, answer no wish, so they stay on their own pages. */
 const facts = all.filter((f) => f.topic !== "worry" && f.topic !== "campus");
-const campusPage = "/resources/campus/";
 const offices = facts.filter((f) => f.slug.startsWith("office-"));
 /** An internal link as it reads on paper. */
 const address = (href: string) => new URL(withBase(href), Astro.site).href;
@@ -127,7 +127,7 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
           <h2 id="h-campus">At <span data-campus-name></span></h2>
           <ul class="lines" role="list"></ul>
           <p class="more">
-            <a id="campus-link" href={withBase(campusPage)} data-address={address(campusPage)}>All we found at <span data-campus-name></span></a>: food, prayer rooms, winter housing and more
+            <a id="campus-link" href={withBase(CAMPUS_INDEX)} data-address={address(CAMPUS_INDEX)}>All we found at <span data-campus-name></span></a>: food, prayer rooms, winter housing and more
           </p>
         </section>
 

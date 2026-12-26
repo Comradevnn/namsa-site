@@ -1,0 +1,56 @@
+---
+// One campus (HANDOFF §8): its facts, the soonest date on top, then our own sentences about it, if there are any
+// (src/content/pages/campus/). A campus is a line in src/lib/campuses.ts; its facts find this page by themselves.
+import { getCollection } from "astro:content";
+import DocLayout from "../../../layouts/DocLayout.astro";
+import FactList from "../../../components/FactList.astro";
+import PageBody from "../../../components/PageBody.astro";
+import { CAMPUS_IDS, CAMPUS_INDEX, CAMPUSES, campusAlso, campusTitle } from "../../../lib/campuses";
+import { byWhen, campusFacts, oldestReading, REVIEW_CAMPUS_DAYS } from "../../../lib/facts";
+import { loadLive } from "../../../lib/live-data";
+import { renderBody } from "../../../lib/markdown-sections";
+import { withBase } from "../../../lib/paths";
+
+export const getStaticPaths = () => CAMPUS_IDS.map((campus) => ({ params: { campus }, props: { campus } }));
+
+const { campus } = Astro.props;
+const { facts: all, today } = await loadLive();
+const facts = campusFacts(all, campus).sort(byWhen(today));
+if (facts.length === 0) throw new Error(`${campus}: a campus needs its facts before it gets a page`);
+const { name } = CAMPUSES[campus];
+const own = (await getCollection("campusNotes")).find((e) => e.id === campus);
+// No fact list may stand in these sentences: the page shows all of the campus's facts above them.
+const { parts } = await renderBody(own?.body ?? "", `campus/${campus}.md`, []);
+---
+
+<DocLayout
+  title={name}
+  description={`Only what is different at ${name} for a Malaysian student. Each line has the university's own page and the day we read it.`}
+  lastVerified={oldestReading(facts)}
+  reviewEveryDays={REVIEW_CAMPUS_DAYS}
+  sources={[]}
+  headings={[]}
+  extraHeadings={facts.map((f) => ({ slug: `f-${f.slug}`, text: f.title }))}
+  current={CAMPUS_INDEX}
+>
+  <h1 data-also={campusAlso(campus).join(", ") || undefined} data-pagefind-index-attrs="data-also">{campusTitle(campus)}</h1>
+  <p>
+    Only what is <strong>different here</strong> for a Malaysian student. What holds everywhere, such as no work before the card comes and at
+    most 90 days without a job on OPT, is in <a href={withBase("/resources/immigration/working-on-f1/")}>Working on F-1</a>.
+  </p>
+  <h2 class="visually-hidden">What is different here</h2>
+  <FactList facts={facts} today={today} asWritten />
+  <PageBody parts={parts} today={today} />
+  <p slot="after" class="all"><a href={withBase(CAMPUS_INDEX)}>All campuses</a></p>
+</DocLayout>
+
+<script>
+  import { openForPrint } from "../../../scripts/print-open";
+  openForPrint(document.querySelector(".doc-flow")!);
+</script>
+
+<style>
+  .all {
+    margin: var(--s-6) 0 0;
+  }
+</style>

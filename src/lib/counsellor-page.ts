@@ -3,6 +3,7 @@
 import { CAMPUS_IDS, CAMPUSES } from "./campuses";
 import { questionsFor, type Answers, type Question, type Sortable, type StudentList } from "./counsellor";
 import type { Fact } from "./schemas";
+import { STATE_NAMES } from "./us-states";
 
 /** What the page hands to the browser for each fact; the words themselves stand in the page's template. */
 export type ListFact = Sortable & Pick<Fact, "org" | "nextRound" | "readOn" | "verifiedAt">;
@@ -69,17 +70,6 @@ const FIELD = {
 
 const SPONSOR = { jpa: "JPA", mara: "MARA", other: "Another sponsor", self: "My family or me" } satisfies Record<NonNullable<Answers["sponsor"]>, string>;
 
-/** By name, as the select lists them. */
-export const STATE_NAMES: Record<string, string> = {
-  AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware",
-  DC: "District of Columbia", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa",
-  KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota",
-  MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey",
-  NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon",
-  PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah",
-  VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
-};
-
 export interface QuestionText {
   key: "after" | Question;
   ask: string;
@@ -93,7 +83,7 @@ export const QUESTIONS: readonly QuestionText[] = [
   { key: "year", ask: "Which year?", options: YEAR },
   { key: "field", ask: "Which field?", options: FIELD },
   { key: "sponsor", ask: "Who pays?", options: SPONSOR },
-  { key: "campus", ask: "Do you study at one of these?", options: Object.fromEntries(CAMPUS_IDS.map((id) => [id, CAMPUSES[id].name])) },
+  { key: "campus", ask: "Which university?", options: Object.fromEntries(CAMPUS_IDS.map((id) => [id, CAMPUSES[id].name])) },
   { key: "state", ask: "Which US state do you live in?", options: STATE_NAMES },
 ];
 

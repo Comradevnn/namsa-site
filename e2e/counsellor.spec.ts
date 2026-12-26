@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { CAMPUS_IDS, CAMPUSES } from "../src/lib/campuses";
 import { buildList, type Answers } from "../src/lib/counsellor";
 import { answersInWords, QUESTIONS, writeAnswers } from "../src/lib/counsellor-page";
 import type { Fact } from "../src/lib/schemas";
@@ -23,7 +24,7 @@ async function tap(page: Page, answers: Answers) {
     const value = answers[key];
     if (value === undefined) continue;
     if (key !== "after" && !(await page.locator("#narrow").evaluate((d: HTMLDetailsElement) => d.open))) await page.locator("#narrow > summary").click();
-    if (key === "state") await page.getByLabel(ask).selectOption({ label: options[value]! });
+    if (key === "state" || key === "campus") await page.getByLabel(ask).selectOption({ label: options[value]! });
     else await page.getByRole("group", { name: ask }).locator("label", { hasText: new RegExp(`^\\s*${options[value]!.replace("?", "\\?")}\\s*$`) }).click();
   }
 }
@@ -286,12 +287,12 @@ test("a campus: asked without a state, its own lines, and the way to all of them
   await page.goto(`${URL_}#after=money&stage=university&year=third&sponsor=self`);
   // On a phone the questions are folded into one line.
   if (!(await page.locator("#narrow").evaluate((d: HTMLDetailsElement) => d.open))) await page.locator("#narrow > summary").click();
-  const which = page.getByRole("group", { name: "Do you study at one of these?" });
+  const which = page.getByLabel("Which university?");
   const state = page.getByLabel("Which US state do you live in?");
   await expect(state).toHaveValue("");
-  await expect(which.locator("label:visible")).toHaveText([/Skip/, /Arizona State/, /Harvard/, /Iowa State/, /Ohio State/, /Penn State/, /Purdue/, /UC Berkeley/, /UC San Diego/, /UCLA/, /Wisconsin-Madison/]);
+  await expect(which.locator("option")).toHaveText(["Skip, or not here", ...CAMPUS_IDS.map((id) => CAMPUSES[id].name)]);
   await expect(page.locator("#s-campus")).toBeHidden();
-  await which.locator("label", { hasText: "Ohio State" }).click();
+  await which.selectOption("Ohio State");
   // The campus settles the state, and with it the Malaysian office.
   await expect(state).toHaveValue("OH");
   await expect(page.locator('[data-office="office-washington"]')).toBeVisible();
@@ -301,17 +302,17 @@ test("a campus: asked without a state, its own lines, and the way to all of them
   await expectList(page, { after: "money", stage: "university", year: "third", sponsor: "self", state: "OH", campus: "ohio-state" });
   await expect(own.locator("#f-ohio-state-grant")).toBeVisible();
   const all = own.getByRole("link", { name: "All we found at Ohio State" });
-  await expect(all).toHaveAttribute("href", /\/namsa-site\/resources\/campus\/#ohio-state$/);
-  await expect(all).toHaveAttribute("data-address", /\/resources\/campus\/#ohio-state$/);
+  await expect(all).toHaveAttribute("href", /\/namsa-site\/resources\/campus\/ohio-state\/$/);
+  await expect(all).toHaveAttribute("data-address", /\/resources\/campus\/ohio-state\/$/);
   // Another state: the campus is no longer an answer.
   await state.selectOption("MA");
   await expect(own).toBeHidden();
-  await expect(which).toBeVisible();
+  await expect(which).toHaveValue("");
   expect(new URL(page.url()).hash).not.toContain("campus");
   await page.goBack();
   await expect(own).toBeVisible();
   await all.click();
-  await expect(page.locator("#ohio-state")).toBeInViewport();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ohio State, Columbus");
 });
 
 test("the calendar file holds the dates the list shows", async ({ page }) => {

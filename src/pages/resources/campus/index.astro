@@ -1,0 +1,175 @@
+---
+// The way in to the campuses: every one by name with its state, and a field to find it (HANDOFF §8). Without scripts the
+// list stands there whole. The words are in src/content/pages/topics/campus.md, the campuses in src/lib/campuses.ts.
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Icon from "../../../components/Icon.astro";
+import { CAMPUS_IDS, CAMPUS_INDEX, CAMPUSES, campusRoute, campusState } from "../../../lib/campuses";
+import { renderMarkdown, splitSections } from "../../../lib/markdown-sections";
+import { withBase } from "../../../lib/paths";
+
+const entry = (await getCollection("pages")).find((e) => e.data.slug === "campus")!;
+const { title, description } = entry.data;
+const { intro, sections } = splitSections(entry.body ?? "");
+const lead = await renderMarkdown(intro);
+const after = await Promise.all(sections.map(async (s) => ({ ...s, html: await renderMarkdown(s.markdown) })));
+---
+
+<BaseLayout title={title} description={description} current={CAMPUS_INDEX}>
+  <div class="wrap campuses">
+    <h1>{title}</h1>
+    <div class="lead" set:html={lead} />
+    <div id="campus-find" class="find" role="search" aria-label="Find a university" data-pagefind-ignore hidden>
+      <label for="campus-words">Which university?</label>
+      <p id="campus-hint" class="hint">A name, a state or what you call it: Ohio, ASU, Berkeley</p>
+      <input id="campus-words" type="search" autocomplete="off" spellcheck="false" aria-describedby="campus-hint" />
+      <p id="campus-count" class="count" role="status"></p>
+    </div>
+    <ul class="rows" role="list" aria-label="Universities">
+      {/* The id is where an old address stops when there are no scripts. */}
+      {CAMPUS_IDS.map((id) => (
+        <li id={id} data-campus={id}>
+          <a href={withBase(campusRoute(id))}>
+            <span class="name">{CAMPUSES[id].name}</span>{" "}
+            <span class="state">{campusState(id)}</span>
+            <Icon name="arrow-right" size={20} />
+          </a>
+        </li>
+      ))}
+    </ul>
+    {after.map((s) => (
+      <section aria-labelledby={s.id}>
+        <h2 id={s.id}>{s.heading}</h2>
+        <div class="text" set:html={s.html} />
+      </section>
+    ))}
+  </div>
+</BaseLayout>
+
+<script>
+  import "../../../scripts/campus-index";
+</script>
+
+<style>
+  .campuses {
+    padding-top: var(--s-6);
+    padding-bottom: var(--s-8);
+  }
+  [hidden] {
+    display: none !important;
+  }
+  h1 {
+    margin: 0 0 var(--s-3);
+    font-size: clamp(2.25rem, 3.6vw, 3.5rem);
+  }
+  .lead,
+  .text,
+  .find {
+    max-width: 66ch;
+  }
+  .lead :global(p),
+  .text :global(p) {
+    margin: 0;
+  }
+  .find {
+    margin-top: var(--s-6);
+  }
+  label {
+    display: block;
+    font-size: var(--fs-md);
+    font-weight: 750;
+    line-height: 1.3;
+  }
+  .hint {
+    margin: 0 0 var(--s-2);
+    color: var(--ink-2);
+    font-size: 1rem;
+  }
+  input {
+    width: 100%;
+    min-height: 52px;
+    padding: 0 var(--s-4);
+    border: 1.5px solid var(--rule-strong);
+    border-radius: 8px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+  }
+  .count {
+    margin: var(--s-3) 0 0;
+    font-weight: 650;
+  }
+  .count:empty {
+    margin: 0;
+  }
+  /* Down each column in turn, so the names stay in their order. */
+  .rows {
+    margin: var(--s-5) 0 0;
+    padding: 0;
+    columns: 3;
+    column-gap: var(--s-7);
+    list-style: none;
+  }
+  li {
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid var(--rule-strong);
+    break-inside: avoid;
+    scroll-margin-top: var(--s-4);
+  }
+  li:target {
+    background: var(--pen-tint);
+  }
+  a:has(.name) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto 20px;
+    align-items: center;
+    column-gap: var(--s-3);
+    min-height: 48px;
+    padding: var(--s-2);
+    line-height: 1.3;
+    text-decoration: none;
+  }
+  .name {
+    font-weight: 750;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .state {
+    color: var(--ink-2);
+    font-size: 1rem;
+  }
+  a:hover .name {
+    text-decoration-thickness: 2px;
+  }
+  a:has(.name):hover {
+    background: var(--pen-tint);
+  }
+  a:has(.name):focus-visible {
+    outline-offset: -3px;
+  }
+  section {
+    margin-top: var(--s-7);
+  }
+  h2 {
+    margin: 0 0 var(--s-2);
+    font-size: var(--fs-lg);
+  }
+  @media (max-width: 1023px) {
+    .rows {
+      columns: 2;
+      column-gap: var(--s-6);
+    }
+  }
+  @media (max-width: 699px) {
+    .rows {
+      columns: 1;
+    }
+  }
+  @media print {
+    .find {
+      display: none;
+    }
+  }
+</style>

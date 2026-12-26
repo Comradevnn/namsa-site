@@ -32,13 +32,13 @@ test("an indexed page keeps its canonical and has no noindex", async ({ page }) 
 
 test("the sitemap leaves out search and 404", () => {
   const xml = ["sitemap-0.xml"].map((f) => readFileSync(`dist/${f}`, "utf8")).join("");
-  for (const page of ["", "sponsors/", "work-at-home/", "malaysian-offices/", "campus/"]) expect(xml).toContain(`/resources/${page}</loc>`);
+  for (const page of ["", "sponsors/", "work-at-home/", "malaysian-offices/", "campus/", "campus/ohio-state/"]) expect(xml).toContain(`/resources/${page}</loc>`);
   expect(xml).not.toMatch(/resources\/search\//);
   expect(xml).not.toMatch(/\/404\//);
 });
 
 test("editor comments do not ship in built pages", () => {
-  for (const f of ["about", "subscribe", "sponsors", "work-at-home", "malaysian-offices", "pathways/summer", "pathways/term-abroad", "pathways/transfer"]) {
+  for (const f of ["about", "subscribe", "sponsors", "work-at-home", "malaysian-offices", "campus", "campus/ohio-state", "campus/harvard", "pathways/summer", "pathways/term-abroad", "pathways/transfer"]) {
     expect(readFileSync(`dist/resources/${f}/index.html`, "utf8")).not.toContain("<!--");
   }
 });

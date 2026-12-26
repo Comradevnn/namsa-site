@@ -2,9 +2,10 @@
 // This is the only place pages and feeds get them from: each list has already been through the display
 // rule (HANDOFF §6), so nothing a volunteer hasn't approved can reach a page, a feed or a calendar.
 import { getCollection } from "astro:content";
+import { CAMPUS_IDS, CAMPUSES, campusRoute } from "./campuses";
 import { lastUsDay } from "./dates";
 import { factHomes, factsOn, splitFacts } from "./fact-sections";
-import { selectFacts, withApprovedDates } from "./facts";
+import { campusFacts, selectFacts, withApprovedDates } from "./facts";
 import { selectPolicies, type PublishedPolicy } from "./policy";
 import { selectPublished, type PublishedProgram } from "./program-directory";
 import type { Fact, PILLARS } from "./schemas";
@@ -90,6 +91,11 @@ export async function loadLive(): Promise<LiveData> {
     index.push({ title, hook, order, route });
     if (pillar !== undefined) pathways.push({ slug, title, hook, order, route, pillar });
   }
+  // A campus's page shows all of its facts, without naming them.
+  for (const id of CAMPUS_IDS) {
+    pageRoutes.set(id, campusRoute(id));
+    factsOnPages.push({ file: `campus/${id}.md`, route: campusRoute(id), facts: campusFacts(facts, id).map((f) => f.slug) });
+  }
   index.sort((a, b) => a.order - b.order);
   pathways.sort((a, b) => a.order - b.order);
 
@@ -106,7 +112,7 @@ export async function loadLive(): Promise<LiveData> {
     factPages: factHomes(factsOnPages),
     pathways,
     index,
-    titles: new Map(pages.map((p) => [pageRoutes.get(p.data.slug)!, p.data.title])),
+    titles: new Map([...pages.map((p) => [pageRoutes.get(p.data.slug)!, p.data.title] as const), ...CAMPUS_IDS.map((id) => [campusRoute(id), CAMPUSES[id].name] as const)]),
     fixtureMode,
   };
 }

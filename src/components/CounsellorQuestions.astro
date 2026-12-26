@@ -2,13 +2,12 @@
 // The counsellor's questions: radio pills, each with "Skip" chosen at the start, except the first. The script shows only
 // the ones that can change the list. Under 1024px all but the first fold into one line, so the list stays near.
 import Icon from "./Icon.astro";
-import { CAMPUS_IDS, CAMPUSES } from "../lib/campuses";
 import { QUESTIONS } from "../lib/counsellor-page";
 
 const [first, ...others] = QUESTIONS;
-const byRadio = others.filter((q) => q.key !== "state" && q.key !== "campus");
-const state = others.find((q) => q.key === "state")!;
-const campus = others.find((q) => q.key === "campus")!;
+/** Too many answers for pills. */
+const bySelect = others.filter((q) => q.key === "campus" || q.key === "state");
+const byRadio = others.filter((q) => !bySelect.includes(q));
 ---
 
 <form id="questions" class="questions" aria-label="Questions for your list" autocomplete="off" data-pagefind-ignore>
@@ -41,31 +40,16 @@ const campus = others.find((q) => q.key === "campus")!;
           </div>
         </fieldset>
       ))}
-      {/* Before the state: a campus settles it, and nobody has to choose a state to learn that we have read theirs. */}
-      <fieldset data-question={campus.key} hidden>
-        <legend>{campus.ask}</legend>
-        <div class="pills">
-          <label class="pill">
-            <input class="visually-hidden" type="radio" name={campus.key} value="" checked />
-            <Icon name="check" size={16} />
-            Skip
-          </label>
-          {CAMPUS_IDS.map((id) => (
-            <label class="pill">
-              <input class="visually-hidden" type="radio" name={campus.key} value={id} />
-              <Icon name="check" size={16} />
-              {CAMPUSES[id].name}
-            </label>
-          ))}
+      {/* The campus comes before the state: it settles it, and nobody has to choose a state to learn that we have read theirs. */}
+      {bySelect.map((q) => (
+        <div class="field" data-question={q.key} hidden>
+          <label for={`q-${q.key}`}>{q.ask}</label>
+          <select id={`q-${q.key}`} name={q.key}>
+            <option value="">{q.key === "campus" ? "Skip, or not here" : "Skip"}</option>
+            {Object.entries(q.options).map(([value, text]) => <option value={value}>{text}</option>)}
+          </select>
         </div>
-      </fieldset>
-      <div class="field" data-question={state.key} hidden>
-        <label for="q-state">{state.ask}</label>
-        <select id="q-state" name={state.key}>
-          <option value="">Skip</option>
-          {Object.entries(state.options).map(([value, text]) => <option value={value}>{text}</option>)}
-        </select>
-      </div>
+      ))}
     </div>
   </details>
 </form>

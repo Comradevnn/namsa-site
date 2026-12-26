@@ -1,6 +1,7 @@
 // The research facts (HANDOFF §6): which may show, what each one's next date is, and how old the reading is.
 // Free of the DOM and of Astro, so the pages, the counsellor in the browser and the tests share the same rules.
 import { daysBetween, formatDate, isoDay } from "./dates";
+import type { Campus } from "./campuses";
 import type { Fact, Program } from "./schemas";
 
 /** After this many days a fact says "check the page first". */
@@ -14,6 +15,15 @@ export type FactWhen =
 
 /** Only published facts ever reach a page or a script. */
 export const selectFacts = (facts: Fact[]): Fact[] => facts.filter((f) => f.status === "published");
+
+/** What we found at one campus. */
+export const campusFacts = (facts: Fact[], campus: Campus): Fact[] => facts.filter((f) => f.campus === campus);
+
+/** After this many days a campus's page says that a re-check is due. */
+export const REVIEW_CAMPUS_DAYS = 60;
+
+/** The day since which everything here has been read: the oldest reading counts. */
+export const oldestReading = (facts: Pick<Fact, "readOn">[]): string => facts.map((f) => f.readOn).sort()[0]!;
 
 /** Dates still to come, soonest first. A date counts until its own day is over. */
 export function comingDates(fact: Pick<Fact, "dates">, today: string | Date): Fact["dates"] {

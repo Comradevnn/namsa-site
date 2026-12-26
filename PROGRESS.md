@@ -97,8 +97,11 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M10.6 (96dd773) The lines of M10.4 and M10.5 read by a third reader: ten more points, all used. A suspended student abroad is in the same trouble as a dismissed one; a lost passport doesn't stop an Emergency Certificate; the ministry's office number doesn't answer at weekends
 
 ### M11: Four more campuses (from 2026-12-25)
-- [x] M11.1 (this commit) "On your campus" for Arizona State, Penn State, UC San Diego and Wisconsin-Madison: 39 facts, read at the universities' own pages, then by a second and a third reader, in the page, the search and the counsellor
-- [x] M11.2 (this commit) Two awards in the US for people still in Malaysia, found on the way: Arizona State's for international transfers (asu.edu's own amounts, not the college's), and Wisconsin's King-Morgridge scholarship, whose list of countries names Malaysia
+- [x] M11.1 (f72806d) "On your campus" for Arizona State, Penn State, UC San Diego and Wisconsin-Madison: 39 facts, read at the universities' own pages, then by a second and a third reader, in the page, the search and the counsellor
+- [x] M11.2 (f72806d) Two awards in the US for people still in Malaysia, found on the way: Arizona State's for international transfers (asu.edu's own amounts, not the college's), and Wisconsin's King-Morgridge scholarship, whose list of countries names Malaysia
+
+### M12: Every campus with a Malaysian group (from 2026-12-26)
+- [x] M12.0 (this commit) A page for each campus, `/resources/campus/<id>/`, and a way in that names them all with their state and finds one by a few letters. The page they shared had 480 KB; the way in has 16, a campus 40 to 80. Its old addresses still arrive. A campus is one line in `src/lib/campuses.ts`; its page, the way in, the counsellor's question, the search and the tests follow from it and its facts
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
@@ -250,6 +253,10 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-26: **Federal rules stay off the campus cards.** The page now says once, at its top, where they stand (no work before the card comes, 90 days without a job). A second reader missed them on every OPT card, so a student might as well.
 - 2026-12-26: **Arizona State's award for transfers is on the hub with asu.edu's own table** (US$3,000 to US$10,000 a year for 2027-2028). The names and amounts on the partner college's pages in Malaysia are not on asu.edu, so they stay out.
 - 2026-12-26: **UC San Diego's Malaysian group is only pointed to on NAMSA's map:** the university's list of groups doesn't let our reader in.
+- 2026-12-26: **What the browser tests no longer try for every campus.** At every width, with the accessibility check: the way in, one campus of each kind (only facts; our own sentences too; a date to come) and those added last. Every other campus is opened once, on the desktop only: its page answers, shows its title and exactly its facts, and logs no error. The unit, content and link checks hold the rest.
+- 2026-12-26: **The counsellor asks "Which university?" with a list to pick from,** as it does for the state: with more than ten names the buttons would push the other questions away.
+- 2026-12-26: **The weekly look with 69 campuses, worked out, not measured:** ten campuses stand on 138 pages of 73 hosts. 69 would make about 950 pages on 500 hosts; ten hosts are read at once, one page a second for each, so about three minutes more than today's 4.7. That is near the ten minutes the look gives itself (GitHub's limit for it is 30). What it doesn't get to comes first the week after. The first look on GitHub, on December 30, gives the real number; past seven minutes, raise its own limit to 20.
+- 2026-12-26: **A campus nobody has read again says so by itself:** its page after 60 days ("Due for a re-check since"), counted from the oldest of its facts, and each card after 120 ("check the page first"). Both are worked out when the site is built, and the daily policy check's commit builds it every day.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

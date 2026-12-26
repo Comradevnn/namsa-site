@@ -1,6 +1,6 @@
 ---
 // The topic pages (HANDOFF §8): money and sponsors, work at home, Malaysian offices. Their copy is in
-// src/content/pages/topics/, and what they list comes from the facts.
+// src/content/pages/topics/, and what they list comes from the facts. "On your campus" has a page of its own (campus/).
 import { getCollection } from "astro:content";
 import DocLayout from "../../layouts/DocLayout.astro";
 import PageBody from "../../components/PageBody.astro";
@@ -10,7 +10,7 @@ import { renderBody } from "../../lib/markdown-sections";
 export async function getStaticPaths() {
   const pages = await getCollection("pages");
   return pages
-    .filter((e) => /pages[\\/]topics[\\/]/.test(e.filePath ?? ""))
+    .filter((e) => /pages[\\/]topics[\\/]/.test(e.filePath ?? "") && e.data.slug !== "campus")
     .map((entry) => ({ params: { topic: entry.data.slug }, props: { entry } }));
 }
 

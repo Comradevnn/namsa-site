@@ -2,9 +2,10 @@ import { readdirSync, readFileSync } from "node:fs";
 import ICAL from "ical.js";
 import { describe, expect, it } from "vitest";
 import { CAMPUS_IDS } from "../src/lib/campuses";
-import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, STATE_NAMES, toListFact, writeAnswers } from "../src/lib/counsellor-page";
+import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, toListFact, writeAnswers } from "../src/lib/counsellor-page";
 import { buildListCalendar, type CalendarFact } from "../src/lib/list-calendar";
 import { FACT_FIELDS, FACT_SPONSORS, FACT_STAGES, FACT_TOPICS, FACT_YEARS, factSchema, US_STATES } from "../src/lib/schemas";
+import { STATE_NAMES } from "../src/lib/us-states";
 
 const dir = "src/content/facts/";
 const facts = readdirSync(dir).map((f) => toListFact(factSchema.parse(JSON.parse(readFileSync(dir + f, "utf8")))));

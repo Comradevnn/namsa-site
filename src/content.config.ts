@@ -1,10 +1,15 @@
 import { defineCollection } from "astro:content";
 import { file, glob } from "astro/loaders";
-import { factSchema, linkCategorySchema, pageSchema, policySchema, programSchema, sourceSchema, updateSchema } from "./lib/schemas";
+import { campusNotesSchema, factSchema, linkCategorySchema, pageSchema, policySchema, programSchema, sourceSchema, updateSchema } from "./lib/schemas";
 
 const pages = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/pages" }),
+  loader: glob({ pattern: ["**/*.md", "!campus/**"], base: "./src/content/pages" }),
   schema: pageSchema,
+});
+/** Our own sentences about one campus, for its page. Most of a campus is facts, so there is nothing to say on top, and no file is fine. */
+const campusNotes = defineCollection({
+  loader: glob({ pattern: "*.md", base: "./src/content/pages/campus" }),
+  schema: campusNotesSchema,
 });
 const programs = defineCollection({
   loader: glob({ pattern: ["*.json", "!_*"], base: "./src/content/programs" }),
@@ -31,4 +36,4 @@ const sources = defineCollection({
   schema: sourceSchema,
 });
 
-export const collections = { pages, programs, policy, facts, updates, links, sources };
+export const collections = { pages, campusNotes, programs, policy, facts, updates, links, sources };
