@@ -90,6 +90,12 @@ Every Wednesday a bot asks the pages behind our facts, and the official sites on
 
 Tick what you have done and close the issue when you are through. While it is open, the next weeks are added below it, so nothing gets lost.
 
+## Read one university
+
+`npm run campus -- cornell` reads Cornell's public pages for about five minutes and writes `data/proposals/campus/cornell/sheet.html`: whole sentences from its pages by topic, each with its link. `npm run campus` alone lists the universities it knows and shows how to add one.
+
+It only finds sentences. Before one becomes a card, open the page: read what stands around it, look for conditions the sheet left out, and have somebody else read the card. Pages that refused us are listed at the end, to be opened by hand.
+
 ## Write a policy summary
 
 Say what the rule does, its status, its dates, who it affects and where to verify it. Stay neutral: no opinion and no prediction. `whatToDo` always sends students to their DSO (the school's international student office).

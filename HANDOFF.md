@@ -286,6 +286,11 @@ Each run writes a summary (fetched, changed, failures, manual checks) to the Act
 - What can't be read is news once: at once when it is lasting (moved, forbidden, needs a browser), after three looks when it may pass.
 - It runs every Wednesday since a second session tried to break it and a third one its repairs (51 attacks on made-up sites, 44 of which got through; all are tests now). One issue, "The weekly look": opened when there is news, later weeks added as comments while it is open.
 
+**One campus** (`npm run campus -- <id>`, 2026-12-26) reads one university for a person who writes its cards. It is run by hand on somebody's own computer, never on a schedule.
+- `data/finder/campuses.json` has a line for each university: its domain and the front pages of up to nine offices. From there it follows links and sitemaps **inside that university's domains** for five minutes at most, topic by topic (money, CPT, OPT, travel, insurance, A-Levels, the students' group, halal food, prayer, the winter break, tax, food), so that none eats the time. The rules of §7.2 hold, and it asks at most two pages a second of the whole university. A refusal (robots.txt, 403) is final. When a university says "too many requests" it slows down, and stops after five of those. The browser is only for pages that come back without text.
+- It writes a sheet to `data/proposals/campus/<id>/` (never committed): the pages' own sentences, word for word, with link and day; then what refused us, to open by hand; then the topics it found nothing for. A second run says what is new, changed or gone. It claims nothing: a person writes each card from the page, and a second one reads it.
+- `npm run campus:measure` holds the sheets against the cards on the site. The rules were tuned on eight universities and judged on ten others.
+
 ---
 
 ## 8. Public site

@@ -34,6 +34,8 @@ Read `HANDOFF.md` (the spec), `PROGRESS.md` (the task board) and `PLACEHOLDERS.m
 - `npm run find`: the finder crawls the official sites in `data/finder/sites.json` into `data/proposals/finder/` (`--only <id>`, `--max-pages`, `--minutes`, `--fresh`)
 - `npm run look`: the weekly look, which reads only what changed since last time and writes `data/proposals/look/report.md` (`--only <id>`, `--memory <dir>` for a trial, `--list-first`, `--minutes`, `--max-requests`)
 - `npm run find:measure`: the finder's facts against an answer key (`--key --pages --truth --half tune|hold`)
+- `npm run campus -- <id>`: reads one university's public pages and writes a sheet of their own sentences to `data/proposals/campus/<id>/` (`--minutes`, `--open`, `--saved`, `--no-browser`); the list is `data/finder/campuses.json`
+- `npm run campus:measure -- <id>`: that sheet against the facts found by hand (`--misses`)
 - `npm run links`: lychee link check
 - `npm run placeholders`: list open placeholders
 - `npm run new:program -- --slug <slug> --url <url> --pillar <pillar>`

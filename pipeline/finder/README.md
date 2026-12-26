@@ -33,6 +33,21 @@ The first look at a site only learns what is there, so it lists nothing (`--list
 `data/proposals/look/report.md`, with everything in `looks.json` beside it. The memory is in `data/state/look/`: addresses,
 fingerprints and days. Commit it, or the next look starts from nothing (`.github/workflows/weekly-look.yml` does both on GitHub).
 
+## One campus
+`npm run campus -- <id>` reads one university's public pages for at most five minutes and writes a sheet to
+`data/proposals/campus/<id>/`: `sheet.html` to read, `sheet.md` and `sheet.json` with the same, `news.md`, and the pages'
+text in `pages/`. The sheet holds whole sentences, word for word, by topic, with link and day. It says nothing of its own
+about who may have what. At its end stand the pages that refused us, to open by hand, and the topics it found nothing for.
+
+- The list is `data/finder/campuses.json`: `{"id", "name", "domain", "offices": {"international": "https://..."}}`, with the
+  front pages of up to nine offices and, if needed, other domains of the same university in `also`.
+- `--open` shows the sheet (Windows). `--saved` makes it again without the web. `--minutes 3` stops earlier.
+  `--no-browser` leaves out the pages that need a browser.
+- A second run reads the last sheet's pages first and then says what is new, changed or gone.
+- It asks at most two pages a second of the whole campus. When a campus says "too many requests" it slows down, and after
+  five of those it stops and lists what was left.
+- `npm run campus:measure -- <id>` counts how much of what people found by hand stands on the sheet.
+
 ## How polite it is
 It gives its name, obeys robots.txt, and sends one request a second to a host at most. It asks "has this changed?" where the
 server allows it, reads 20 pages a site at most, and leaves a host alone after two pages in a row without an answer. Once in eight weeks

@@ -57,6 +57,8 @@
     "find:measure": "tsx pipeline/finder/measure.ts",
     "find": "tsx pipeline/finder/cli.ts",
     "look": "tsx pipeline/finder/look-cli.ts",
+    "campus": "tsx pipeline/finder/campus-cli.ts",
+    "campus:measure": "tsx pipeline/finder/campus-measure.ts",
     "links": "node scripts/links.mjs",
     "new:program": "tsx scripts/new-program.ts"
   }
