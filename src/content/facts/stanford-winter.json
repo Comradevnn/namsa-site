@@ -1,0 +1,59 @@
+{
+  "slug": "stanford-winter",
+  "title": "Undergraduate halls close for the winter break",
+  "org": "Stanford Student Housing",
+  "topic": "campus",
+  "campus": "stanford",
+  "answer": "yes",
+  "who": "Undergraduates in the halls. Graduate students may stay on campus",
+  "rule": "All undergraduate halls close, this year from December 12 at noon to January 2 at 8 am, and your card stops working. If you have nowhere to go, write to your Resident Director at once.",
+  "says": [
+    {
+      "quote": "Please keep in mind that all undergraduate residences will close at 12:00 p.m. on Saturday, December 12, and reopen at 8:00 a.m. on Saturday, January 2.",
+      "lang": "en",
+      "url": "https://rde.stanford.edu/studenthousing/winter-closure",
+      "source": "Stanford Student Housing"
+    },
+    {
+      "quote": "Students will not have access to the building, and their card access will be turned off during the closure.",
+      "lang": "en",
+      "url": "https://rde.stanford.edu/studenthousing/winter-closure",
+      "source": "Stanford Student Housing"
+    },
+    {
+      "quote": "Graduate students may continue to reside on campus during Winter Break.",
+      "lang": "en",
+      "url": "https://rde.stanford.edu/studenthousing/winter-closure",
+      "source": "Stanford Student Housing"
+    },
+    {
+      "quote": "If you are experiencing housing insecurity and would like to discuss interim winter break housing, please reach out to your Resident Director immediately.",
+      "lang": "en",
+      "url": "https://rde.stanford.edu/studenthousing/winter-closure",
+      "source": "Stanford Student Housing"
+    },
+    {
+      "quote": "Typically, a Winter Break housing option is offered, at a cost, to select students who wish to remain in housing during this period.",
+      "lang": "en",
+      "url": "https://rde.stanford.edu/studenthousing/residence-agreement-2026-27",
+      "source": "Stanford Student Housing"
+    }
+  ],
+  "gives": "Usually there is a place to stay for a few chosen students, for a price that the page doesn't name",
+  "dates": [
+    {
+      "label": "The undergraduate halls open again at 8 am",
+      "date": "2027-01-02",
+      "quote": "Please keep in mind that all undergraduate residences will close at 12:00 p.m. on Saturday, December 12, and reopen at 8:00 a.m. on Saturday, January 2.",
+      "url": "https://rde.stanford.edu/studenthousing/winter-closure"
+    }
+  ],
+  "first": "Take your passport, your I-20 and your medicine with you: you can't get back in for them.",
+  "ask": [
+    "Your Resident Director",
+    "Stanford Student Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

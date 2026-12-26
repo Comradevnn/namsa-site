@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "ask",
   "who": "Enrolled students. The aid office says F-1 students may get short-term loans; ask about its grants and meals",
+  "rule": "If you can't pay for what you need most, or may lose your room, UCLA's crisis team can lend you money for a short time. You have to pay it back.",
   "says": [
     {
       "quote": "ECRT provides emergency short-term loans and financial crisis support for enrolled university students facing urgent basic needs or housing instability",
@@ -32,7 +33,7 @@
       "source": "UCLA Economic Crisis Response Team"
     }
   ],
-  "gives": "A loan to pay back, maybe meals or a grant. An answer takes 4 to 5 working days, and the office is closed until January 3, 2027",
+  "gives": "Maybe meals or a grant too. An answer takes 4 to 5 working days, and the office is closed until January 3, 2027",
   "needs": [
     "No other short-term loan still open",
     "Student services fees paid",

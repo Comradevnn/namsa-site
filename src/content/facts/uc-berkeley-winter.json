@@ -6,6 +6,7 @@
   "campus": "uc-berkeley",
   "answer": "yes",
   "who": "Undergraduates in the residence halls",
+  "rule": "The residence halls close over the winter, this year from December 19 at 10 am, and nobody may stay. Only Martinez Commons and the campus apartments stay open.",
   "says": [
     {
       "quote": "Residents are not allowed to reside in residence halls during semester break due to energy curtailment.",
@@ -32,7 +33,7 @@
       "source": "Berkeley Housing"
     }
   ],
-  "gives": "Martinez Commons and the campus apartments stay open. With very little money and nowhere to go, you can ask for one of 20 hotel rooms, for the whole break only",
+  "gives": "With very little money and nowhere to go, you can ask for one of 20 hotel rooms, for the whole break only",
   "needs": [
     "For the hotel: a hall place in the spring, and the form. This year it closed on December 12; those who asked by October 31 came first"
   ],

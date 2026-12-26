@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "yes",
   "who": "Anyone who eats on the Hill",
+  "rule": "Epicuria at Covel is the place for halal food: at dinner, from Sunday to Thursday, while the quarter runs.",
   "says": [
     {
       "quote": "Halal dining options are primarily available at Epicuria at Covel during dinner service, Sunday through Thursday, throughout the quarter.",
@@ -14,7 +15,7 @@
       "source": "UCLA Dining"
     }
   ],
-  "gives": "Dinner, Sunday to Thursday. In the fall De Neve also had ready meals, some of them halal, every day. Elsewhere look for the halal sign on the menu",
+  "gives": "In the fall De Neve also had ready meals, some of them halal, every day. Elsewhere look for the halal sign on the menu",
   "rank": 22,
   "readOn": "2026-12-25",
   "status": "published"

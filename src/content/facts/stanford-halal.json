@@ -1,0 +1,46 @@
+{
+  "slug": "stanford-halal",
+  "title": "Halal chicken and beef in every dining hall, and a musallah",
+  "org": "The Markaz, Stanford",
+  "topic": "campus",
+  "campus": "stanford",
+  "answer": "yes",
+  "who": "Everyone on campus",
+  "rule": "The chicken and beef in the dining halls are halal, says the Markaz. In the cafes they aren't, so ask there. The musallah is on the third floor of Old Union and has a door code.",
+  "says": [
+    {
+      "quote": "All beef and chicken served in the dining halls is now halal!",
+      "lang": "en",
+      "url": "https://markaz.stanford.edu/resources/spiritual-resources-campus",
+      "source": "The Markaz, Stanford"
+    },
+    {
+      "quote": "However, the cafes on campus are not, so be sure to ask the staff for specific halal options.",
+      "lang": "en",
+      "url": "https://markaz.stanford.edu/resources/spiritual-resources-campus",
+      "source": "The Markaz, Stanford"
+    },
+    {
+      "quote": "Musallah: Located on the third floor of main Old Union Building, the musallah is a place where prayer can be performed throughout the day.",
+      "lang": "en",
+      "url": "https://markaz.stanford.edu/resources/spiritual-resources-campus",
+      "source": "The Markaz, Stanford"
+    },
+    {
+      "quote": "The door code is accessible by contacting the Muslim Student Union (MSU).",
+      "lang": "en",
+      "url": "https://markaz.stanford.edu/resources/spiritual-resources-campus",
+      "source": "The Markaz, Stanford"
+    },
+    {
+      "quote": "The prayer takes place in the Sanctuary Room on the third floor of Old Union every Friday and is led by MSU.",
+      "lang": "en",
+      "url": "https://markaz.stanford.edu/resources/spiritual-resources-campus",
+      "source": "The Markaz, Stanford"
+    }
+  ],
+  "gives": "Friday prayer is in the Sanctuary Room on the same floor. The times on the page are old: ask the Muslim Student Union, which also gives you the door code. Rooms for wudu are beside the musallah",
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

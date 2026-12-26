@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "yes",
   "who": "Students in the halls who were approved to stay",
+  "rule": "Your card stops working when the break begins, this year on December 11 at 10 pm, unless you were approved to stay. Then the front desk switches it on again.",
   "says": [
     {
       "quote": "All BruinCards will be deactivated at 10:00 PM on Friday, December 11.",
@@ -26,7 +27,7 @@
       "source": "UCLA Residential Life"
     }
   ],
-  "gives": "Your room. Your meal plan stops, and Café 1919 opens on most days, not on December 23 to 25 and December 31 to January 1",
+  "gives": "Your meal plan stops, and Café 1919 opens on most days, not on December 23 to 25 and December 31 to January 1",
   "first": "Ask the housing office well before December how to sign up, and what the room and meals cost.",
   "ask": [
     "Your hall's front desk",

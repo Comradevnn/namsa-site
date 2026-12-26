@@ -6,6 +6,7 @@
   "campus": "uc-berkeley",
   "answer": "yes",
   "who": "Everyone on campus",
+  "rule": "All meat at the main counter of Café 3 is halal and slaughtered by hand. Every other dining hall has halal chicken and beef, slaughtered by machine, at the allergen-friendly station.",
   "says": [
     {
       "quote": "Halal-certified and mechanically-slaughtered chicken and beef are also available at the allergen-friendly stations in each dining hall.",
@@ -26,7 +27,7 @@
       "source": "Berkeley Support Portal"
     }
   ],
-  "gives": "Hand-slaughtered halal meat at Café 3's main counter. Other halls have machine-slaughtered halal chicken and beef at the allergen-friendly station. To pray: Eshleman Hall, basement room 40, or the reflection space in Moffitt Library",
+  "gives": "To pray: Eshleman Hall, basement room 40, or the reflection space in Moffitt Library",
   "rank": 22,
   "readOn": "2026-12-25",
   "status": "published"

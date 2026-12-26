@@ -314,6 +314,17 @@ describe("invented students at a campus we have read", () => {
     const { own } = atCampus({ after: "work", stage: "graduate", field: "engineering", sponsor: "self", state: "CA", campus: "usc" });
     expect(own).toEqual(["usc-cpt", "usc-opt"]);
   });
+  it("Faris, a third year at Stanford, wants a summer of his own research: the Major Grant with its dates; the emergency money for graduates isn't for him", () => {
+    const { own, not } = atCampus({ after: "summer", stage: "university", year: "third", field: "life", sponsor: "self", state: "CA", campus: "stanford" });
+    expect(own).toContain("stanford-research-grant");
+    expect(own).not.toContain("stanford-emergency");
+    expect(not).not.toContain("stanford-research-grant");
+  });
+  it("Li Shan, PhD at Stanford, after a hospital bill: the emergency grant and what the insurance costs, not the undergraduates' aid", () => {
+    const { own, not } = atCampus({ after: "money", stage: "graduate", field: "science", sponsor: "self", state: "CA", campus: "stanford" });
+    expect(own).toEqual(expect.arrayContaining(["stanford-emergency", "stanford-insurance"]));
+    expect(not).toEqual(expect.arrayContaining(["stanford-college-aid", "stanford-research-grant"]));
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });

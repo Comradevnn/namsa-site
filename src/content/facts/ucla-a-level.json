@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "yes",
   "who": "Students who passed GCE or Singapore-Cambridge A-Levels. STPM and UEC aren't named",
+  "rule": "Every GCE or Singapore-Cambridge A-Level you passed earns credit, but only if the exam board sends the results itself. A certified copy isn't enough.",
   "says": [
     {
       "quote": "UCLA grants university credit for GCE and Singapore-Cambridge A-Level examinations with passing grades.",
@@ -32,7 +33,7 @@
       "source": "UCLA Undergraduate Admission"
     }
   ],
-  "gives": "Credit for each A-Level passed; none for AS or O-Levels",
+  "gives": "Nothing for AS or O-Levels",
   "needs": [
     "A Certifying Statement of Results from the exam board itself",
     "New students: by July 1, or by the end of August if results come in August"

@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "yes",
   "who": "Everyone on campus",
+  "rule": "Friday prayer is at 1:15 pm in the Pyramid Room of the Wooden Center, second floor.",
   "says": [
     {
       "quote": "Friday prayer only (1:15 pm)",
@@ -14,7 +15,7 @@
       "source": "UCLA Campus Life"
     }
   ],
-  "gives": "Friday prayer at 1:15 pm in the Wooden Center, Pyramid Room, second floor. On other days: the Magnolia Room in De Neve, third floor",
+  "gives": "On other days: the Magnolia Room in De Neve, third floor",
   "rank": 23,
   "readOn": "2026-12-25",
   "status": "published"

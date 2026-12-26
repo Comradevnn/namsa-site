@@ -27,6 +27,12 @@
       "source": "UC Davis Undergraduate Admissions"
     },
     {
+      "quote": "One transferable course in mathematical or quantitative reasoning",
+      "lang": "en",
+      "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/requirements",
+      "source": "UC Davis Undergraduate Admissions"
+    },
+    {
       "quote": "UC Davis requires a minimum 2.80 GPA for admission.",
       "lang": "en",
       "url": "https://www.ucdavis.edu/admissions/undergraduate/transfer/requirements",
@@ -71,11 +77,11 @@
   ],
   "needs": [
     "All of it done by the end of the spring before you start, also the courses your major asks for",
-    "Seven courses with a C or better, two of them in English composition",
+    "Seven courses with a C or better: two in English composition, one in mathematics, four from at least two of these: arts and humanities, social sciences, natural sciences",
     "If your college doesn't teach in English: an English test. Its English courses will hardly count",
     "Your grades as they stand on your papers: don't convert them, and don't use an evaluation service",
     "Every college you went to and every course, also those that won't count",
-    "A college its own country recognizes, and subjects like those taught at the University of California. Technical and vocational programs, and diplomas that don't lead into a bachelor's, mostly don't count"
+    "A college that your country recognizes and that grants degrees, and subjects like those taught at the University of California. Technical and vocational programs, and diplomas that don't lead into a bachelor's, mostly don't count"
   ],
   "first": "Send your list of courses to the admissions office and ask, before you pay a fee.",
   "ask": [

@@ -23,6 +23,7 @@ export const CAMPUSES = {
   penn: { name: "Penn (University of Pennsylvania)", state: "PA", also: ["UPenn", "Philadelphia"] },
   "penn-state": { name: "Penn State", state: "PA", also: ["PSU", "Pennsylvania State"] },
   purdue: { name: "Purdue", state: "IN", place: "West Lafayette" },
+  stanford: { name: "Stanford", state: "CA" },
   "uc-berkeley": { name: "UC Berkeley", state: "CA", also: ["Cal", "UCB"] },
   "uc-davis": { name: "UC Davis", state: "CA", also: ["UCD"] },
   "uc-san-diego": { name: "UC San Diego", state: "CA", also: ["UCSD"] },

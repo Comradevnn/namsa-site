@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "yes",
   "who": "Undergraduates born outside the US who aren't US citizens",
+  "rule": "UCLA has a scholarship for creative writing by undergraduates who were born abroad and aren't US citizens.",
   "for": {
     "stage": [
       "university"
@@ -19,7 +20,7 @@
       "source": "UCLA Dashew Center"
     }
   ],
-  "gives": "A scholarship for a piece of writing; the amount isn't stated",
+  "gives": "The amount isn't stated",
   "nextRound": "The page gives no date: ask whether it runs this year.",
   "ask": [
     "UCLA Dashew Center"

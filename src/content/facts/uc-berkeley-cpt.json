@@ -9,6 +9,7 @@
   ],
   "answer": "yes",
   "who": "F-1 students after two full-time semesters, with a job offer",
+  "rule": "Send your CPT request at least two weeks before you start. For an internship with course credit you can't have CPT in the first semester of a degree, not even after a year on F-1 somewhere else.",
   "says": [
     {
       "quote": "Please submit your CPT application to BIO AT LEAST TWO WEEKS BEFORE your internship/employment start date to ensure you are authorized to work on time.",
@@ -44,8 +45,7 @@
   "gives": "Permission within 5 working days once your adviser has done their part, in term usually for 20 hours a week or less. It rests on a court decision of November 17, 2026, and may stop again",
   "needs": [
     "A declared major",
-    "A course for the internship, unless your degree requires the training",
-    "The first semester of this degree behind you, after a transfer or a new degree too"
+    "A course for the internship, unless your degree requires the training"
   ],
   "first": "Give your adviser the form early: the 5 days start only after them.",
   "ask": [

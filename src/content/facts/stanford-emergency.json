@@ -1,0 +1,98 @@
+{
+  "slug": "stanford-emergency",
+  "title": "Up to US$5,000 in an emergency, for graduate students",
+  "org": "Stanford Financial Aid",
+  "topic": "money",
+  "campus": "stanford",
+  "answer": "ask",
+  "who": "Graduate students in a degree program. The page names no citizenship rule, so ask",
+  "rule": "The Emergency Grant-in-Aid pays back costs that you couldn't foresee, up to US$5,000 in an academic year. You don't pay it back, but it counts as taxable income.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Degree-seeking students enrolled in a graduate program at Stanford are eligible to apply.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Emergency Grant-in-Aid awards are grants that reimburse actual expenses and do not require repayment.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Awards are considered taxable income.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Maximum award: $5,000 per academic year",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Legal expenses impacting enrollment including costs related to citizenship or visa status.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Initial enrollment costs for international students will not be considered.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Students applying for Emergency Grant-in-Aid funds must be making satisfactory academic progress and must be currently enrolled.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Costs must have been incurred while enrolled at Stanford, and costs for a previous or future academic year will not be considered.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Documentation of expenses such as copies of billing statements or receipts is required.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Please submit the student and spouse’s (if applicable) latest federal income tax return.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Review times vary based on the time of year, generally notifications are sent within three to five weeks after application materials have been submitted and received.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/grad/funding/programs/emergency.html",
+      "source": "Stanford Financial Aid"
+    }
+  ],
+  "gives": "Mostly for doctors and dentists, as far as your insurance doesn't pay. Also for legal costs around your visa status when they threaten your studies, and up to US$1,000 to repair a computer. An answer takes three to five weeks",
+  "needs": [
+    "Bills or receipts, from this academic year and from your time at Stanford. For a doctor or dentist a treatment plan can do",
+    "Your latest federal tax return, and your husband's or wife's",
+    "You are enrolled and doing well enough in your studies",
+    "Not for normal costs of studying, nor for what it cost to start here",
+    "It looks at what money you have: a cost that fits is no promise"
+  ],
+  "rolling": true,
+  "ask": [
+    "Stanford Financial Aid"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

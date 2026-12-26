@@ -6,6 +6,7 @@
   "campus": "uc-berkeley",
   "answer": "yes",
   "who": "F-1 students who worked on campus, on CPT or on OPT in 2026, or had a taxed scholarship (Form 1042-S)",
+  "rule": "Berkeley pays for GLACIER Tax Prep, the program for a nonresident's federal return, if you had income in the US in 2026.",
   "says": [
     {
       "quote": "To assist international students and scholars with tax concerns, Berkeley International Office is sponsoring free access to GLACIER Tax Prep (GTP), an online federal income tax filing program designed exclusively for international students, scholars, teachers, researchers, trainees and their dependents who are nonresident aliens for tax purposes in the U.S.",
@@ -20,7 +21,7 @@
       "source": "Berkeley International Office"
     }
   ],
-  "gives": "GLACIER Tax Prep, for the federal return only",
+  "gives": "It does the federal return only",
   "nextRound": "The link comes in the middle of February 2027.",
   "ask": [
     "Berkeley International Office"

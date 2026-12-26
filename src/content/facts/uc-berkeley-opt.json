@@ -6,6 +6,7 @@
   "campus": "uc-berkeley",
   "answer": "yes",
   "who": "Students finishing a degree, and again for the STEM extension",
+  "rule": "Berkeley takes US$250 for the OPT I-20 and US$595 for the STEM extension. Then the days count: USCIS must have your OPT application within 30 days of the new I-20, and 60 days after your completion date at the latest.",
   "says": [
     {
       "quote": "Note that the E-Form contains an integrated payment form for the BIO Post-Completion Services Fee of $250, which is payable by credit/debit card.",
@@ -64,8 +65,7 @@
   ],
   "gives": "The I-20 you need for OPT, within 5 working days",
   "needs": [
-    "US$250 for OPT, US$595 for the STEM extension. The government's own fee comes after that",
-    "First OPT: at USCIS within 30 days of the new I-20, and no later than 60 days after your completion date",
+    "The government's own fee, on top of Berkeley's",
     "STEM extension: at USCIS before your OPT card ends, and within 60 days of the new I-20. Ask Berkeley at least two weeks before the card ends",
     "You, in the US, when USCIS receives it. If you leave after your completion date without having applied, you lose OPT"
   ],

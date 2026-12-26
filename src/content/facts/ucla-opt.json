@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "yes",
   "who": "Students finishing a degree, and again for the STEM extension",
+  "rule": "The OPT I-20 costs US$423 at the Dashew Center, with a yearly SEVIS fee on top. It starts only when your academic adviser has filled in the Verification of Degree Completion form.",
   "says": [
     {
       "quote": "Students are required to pay the Dashew Center Visa Services Fee and the SEVIS Maintenance Fee each time they apply for Post-Completion OPT or STEM OPT Extension per degree level.",
@@ -52,8 +53,7 @@
   ],
   "gives": "The I-20 you need for OPT, within 10 working days",
   "needs": [
-    "US$423 until June 30, 2027, and a yearly SEVIS fee on top. The government's own fee comes after that",
-    "The Verification of Degree Completion form, filled in by your adviser",
+    "The US$423 hold until June 30, 2027. The government's own fee comes after that",
     "First OPT: at USCIS within 30 days of the new I-20's date, and before the 60 days after your completion date are over",
     "STEM extension: at USCIS before your OPT card ends, and within 60 days of the new I-20",
     "You, in the US, when you file"

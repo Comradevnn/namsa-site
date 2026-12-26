@@ -50,6 +50,12 @@
       "source": "Penn Graduate Student Center"
     },
     {
+      "quote": "Costs incurred during a previous academic year, prior to active enrollment, or while a student is on leave are not eligible.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/IAF",
+      "source": "Penn Graduate Student Center"
+    },
+    {
       "quote": "Grants are not guaranteed.",
       "lang": "en",
       "url": "https://gsc.upenn.edu/IAF",
@@ -64,7 +70,7 @@
   ],
   "needs": [
     "Proof that it wasn't your doing: a disaster, an illness, a mistake by the government or the office",
-    "Bills or an estimate. For costs still to come: receipts within 30 days, or you owe the money",
+    "Bills or an estimate, for costs from this academic year while you are enrolled and not on leave. For costs still to come: receipts within 30 days of getting the money, or you owe it",
     "Not for a first visa, a normal renewal, OPT fees, or a case against a change in the rules"
   ],
   "first": "See the international office the same day, then apply before you pay.",

@@ -6,6 +6,7 @@
   "campus": "uc-berkeley",
   "answer": "yes",
   "who": "Students with GCE or Singapore-Cambridge A-Levels. STPM and UEC aren't named",
+  "rule": "Most GCE and Singapore-Cambridge A-Levels with an A, B or C earn units. An exam that you take after you have started at Berkeley earns none.",
   "says": [
     {
       "quote": "UC grants credit for GCE and Singapore-Cambridge Advanced Level exams on which a student earns a grade of A, B or C.",
@@ -32,7 +33,7 @@
       "source": "Berkeley College of Engineering"
     }
   ],
-  "gives": "Units for each subject, in your first semester. Each major decides what they count for",
+  "gives": "The units come in your first semester. Each major decides what they count for",
   "needs": [
     "The results, sent by the exam board"
   ],

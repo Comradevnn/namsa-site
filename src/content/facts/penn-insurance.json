@@ -6,7 +6,7 @@
   "campus": "penn",
   "answer": "yes",
   "who": "All full-time students, those writing a dissertation, and exchange students here for a semester or more",
-  "rule": "You must have health insurance that meets Penn's list. Every year you either join Penn's plan (PSIP) or ask to stay out and show your own. Whoever starts in the spring has until January 31.",
+  "rule": "You must have health insurance that meets Penn's list. Every year you either join Penn's plan (PSIP) or ask to stay out and show your own. The fall's last day is August 31. Whoever starts in the spring has until January 31.",
   "says": [
     {
       "quote": "All full-time and dissertation-status students, and exchange students here for a semester or more, must carry comprehensive health insurance as a condition of student enrollment at the University of Pennsylvania.",
@@ -51,6 +51,12 @@
       "source": "Penn Wellness"
     },
     {
+      "quote": "*All applications must be received within 31 days of the Qualifying Life Event.",
+      "lang": "en",
+      "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
+      "source": "Penn Wellness"
+    },
+    {
       "quote": "July 1 - August 31 for Fall semester and annual plan enrollees",
       "lang": "en",
       "url": "https://wellness.upenn.edu/immunization-insurance-compliance/insurance-compliance",
@@ -68,7 +74,8 @@
     "Your own plan: from a company licensed in the US, with an office for claims and a phone number there",
     "It pays at least US$2,000,000 a year, and for illnesses you already have",
     "It pays for normal visits, tests, hospital and mental health care in Philadelphia, not only for emergencies",
-    "Penn's yes to your request"
+    "Penn's yes to your request",
+    "If you lose your own insurance: join Penn's within 31 days"
   ],
   "dates": [
     {

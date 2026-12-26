@@ -33,6 +33,12 @@
       "source": "USC Student Health"
     },
     {
+      "quote": "The final deadline for submitting a waiver request for a qualifying health plan is the Friday of the third week of classes.",
+      "lang": "en",
+      "url": "https://sites.usc.edu/new-student-health-requirements/costs/health-insurance-requirement/",
+      "source": "USC Student Health"
+    },
+    {
       "quote": "If you are starting as a new student in the spring semester, submit the waiver before the third week of the spring semester in your first year, and then annually each fall.",
       "lang": "en",
       "url": "https://sites.usc.edu/new-student-health-requirements/costs/health-insurance-requirement/",
@@ -41,7 +47,7 @@
   ],
   "gives": "USC's pages differ. One names only insurance through the job of a parent, spouse or partner, Medi-Cal, and US veterans. Another says any plan that meets the rules and covers you in Southern California",
   "needs": [
-    "A new request every year, in the fall",
+    "A new request every fall, by the Friday of the third week of classes",
     "In the fall and the spring: a referral from Student Health before you see another doctor, except in an emergency"
   ],
   "dates": [

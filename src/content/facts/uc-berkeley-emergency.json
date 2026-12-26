@@ -6,6 +6,7 @@
   "campus": "uc-berkeley",
   "answer": "yes",
   "who": "All enrolled students, international students named",
+  "rule": "Berkeley may help once with up to a month's rent, with food or another emergency, but not with tuition. For a doctor's bill the international office has a fund, up to US$1,000. You can ask for both; neither is certain.",
   "says": [
     {
       "quote": "All enrolled students are eligible to request support, including grad, undergrad, international, and undocumented students.",
@@ -32,7 +33,7 @@
       "source": "Berkeley food pantry"
     }
   ],
-  "gives": "Once: up to a month's rent, food or another emergency, not tuition. The international office's own fund pays up to US$1,000 of a doctor's bill. In term there is a free food pantry in the MLK Student Union; it opens again after January 18",
+  "gives": "In term there is also a free food pantry in the MLK Student Union; it opens again after January 18",
   "needs": [
     "Your other money used up first",
     "For the doctor's bill: not paid yet, not covered by insurance, not with a debt collector"

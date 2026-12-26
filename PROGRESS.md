@@ -104,7 +104,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - [x] M12.0 (54847d9) A page for each campus, `/resources/campus/<id>/`, and a way in that names them all with their state and finds one by a few letters. The page they shared had 480 KB; the way in has 16, a campus 40 to 80. Its old addresses still arrive. A campus is one line in `src/lib/campuses.ts`; its page, the way in, the counsellor's question, the search and the tests follow from it and its facts
 - [x] M12.1 (4acb060) Cornell, Illinois, Michigan and Washington: 37 facts, each read by a second and a third reader, and an award for new students at Michigan on the transfer page. Ohio State's and Harvard's cards now begin with the rule in plain words
 - [x] M12.2 (69c243f) Lighter cards: the counsellor's page is 633 KB instead of 980, with the same cards on it, and a campus's page a third smaller
-- [x] M12.3 (this commit) Penn (the University of Pennsylvania), UC Davis and USC: 24 facts, each read by a second reader. Iowa State's and Purdue's cards now begin with the rule in plain words, and Iowa State's says when the doors are locked in the winter
+- [x] M12.3 (825a9a9) Penn (the University of Pennsylvania), UC Davis and USC: 24 facts, each read by a second reader. Iowa State's and Purdue's cards now begin with the rule in plain words, and Iowa State's says when the doors are locked in the winter
+- [x] M12.4 (this commit) Stanford: 10 facts, each read by a second and a third reader. UC Berkeley's and UCLA's cards now begin with the rule in plain words, so every campus's do; the corrected cards of Penn, USC and UC Davis read once more; Washington's tax card leads to the university's own page
 
 ## Needs Revnn (none of it blocks the build)
 - [x] Say yes or no to publishing (HANDOFF §18): yes, on 2026-12-21
@@ -266,6 +267,8 @@ _(none; the only planned question is HANDOFF §18, at M6)_
 - 2026-12-26: **USC's CPT card says what its page leaves open:** the office approves CPT only where every student of the program must do practical work, and the page didn't mention the court's order of November 17 on the day we read it. The card asks the student to ask.
 - 2026-12-26: **Where two pages of one university differ, the card says so.** One page of USC lets a student out of its insurance only for a family member's job, Medi-Cal or US veterans; another for any plan that meets its rules. The card gives both and sends the student to Student Health.
 - 2026-12-26: **UC Davis has four cards and says what is missing.** Its international office, insurance, aid and research pages refuse our reader, so nothing on CPT, OPT, insurance or money is there. Penn's page says the same of its international office and aid for undergraduates.
+- 2026-12-26: **Stanford's OPT card says 14 days, as its office does,** although the government's rule is 30 days from the date on the I-20: the office writes that a later application is refused, and earlier is never wrong. Its CPT card tells students to wait, because the office asks for that until it publishes new steps.
+- 2026-12-26: **A card leads to the university's own page first.** The volunteers who do Washington's nonresident tax returns have their page on a professor's own site; the card's main link is now the international office's page that sends students there.
 
 ## Handoff log
 - 2026-12-21: Claude (claude.ai, NAMSA Resource Hub project) wrote v1 of this handoff (Convex, Claude API, Azure).

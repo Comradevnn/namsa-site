@@ -1,13 +1,19 @@
 {
   "slug": "washington-tax",
   "title": "Free help with the nonresident tax return",
-  "org": "UW VITA, linked from the international office",
+  "org": "UW International Student Services",
   "topic": "papers",
   "campus": "washington",
   "answer": "yes",
   "who": "Whoever earned at most US$80,000 and is single (US$96,000 for others)",
   "rule": "UW's volunteers prepare nonresident returns for international students, free, in Dempsey Hall 212, from January 26 to April 16, 2027.",
   "says": [
+    {
+      "quote": "The UW Volunteer Income Tax Assistance program provides free tax help and preparation including preparing non-resident returns.",
+      "lang": "en",
+      "url": "https://iss.washington.edu/taxes/",
+      "source": "UW International Student Services"
+    },
     {
       "quote": "We also prepare nonresident tax returns for international students.",
       "lang": "en",

@@ -1,0 +1,57 @@
+{
+  "slug": "stanford-college-aid",
+  "title": "Aid for undergraduates: ask when you apply, or never",
+  "org": "Stanford Financial Aid",
+  "topic": "money",
+  "campus": "stanford",
+  "answer": "yes",
+  "who": "International students who apply to Stanford as undergraduates",
+  "rule": "Say on your application for admission that you need aid. If you don't, you can't get aid from Stanford as an undergraduate later on, unless your status changes and you can get aid from the US government.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students who do not request consideration for financial aid at the time they apply for admission will not be eligible to apply for aid at Stanford throughout their undergraduate years.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "International students needing assistance must make that indication on the admission application.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Stanford has a limited amount of financial aid for international students.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "Applicants who are admitted with eligibility for aid will be awarded assistance from institutional funds based on their family financial circumstances.",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+      "source": "Stanford Financial Aid"
+    },
+    {
+      "quote": "In order to receive university scholarship funds, international students must obtain either a Social Security number (SSN) or an Individual Taxpayer Identification Number (ITIN).",
+      "lang": "en",
+      "url": "https://financialaid.stanford.edu/undergrad/how/international.html",
+      "source": "Stanford Financial Aid"
+    }
+  ],
+  "gives": "Aid by what your family can pay. There is only a limited amount for international students. The page is from 2022, so ask whether it still holds",
+  "needs": [
+    "If you get aid: a Social Security number or an ITIN. Bechtel says how to get one"
+  ],
+  "ask": [
+    "Stanford Financial Aid"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

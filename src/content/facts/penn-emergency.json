@@ -50,6 +50,12 @@
       "source": "Penn Graduate Student Center"
     },
     {
+      "quote": "Expenses accrued in a previous academic year and/or more than six months prior to the application date may not be covered.",
+      "lang": "en",
+      "url": "https://gsc.upenn.edu/grad-emergency-fund",
+      "source": "Penn Graduate Student Center"
+    },
+    {
       "quote": "Unanticipated or emergency medical expenses (up to 50% of out-of-pocket cost for allowable expenses excluding insurance co-pays and deductibles)",
       "lang": "en",
       "url": "https://gsc.upenn.edu/grad-emergency-fund",
@@ -60,7 +66,8 @@
     "Bills, or an estimate",
     "You have tried grants, loans and work first",
     "You live in or near Philadelphia",
-    "Not for tuition, fees, rent or books. Of a doctor's bill half at most, and nothing of what your insurance leaves to you",
+    "Not for tuition, fees, rent or books. Of sudden medical costs half at most of what you pay yourself, and no co-pays or deductibles. Nothing for routine care or an illness you have had for long",
+    "Costs from this academic year. Older than six months, they may be refused",
     "At most twice a year. It may be taxed"
   ],
   "rolling": true,

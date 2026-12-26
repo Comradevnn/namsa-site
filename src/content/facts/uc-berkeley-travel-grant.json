@@ -9,6 +9,7 @@
   ],
   "answer": "yes",
   "who": "Undergraduates and graduate students of any subject and any citizenship",
+  "rule": "You can ask the Southeast Asia center for up to US$500, for a short research trip or to speak at a conference, whatever your subject and citizenship. Not everyone gets it.",
   "says": [
     {
       "quote": "There is no restriction as to the level, departmental affiliation, or citizenship of the applicant.",
@@ -29,7 +30,7 @@
       "source": "Berkeley, Center for Southeast Asia Studies"
     }
   ],
-  "gives": "Up to US$500, or US$1,100 for graduate students going overseas, for a short research trip or to speak at a conference",
+  "gives": "Graduate students who go overseas: up to US$1,100",
   "needs": [
     "A one-page proposal and a budget",
     "Enrolled for the whole trip",

@@ -9,6 +9,7 @@
   ],
   "answer": "yes",
   "who": "F-1 students after one full academic year, with a job offer in their major. Some graduate programs have other rules",
+  "rule": "UCLA gives CPT for one quarter or semester at a time, and you take an internship course each time. In your last quarter you also need one more course that you must have to graduate.",
   "says": [
     {
       "quote": "CPT requests are approved one quarter or semester at a time",
@@ -47,10 +48,9 @@
       "source": "UCLA Dashew Center"
     }
   ],
-  "gives": "Permission for one quarter or semester at a time, in about 10 working days. The court order behind it is preliminary: UCLA can't say how this CPT will be seen later",
+  "gives": "The permission, in about 10 working days. The court order behind it is preliminary: UCLA can't say how this CPT will be seen later",
   "needs": [
     "The internship course in the same term, studying full-time",
-    "In your final quarter: one more course that you need to graduate",
     "In term time, if the work is on site more than 50 miles away: a letter from your department",
     "Over 20 hours a week: in summer only"
   ],

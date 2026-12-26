@@ -6,6 +6,7 @@
   "campus": "ucla",
   "answer": "yes",
   "who": "International students at UCLA",
+  "rule": "The Dashew Center buys discount codes for Sprintax, the tax program, for UCLA's international students. Whoever asks first gets one.",
   "says": [
     {
       "quote": "The Dashew Center purchases discount codes for International UCLA students and scholars every tax season.",
@@ -26,7 +27,7 @@
       "source": "UCLA Dashew Center"
     }
   ],
-  "gives": "A discount on Sprintax, for the federal and the California return",
+  "gives": "A lower price for the federal and the California return",
   "needs": [
     "If UCLA paid you: GLACIER does the federal return, then UCLA's volunteers (VITA) help with the state one for free"
   ],

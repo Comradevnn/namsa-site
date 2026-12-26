@@ -1,0 +1,78 @@
+{
+  "slug": "stanford-a-level",
+  "title": "A few A-Levels earn credit, AS none",
+  "org": "Stanford Student Services",
+  "topic": "campus",
+  "campus": "stanford",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels, for those who start in 2026-27. STPM and UEC aren't named",
+  "rule": "British A-Levels: chemistry, mathematics, physics and some languages earn units with an A or B, further mathematics with an A, computer science with an A to D. What isn't on the chart earns nothing.",
+  "says": [
+    {
+      "quote": "GCEUK Chemistry A or B 10 CHEM 31A/31B or 31E",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "GCEUK* Mathematics A-B 6 MATH 19/20",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "GCEUK* Further Math A 6 MATH 19/20",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "GCEUK* Physics A-B 8 PHYSICS 21/23",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "GCEUK Computer Science A-D 5 CS 105,106A",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "Testing boards and Academic Subjects not listed on this chart are not eligible for credit by exam.",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "AS-Levels/GCSEs, and standard-level (SL) subject tests for the International Baccalaureate are not accepted.",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "You can apply a maximum of 45 quarter units of advanced testing credit or coursework transfer credit toward your undergraduate degree.",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    },
+    {
+      "quote": "Stanford may remove test credit from your record if your subsequent Stanford coursework duplicates test credit equivalent course content.",
+      "lang": "en",
+      "url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/external-test-0",
+      "source": "Stanford Student Services"
+    }
+  ],
+  "gives": "10 units for chemistry, 8 for physics, 6 for mathematics, 5 for computer science. Mathematics and further mathematics together still give 6. Biology and economics A-Levels aren't on the chart. H2 A-Levels have a list of their own: computer science needs an A there, and further mathematics and languages aren't on it",
+  "needs": [
+    "At most 45 units from exams and other colleges together",
+    "Don't take the same course again at Stanford: the credit can be removed"
+  ],
+  "first": "The chart has one list for British A-Levels and one for H2 A-Levels. Ask which one your exam board belongs to.",
+  "ask": [
+    "Stanford Student Services"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

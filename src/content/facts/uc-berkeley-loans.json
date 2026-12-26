@@ -6,6 +6,7 @@
   "campus": "uc-berkeley",
   "answer": "yes",
   "who": "Registered international students who can show need. For the Shih Loan, students from China, Taiwan and Singapore come first",
+  "rule": "The Shih Loan lends you up to one semester of tuition and fees a year, without interest while you study full-time. International House lends up to US$2,000 without interest.",
   "says": [
     {
       "quote": "Priority is given to students from China (including Hong Kong), Taiwan, and Singapore, but any qualified student who demonstrates need can be considered.",
@@ -44,7 +45,7 @@
       "source": "International House, Osher loan"
     }
   ],
-  "gives": "Shih Loan: up to one semester of tuition and fees a year; after your studies it costs 5%. International House: up to US$2,000, paid back monthly or within four to six months",
+  "gives": "All Shih Loans together: at most one year's tuition and fees. After your studies they cost 5%. International House wants its money back monthly or within four to six months",
   "needs": [
     "Shih Loan: full-time study, a Social Security number, and two semesters done or a sudden change. They may want a US citizen or permanent resident with a full-time job to sign with you"
   ],

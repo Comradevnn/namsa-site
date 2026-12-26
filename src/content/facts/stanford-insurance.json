@@ -1,0 +1,84 @@
+{
+  "slug": "stanford-insurance",
+  "title": "Cardinal Care: US$8,808 a year, unless you act in time",
+  "org": "Stanford Vaden Health Services",
+  "topic": "money",
+  "campus": "stanford",
+  "answer": "yes",
+  "who": "Every student, in the first quarter they are here in each year",
+  "rule": "Stanford puts you into its health insurance, Cardinal Care, by itself. To use your own instead you have to ask, every year, before the deadline of your first quarter. Miss it, and you pay until August 31, 2027.",
+  "says": [
+    {
+      "quote": "All students, in their first active quarter of each year, will be auto-enrolled in the university-sponsored health insurance plan, Cardinal Care.",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and-0",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Students have the option of remaining enrolled, or submitting a request to waive coverage (using another plan that meets university requirements) by the applicable waiver deadline.",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and-0",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Students who do not waive Cardinal Care coverage by the applicable deadline will be enrolled in Cardinal Care health insurance for the remainder of the plan year through Aug. 31, 2027",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and-0",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Autumn Sep 1 – Aug 31 12 $8,808 Charge on bill $2,936 $2,936 $2,936 $0",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and-0",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Winter Jan 1 – Aug 31 8 $5,872 Charge on bill $2,936 $2,936 $0",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and-0",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Spring Apr 1 – Aug 31 5 $3,670 Charge on bill $3,670 $0",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and-0",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Requests to waive Cardinal Care health insurance coverage will be granted only when the alternative health insurance coverage meets minimum requirements established by the university.",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and/health",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Covers the entire academic year (September 1 through August 31). Gaps in coverage are not allowed.",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and/health",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "Contains no exclusions for pre-existing conditions",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and/health",
+      "source": "Stanford Vaden Health Services"
+    },
+    {
+      "quote": "All students are automatically enrolled in Cardinal Care health insurance coverage and must take action to acknowledge the Cardinal Care Enrollment Policy by the applicable deadline.",
+      "lang": "en",
+      "url": "https://vaden.stanford.edu/student-and-dependent-health-insurance/2026-2027-student-health-insurance-cardinal-care-and-0",
+      "source": "Stanford Vaden Health Services"
+    }
+  ],
+  "gives": "US$2,936 on the bill of the autumn, the winter and the spring. Whoever starts in the winter pays US$5,872 until August, in the spring US$3,670",
+  "needs": [
+    "Everybody confirms the insurance rules in Axess, also those who stay in",
+    "To leave it: another insurance from September to August without a gap, as US law asks (the Affordable Care Act). Near Stanford it pays for normal care and mental health care, for medicines and for illnesses you already have, and you pay at most US$10,600 a year yourself"
+  ],
+  "nextRound": "For the winter the day was December 15; the spring's is in March. We couldn't open the rules for international students: ask Vaden which day is yours.",
+  "ask": [
+    "Stanford Vaden Health Services"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
