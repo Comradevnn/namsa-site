@@ -1,0 +1,71 @@
+{
+  "slug": "caltech-emergency-loan",
+  "title": "Undergraduates: a short loan of up to about US$500, and an emergency fund",
+  "org": "Caltech Deans' Office",
+  "topic": "money",
+  "campus": "caltech",
+  "answer": "ask",
+  "who": "Undergraduates. The page names no citizenship rule, so ask",
+  "rule": "The deans can lend you up to about US$500 for a short time, now and then more. For a hardship that could stop your studies there is also the Student Emergency Fund, a grant. It is paid only while there is money in it.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The Deans can provide emergency loans for students who need funds on a short term basis.",
+      "lang": "en",
+      "url": "https://deans.caltech.edu/awards_funding/short-term-and-emergency-resources",
+      "source": "Caltech Deans' Office"
+    },
+    {
+      "quote": "The loans are ordinarily limited to $500 but there is some flexibility with regard to this limit.",
+      "lang": "en",
+      "url": "https://deans.caltech.edu/awards_funding/short-term-and-emergency-resources",
+      "source": "Caltech Deans' Office"
+    },
+    {
+      "quote": "The loan cannot be used to pay your student account.",
+      "lang": "en",
+      "url": "https://deans.caltech.edu/awards_funding/short-term-and-emergency-resources",
+      "source": "Caltech Deans' Office"
+    },
+    {
+      "quote": "The purpose of the Fund is to provide financial assistance to students who are faced with an emergency hardship that affects their ability to continue their studies.",
+      "lang": "en",
+      "url": "https://deans.caltech.edu/awards_funding/short-term-and-emergency-resources",
+      "source": "Caltech Deans' Office"
+    },
+    {
+      "quote": "A student seeking a grant from the Emergency Fund to deal with an emergency hardship should complete the Undergraduate Student Emergency Fund Application to explain the situation and justify the amount sought.",
+      "lang": "en",
+      "url": "https://deans.caltech.edu/awards_funding/short-term-and-emergency-resources",
+      "source": "Caltech Deans' Office"
+    },
+    {
+      "quote": "This may include evidence of the student's financial resources as well as obligations and expenses.",
+      "lang": "en",
+      "url": "https://deans.caltech.edu/awards_funding/short-term-and-emergency-resources",
+      "source": "Caltech Deans' Office"
+    },
+    {
+      "quote": "Awards are contingent on the availability of funds.",
+      "lang": "en",
+      "url": "https://deans.caltech.edu/awards_funding/short-term-and-emergency-resources",
+      "source": "Caltech Deans' Office"
+    }
+  ],
+  "gives": "The fund has helped with bills for doctors, dentists and mental health, and with emergency travel",
+  "needs": [
+    "The loan can't pay your student account",
+    "For the fund: the form, with what happened, how much you need and why, and maybe papers on what you have and what you owe",
+    "The page doesn't say when the loan must be paid back: ask before you take it"
+  ],
+  "ask": [
+    "Caltech Deans' Office"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

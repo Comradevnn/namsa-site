@@ -47,7 +47,7 @@ HELP University's 2026 fee list no longer has an American programme. We couldn't
 
 ## Money for these transfers
 
-<!-- facts: iowa-state-adtp, asu-transfer-award, michigan-new-students, minnesota-new-students, wichita-state-new-students, western-michigan-new-students, iowa-state-merit -->
+<!-- facts: caltech-first-years, iowa-state-adtp, asu-transfer-award, michigan-new-students, minnesota-new-students, wichita-state-new-students, western-michigan-new-students, iowa-state-merit -->
 
 **On Iowa State's automatic award:** computer science and other liberal arts and sciences majors can get another $2,000 a year.
 

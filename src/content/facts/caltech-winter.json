@@ -1,0 +1,55 @@
+{
+  "slug": "caltech-winter",
+  "title": "Your room stays open all winter, but you must tell Housing",
+  "org": "Caltech Housing",
+  "topic": "campus",
+  "campus": "caltech",
+  "answer": "yes",
+  "who": "Students in Caltech housing",
+  "rule": "The breaks are part of the housing contract, so you can stay in your room. Fill in the form on Housing's page, which opens about a month before each break. The undergraduates' meal plan stops until January 4.",
+  "says": [
+    {
+      "quote": "Students are permitted to stay on campus during holiday breaks, but they must notify the Institute that they will be on campus by submitting the form on this page.",
+      "lang": "en",
+      "url": "https://housing.caltech.edu/undergrads/winter-break-housing",
+      "source": "Caltech Housing"
+    },
+    {
+      "quote": "This form will go live approximately one month before the start of the holiday break.",
+      "lang": "en",
+      "url": "https://housing.caltech.edu/undergrads/winter-break-housing",
+      "source": "Caltech Housing"
+    },
+    {
+      "quote": "Break periods including Thanksgiving, winter and spring breaks are included in the housing contract.",
+      "lang": "en",
+      "url": "https://housing.caltech.edu/documents/20914/ResidentGuide.pdf",
+      "source": "Caltech Housing"
+    },
+    {
+      "quote": "FIRST TERM: 9/23/2026 – 12/11/2026 SECOND TERM: 1/4/2027 – 3/17/2027 THIRD TERM: 3/29/2027 – 6/11/2027",
+      "lang": "en",
+      "url": "https://dining.caltech.edu/documents/34458/Meal_plan_2026_-_2027.pdf",
+      "source": "Caltech Dining Services"
+    }
+  ],
+  "gives": "The graduate students' page has a form of its own",
+  "needs": [
+    "Buy or cook your own food in the break. In the spring the meal plan stops again, from March 18 to 28"
+  ],
+  "dates": [
+    {
+      "label": "The meal plan begins again",
+      "date": "2027-01-04",
+      "quote": "FIRST TERM: 9/23/2026 – 12/11/2026 SECOND TERM: 1/4/2027 – 3/17/2027 THIRD TERM: 3/29/2027 – 6/11/2027",
+      "url": "https://dining.caltech.edu/documents/34458/Meal_plan_2026_-_2027.pdf"
+    }
+  ],
+  "first": "Staying now and didn't fill in the form? Tell the Housing Office, +1 626 395 6176.",
+  "ask": [
+    "Caltech Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

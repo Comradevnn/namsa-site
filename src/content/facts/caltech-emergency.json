@@ -1,0 +1,90 @@
+{
+  "slug": "caltech-emergency",
+  "title": "Graduate students: help with a sudden cost, and a loan of up to US$2,500",
+  "org": "Caltech Graduate Studies Office",
+  "topic": "money",
+  "campus": "caltech",
+  "answer": "ask",
+  "who": "Graduate students, enrolled and in good academic standing. The pages name no citizenship rule, so ask",
+  "rule": "The Emergency Fund pays part of a sudden cost from the past 12 months, usually US$1,000 or more. If it says no or isn't enough, there is a loan of up to US$2,500: no interest for 90 days, then 5%.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Students must be actively enrolled and in good academic standing.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/emergency-funding",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "The emergency must have occurred within the past 12 months and involve an expense incurred by the student.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/emergency-funding",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "Requests should ordinarily involve at least $1,000 in documented, unreimbursed out-of-pocket expenses.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/emergency-funding",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "Requests below $1,000 may be considered in exceptional circumstances.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/emergency-funding",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "The Emergency Fund is intended to help offset a portion of an eligible expense, not reimburse the full cost.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/emergency-funding",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "Students who do not qualify for Emergency funding or need additional assistance may apply for an Emergency Loan through the Graduate Studies Office.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/emergency-funding",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "A non-interest-bearing loan for the first 90 days after disbursement for up to $2,500 may be obtained by graduate students for unexpected emergencies.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/loans",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "If the loan is not paid within the 90 days after disbursement, interest at 5% will begin to accrue.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/loans",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "Caltech offers a 0% interest loan of $3,000 to incoming students.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/financialsupport/loans",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "International graduate financial aid applicants (including citizens of Canada and Mexico) are not eligible for loan funds in their first year of study at Caltech.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/applying/how/gradinternational",
+      "source": "Caltech Financial Aid"
+    }
+  ],
+  "gives": "New at Caltech? The office also lends US$3,000 without interest to new students, paid out in September and paid back from April, over 18 months. But the Financial Aid Office says that international graduate students get no loans in their first year, so ask whether that holds for these two",
+  "needs": [
+    "Papers that show the cost, and for a doctor or dentist that your insurance has decided first. Can't pay it yourself first? Ask: another page of the office says that it can pay an approved cost directly",
+    "Not for everyday costs, routine care at a doctor or dentist, a lawyer, a car, glasses, or costs of your family",
+    "The money usually comes with your pay, and tax can go off it",
+    "For a loan: financial need and good progress in your studies"
+  ],
+  "ask": [
+    "Caltech Graduate Studies Office"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

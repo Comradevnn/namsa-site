@@ -1,0 +1,56 @@
+{
+  "slug": "caltech-halal",
+  "title": "Halal meals if you ask, and a prayer room under the Red Door Café",
+  "org": "Caltech Dining Services",
+  "topic": "campus",
+  "campus": "caltech",
+  "answer": "yes",
+  "who": "Halal meals: students who apply for them. The room: for prayer and meditation, members of the Muslim Student Association among others",
+  "rule": "Dining cooks halal meals for students who send in its Special Meals form and are accepted. Hameetman Club Room 1, in the basement of the Red Door Café, is kept for prayer. There are Friday prayers on campus every week.",
+  "says": [
+    {
+      "quote": "Caltech Dining Services provides Halal and Kosher meals to those observing Muslim or Jewish dietary laws, we provide gluten-free meals to gluten-intolerant students, and we will provide a meal for any special dietary need.",
+      "lang": "en",
+      "url": "https://dining.caltech.edu/student-meal-plan",
+      "source": "Caltech Dining Services"
+    },
+    {
+      "quote": "Please note that submission of the application does not guarantee approval",
+      "lang": "en",
+      "url": "https://dining.caltech.edu/student-meal-plan",
+      "source": "Caltech Dining Services"
+    },
+    {
+      "quote": "Club Room 1 is not available for reservation on Booked because it is designated as a dedicated Prayer and Meditation Room.",
+      "lang": "en",
+      "url": "https://sfe.caltech.edu/resources/hameetman-center",
+      "source": "Hameetman Center, Caltech"
+    },
+    {
+      "quote": "Hameetman Club Room 1 in the basement of Red Door Cafe is available for members to pray in on-campus.",
+      "lang": "en",
+      "url": "https://msa.clubs.caltech.edu/events",
+      "source": "Muslim Student Association at Caltech"
+    },
+    {
+      "quote": "We have Friday prayers on campus every week, led by one of our members.",
+      "lang": "en",
+      "url": "https://msa.clubs.caltech.edu/events",
+      "source": "Muslim Student Association at Caltech"
+    },
+    {
+      "quote": "During Ramadan, carpooling to Masjid Qurtubah for iftar and taraweeh prayers is coordinated between members.",
+      "lang": "en",
+      "url": "https://msa.clubs.caltech.edu/events",
+      "source": "Muslim Student Association at Caltech"
+    }
+  ],
+  "gives": "In Ramadan, Dining has a form of its own for suhoor and iftar meals, and the Muslim Student Association shares cars to a mosque for iftar and taraweeh. Its mailing list says each week when Friday prayers are",
+  "ask": [
+    "Caltech Dining Services",
+    "Muslim Student Association at Caltech"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

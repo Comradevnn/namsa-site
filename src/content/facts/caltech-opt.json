@@ -1,0 +1,86 @@
+{
+  "slug": "caltech-opt",
+  "title": "OPT at Caltech: no work in the gap, not even in your own lab",
+  "org": "International Student Programs (ISP), Caltech",
+  "topic": "work",
+  "campus": "caltech",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree",
+  "rule": "Between the end of your program and the start of OPT you can't work at all, not even for Caltech, so choose both days with ISP. Send its OPT form at most 30 days before you file. The start day can't be changed later.",
+  "says": [
+    {
+      "quote": "No employment permitted during the gap between your I-20 Program Completion Date and OPT Start Date.",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "This includes being paid by Caltech.",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "PhD: The defense date or as late as the end of the academic term in which you last enrolled.",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "Must be after your I-20 Program Completion Date but no more than 60 days after your Program Completion Date",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "Cannot be changed after the OPT application has been submitted to USCIS",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "Complete the OPT Request Form no more than 30 days prior to your filing date.",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "USCIS and Application Deadlines operate on Coordinated Universal Time (UTC).",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "Caltech GRADUATE STUDENTS who are covered under the Union CBA may be eligible for reimbursement of immigration-related expenses up to $500 per person, per degree program.",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "ISP is not involved in eligibility determination or in the reimbursement process.",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/opt",
+      "source": "International Student Programs (ISP), Caltech"
+    },
+    {
+      "quote": "The I-983 must be received by ISP before ISP can the I-20 for STEM application.",
+      "lang": "en",
+      "url": "https://international.caltech.edu/employment/f1-students/stem",
+      "source": "International Student Programs (ISP), Caltech"
+    }
+  ],
+  "gives": "Graduate students covered by the union's agreement may get back up to US$500 of their immigration costs in all, for each degree. Ask Procurement Services, not ISP",
+  "needs": [
+    "For a PhD the program can end on the day of the defense or as late as the end of that term",
+    "The deadlines run on UTC, so in Pasadena the last day ends in the afternoon",
+    "An old draft of the page is still online and allows only 30 days for the start of OPT, not 60: let ISP confirm your day",
+    "Moving soon? Use ISP's address for the card, because the mail isn't forwarded",
+    "Later, for STEM: ISP needs the signed training plan (I-983) before it makes the new I-20"
+  ],
+  "ask": [
+    "International Student Programs (ISP), Caltech"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

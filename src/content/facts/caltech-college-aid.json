@@ -1,0 +1,78 @@
+{
+  "slug": "caltech-college-aid",
+  "title": "Aid from Caltech: only if you had it in your first year",
+  "org": "Caltech Financial Aid",
+  "topic": "money",
+  "campus": "caltech",
+  "answer": "yes",
+  "who": "International undergraduates who got aid from Caltech for their first year",
+  "rule": "If you got aid for your first year, ask again every year. If you didn't, there is no aid from Caltech for you as an undergraduate, and no appeal. Transfers from abroad get none either.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "An international citizen who does not receive assistance for their first year at Caltech is not eligible for aid for any other academic period during their undergraduate career.",
+      "lang": "en",
+      "url": "https://www.admissions.caltech.edu/documents/6959/International_Financial_Aid_Statement_of_Intent.pdf",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "This policy cannot be appealed and no exceptions will be granted at any time during their undergraduate career.",
+      "lang": "en",
+      "url": "https://www.admissions.caltech.edu/documents/6959/International_Financial_Aid_Statement_of_Intent.pdf",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "An international citizen who applies for aid and is offered financial assistance for the first year will be eligible to reapply for financial aid in subsequent years.",
+      "lang": "en",
+      "url": "https://www.admissions.caltech.edu/documents/6959/International_Financial_Aid_Statement_of_Intent.pdf",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "All eligible students must reapply for aid each year.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/applying/how/newinternationalrd",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "There is no financial aid available for international students who apply for admission as a transfer or 3/2.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/applying/international-students",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "You will not receive less financial aid if you complete your financial aid application after the priority deadline; however, it will take longer to receive your financial aid decision.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/applying/deadlines",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "There are no exceptions to the hard deadline.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/applying/deadlines",
+      "source": "Caltech Financial Aid"
+    }
+  ],
+  "gives": "No aid? The page on the deans' emergency money below doesn't ask whether you have it",
+  "needs": [
+    "The CSS Profile, your parents' tax papers, your own tax return if you have one, and Caltech's own forms, new every year",
+    "Late only makes the answer slower, but every year there is also a last day without exceptions: ask for it"
+  ],
+  "dates": [
+    {
+      "label": "To be among the first to hear about aid for 2027-28",
+      "date": "2027-05-20",
+      "quote": "All Continuing Students May 20, 2027",
+      "url": "https://www.finaid.caltech.edu/applying/deadlines"
+    }
+  ],
+  "ask": [
+    "Caltech Financial Aid"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

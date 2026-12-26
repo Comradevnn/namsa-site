@@ -1,0 +1,72 @@
+{
+  "slug": "caltech-insurance",
+  "title": "Insurance: US$5,388 a year for undergraduates, less for graduate students",
+  "org": "Caltech Financial Aid",
+  "topic": "money",
+  "campus": "caltech",
+  "answer": "yes",
+  "who": "All students at Caltech",
+  "rule": "Undergraduates pay US$1,796 three times a year, unless they have a comparable plan. With aid from Caltech, ask for the form that adds it to your aid. Graduate students pay only a part, because Caltech pays the rest.",
+  "says": [
+    {
+      "quote": "The plan will cost $5,388 for the 2026-27 school year—$1,796 per Insurance Term.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/costs",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "Students are not required to purchase health insurance through Caltech provided they have coverage through a comparable plan.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/costs",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "Financial aid recipients who enroll in the Caltech Student Health Insurance Plan may request that the expense be added to their estimated cost of attendance by completing the Financial Aid Request for Caltech Student Health Insurance Plan form.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/costs",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "Students will be offered grant assistance to cover the additional expense.",
+      "lang": "en",
+      "url": "https://www.finaid.caltech.edu/costs",
+      "source": "Caltech Financial Aid"
+    },
+    {
+      "quote": "All graduate students are required to have health insurance and most elect to use the Caltech plan.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/current/health-and-wellness",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "The premium is subsidized by the Institute and the students are asked to pay a modest portion.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/current/health-and-wellness",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "Enrolled graduate students are eligible to apply for reimbursement for health insurance costs incurred within the past 12 months, up to $140 per month, per dependent.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/current/health-and-wellness",
+      "source": "Caltech Graduate Studies Office"
+    },
+    {
+      "quote": "Only enrolled graduate students are eligible, and students who are completing their studies should be sure to submit their request form at least one month prior to the end of their final term.",
+      "lang": "en",
+      "url": "https://gradoffice.caltech.edu/current/health-and-wellness",
+      "source": "Caltech Graduate Studies Office"
+    }
+  ],
+  "gives": "A graduate student with a family can get up to US$140 a month back for the insurance of each dependent, less tax. An older page says US$100",
+  "needs": [
+    "Another plan must meet Caltech's rules for a waiver. We didn't find them on the pages we read: ask before you buy one",
+    "The money back for a family: for costs of the past 12 months, and at least a month before your last term ends"
+  ],
+  "ask": [
+    "Caltech Financial Aid",
+    "Caltech Graduate Studies Office"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

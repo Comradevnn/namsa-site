@@ -103,7 +103,7 @@ const students: Student[] = [
   {
     who: "Amir, SPM done, wants a US engineering degree",
     taps: { after: "transfer", stage: "malaysia", sponsor: "self" },
-    coming: ["minnesota-new-students", "asu-transfer-award", "michigan-new-students", "iowa-state-adtp"],
+    coming: ["minnesota-new-students", "caltech-first-years", "asu-transfer-award", "michigan-new-students", "iowa-state-adtp"],
     has: ["spm-to-us", "taylors-adtp", "sunway-adtp"],
     not: ["ucla-tap"],
     never: ["mara-change-course"],
@@ -349,6 +349,17 @@ describe("invented students at a campus we have read", () => {
     const { own, not } = atCampus({ after: "money", stage: "graduate", field: "science", sponsor: "self", state: "MI", campus: "western-michigan" });
     expect(own).toEqual(["western-michigan-emergency", "western-michigan-insurance", "western-michigan-research-grant"]);
     expect(not.filter((s) => s.startsWith("western-michigan"))).toEqual([]);
+  });
+  it("Wei Jie, second year at Caltech, whose visa interview was cancelled: the fund for that, the deans' money, and aid only with the first year's behind it", () => {
+    const { own, not } = atCampus({ after: "money", stage: "university", year: "second", field: "science", sponsor: "self", state: "CA", campus: "caltech" });
+    expect(own).toEqual(expect.arrayContaining(["caltech-visa-fund", "caltech-emergency-loan", "caltech-college-aid", "caltech-insurance"]));
+    expect(not).toContain("caltech-emergency"); // for graduate students
+    expect(own).not.toContain("caltech-first-years"); // for people who aren't at any university yet
+  });
+  it("Nadia, a PhD student at Caltech, short of money: the graduates' fund and the fund for immigration costs, not the undergraduates' loan", () => {
+    const { own, not } = atCampus({ after: "money", stage: "graduate", field: "science", sponsor: "self", state: "CA", campus: "caltech" });
+    expect(own).toEqual(expect.arrayContaining(["caltech-visa-fund", "caltech-emergency", "caltech-insurance"]));
+    expect(not).toEqual(expect.arrayContaining(["caltech-emergency-loan", "caltech-college-aid"]));
   });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);

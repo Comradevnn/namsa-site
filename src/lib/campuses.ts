@@ -14,6 +14,7 @@ interface CampusLine {
 /** By name. The key stands in the address and in front of the campus's facts: `ohio-state` has `ohio-state-grant.json`. */
 export const CAMPUSES = {
   "arizona-state": { name: "Arizona State", state: "AZ", place: "Tempe", also: ["ASU"] },
+  caltech: { name: "Caltech", state: "CA", place: "Pasadena", also: ["California Institute of Technology"] },
   cornell: { name: "Cornell", state: "NY", place: "Ithaca" },
   harvard: { name: "Harvard", state: "MA" },
   illinois: { name: "Illinois", state: "IL", place: "Urbana-Champaign", also: ["UIUC", "U of I"] },
