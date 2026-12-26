@@ -1,0 +1,104 @@
+{
+  "slug": "carnegie-mellon-insurance",
+  "title": "Insurance: US$3,093 a year. Starting in the spring? Waiver by January 31",
+  "org": "Carnegie Mellon Student Insurance",
+  "topic": "money",
+  "campus": "carnegie-mellon",
+  "answer": "yes",
+  "who": "Full-time students who are in the US",
+  "rule": "Do nothing, and you are in the plan (SHIP): US$1,823 from January to July, and US$50 on top. To leave it you need a company licensed in the US, with an office and phone there, that pays for everyday care in Pittsburgh without a limit.",
+  "says": [
+    {
+      "quote": "Dec 14 - Jan 31 Spring Open Enrollment: only available to students starting in the spring term",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "Students who take no action, or do not complete their SHIP waiver applications during their Open Enrollment period, are auto-enrolled in the medical SHIP.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "is provided by a company licensed to do business in the United States, with a U.S. claims payment office and a U.S. phone number;",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "has unlimited annual and lifetime benefits (i.e., no policy maximum);",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "Spring students - if you are beginning studies in the spring term, you must have insurance active as of January 1.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "International students should not wait until they arrive in the U.S. to secure an insurance plan, or the effective date could be too late, and the waiver will be denied.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "Late waiver applications will be accepted for two weeks after a student's Open Enrollment deadline.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "Late waiver requests must be submitted by the student, and are subject to a $50 late fee, if approved.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "Auto-enrollments also incur a $50 processing fee.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/payment.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "Coverage Period: January 1 - July 31, 2027",
+      "lang": "en",
+      "url": "https://www.cmu.edu/health-services/student-insurance/payment.html",
+      "source": "Carnegie Mellon Student Insurance"
+    },
+    {
+      "quote": "Each year, a Sponsor Billing Authorization (pdf) form must be completed by an authorized representative of the sponsor and submitted to the Student Accounts Office by the following date (based on your first semester of sponsorship in the academic year):",
+      "lang": "en",
+      "url": "https://www.cmu.edu/sfs/billing/payments/sponsor.html",
+      "source": "Carnegie Mellon Student Financial Services"
+    }
+  ],
+  "gives": "Two weeks late is still possible, for US$50",
+  "needs": [
+    "The other insurance: valid from January 1, before you travel. A deductible of at most US$5,000, mental health and illnesses you already have covered from the first day",
+    "JPA, MARA or another sponsor pays from the spring on? Its form (Sponsor Billing Authorization) has to be there by January 15, and what it doesn't pay is yours"
+  ],
+  "dates": [
+    {
+      "label": "A sponsor that begins in the spring: its form for the bill",
+      "date": "2027-01-15",
+      "quote": "Spring: January 15",
+      "url": "https://www.cmu.edu/sfs/billing/payments/sponsor.html"
+    },
+    {
+      "label": "Starting in the spring? Last day of the waiver",
+      "date": "2027-01-31",
+      "quote": "Dec 14 - Jan 31 Spring Open Enrollment: only available to students starting in the spring term",
+      "url": "https://www.cmu.edu/health-services/student-insurance/waive.html"
+    }
+  ],
+  "ask": [
+    "Carnegie Mellon Student Insurance",
+    "Carnegie Mellon Student Financial Services"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "johns-hopkins-grant",
+  "title": "With need-based aid: up to US$2,000 toward a computer, once",
+  "org": "Johns Hopkins Student Financial Support",
+  "topic": "money",
+  "campus": "johns-hopkins",
+  "answer": "ask",
+  "who": "Undergraduates who have need-based aid from Hopkins now. The page doesn't say whether international students are meant too",
+  "rule": "You have need-based aid and need a computer? Ask for a Technology Grant: at most US$2,000, one time in all your years as an undergraduate. You send the form \"Budget Adjustment Request\" in SIS, with a price or a receipt.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "If you’re currently eligible for need-based financial aid, you can request a Technology Grant to assist in the purchase of a computer.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "Technology Grants will only be offered once during a student’s undergraduate career and are subject to a funding cap of $2,000.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "Price quotes or receipts should accompany all requests.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "Tablets, phones, or other stand-alone technology will not be considered.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    }
+  ],
+  "needs": [
+    "Not for a tablet, a phone or other single devices",
+    "Ask before you buy, so that you know whether it counts for you"
+  ],
+  "ask": [
+    "Johns Hopkins Student Financial Support"
+  ],
+  "rank": 8,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

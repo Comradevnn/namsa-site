@@ -1,0 +1,52 @@
+{
+  "slug": "johns-hopkins-college-aid",
+  "title": "Aid goes on by itself. None in your first year means none later",
+  "org": "Johns Hopkins Student Financial Support",
+  "topic": "money",
+  "campus": "johns-hopkins",
+  "answer": "yes",
+  "who": "International undergraduates who got need-based aid for their first year. Not for transfers",
+  "rule": "You had aid in year one? It goes on without a new application, worked out from what you sent then. You weren't offered any? Then there is none in any later year as an undergraduate, unless you become a permanent resident of the US.",
+  "for": {
+    "stage": [
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students who are not offered scholarship assistance for their first year at Hopkins will not be eligible for scholarship assistance for any other academic period while they are undergraduates.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "If you received financial aid in your first year, you will not need to reapply in future years.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "International students offered aid at admission do not need to reapply.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/applying-for-financial-aid/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "You must meet the criteria outlined in the policy for Satisfactory Academic Progress to continue receiving need-based financial aid.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    }
+  ],
+  "needs": [
+    "For eight semesters. A ninth has to be asked for, with your academic adviser",
+    "Your grades and credits must meet the rules for Satisfactory Academic Progress",
+    "Other pages say that you must apply again each year. That is for domestic students, says the FAQ"
+  ],
+  "ask": [
+    "Johns Hopkins Student Financial Support"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

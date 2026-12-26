@@ -1,0 +1,75 @@
+{
+  "slug": "northeastern-insurance",
+  "title": "Insurance: a plan from abroad is refused. New in January? Waiver by January 31",
+  "org": "Northeastern University Student Health Plan (NUSHP)",
+  "topic": "money",
+  "campus": "northeastern",
+  "answer": "yes",
+  "who": "Students who are billed for the Health Plan Fee",
+  "rule": "The plan (NUSHP) costs US$2,030 from January to August, US$3,049 a whole year. To leave it you need an insurance underwritten in the US that covers all care in Boston. An international plan is refused, even with a US partner.",
+  "says": [
+    {
+      "quote": "Spring semester coverage period: January 1, 2027 to August 31, 2027",
+      "lang": "en",
+      "url": "https://studenthealthplan.northeastern.edu/effective-dates-costs/",
+      "source": "Northeastern University Student Health Plan (NUSHP)"
+    },
+    {
+      "quote": "Your insurance plan is international, which is not compliant with the Affordable Care Act.",
+      "lang": "en",
+      "url": "https://studenthealthplan.northeastern.edu/waiver/",
+      "source": "Northeastern University Student Health Plan (NUSHP)"
+    },
+    {
+      "quote": "This is true even if the insurance provides coverage in the United States or if they have partnered with company in the United States to process claims.",
+      "lang": "en",
+      "url": "https://studenthealthplan.northeastern.edu/waiver/",
+      "source": "Northeastern University Student Health Plan (NUSHP)"
+    },
+    {
+      "quote": "Students are only able to submit a waiver after they have received their semester bill with the line item “Health Plan Fee.”",
+      "lang": "en",
+      "url": "https://studenthealthplan.northeastern.edu/waiver/",
+      "source": "Northeastern University Student Health Plan (NUSHP)"
+    },
+    {
+      "quote": "Must have no annual or lifetime caps on the amount of money the insurer will pay for services",
+      "lang": "en",
+      "url": "https://studenthealthplan.northeastern.edu/waiver/",
+      "source": "Northeastern University Student Health Plan (NUSHP)"
+    },
+    {
+      "quote": "Please know you will need to fill out this waiver every academic year that you are billed for the Health Plan Fee.",
+      "lang": "en",
+      "url": "https://studenthealthplan.northeastern.edu/waiver/",
+      "source": "Northeastern University Student Health Plan (NUSHP)"
+    },
+    {
+      "quote": "If the waiver deadline has passed, you will remain on the insurance until the end date, which is August 31.",
+      "lang": "en",
+      "url": "https://studenthealthplan.northeastern.edu/waiver/",
+      "source": "Northeastern University Student Health Plan (NUSHP)"
+    }
+  ],
+  "gives": "Miss the day, and you pay for the plan until August 31. Here since the autumn? The day for this year was September 30",
+  "needs": [
+    "The other insurance has to run for the whole time, from the first day",
+    "A new waiver every year, and only once the bill shows the fee",
+    "No email that it is approved? Then it isn't done",
+    "JPA or MARA behind you? The plan's pages name no exception: ask OGS and your sponsor"
+  ],
+  "dates": [
+    {
+      "label": "New in the spring? Last day of the waiver",
+      "date": "2027-01-31",
+      "quote": "The spring waiver deadline for incoming and newly eligible students is January 31, 2027.",
+      "url": "https://studenthealthplan.northeastern.edu/waiver/"
+    }
+  ],
+  "ask": [
+    "Northeastern University Student Health Plan (NUSHP)"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

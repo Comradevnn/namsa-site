@@ -1,0 +1,68 @@
+{
+  "slug": "boston-university-emergency",
+  "title": "Money in an emergency, for food, a bed, a flight or a doctor",
+  "org": "BU Dean of Students",
+  "topic": "money",
+  "campus": "boston-university",
+  "answer": "ask",
+  "who": "Students in a degree program, enrolled now or for the next term. The page names no rule on citizenship",
+  "rule": "The Student Emergency Assistance Fund looks at each case: food, a bed for a few nights, urgent travel, doctors and dentists. You send a form with what it costs and the papers. An answer takes 48 to 72 office hours, a week or more.",
+  "says": [
+    {
+      "quote": "Be a degree-seeking student at Boston University",
+      "lang": "en",
+      "url": "https://www.bu.edu/dos/resources-support/student-support-services/resources/student-emergency-assistance-fund/",
+      "source": "BU Dean of Students"
+    },
+    {
+      "quote": "The fund offers limited, case-by-case assistance for urgent financial needs and is intended to help students navigate short-term hardships.",
+      "lang": "en",
+      "url": "https://www.bu.edu/dos/resources-support/student-support-services/resources/student-emergency-assistance-fund/",
+      "source": "BU Dean of Students"
+    },
+    {
+      "quote": "Submit a completed request form with a detailed expense breakdown",
+      "lang": "en",
+      "url": "https://www.bu.edu/dos/resources-support/student-support-services/resources/student-emergency-assistance-fund/",
+      "source": "BU Dean of Students"
+    },
+    {
+      "quote": "Rent, deposits, or other ongoing housing costs",
+      "lang": "en",
+      "url": "https://www.bu.edu/dos/resources-support/student-support-services/resources/student-emergency-assistance-fund/",
+      "source": "BU Dean of Students"
+    },
+    {
+      "quote": "Students who are currently on a leave of absence, have withdrawn, have graduated, or are non-degree seeking are not eligible to access emergency funds.",
+      "lang": "en",
+      "url": "https://www.bu.edu/dos/resources-support/student-support-services/resources/student-emergency-assistance-fund/",
+      "source": "BU Dean of Students"
+    },
+    {
+      "quote": "Response times may be longer at the beginning of each semester",
+      "lang": "en",
+      "url": "https://www.bu.edu/dos/resources-support/student-support-services/resources/student-emergency-assistance-fund/",
+      "source": "BU Dean of Students"
+    },
+    {
+      "quote": "Once submitted, a staff member will respond within 48–72 business hours (Monday–Friday, 9 a.m.–5 p.m.).",
+      "lang": "en",
+      "url": "https://www.bu.edu/dos/resources-support/student-support-services/resources/student-emergency-assistance-fund/",
+      "source": "BU Dean of Students"
+    }
+  ],
+  "gives": "The page names no amount and doesn't say whether you pay it back: ask before you take it",
+  "needs": [
+    "A request isn't confidential: other offices of BU may see it",
+    "At the start of a semester it can take longer",
+    "Not for tuition, rent, deposits, lawyers or an ordinary trip",
+    "Bills, receipts or an estimate",
+    "Not while you are on leave"
+  ],
+  "ask": [
+    "BU Dean of Students"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

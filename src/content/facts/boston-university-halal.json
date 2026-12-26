@@ -1,0 +1,42 @@
+{
+  "slug": "boston-university-halal",
+  "title": "Halal every day in three dining halls, and the Halal Shack at the GSU",
+  "org": "BU Dining",
+  "topic": "campus",
+  "campus": "boston-university",
+  "answer": "yes",
+  "who": "Everyone who eats on the Charles River Campus",
+  "rule": "In term time Marciano Commons, Warren Towers and West Campus have certified halal food every day. For a place to pray, and the Friday prayers, ask Marsh Chapel's office: its list isn't ready yet.",
+  "says": [
+    {
+      "quote": "All dining halls on the Charles River Campus offer a wide range of halal-certified food products sourced from trustworthy vendors in the New England area, ensuring that everyone can find something they like.",
+      "lang": "en",
+      "url": "https://www.bu.edu/dining/nutrition/kosher-and-halal/",
+      "source": "BU Dining"
+    },
+    {
+      "quote": "While this tool is under construction, please stop by or contact the Marsh Chapel & Religious Life office for assistance locating the designated prayer spaces around campus.",
+      "lang": "en",
+      "url": "https://www.bu.edu/chapel/students/worship-meditation-opportunities/",
+      "source": "Marsh Chapel, Boston University"
+    },
+    {
+      "quote": "Located in the Housman Bldg, 10th floor, Room R1018A (last door on the right when walking from the elevators), the room is open 24/7.",
+      "lang": "en",
+      "url": "https://www.bumc.bu.edu/2025/03/27/new-prayer-and-meditation-room/",
+      "source": "Boston University Medical Campus"
+    }
+  ],
+  "gives": "On the Medical Campus a room in the Housman building, R1018A, is open day and night, and its page lists more",
+  "needs": [
+    "The dining halls are closed over the winter break"
+  ],
+  "ask": [
+    "BU Dining",
+    "Marsh Chapel & Religious Life",
+    "BU Muslim Chaplaincy"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

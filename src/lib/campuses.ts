@@ -14,7 +14,9 @@ interface CampusLine {
 /** By name. The key stands in the address and in front of the campus's facts: `ohio-state` has `ohio-state-grant.json`. */
 export const CAMPUSES = {
   "arizona-state": { name: "Arizona State", state: "AZ", place: "Tempe", also: ["ASU"] },
+  "boston-university": { name: "Boston University", state: "MA", place: "Boston", also: ["BU"] },
   caltech: { name: "Caltech", state: "CA", place: "Pasadena", also: ["California Institute of Technology"] },
+  "carnegie-mellon": { name: "Carnegie Mellon", state: "PA", place: "Pittsburgh", also: ["CMU"] },
   chicago: { name: "Chicago", state: "IL", place: "Hyde Park", also: ["University of Chicago", "UChicago"] },
   colorado: { name: "Colorado", state: "CO", place: "Boulder", also: ["CU Boulder", "CU"] },
   columbia: { name: "Columbia", state: "NY", place: "New York", also: ["Columbia University"] },
@@ -23,11 +25,13 @@ export const CAMPUSES = {
   illinois: { name: "Illinois", state: "IL", place: "Urbana-Champaign", also: ["UIUC", "U of I"] },
   indiana: { name: "Indiana", state: "IN", place: "Bloomington", also: ["IU"] },
   "iowa-state": { name: "Iowa State", state: "IA", place: "Ames", also: ["ISU"] },
+  "johns-hopkins": { name: "Johns Hopkins", state: "MD", place: "Baltimore", also: ["JHU", "Hopkins"] },
   michigan: { name: "Michigan", state: "MI", place: "Ann Arbor", also: ["UMich", "U-M"] },
   "michigan-state": { name: "Michigan State", state: "MI", place: "East Lansing", also: ["MSU"] },
   minnesota: { name: "Minnesota", state: "MN", place: "Twin Cities", also: ["UMN", "Minneapolis", "St. Paul"] },
   "missouri-state": { name: "Missouri State", state: "MO", place: "Springfield", also: ["MSU", "MoState"] },
   mit: { name: "MIT", state: "MA", place: "Cambridge", also: ["Massachusetts Institute of Technology"] },
+  northeastern: { name: "Northeastern", state: "MA", place: "Boston", also: ["NEU"] },
   northwestern: { name: "Northwestern", state: "IL", place: "Evanston", also: ["NU"] },
   nyu: { name: "NYU (New York University)", state: "NY", place: "New York" },
   "ohio-state": { name: "Ohio State", state: "OH", place: "Columbus", also: ["OSU"] },

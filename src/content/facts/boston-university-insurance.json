@@ -1,0 +1,70 @@
+{
+  "slug": "boston-university-insurance",
+  "title": "Insurance: US$2,494 if you start in January. Waiver by January 31",
+  "org": "Boston University Student Health Insurance Plan (SHIP)",
+  "topic": "money",
+  "campus": "boston-university",
+  "answer": "yes",
+  "who": "All international students, part-time too, except those in online courses only",
+  "rule": "The plan costs US$4,054 a year, US$2,494 from January. To leave it you need an insurance that is \"underwritten\" in the US, meets US law (ACA) and covers BU's whole checklist in Boston. One only \"based in the US\" is refused.",
+  "says": [
+    {
+      "quote": "Plan Year: Jan. 1, 2027 – Aug 14, 2027",
+      "lang": "en",
+      "url": "https://www.bu.edu/studentfinancials/resources/student-health-insurance-plan/add-insurance/",
+      "source": "Boston University Student Health Insurance Plan (SHIP)"
+    },
+    {
+      "quote": "To waive SHIP coverage, you must be enrolled in a healthcare plan that meets comparable coverage requirements and is underwritten in the United States.",
+      "lang": "en",
+      "url": "https://www.bu.edu/shs/insurance/enroll-waive-or-change-coverage/",
+      "source": "Boston University Student Health Insurance Plan (SHIP)"
+    },
+    {
+      "quote": "Waivers must be submitted every year by the Fall deadline (September 20) or Spring deadline (January 31).",
+      "lang": "en",
+      "url": "https://www.bu.edu/shs/insurance/enroll-waive-or-change-coverage/",
+      "source": "Boston University Student Health Insurance Plan (SHIP)"
+    },
+    {
+      "quote": "International students, in particular, can be the target of misleading advertising of plans that are “US-based.”",
+      "lang": "en",
+      "url": "https://www.bu.edu/shs/insurance/enroll-waive-or-change-coverage/",
+      "source": "Boston University Student Health Insurance Plan (SHIP)"
+    },
+    {
+      "quote": "It is not an “ISO” branded insurance product",
+      "lang": "en",
+      "url": "https://www.bu.edu/shs/insurance/enroll-waive-or-change-coverage/",
+      "source": "Boston University Student Health Insurance Plan (SHIP)"
+    },
+    {
+      "quote": "A waiver decision will be emailed to you in 1-2 business days.",
+      "lang": "en",
+      "url": "https://www.bu.edu/shs/insurance/enroll-waive-or-change-coverage/",
+      "source": "Boston University Student Health Insurance Plan (SHIP)"
+    }
+  ],
+  "gives": "The spring day is for people who are new or weren't in the plan in the fall. Here since the fall? Your day was September 20",
+  "needs": [
+    "The checklist: an open network of doctors in Boston, no limit for your lifetime, check-ups without a share to pay, everyday doctors and specialists, emergencies, surgery, the hospital, mental health and medicine",
+    "Before you buy a cheaper plan: compare it with that list. BU warns of plans sold to international students, and refuses the brand ISO",
+    "A new waiver every year",
+    "Prices for students of medicine and dentistry differ",
+    "JPA or MARA behind you? The pages don't say whether a sponsor can be billed for the plan: ask"
+  ],
+  "dates": [
+    {
+      "label": "New in the spring? Last day of the waiver",
+      "date": "2027-01-31",
+      "quote": "Open Enrollment Deadline: January 31, 2027",
+      "url": "https://www.bu.edu/studentfinancials/resources/student-health-insurance-plan/add-insurance/"
+    }
+  ],
+  "ask": [
+    "Boston University Student Health Insurance Plan (SHIP)"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

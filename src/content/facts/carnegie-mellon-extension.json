@@ -1,0 +1,66 @@
+{
+  "slug": "carnegie-mellon-extension",
+  "title": "More time on the I-20: ask 60 to 30 days before it ends",
+  "org": "Office of International Education (OIE), Carnegie Mellon",
+  "topic": "papers",
+  "campus": "carnegie-mellon",
+  "answer": "yes",
+  "who": "F-1 students who need more time than their I-20 gives",
+  "rule": "OIE's page wants the request at least 30 and at most 60 days before your I-20 ends. Its form says up to 30 days before. Send it between day 60 and day 30. The reason must be academic, or a reduced load for illness that was approved.",
+  "says": [
+    {
+      "quote": "Note: You must apply for an extension at least 30 days before the end date listed on your I-20/DS-2019, but no more than 60 days before the end date listed on your I-20/DS-2019.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/maintaining-status/students/extending-i20-ds2019.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "NOTE: You must apply for an extension before the end date listed on your I-20/DS-2019 and submit this request and required documents up to 30 days in advance of the end date.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/docs/program-extension.pdf",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "The delay in completing program requirements has been caused by compelling academic reasons or previously/currently authorized medical Reduced Course Load.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/maintaining-status/students/extending-i20-ds2019.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "They must have been issued within the past 6 months.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/maintaining-status/students/extending-i20-ds2019.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "If approved, OIE will generate a new I-20/DS-2019 with a travel signature for you and your dependents in five to 10 business days.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/maintaining-status/students/extending-i20-ds2019.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "Note: The processing time for travel signatures is three (3) business days.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/faq/travel.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "Travel signatures must be signed by an OIE advisor within 12 months of the date of re-entry for current students or within 6 months of the date of re-entry for students on OPT.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/faq/travel.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    }
+  ],
+  "gives": "Only a signature for travel? That takes three working days and holds for 12 months, on OPT for 6",
+  "needs": [
+    "Your adviser's form, and proof of the money for the extra time. Bank papers at most six months old",
+    "A date that has passed can't be repaired this way"
+  ],
+  "ask": [
+    "Office of International Education (OIE), Carnegie Mellon",
+    "Your academic adviser"
+  ],
+  "rank": 19,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

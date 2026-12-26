@@ -1,0 +1,66 @@
+{
+  "slug": "boston-university-winter",
+  "title": "Most halls close until January 15. A hotel for US$85 a night, asked for in November",
+  "org": "BU Housing",
+  "topic": "campus",
+  "campus": "boston-university",
+  "answer": "yes",
+  "who": "Students who live in a traditional or suite hall both in the fall and in the spring",
+  "rule": "The traditional and suite halls closed on December 19. Apartments and 33 Harry Agganis Way stay open. BU has a hotel at US$85 a night for each person, at least five nights, but you had to ask for it by November 29.",
+  "says": [
+    {
+      "quote": "All traditional and suite-style residences will close on Saturday, December 19, 2026, at noon for intersession break.",
+      "lang": "en",
+      "url": "https://www.bu.edu/housing/assignments/intersession-break-housing/",
+      "source": "BU Housing"
+    },
+    {
+      "quote": "Apartment-style residences, and 33 Harry Agganis Way, will remain open throughout the intersession break.",
+      "lang": "en",
+      "url": "https://www.bu.edu/housing/assignments/intersession-break-housing/",
+      "source": "BU Housing"
+    },
+    {
+      "quote": "The University has made arrangements with a local hotel to accommodate students at a subsidized rate of $85 per person per night (in double and triple occupancy rooms).",
+      "lang": "en",
+      "url": "https://www.bu.edu/housing/assignments/intersession-break-housing/",
+      "source": "BU Housing"
+    },
+    {
+      "quote": "*A minimum stay of five (5) consecutive nights for Intersession Break Housing is required.",
+      "lang": "en",
+      "url": "https://www.bu.edu/housing/assignments/intersession-break-housing/",
+      "source": "BU Housing"
+    },
+    {
+      "quote": "Students may apply by completing the Intersession Break Housing Application in the My Housing Portal before 5 PM on Sunday, November 29, 2026.",
+      "lang": "en",
+      "url": "https://www.bu.edu/housing/assignments/intersession-break-housing/",
+      "source": "BU Housing"
+    },
+    {
+      "quote": "If you are a student in need of emergency housing on a temporary basis, please fill out the Urgent Assistance Request form on the Dean of Students website.",
+      "lang": "en",
+      "url": "https://www.bu.edu/support-pathways/",
+      "source": "BU Support Pathways"
+    },
+    {
+      "quote": "All campus dining halls will close on Friday, December 18, 2026, following dinner.",
+      "lang": "en",
+      "url": "https://www.bu.edu/housing/assignments/intersession-break-housing/",
+      "source": "BU Housing"
+    }
+  ],
+  "gives": "Nowhere to sleep now? Ask the Dean of Students for temporary emergency housing, with its Urgent Assistance Request form. That office also helps international students who stay over a break",
+  "needs": [
+    "The dining halls are closed too, for people in the apartments as well",
+    "Next winter: look in the My Housing Portal in November, or choose an apartment"
+  ],
+  "ask": [
+    "BU Housing",
+    "BU Dean of Students"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

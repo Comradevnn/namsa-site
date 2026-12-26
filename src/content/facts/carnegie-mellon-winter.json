@@ -1,0 +1,67 @@
+{
+  "slug": "carnegie-mellon-winter",
+  "title": "The halls close until January 15. A place in an open one costs US$600",
+  "org": "Carnegie Mellon Housing",
+  "topic": "campus",
+  "campus": "carnegie-mellon",
+  "answer": "yes",
+  "who": "Students in Carnegie Mellon housing",
+  "rule": "Most halls were locked at noon on December 15. Only people who live in one of the open buildings, such as Morewood Gardens or Fairfax, could ask to stay, for US$600 however long. Everybody else has to find a bed off campus.",
+  "says": [
+    {
+      "quote": "Halls close at 12 p.m. (noon) on Tuesday, December 15, 2026, for all residents (except those approved to live in Winter Break housing in designated open Winter Break buildings.)",
+      "lang": "en",
+      "url": "https://www.cmu.edu/housing/apply-for-housing/winter-break.html",
+      "source": "Carnegie Mellon Housing"
+    },
+    {
+      "quote": "The cost of Winter Break Housing is $600 for the full winter break period.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/housing/apply-for-housing/winter-break.html",
+      "source": "Carnegie Mellon Housing"
+    },
+    {
+      "quote": "The cost will not be prorated for any partial winter break occupancy.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/housing/apply-for-housing/winter-break.html",
+      "source": "Carnegie Mellon Housing"
+    },
+    {
+      "quote": "Residents assigned to a closed building are responsible for finding their own winter break housing off-campus.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/housing/apply-for-housing/winter-break.html",
+      "source": "Carnegie Mellon Housing"
+    },
+    {
+      "quote": "Residents who arrive before January 15th at 9 a.m. or reside in an open building during Winter Break without Housing approval will be assessed a fee of $100 USD per night through their student account.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/housing/apply-for-housing/winter-break.html",
+      "source": "Carnegie Mellon Housing"
+    },
+    {
+      "quote": "Starting November 2nd, 2026, residents with unforeseen or extenuating circumstances may email housing@andrew.cmu.edu to request an extension or an early arrival.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/housing/apply-for-housing/winter-break.html",
+      "source": "Carnegie Mellon Housing"
+    }
+  ],
+  "gives": "The buildings this winter: Fairfax, most of Margaret Morrison, Morewood Gardens, Morewood E-Tower, Neville and Roselawn. Two more were closed because too few signed up",
+  "needs": [
+    "Back before January 15 without a yes: US$100 a night. A serious reason? Call Housing first, 412-268-2139",
+    "For next winter: think of it when you choose your room. This year the form opened on November 2. From a closed building the only way in was a friend's room in an open one, asked for by December 9"
+  ],
+  "dates": [
+    {
+      "label": "The halls open again, at 9 am",
+      "date": "2027-01-15",
+      "quote": "Halls open for the Spring semester at 9 a.m. on Friday, January 15, 2027.",
+      "url": "https://www.cmu.edu/housing/apply-for-housing/winter-break.html"
+    }
+  ],
+  "ask": [
+    "Carnegie Mellon Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

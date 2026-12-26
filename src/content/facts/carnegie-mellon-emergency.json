@@ -1,0 +1,54 @@
+{
+  "slug": "carnegie-mellon-emergency",
+  "title": "In an emergency: a loan for 30 days, or money you don't pay back",
+  "org": "Carnegie Mellon, Dean of Students",
+  "topic": "money",
+  "campus": "carnegie-mellon",
+  "answer": "ask",
+  "who": "Undergraduates and graduate students enrolled at Carnegie Mellon. The page names no rule on citizenship",
+  "rule": "One form at the Dean of Students for both: a loan, due back within 30 days, or the Tartan Emergency Support Fund, for basic needs that nobody could foresee, when you can't pay it back. Somebody writes to you within one working day.",
+  "says": [
+    {
+      "quote": "The Emergency Student Loan is an emergency based loan repayable within 30 days.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/student-affairs/dean/loans/index.html",
+      "source": "Carnegie Mellon, Dean of Students"
+    },
+    {
+      "quote": "Approved TESF support does not require repayment; however, students receiving these funds are responsible for any potential tax implications.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/student-affairs/dean/loans/index.html",
+      "source": "Carnegie Mellon, Dean of Students"
+    },
+    {
+      "quote": "Tuition costs are not eligible for Student Emergency Support Funding.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/student-affairs/dean/loans/index.html",
+      "source": "Carnegie Mellon, Dean of Students"
+    },
+    {
+      "quote": "A member of the Office of the Dean of Students will contact you within one business day.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/student-affairs/dean/loans/index.html",
+      "source": "Carnegie Mellon, Dean of Students"
+    },
+    {
+      "quote": "More information about the types of funding and the funding appropriate for your situation will be determined during your meeting.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/student-affairs/dean/loans/index.html",
+      "source": "Carnegie Mellon, Dean of Students"
+    }
+  ],
+  "gives": "No amounts are named. Which of the two fits is settled when you meet. Urgent? Call 412-268-2075",
+  "needs": [
+    "Not for tuition",
+    "The money that isn't paid back can be taxed",
+    "You had help from the fund before? That counts when you ask again"
+  ],
+  "ask": [
+    "Carnegie Mellon, Dean of Students"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

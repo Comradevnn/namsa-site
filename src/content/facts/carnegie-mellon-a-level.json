@@ -1,0 +1,54 @@
+{
+  "slug": "carnegie-mellon-a-level",
+  "title": "A-Levels: an A counts in most subjects, a B in some. AS doesn't",
+  "org": "Carnegie Mellon Registrar",
+  "topic": "campus",
+  "campus": "carnegie-mellon",
+  "answer": "ask",
+  "who": "Undergraduates with A-Levels from Cambridge or Edexcel. STPM and UEC aren't named",
+  "rule": "Mathematics gives one calculus course for a B and two for an A. Physics, Biology and Accounting count from a B, Chemistry, Economics and Computer Science only with an A. The table says \"may\": each department looks at it.",
+  "says": [
+    {
+      "quote": "Students who have taken A-Level/H2/H3 Exams may be eligible for credit upon department review.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/hub/registrar/docs/cambridge-credit.pdf",
+      "source": "Carnegie Mellon Registrar"
+    },
+    {
+      "quote": "AS/O/H1 level exams are not eligible for credit.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/hub/registrar/docs/cambridge-credit.pdf",
+      "source": "Carnegie Mellon Registrar"
+    },
+    {
+      "quote": "Computer Science A 15-112, Fundamentals of Programming (subsumes 15-110)",
+      "lang": "en",
+      "url": "https://www.cmu.edu/hub/registrar/docs/cambridge-credit.pdf",
+      "source": "Carnegie Mellon Registrar"
+    },
+    {
+      "quote": "Accounting B or A 70-122, Introduction to Accounting",
+      "lang": "en",
+      "url": "https://www.cmu.edu/hub/registrar/docs/cambridge-credit.pdf",
+      "source": "Carnegie Mellon Registrar"
+    },
+    {
+      "quote": "Islamic Studies B or A 66-017, CMBR Islamic Studies",
+      "lang": "en",
+      "url": "https://www.cmu.edu/hub/registrar/docs/cambridge-credit.pdf",
+      "source": "Carnegie Mellon Registrar"
+    }
+  ],
+  "gives": "Further Mathematics with an A lets you skip a course in statistics, without credit for it. Languages count from a B, with a placement test if you go on",
+  "needs": [
+    "In Biology a test in the first week can give you the higher course",
+    "Look in the table before you choose your first courses"
+  ],
+  "ask": [
+    "Your academic adviser",
+    "Carnegie Mellon Registrar"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

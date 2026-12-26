@@ -1,0 +1,74 @@
+{
+  "slug": "carnegie-mellon-travel-grant",
+  "title": "Graduate students: up to US$750 for a conference, drawn by lot",
+  "org": "Carnegie Mellon, Graduate and Postdoctoral Affairs",
+  "topic": "money",
+  "campus": "carnegie-mellon",
+  "answer": "yes",
+  "who": "Graduate students who present at a conference in their field, enrolled then and now",
+  "rule": "For conferences from April to June you apply from February 8 to 22. The lot decides among all complete applications. Your adviser has to fill in a part in the same days. For international students 14% goes to the tax office first.",
+  "for": {
+    "stage": [
+      "graduate"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The award amount is up to $750.00 per individual student with a maximum amount of up to $1,500.00 per group.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/graduate/funding/conference.html",
+      "source": "Carnegie Mellon, Graduate and Postdoctoral Affairs"
+    },
+    {
+      "quote": "Awardees are selected through a lottery process as there is limited funding available.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/graduate/funding/conference.html",
+      "source": "Carnegie Mellon, Graduate and Postdoctoral Affairs"
+    },
+    {
+      "quote": "Both the student and advisor portions of the application must be submitted within the application period dates otherwise funding is not available.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/graduate/funding/conference.html",
+      "source": "Carnegie Mellon, Graduate and Postdoctoral Affairs"
+    },
+    {
+      "quote": "Students are limited to one conference funding award or professional development funding award per fiscal year (July 1–June 30) based on the award date of funding (not the conference date).",
+      "lang": "en",
+      "url": "https://www.cmu.edu/graduate/funding/conference.html",
+      "source": "Carnegie Mellon, Graduate and Postdoctoral Affairs"
+    },
+    {
+      "quote": "Therefore, 14% will be withheld from your payment and remitted to the IRS on your behalf unless you qualify for treaty benefits.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/graduate/funding/conference.html",
+      "source": "Carnegie Mellon, Graduate and Postdoctoral Affairs"
+    },
+    {
+      "quote": "You have have exhausted the available funding from your college, department, and/or advisor",
+      "lang": "en",
+      "url": "https://www.cmu.edu/graduate/funding/conference.html",
+      "source": "Carnegie Mellon, Graduate and Postdoctoral Affairs"
+    }
+  ],
+  "gives": "Going without presenting? The same office has \"Professional Engagement Funding\": it is one or the other",
+  "needs": [
+    "Money from your department, your college and your adviser asked for first",
+    "You can apply before the conference has said yes, but the money comes only after that",
+    "Once a year, counted from July to June",
+    "Afterwards: a report within three weeks, and the bills through your department"
+  ],
+  "dates": [
+    {
+      "label": "Closes, for conferences from April to June (opens February 8)",
+      "date": "2027-02-22",
+      "quote": "Feb. 8 - 22, 2027",
+      "url": "https://www.cmu.edu/graduate/funding/conference.html"
+    }
+  ],
+  "ask": [
+    "Carnegie Mellon, Graduate and Postdoctoral Affairs"
+  ],
+  "rank": 9,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

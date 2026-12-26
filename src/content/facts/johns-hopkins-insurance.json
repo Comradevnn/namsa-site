@@ -1,0 +1,55 @@
+{
+  "slug": "johns-hopkins-insurance",
+  "title": "Insurance: on F-1 you can't waive the university's plan",
+  "org": "Johns Hopkins Academic Catalogue",
+  "topic": "money",
+  "campus": "johns-hopkins",
+  "answer": "yes",
+  "who": "All students on F-1 or J-1",
+  "rule": "The Student Health Benefits Plan is compulsory on F-1. For most schools it costs US$2,265 from January to August 14, and US$1,359 for the fall. No other insurance replaces it. The pages don't mention a sponsor's insurance.",
+  "says": [
+    {
+      "quote": "All International students with an active F1 or J1 Visa status, are ineligible to waive and are required to purchase the university plan.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/university-wide-policies-information/rights-privileges-responsibilities/health/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "There are some instances where a student’s department covers the cost of health benefits.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/university-wide-policies-information/rights-privileges-responsibilities/health/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "Student Financial Support provides limited funding to cover the cost of the insurance premium for eligible students, subject to the availability of funds.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "Our office will automatically determine eligibility for the health insurance waiver based on your financial aid eligibility.",
+      "lang": "en",
+      "url": "https://sfs.jhu.edu/frequently-asked-questions/",
+      "source": "Johns Hopkins Student Financial Support"
+    },
+    {
+      "quote": "$2,265.00",
+      "lang": "en",
+      "url": "https://myahpcare.com/wp-content/uploads/JHU_8.15-2026_2027-Wellfleet-Student-Flyer-except-BSPH.pdf",
+      "source": "Academic HealthPlans, Johns Hopkins 2026-27"
+    }
+  ],
+  "gives": "Some departments pay it for their graduate students: ask yours. For undergraduates in Krieger and Whiting with aid the aid office sometimes pays, usually in October, without a form",
+  "needs": [
+    "Don't buy another plan at home to replace it",
+    "JPA or MARA behind you? Ask before the bill comes whether it pays the plan",
+    "Public Health has prices of its own"
+  ],
+  "ask": [
+    "Johns Hopkins Student Financial Support",
+    "Your department"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

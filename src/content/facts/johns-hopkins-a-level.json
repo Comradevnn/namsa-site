@@ -1,0 +1,68 @@
+{
+  "slug": "johns-hopkins-a-level",
+  "title": "A-Levels: maths and the sciences count, mostly from a B. Nothing else does",
+  "org": "Johns Hopkins Academic Catalogue",
+  "topic": "campus",
+  "campus": "johns-hopkins",
+  "answer": "yes",
+  "who": "Undergraduates in Krieger and Whiting who started in the fall of 2026 or later. STPM and UEC aren't named",
+  "rule": "Biology 6 credits, Chemistry 8 and Mathematics 8, with A or B. Physics and Further Mathematics 4 for a B, 8 for an A. Computer Science 3, only for an A. AS and O-Levels give nothing.",
+  "says": [
+    {
+      "quote": "The information below describes the requirements for students entering JHU in Fall 2026 and after.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "Only Advanced A-Levels are awarded credits.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "AS and O level exams are not eligible for credit.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "To receive credit based on an external exam program, examinations must be taken no later than the year the student is admitted to the university.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "If a student enters the University with credit from an exam and then earns credit for an equivalent course at the University, the credits from the exam (and lab course waiver, if applicable) will be disallowed.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "Additional foreign certificate programs, like the German Abitur, may be considered on a case-by-case basis.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/",
+      "source": "Johns Hopkins Academic Catalogue"
+    },
+    {
+      "quote": "Arts and Science students may not use exam credits to fulfill the foundational abilities degree requirements.",
+      "lang": "en",
+      "url": "https://e-catalogue.jhu.edu/ksas-wse/undergraduate-policies/academic-policies/external-credit-policies/",
+      "source": "Johns Hopkins Academic Catalogue"
+    }
+  ],
+  "gives": "Other certificates from abroad \"may be considered\", one by one: with STPM or UEC, ask",
+  "needs": [
+    "Exams taken after the year you were admitted don't count",
+    "In Arts and Sciences these credits don't fulfil the foundational abilities requirements",
+    "If you take the same course again at Hopkins, the credit from the exam is gone",
+    "Hopkins needs an official report of your results",
+    "Started before the fall of 2026? An older catalogue holds for you"
+  ],
+  "ask": [
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

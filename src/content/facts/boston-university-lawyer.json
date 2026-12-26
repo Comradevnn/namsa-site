@@ -1,0 +1,54 @@
+{
+  "slug": "boston-university-lawyer",
+  "title": "Up to three free hours with an immigration lawyer",
+  "org": "BU Support Pathways",
+  "topic": "papers",
+  "campus": "boston-university",
+  "answer": "yes",
+  "who": "Students of Boston University who aren't US citizens, and graduates in their grace period or on OPT",
+  "rule": "The university pays an outside lawyer for a first, confidential talk about your visa, your SEVIS record, a trip home you worry about, or keeping or changing your status. Up to three hours are free. Book at BU Support Pathways.",
+  "says": [
+    {
+      "quote": "Up to three hours of consultation will be provided at no cost to the individual.",
+      "lang": "en",
+      "url": "https://www.bu.edu/support-pathways/",
+      "source": "BU Support Pathways"
+    },
+    {
+      "quote": "These free confidential consultation meetings with an external lawyer are for individuals concerned with the following immigration-related matters:",
+      "lang": "en",
+      "url": "https://www.bu.edu/support-pathways/",
+      "source": "BU Support Pathways"
+    },
+    {
+      "quote": "Department of State notice of nonimmigrant visa revocation.",
+      "lang": "en",
+      "url": "https://www.bu.edu/support-pathways/",
+      "source": "BU Support Pathways"
+    },
+    {
+      "quote": "Your ability to reenter the United States after planned travel to your home country.",
+      "lang": "en",
+      "url": "https://www.bu.edu/support-pathways/",
+      "source": "BU Support Pathways"
+    },
+    {
+      "quote": "A recent graduate of Boston University who is within the “grace period” granted by immigration regulations following the completion of their studies or is within a period of previously authorized optional practical training (“OPT”) or academic training (“AT”)",
+      "lang": "en",
+      "url": "https://www.bu.edu/support-pathways/",
+      "source": "BU Support Pathways"
+    }
+  ],
+  "gives": "Also for a letter that says your visa is revoked, a SEVIS record that was ended, or a notice of removal",
+  "needs": [
+    "The lawyers on ISSO's own list are others: they will likely charge you"
+  ],
+  "first": "Write to supportpath@bu.edu, or book on the page.",
+  "ask": [
+    "BU Support Pathways",
+    "International Students & Scholars Office (ISSO), Boston University"
+  ],
+  "rank": 19,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

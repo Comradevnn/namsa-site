@@ -424,6 +424,27 @@ describe("invented students at a campus we have read", () => {
     expect(atCampus({ after: "work", ...hakim }).own).toEqual(expect.arrayContaining(["missouri-state-cpt", "missouri-state-opt"]));
     expect(atCampus({ after: "money", ...hakim }).not).toContain("missouri-state-tuition-help"); // for new graduate students
   });
+  it("Kavin, second year in computer science at Carnegie Mellon, wants a summer: the research money first, and CPT with its warning", () => {
+    const kavin = { stage: "university", year: "second", field: "engineering", sponsor: "self", state: "PA", campus: "carnegie-mellon" } as const;
+    expect(atCampus({ after: "summer", ...kavin }).own).toEqual(expect.arrayContaining(["carnegie-mellon-research-grant", "carnegie-mellon-cpt"]));
+    const money = atCampus({ after: "money", ...kavin });
+    expect(money.own).toEqual(expect.arrayContaining(["carnegie-mellon-research-grant", "carnegie-mellon-emergency", "carnegie-mellon-insurance"]));
+    expect(money.not).toContain("carnegie-mellon-travel-grant"); // for graduate students
+  });
+  it("Sofea, third year at Northeastern, has a second co-op offer: CPT with its count of days, and OPT", () => {
+    const sofea = { stage: "university", year: "third", field: "business", sponsor: "self", state: "MA", campus: "northeastern" } as const;
+    expect(atCampus({ after: "work", ...sofea }).own).toEqual(expect.arrayContaining(["northeastern-cpt", "northeastern-opt"]));
+    expect(atCampus({ after: "money", ...sofea }).own).not.toContain("northeastern-first-years"); // for people who aren't at any university yet
+  });
+  it("Hui Min, second year at Boston University, has an internship nobody demands: CPT with its pause, and the free lawyer under papers", () => {
+    const min = { stage: "university", year: "second", field: "business", sponsor: "self", state: "MA", campus: "boston-university" } as const;
+    expect(atCampus({ after: "work", ...min }).own).toEqual(expect.arrayContaining(["boston-university-cpt", "boston-university-opt"]));
+    expect(atCampus({ after: "papers", ...min }).own).toEqual(expect.arrayContaining(["boston-university-lawyer", "boston-university-extension"]));
+  });
+  it("Arif, first year at Johns Hopkins without aid: none later, and the plan he can't waive", () => {
+    const { own } = atCampus({ after: "money", stage: "university", year: "first", field: "life", sponsor: "self", state: "MD", campus: "johns-hopkins" });
+    expect([...own].sort()).toEqual(["johns-hopkins-college-aid", "johns-hopkins-grant", "johns-hopkins-insurance"]);
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });

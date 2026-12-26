@@ -1,0 +1,47 @@
+{
+  "slug": "northeastern-winter",
+  "title": "Older students may stay in their room. First-years may be moved",
+  "org": "Northeastern Housing",
+  "topic": "campus",
+  "campus": "northeastern",
+  "answer": "yes",
+  "who": "Students in Northeastern housing in Boston who keep the same room in the spring",
+  "rule": "You keep your room for the spring? Then students after the first year can come and go all through the break. First-years say on a form in November what they plan, and may have to move to another room for those weeks.",
+  "says": [
+    {
+      "quote": "Upperclassmen Students with continuing contracts (living in the same room for fall and spring) will be able to come and go through out break.",
+      "lang": "en",
+      "url": "https://housing.northeastern.edu/winter-break/",
+      "source": "Northeastern Housing"
+    },
+    {
+      "quote": "First year students with continuing contracts (living in the same room for fall and spring) will be asked to indicate their plans on a winter break departure form which will be posted on Housing Online in November, and may be moved to a temporary assignment over break.",
+      "lang": "en",
+      "url": "https://housing.northeastern.edu/winter-break/",
+      "source": "Northeastern Housing"
+    },
+    {
+      "quote": "All students are still asked to complete the winter break departure form to let staff know your plans prior to departure.",
+      "lang": "en",
+      "url": "https://housing.northeastern.edu/winter-break/",
+      "source": "Northeastern Housing"
+    },
+    {
+      "quote": "If you are you must move by 24 Hours after your final exam or by 7PM on December 13.",
+      "lang": "en",
+      "url": "https://housing.northeastern.edu/winter-break/",
+      "source": "Northeastern Housing"
+    }
+  ],
+  "gives": "No price is named, and the page doesn't say for which year it is: ask Housing",
+  "needs": [
+    "The form in Housing Online: everybody fills it in",
+    "Moving off campus for the spring? Then you are out within 24 hours of your last exam, on December 13 at the latest"
+  ],
+  "ask": [
+    "Northeastern Housing"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

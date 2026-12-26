@@ -1,0 +1,55 @@
+{
+  "slug": "boston-university-a-level",
+  "title": "A-Levels from A to C give 8 credits in most subjects",
+  "org": "Boston University Admissions",
+  "topic": "campus",
+  "campus": "boston-university",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels. STPM is named for getting in, not for credit. No credit is listed for AS Levels or UEC",
+  "rule": "Eight credits each for Biology, Chemistry, Physics, Mathematics, Further Mathematics, Computer Science, Economics, Psychology and others, with A, B or C. Nothing for Accounting, Business Studies, Art and Design or Music.",
+  "says": [
+    {
+      "quote": "Credit is awarded for Advanced Level subjects only with grades of A, B, and C.",
+      "lang": "en",
+      "url": "https://www.bu.edu/admissions/files/2025/03/FINAL_GCE-course-equivalence-updated-2025-2026.pdf",
+      "source": "Boston University Admissions"
+    },
+    {
+      "quote": "Credit is not awarded for Accounting, Art/Design, Business Studies, Management of Business, or",
+      "lang": "en",
+      "url": "https://www.bu.edu/admissions/files/2025/03/FINAL_GCE-course-equivalence-updated-2025-2026.pdf",
+      "source": "Boston University Admissions"
+    },
+    {
+      "quote": "Pearson International A-Level exams are subject to approval",
+      "lang": "en",
+      "url": "https://www.bu.edu/admissions/files/2025/03/FINAL_GCE-course-equivalence-updated-2025-2026.pdf",
+      "source": "Boston University Admissions"
+    },
+    {
+      "quote": "*Pearson EdExcel Economics A exam only is eligible for 8 credits of CASEC101 & 102.",
+      "lang": "en",
+      "url": "https://www.bu.edu/admissions/files/2025/03/FINAL_GCE-course-equivalence-updated-2025-2026.pdf",
+      "source": "Boston University Admissions"
+    },
+    {
+      "quote": "Malaysian Higher School Certificate (Sijil Tinggi Persekolahan Malaysia (STPM), formerly known as the Higher School Certificate (HSC))",
+      "lang": "en",
+      "url": "https://www.bu.edu/admissions/apply/international/school-credentials/",
+      "source": "Boston University Admissions"
+    }
+  ],
+  "gives": "Also English Literature, History, Geography, Chinese and other languages. The table is a PDF of BU's, for 2026-27, with the courses each subject stands for",
+  "needs": [
+    "Send all results before your first day of classes",
+    "International A-Levels from Pearson need a yes first, and with Edexcel only Economics A counts",
+    "Your college at BU can decide otherwise in some cases"
+  ],
+  "ask": [
+    "Boston University Admissions",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

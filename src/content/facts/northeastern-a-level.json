@@ -1,0 +1,61 @@
+{
+  "slug": "northeastern-a-level",
+  "title": "A-Levels count from a C. AS Levels don't, and STPM isn't named",
+  "org": "Northeastern Academic Catalog",
+  "topic": "campus",
+  "campus": "northeastern",
+  "answer": "yes",
+  "who": "Undergraduates with A-Levels, or with credits from a college before",
+  "rule": "Credit is mostly given for a C or better, if the exam came from AQA, Cambridge with OCR, CCEA, Pearson Edexcel or WJEC. At most 32 credit hours from all such exams together. AS Levels, O-Levels and the IGCSE give none.",
+  "says": [
+    {
+      "quote": "Credit is generally awarded for grades of C or better on General Certificate of Education Advanced Level examinations.",
+      "lang": "en",
+      "url": "https://catalog.northeastern.edu/undergraduate/admission/admission-policy-entrance-requirements/",
+      "source": "Northeastern Academic Catalog"
+    },
+    {
+      "quote": "No credit is awarded for Advanced Subsidiary Level exams, Ordinary Level exams, or the (International) General Certificate of Secondary Education.",
+      "lang": "en",
+      "url": "https://catalog.northeastern.edu/undergraduate/admission/admission-policy-entrance-requirements/",
+      "source": "Northeastern Academic Catalog"
+    },
+    {
+      "quote": "Northeastern will only award credit for exams that were administered by AQA, Cambridge Assessment (including OCR), CCEA, Pearson Edexcel, WJEC, or any subsidiaries.",
+      "lang": "en",
+      "url": "https://catalog.northeastern.edu/undergraduate/admission/admission-policy-entrance-requirements/",
+      "source": "Northeastern Academic Catalog"
+    },
+    {
+      "quote": "You may apply up to 32 semester hours of advanced credit toward your undergraduate degree.",
+      "lang": "en",
+      "url": "https://catalog.northeastern.edu/undergraduate/admission/admission-policy-entrance-requirements/",
+      "source": "Northeastern Academic Catalog"
+    },
+    {
+      "quote": "Students may transfer up to 60 semester hours of credit from a two-year college, or up to 80 semester hours from a four-year college, or a combination of the two types of colleges.",
+      "lang": "en",
+      "url": "https://catalog.northeastern.edu/undergraduate/admission/admission-policy-entrance-requirements/",
+      "source": "Northeastern Academic Catalog"
+    },
+    {
+      "quote": "For transfer applicants who have earned credits at an international higher education institution, a certified transcript evaluation by a recognized credentialing agency is required to process transfer credits after admission to Northeastern.",
+      "lang": "en",
+      "url": "https://admissions.northeastern.edu/application-information/transfer-applicants/",
+      "source": "Northeastern Admissions"
+    }
+  ],
+  "gives": "To get in, count on three full A-Levels. From a college before: up to 60 credit hours from a two-year one, 80 from a four-year one, for courses with a C or better. Maths and science over five years old don't count, other subjects over ten. Business may take only 60",
+  "needs": [
+    "Send the official results before you start",
+    "Credits from a Malaysian college need an evaluation by an outside agency, such as WES",
+    "We couldn't open the list that says which subject counts as which course. STPM, UEC and matrikulasi aren't named: ask"
+  ],
+  "ask": [
+    "Northeastern Admissions",
+    "Your academic adviser"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

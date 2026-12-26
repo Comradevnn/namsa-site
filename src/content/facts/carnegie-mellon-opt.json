@@ -1,0 +1,73 @@
+{
+  "slug": "carnegie-mellon-opt",
+  "title": "OPT: OIE's online course first. For the STEM extension CMU can't be your employer",
+  "org": "Office of International Education (OIE), Carnegie Mellon",
+  "topic": "work",
+  "campus": "carnegie-mellon",
+  "answer": "yes",
+  "who": "F-1 students who finish a degree after a full academic year of full-time study, and again for the STEM extension",
+  "rule": "Pass the quiz in OIE's OPT course on Canvas, add your adviser's form, ask for the new I-20. The STEM extension must reach the government in the last 90 days before your OPT card ends, and within 60 days of OIE's entry.",
+  "says": [
+    {
+      "quote": "Self-enroll in the OPT Canvas course and pass the mandatory quiz as part of the OPT request process.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/employment/f1-students/opt-stem-opt-extension/post-completion-opt.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "Remember to attach the Academic Advisor (pdf) form to your e-Form submission.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/employment/f1-students/opt-stem-opt-extension/post-completion-opt.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "Note: When you graduate, you will lose access to the Canvas course once your Andrew email accounts have been transitioned to alumni accounts (approximately three months after graduation).",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/employment/f1-students/opt-stem-opt-extension/post-completion-opt.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "Please note that the U.S. government requires OPT applications to be sent from within the U.S.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/faq/travel.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "You must file Form I-765, with all required documentation and filing fee to USCIS to request the STEM OPT extension within 90 days before your OPT EAD end date.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/employment/f1-students/opt-stem-opt-extension/opt-stem-extension.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "Your application must be received by USCIS within 60 days of the STEM OPT Recommendation in SEVIS, or the application will be denied.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/employment/f1-students/opt-stem-opt-extension/opt-stem-extension.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "CMU is not an E-verified employer for STEM OPT purposes, so if you are employed by CMU you are not eligible for a STEM OPT extension with your CMU employment.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/employment/f1-students/opt-stem-opt-extension/opt-stem-extension.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    },
+    {
+      "quote": "If you are engaged in a period of 24-month STEM OPT extension, you cannot be unemployed for an aggregate of more than 150 days (90 days on Post-OPT, plus an additional 60 days on STEM OPT).",
+      "lang": "en",
+      "url": "https://www.cmu.edu/oie/employment/f1-students/opt-stem-opt-extension/opt-stem-extension.html",
+      "source": "Office of International Education (OIE), Carnegie Mellon"
+    }
+  ],
+  "gives": "The pages don't name the last day for the first OPT. Ask OIE for yours before you request the I-20, then send the government your application at once",
+  "needs": [
+    "Be in the US when you send the government your application",
+    "Copy what you need from the course: about three months after you graduate you can't open it any more",
+    "A job in a CMU lab is no basis for the STEM extension: plan another employer in time",
+    "At most 90 days without work, 150 with the extension"
+  ],
+  "ask": [
+    "Office of International Education (OIE), Carnegie Mellon"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

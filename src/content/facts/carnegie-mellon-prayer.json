@@ -1,0 +1,58 @@
+{
+  "slug": "carnegie-mellon-prayer",
+  "title": "A prayer room open day and night in the Cohon Center, and halal food",
+  "org": "Carnegie Mellon, Cohon University Center",
+  "topic": "campus",
+  "campus": "carnegie-mellon",
+  "answer": "yes",
+  "who": "Everyone at Carnegie Mellon",
+  "rule": "The prayer room is on the lower level of the Cohon University Center, open 24 hours, for all faiths, with a place to wash. Dining has a halal guide (a PDF) that names the places with halal food, and each can show its certificate.",
+  "says": [
+    {
+      "quote": "A multi-denominational prayer room is available 24 hours a day in the lower level of the Cohon Center.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/cohon-university-center/center-facilities/prayer-room/index.html",
+      "source": "Carnegie Mellon, Cohon University Center"
+    },
+    {
+      "quote": "The space features an ablution room with two private foot-washing stalls.",
+      "lang": "en",
+      "url": "https://www.cmu.edu/cohon-university-center/center-facilities/prayer-room/index.html",
+      "source": "Carnegie Mellon, Cohon University Center"
+    },
+    {
+      "quote": "Halal certificates are available upon request at each location",
+      "lang": "en",
+      "url": "https://www.cmu.edu/dining/nutrition/halal.pdf",
+      "source": "Carnegie Mellon Dining"
+    },
+    {
+      "quote": "Dedicated cookware available if non-halal foods are prepared on shared equipment",
+      "lang": "en",
+      "url": "https://www.cmu.edu/dining/nutrition/halal.pdf",
+      "source": "Carnegie Mellon Dining"
+    },
+    {
+      "quote": "Ramadan Meals are coordinated in partnership with the Muslim Student Association",
+      "lang": "en",
+      "url": "https://www.cmu.edu/dining/nutrition/halal.pdf",
+      "source": "Carnegie Mellon Dining"
+    },
+    {
+      "quote": "Taste of India uses certified-halal chicken in traditional Indian favorites like curry chicken and chicken tikka masala, and tandoori chicken",
+      "lang": "en",
+      "url": "https://www.cmu.edu/dining/nutrition/halal.pdf",
+      "source": "Carnegie Mellon Dining"
+    }
+  ],
+  "gives": "There is a halal market and grill at Forbes Beeler, halal chicken at Taste of India in Resnik, and halal dishes in the Cohon Center. In Ramadan there are meals together with the Muslim Student Association",
+  "needs": [
+    "Not every dish at a place in the guide is halal: ask, and ask for clean cookware"
+  ],
+  "ask": [
+    "Carnegie Mellon Dining"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
