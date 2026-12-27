@@ -1,0 +1,73 @@
+{
+  "slug": "byu-hawaii-winter",
+  "title": "A room: single students live on campus, and the winter break costs extra",
+  "org": "Student Housing, BYU–Hawaii",
+  "topic": "campus",
+  "campus": "byu-hawaii",
+  "answer": "yes",
+  "who": "Single full-time students who were admitted for the winter of 2026 or later",
+  "rule": "You live on campus. The university may excuse you if you are 25 or older or live with close family. Who has a room in the fall and stays for the winter also pays for the break between, this time from US$287, even if you fly home.",
+  "says": [
+    {
+      "quote": "To facilitate positive spiritual, academic, and social experiences, all single, full-time students admitted on or after the Winter 2026 semester will be required to live in on-campus housing.",
+      "lang": "en",
+      "url": "https://studenthousing.byuh.edu/frequently-asked-questions-about-student-housing",
+      "source": "Student Housing, BYU–Hawaii"
+    },
+    {
+      "quote": "Exceptions may include living with immediate family members, or students who are aged 25 and older.",
+      "lang": "en",
+      "url": "https://studenthousing.byuh.edu/frequently-asked-questions-about-student-housing",
+      "source": "Student Housing, BYU–Hawaii"
+    },
+    {
+      "quote": "Fall residents who renew their contract or book a room for the winter semester are required to book the winter break also and pay any associated fees.",
+      "lang": "en",
+      "url": "https://studenthousing.byuh.edu/housing-prices",
+      "source": "Student Housing, BYU–Hawaii"
+    },
+    {
+      "quote": "Residents who do not reside in the room or who check out of the room but are returning for the next semester are responsible for the winter break fee.",
+      "lang": "en",
+      "url": "https://studenthousing.byuh.edu/housing-prices",
+      "source": "Student Housing, BYU–Hawaii"
+    },
+    {
+      "quote": "Wednesday, January 06 - Sunday, January 31 Spring 2027 Renew Contract Month (Without Fee)",
+      "lang": "en",
+      "url": "https://studenthousing.byuh.edu/calendar",
+      "source": "Student Housing, BYU–Hawaii"
+    },
+    {
+      "quote": "Students in dorm-style housing are required to purchase a meal plan, with an estimated cost of $8,000 for the academic year.",
+      "lang": "en",
+      "url": "https://studenthousing.byuh.edu/housing-prices",
+      "source": "Student Housing, BYU–Hawaii"
+    },
+    {
+      "quote": "Winter residents who renew their contract or book a room for the spring semester are permitted to reside and/or leave their belongings in their rooms during the days between the winter and spring semesters.",
+      "lang": "en",
+      "url": "https://studenthousing.byuh.edu/housing-prices",
+      "source": "Student Housing, BYU–Hawaii"
+    }
+  ],
+  "needs": [
+    "In a dorm you also have to buy a meal plan, about US$8,000 a year. In work-study, IWORK too, you need one in any room",
+    "Exceptions have to be asked for. In IWORK there is normally none",
+    "Renew your room for the spring from January 6 to 31. After that it costs a fee"
+  ],
+  "dates": [
+    {
+      "label": "Renew your room for the spring without a fee",
+      "date": "2027-01-31",
+      "quote": "Wednesday, January 06 - Sunday, January 31 Spring 2027 Renew Contract Month (Without Fee)",
+      "url": "https://studenthousing.byuh.edu/calendar"
+    }
+  ],
+  "ask": [
+    "Student Housing, BYU–Hawaii"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

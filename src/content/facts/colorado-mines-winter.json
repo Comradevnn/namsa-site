@@ -1,0 +1,34 @@
+{
+  "slug": "colorado-mines-winter",
+  "title": "The halls lock in the winter break, three apartment houses stay open",
+  "org": "Residence Life, Mines",
+  "topic": "campus",
+  "campus": "colorado-mines",
+  "answer": "yes",
+  "who": "Students with a room on campus",
+  "rule": "The residence halls closed on December 18 at noon and open again on Saturday, January 9. Nobody can get in before. The apartments at 1750 Jackson Street, Lookout and Mines Park stay open.",
+  "says": [
+    {
+      "quote": "The Residence Halls will re-open on Saturday, January 9th.",
+      "lang": "en",
+      "url": "https://www.mines.edu/residence-life/move-in-move-out/",
+      "source": "Residence Life, Mines"
+    },
+    {
+      "quote": "1750 Jackson Street Apartments, Lookout Apartments, and The Village at Mines Park Apartments do not close for Winter Break.",
+      "lang": "en",
+      "url": "https://www.mines.edu/residence-life/move-in-move-out/",
+      "source": "Residence Life, Mines"
+    }
+  ],
+  "needs": [
+    "On January 9 new students can move in from 8 am, those who come back from noon. Don't arrive earlier without a place to sleep",
+    "We found no way to stay in a hall over the break. First-years move into the halls, so plan early where you sleep next December"
+  ],
+  "ask": [
+    "Residence Life, Mines"
+  ],
+  "rank": 21,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

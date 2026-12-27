@@ -1,0 +1,69 @@
+{
+  "slug": "byu-hawaii-insurance",
+  "title": "Health cover comes with 12 credits, and ends when you drop below or graduate",
+  "org": "Health Services, BYU–Hawaii",
+  "topic": "money",
+  "campus": "byu-hawaii",
+  "answer": "yes",
+  "who": "All students with 12 credits, one class of them on campus",
+  "rule": "The Student Medical Benefit costs nothing extra while you are full-time. You pay US$10 for a visit to the Health Center, 30% of medicine, and 20% of other care up to US$2,000 a year. After the degree you need insurance of your own.",
+  "says": [
+    {
+      "quote": "All students registered with 12 credits including one face-to-face on campus class per semester are automatically enrolled in the BYU-Hawaii Student Medical Benefit with no additional charge.",
+      "lang": "en",
+      "url": "https://healthservices.byuh.edu/health-center/third-party-insurance-coverage-academic-training",
+      "source": "Health Services, BYU–Hawaii"
+    },
+    {
+      "quote": "$10.00 for each visit to the Health Center.",
+      "lang": "en",
+      "url": "https://financialaid.byuh.edu/onboarding-fees",
+      "source": "Financial Aid and Scholarships, BYU–Hawaii"
+    },
+    {
+      "quote": "30% of the total cost of any medication.",
+      "lang": "en",
+      "url": "https://financialaid.byuh.edu/onboarding-fees",
+      "source": "Financial Aid and Scholarships, BYU–Hawaii"
+    },
+    {
+      "quote": "20% co-pay for medical services up to $2,000 per year.",
+      "lang": "en",
+      "url": "https://financialaid.byuh.edu/onboarding-fees",
+      "source": "Financial Aid and Scholarships, BYU–Hawaii"
+    },
+    {
+      "quote": "If you drop below the full-time credits required without an approved reduced load, you and your dependents are automatically terminated from the student medical benefit.",
+      "lang": "en",
+      "url": "https://healthservices.byuh.edu/health-center/third-party-insurance-coverage-academic-training",
+      "source": "Health Services, BYU–Hawaii"
+    },
+    {
+      "quote": "Failure to purchase & submit proof of Health Insurance Coverage to International Student Services will put your immigration status at risk!",
+      "lang": "en",
+      "url": "https://iss.byuh.edu/f-visa-insurance",
+      "source": "International Student Services, BYU–Hawaii"
+    },
+    {
+      "quote": "However,if you do an OPT/CPT/AT after graduation, you will need to use a third party insurance.",
+      "lang": "en",
+      "url": "https://iss.byuh.edu/f-visa-insurance",
+      "source": "International Student Services, BYU–Hawaii"
+    }
+  ],
+  "needs": [
+    "Before you drop a class: get the reduced load approved first",
+    "On OPT after the degree: buy a plan of your own and show the contract to International Student Services. Without it your status is at risk, the page says",
+    "In the spring 8 credits are full-time, but the pages name 12 for the cover: ask before the spring",
+    "An internship during your studies: the pages don't agree on whether you stay covered. Ask Health Services",
+    "Husband, wife or children have to be added, for a small fee",
+    "Illnesses from before: ask Health Services what it pays"
+  ],
+  "ask": [
+    "Health Services, BYU–Hawaii",
+    "International Student Services, BYU–Hawaii"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

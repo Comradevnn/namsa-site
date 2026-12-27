@@ -1,0 +1,61 @@
+{
+  "slug": "colorado-mines-sponsored",
+  "title": "With JPA, MARA or Petronas: two forms by Census Day, or the bill is yours",
+  "org": "Bursar, Mines",
+  "topic": "money",
+  "campus": "colorado-mines",
+  "answer": "yes",
+  "who": "Students whose tuition a sponsor pays",
+  "rule": "Mines bills your sponsor only after two forms, yours and the sponsor's, and after the sponsor has confirmed you. A financial guarantee letter isn't enough. If the sponsor drops you, or doesn't pay within 45 days, you owe it all.",
+  "says": [
+    {
+      "quote": "Please note: Mines does not accept the student’s Financial Guarantee Letter for billing purposes.",
+      "lang": "en",
+      "url": "https://bursar.mines.edu/sponsor/",
+      "source": "Bursar, Mines"
+    },
+    {
+      "quote": "Email bursar@mines.edu the completed ‘Sponsored Student Agreement Form’ by Census Day.",
+      "lang": "en",
+      "url": "https://bursar.mines.edu/sponsor/",
+      "source": "Bursar, Mines"
+    },
+    {
+      "quote": "Please fill out the ‘Sponsor Authorization Form’ by Census Day.",
+      "lang": "en",
+      "url": "https://bursar.mines.edu/sponsor/",
+      "source": "Bursar, Mines"
+    },
+    {
+      "quote": "You will not be a considered a sponsored student if the above items have not been completed and if your sponsor has not confirmed your eligibility.",
+      "lang": "en",
+      "url": "https://bursar.mines.edu/sponsor/",
+      "source": "Bursar, Mines"
+    },
+    {
+      "quote": "If the sponsor determines that the student is no longer eligible for their sponsorship (even after they have paid), they do not pay within 45 days of the billing date, or they do not cover all the charges, the student is responsible for paying their account balance in full.",
+      "lang": "en",
+      "url": "https://bursar.mines.edu/sponsor/",
+      "source": "Bursar, Mines"
+    },
+    {
+      "quote": "The balance will result in a hold placed on their account, the release of student records and subject to a monthly late fee of 1.5% of the unpaid balance.",
+      "lang": "en",
+      "url": "https://bursar.mines.edu/sponsor/",
+      "source": "Bursar, Mines"
+    }
+  ],
+  "needs": [
+    "Both forms by Census Day. Mines's pages point to January 20 or to January 27 for this spring, so send them before January 20",
+    "Send your sponsor its form today: in Malaysia it can take a while",
+    "What the sponsor doesn't cover you pay yourself. An open bill means a hold on your account and 1.5% more every month",
+    "Ask the Bursar for how long your forms count"
+  ],
+  "ask": [
+    "bursar@mines.edu",
+    "International Student and Scholar Services (ISSS), Mines"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

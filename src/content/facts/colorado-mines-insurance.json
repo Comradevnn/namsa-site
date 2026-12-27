@@ -1,0 +1,76 @@
+{
+  "slug": "colorado-mines-insurance",
+  "title": "Insurance: US$3,178 a year, and only some sponsored students can ask to leave it",
+  "org": "Student Health, Mines",
+  "topic": "money",
+  "campus": "colorado-mines",
+  "answer": "yes",
+  "who": "All international students. New in the spring: ask to be let off by January 20",
+  "rule": "Every international student is in the plan. Only with a government, an embassy or a company based in the US as your sponsor may you ask to leave it, with a plan that follows the US health law and has a claims address and phone here.",
+  "says": [
+    {
+      "quote": "International students who have government, embassy or U.S.-based company sponsorships may be able to complete a waiver to opt out of the SHIP. International policies MUST have a United States claims address and contact phone number to be approved for a waiver.",
+      "lang": "en",
+      "url": "https://studenthealth.mines.edu/student-insurance/international-students/",
+      "source": "Student Health, Mines"
+    },
+    {
+      "quote": "Annual: $3178 billed half ($1589) Fall Semester & half ($1589) Spring Semester (coverage 8/1/26 – 7/31/27)",
+      "lang": "en",
+      "url": "https://studenthealth.mines.edu/student-insurance/ship-enrollment-waivers/",
+      "source": "Student Health, Mines"
+    },
+    {
+      "quote": "Spring/Summer 2027 (new, incoming spring students): $1871 (coverage 1/1/27 – 7/31/27)",
+      "lang": "en",
+      "url": "https://studenthealth.mines.edu/student-insurance/ship-enrollment-waivers/",
+      "source": "Student Health, Mines"
+    },
+    {
+      "quote": "The Spring/Summer (new students) waiver period opens December 15, 2026 and the deadline to waive is the Add/Drop Date (1/20/27).",
+      "lang": "en",
+      "url": "https://studenthealth.mines.edu/student-insurance/ship-enrollment-waivers/",
+      "source": "Student Health, Mines"
+    },
+    {
+      "quote": "Students need to waive or enroll once each academic year.",
+      "lang": "en",
+      "url": "https://studenthealth.mines.edu/student-insurance/ship-enrollment-waivers/",
+      "source": "Student Health, Mines"
+    },
+    {
+      "quote": "Plan must be ACA compliant.",
+      "lang": "en",
+      "url": "https://studenthealth.mines.edu/student-insurance/ship-enrollment-waivers/",
+      "source": "Student Health, Mines"
+    },
+    {
+      "quote": "Plan must provide access to routine, in-network coverage in the Denver metro area.",
+      "lang": "en",
+      "url": "https://studenthealth.mines.edu/student-insurance/ship-enrollment-waivers/",
+      "source": "Student Health, Mines"
+    }
+  ],
+  "gives": "New in the spring: US$1,871 for January to July",
+  "needs": [
+    "JPA and MARA are government bodies, but Mines names neither, and a company in Malaysia such as Petronas isn't based in the US. A sponsor alone frees nobody: you file the waiver, and the plan has to pass every rule. Ask Student Health",
+    "The plan has to be good for the whole academic year and for normal care around Denver",
+    "You've been here since the fall? Then the choice holds for this year, and you make it again next fall. Lost your own cover? Join the plan within 30 days",
+    "No teeth, no glasses in the plan"
+  ],
+  "dates": [
+    {
+      "label": "New in the spring: the last day to ask to be let off",
+      "date": "2027-01-20",
+      "quote": "The Spring/Summer (new students) waiver period opens December 15, 2026 and the deadline to waive is the Add/Drop Date (1/20/27).",
+      "url": "https://studenthealth.mines.edu/student-insurance/ship-enrollment-waivers/"
+    }
+  ],
+  "ask": [
+    "Student Health, Mines",
+    "International Student and Scholar Services (ISSS), Mines"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

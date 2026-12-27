@@ -1,0 +1,47 @@
+{
+  "slug": "byu-hawaii-scholarships",
+  "title": "Dean's List: a chance of US$500 for the next semester from a GPA of 3.75",
+  "org": "Financial Aid and Scholarships, BYU–Hawaii",
+  "topic": "money",
+  "campus": "byu-hawaii",
+  "answer": "yes",
+  "who": "Every student with a cumulative GPA of 3.75 or more, in IWORK too. New students from their second semester",
+  "rule": "You don't apply. Once the grades are in, Financial Aid looks at everybody with a 3.75 or more and writes to those who get it. A scholarship you have already doesn't shut you out.",
+  "says": [
+    {
+      "quote": "Each semester, any student who achieves a cumulative GPA of 3.75 or higher will be placed on the dean's list and considered for a $500 scholarship for the subsequent semester.",
+      "lang": "en",
+      "url": "https://financialaid.byuh.edu/deans-list",
+      "source": "Financial Aid and Scholarships, BYU–Hawaii"
+    },
+    {
+      "quote": "This is also for students who have another scholarship or participate in the IWORK or Hukilau programs.",
+      "lang": "en",
+      "url": "https://financialaid.byuh.edu/deans-list",
+      "source": "Financial Aid and Scholarships, BYU–Hawaii"
+    },
+    {
+      "quote": "Students who drop classes during the semester and end up not meeting the credit requirements of enrolled credits will lose all of their scholarships.",
+      "lang": "en",
+      "url": "https://financialaid.byuh.edu/scholarships-terms-conditions",
+      "source": "Financial Aid and Scholarships, BYU–Hawaii"
+    },
+    {
+      "quote": "Applications are not necessary.",
+      "lang": "en",
+      "url": "https://financialaid.byuh.edu/deans-list",
+      "source": "Financial Aid and Scholarships, BYU–Hawaii"
+    }
+  ],
+  "needs": [
+    "Being on the list isn't the money yet: the page says \"considered\"",
+    "Drop classes and fall below the credits it asks for, and you lose this and every other scholarship",
+    "Read the terms: a scholarship can be lost again"
+  ],
+  "ask": [
+    "Financial Aid and Scholarships, BYU–Hawaii"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

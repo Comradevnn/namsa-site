@@ -1,0 +1,47 @@
+{
+  "slug": "colorado-mines-a-level",
+  "title": "Credits from a Malaysian junior college usually don't count here",
+  "org": "Admissions, Mines",
+  "topic": "campus",
+  "campus": "colorado-mines",
+  "answer": "yes",
+  "who": "Everybody who applies from Malaysia, or wants credit for what they did there",
+  "rule": "To get in you need SPM and then STPM or A-Levels. Mines gives credit for some A-Level courses, but we found no list of subjects and grades. It also says that courses from Malaysian junior colleges usually don't transfer.",
+  "says": [
+    {
+      "quote": "Usually, coursework from Japanese and Malaysian junior colleges does not transfer.",
+      "lang": "en",
+      "url": "https://www.mines.edu/undergraduate-admissions/future-students/international-transfer-requirements/",
+      "source": "Admissions, Mines"
+    },
+    {
+      "quote": "You must complete your SPM and STPM or A Levels to be considered for admission.",
+      "lang": "en",
+      "url": "https://www.mines.edu/undergraduate-admissions/future-students/international-transfer-requirements/",
+      "source": "Admissions, Mines"
+    },
+    {
+      "quote": "You attended Taylor’s University in Malaysia",
+      "lang": "en",
+      "url": "https://www.mines.edu/undergraduate-admissions/future-students/international-first-year-requirements/",
+      "source": "Admissions, Mines"
+    },
+    {
+      "quote": "Mines does offer credit for some A-Level coursework.",
+      "lang": "en",
+      "url": "https://www.mines.edu/undergraduate-admissions/future-students/international-transfer-requirements/",
+      "source": "Admissions, Mines"
+    }
+  ],
+  "needs": [
+    "In an American degree program in Malaysia? The page doesn't name them. Ask admissions in writing, course by course, before you count on it",
+    "STPM and UEC aren't named for credit",
+    "First-years from Taylor's University, or fully sponsored by a government agency, need no paid evaluation of their papers, the page says"
+  ],
+  "ask": [
+    "Admissions, Mines"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

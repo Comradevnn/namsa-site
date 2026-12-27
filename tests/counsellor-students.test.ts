@@ -548,6 +548,16 @@ describe("invented students at a campus we have read", () => {
     expect(atCampus({ after: "summer", ...harith }).own).toEqual(expect.arrayContaining(["connecticut-fellowship", "connecticut-cpt"]));
     expect(atCampus({ after: "money", ...harith }).own).toEqual(expect.arrayContaining(["connecticut-insurance", "connecticut-office-fees", "connecticut-emergency"]));
   });
+  it("Grace, first year at BYU–Hawaii on her family's money: IWORK as something to ask about, the health cover, and CPT a semester ahead", () => {
+    const grace = { stage: "university", year: "first", field: "other", sponsor: "self", state: "HI", campus: "byu-hawaii" } as const;
+    expect(atCampus({ after: "money", ...grace }).own).toEqual(expect.arrayContaining(["byu-hawaii-iwork", "byu-hawaii-insurance", "byu-hawaii-scholarships"]));
+    expect(atCampus({ after: "work", ...grace }).own).toContain("byu-hawaii-cpt");
+  });
+  it("Hafiz, third year at Mines on a Malaysian company's money, with an offer for the summer: CPT is paused, two forms for the bill, and the insurance", () => {
+    const hafiz = { stage: "university", year: "third", field: "engineering", sponsor: "other", state: "CO", campus: "colorado-mines" } as const;
+    expect(atCampus({ after: "summer", ...hafiz }).own).toContain("colorado-mines-cpt");
+    expect(atCampus({ after: "money", ...hafiz }).own).toEqual(expect.arrayContaining(["colorado-mines-sponsored", "colorado-mines-insurance", "colorado-mines-emergency"]));
+  });
   it("Mei, at a community college in California (awkward: an old link says UCLA), sees no university's cards", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });
