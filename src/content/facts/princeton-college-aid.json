@@ -1,0 +1,56 @@
+{
+  "slug": "princeton-college-aid",
+  "title": "On aid? Send the form again every year. Last time the day was May 1",
+  "org": "Undergraduate Financial Aid, Princeton",
+  "topic": "money",
+  "campus": "princeton",
+  "answer": "yes",
+  "who": "Undergraduates with need-based aid from Princeton",
+  "rule": "The aid is for one year. In March you get a mail with the steps, and then you send the form, the PFAA, with your parents' papers. This year's day was May 1, 2026; the one for 2027-28 isn't on the page yet.",
+  "says": [
+    {
+      "quote": "Each year, you must reapply for financial aid, and returning students will receive instructions from this office in March.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "If your parents are divorced, separated or unmarried and living in separate households, and your custodial parent is not remarried, you are required to complete the Non-custodial Parent Form or Non-custodial Parent Waiver Request Form to be considered for need-based aid at Princeton.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/apply-aid-current-students",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Submit the 2026-27 PFAA and supporting documents by May 1, 2026 to be considered for financial aid in the 2026-27 academic year.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/apply-aid-current-students",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Princeton provides aid for all eligible full-time students making satisfactory progress toward a degree who continue to demonstrate financial need.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "If you live outside the Princeton area (Mercer County and Plainsboro), we have included an allowance to help defray the estimated cost of transportation for two round trips between your home and campus—one round trip at the beginning and end of the academic year—and one round trip for the winter break.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    }
+  ],
+  "gives": "The aid counts in something toward two round trips home a year: one for the beginning and end, one for the winter break. It may not pay the whole flight to Malaysia",
+  "needs": [
+    "Full-time study, and enough progress toward the degree",
+    "Parents apart? Princeton needs a form from the other one too, unless it has waived that",
+    "Papers still missing when the year ends, or when you leave during it, can't be handed in later, and the aid for that year is gone",
+    "Your parents' tax return: the original, and a certified translation if it is in Malay. They don't file one? Princeton has a statement for that. Ask them early, it takes time"
+  ],
+  "ask": [
+    "Undergraduate Financial Aid, Princeton",
+    "faoffice@princeton.edu"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

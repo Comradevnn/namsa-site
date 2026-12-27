@@ -1,0 +1,46 @@
+{
+  "slug": "brown-fellowship",
+  "title": "UTRA: paid research with a professor, without a work permit",
+  "org": "Undergraduate Teaching and Research Awards, Brown",
+  "topic": "money",
+  "campus": "brown",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "Undergraduates, F-1 students too",
+  "rule": "A UTRA pays you to work with a Brown professor on research or teaching, in the summer or during the year. For an F-1 student it counts as work on campus, so you need neither CPT nor OPT. Ask for this year's day now: the page names none.",
+  "says": [
+    {
+      "quote": "Undergraduate Teaching and Research Awards (UTRAs) support Brown students collaborating with Brown faculty on research and teaching projects during the summer or the academic year.",
+      "lang": "en",
+      "url": "https://utra.brown.edu/",
+      "source": "Undergraduate Teaching and Research Awards, Brown"
+    },
+    {
+      "quote": "F-1 students receiving an Undergraduate Teaching and Research Award (UTRA) are eligible to participate in the program without requiring special work authorization, as these awards are considered on-campus employment.",
+      "lang": "en",
+      "url": "https://isss.brown.edu/international-students/current-f-1-students/employment-f-1-students/curricular-practical-training",
+      "source": "ISSS, Brown"
+    },
+    {
+      "quote": "Undergraduate Teaching and Research Awards $2,500 Domestic/$3,500 International (base amount) Fall: Late-May; Spring: Mid-October; Summer: January",
+      "lang": "en",
+      "url": "https://history.brown.edu/undergraduate/funding/funding-resources-historians-brown",
+      "source": "History, Brown"
+    }
+  ],
+  "gives": "The History department's list names US$2,500, and US$3,500 for \"International\". It doesn't say whether that means the student or the place",
+  "needs": [
+    "The same list gives January as the time to apply for the summer, without a day or a year",
+    "Work on campus counts toward your hours in the term. Ask ISSS how a UTRA during the year fits beside another job"
+  ],
+  "first": "Write to utra@brown.edu for this year's day.",
+  "ask": [
+    "utra@brown.edu",
+    "ISSS, Brown"
+  ],
+  "rank": 10,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

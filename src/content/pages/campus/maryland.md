@@ -1,0 +1,5 @@
+This is about College Park, not Baltimore. We found no Malaysian group on the university's [list](https://terplink.umd.edu/organizations?query=malaysia).
+
+**The winter break:** without a room for the break nobody gets into the halls [until January 24](https://reslife.umd.edu/moving-breaks/winter-break): new students from 10 am, returning ones from noon. A room for the break costs extra and had to be asked for by December 11, so think of it early next winter. International students go first. You have one from January 3 and don't need it? Cancel it before that day, or you pay.
+
+Not here yet? The scholarships that come with the admission are only for US citizens and permanent residents, for [first-years](https://admissions.umd.edu/tuition/freshman-merit-scholarships) and for [transfers](https://admissions.umd.edu/tuition/transfer-merit-scholarships). Some departments have their own: ask yours. For the fall, first-years apply by [January 20](https://admissions.umd.edu/apply/application-deadlines), transfers best by March 1, by June 1 at the latest.

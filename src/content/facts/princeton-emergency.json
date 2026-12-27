@@ -1,0 +1,56 @@
+{
+  "slug": "princeton-emergency",
+  "title": "A flight home in an emergency, or critical care the insurance doesn't pay",
+  "org": "Undergraduate Financial Aid, Princeton",
+  "topic": "money",
+  "campus": "princeton",
+  "answer": "yes",
+  "who": "Undergraduates. We couldn't see who can get this money, or whether you need aid from Princeton for the loan: ask",
+  "rule": "Speak to your Assistant Dean for Student Life. There may be money for a flight home when your family has an emergency, or for critical care that the insurance leaves out. If you can't get it, or it isn't enough, Princeton may lend you some.",
+  "says": [
+    {
+      "quote": "Students who experience medical or travel emergencies should speak to their Assistant Dean for Student Life (ADSL) in the Office of the Dean of Undergraduate Students.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/how-aid-works/student-budget/personal-expenses",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Emergency funds may be available for necessary critical medical care not covered by insurance or emergency travel.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/how-aid-works/student-budget/personal-expenses",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "If you have a qualifying emergency circumstance and are either not eligible for emergency funds through the Office of the Dean of Student Life or your costs exceed the grant awarded, you may submit a loan request for emergency loan funds with appropriate documentation.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/how-aid-works/student-budget/personal-expenses",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "After nine months of non-enrollment, interest will begin accruing at a fixed rate of 5%.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2627-PU-loan-request-form.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "As with other sources of aid, emergency loans are for the expenses of the student and cannot be used to cover family expenses.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/how-aid-works/student-budget/personal-expenses",
+      "source": "Undergraduate Financial Aid, Princeton"
+    }
+  ],
+  "needs": [
+    "Papers that show the emergency and the cost",
+    "It is for your own costs, not your family's, and not for ordinary copays or medicine",
+    "The loan has to be done by the end of the term, for the spring by May 13. Interest of 5% begins nine months after you stop studying",
+    "The Dean's own page on this money doesn't open for us, so we can't say how much there is or who is left out"
+  ],
+  "first": "Write to your Assistant Dean. Our advice: before you book, if there is time.",
+  "ask": [
+    "Your Assistant Dean for Student Life",
+    "faoffice@princeton.edu"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

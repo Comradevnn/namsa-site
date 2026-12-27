@@ -1,0 +1,47 @@
+{
+  "slug": "maryland-prayer",
+  "title": "A prayer room in Cole Field House, and a place to wash in Stamp",
+  "org": "Stamp Student Union, Maryland",
+  "topic": "campus",
+  "campus": "maryland",
+  "answer": "yes",
+  "who": "Everyone who prays on campus",
+  "rule": "The musallah is room 0204 in Cole Field House, across from Stamp. The room for wudu is on Stamp's ground floor, across from the Hoff Theater, whenever Stamp is open. Friday prayer is at the Nyumburu Cultural Center, at 1:15 and 2:15 pm.",
+  "says": [
+    {
+      "quote": "The Musallah is located in the Cole Field House: Room 0204.",
+      "lang": "en",
+      "url": "https://stamp.umd.edu/visit/memorial_chapel/interfaith_programs_events",
+      "source": "Stamp Student Union, Maryland"
+    },
+    {
+      "quote": "The Stamp Student Union ablution room is located on the Ground floor across from the Hoff Theater.",
+      "lang": "en",
+      "url": "https://stamp.umd.edu/visit/memorial_chapel/interfaith_programs_events",
+      "source": "Stamp Student Union, Maryland"
+    },
+    {
+      "quote": "This space is available for use anytime the Stamp is open to the public.",
+      "lang": "en",
+      "url": "https://stamp.umd.edu/visit/memorial_chapel/interfaith_programs_events",
+      "source": "Stamp Student Union, Maryland"
+    },
+    {
+      "quote": "Our Friday prayers take place at the Nyumburu Cultural Center at 1:15 PM and 2:15 PM.",
+      "lang": "en",
+      "url": "https://terplink.umd.edu/organization/msa",
+      "source": "Muslim Students' Association, Maryland"
+    }
+  ],
+  "needs": [
+    "We found no page that says what is halal in the dining halls. Dining Services has a form for questions about a halal diet",
+    "Look at the group's page in the week you go: the times change"
+  ],
+  "ask": [
+    "Muslim Students' Association",
+    "Stamp Student Union, Maryland"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

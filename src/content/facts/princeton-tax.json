@@ -1,0 +1,53 @@
+{
+  "slug": "princeton-tax",
+  "title": "On aid? The part that pays for your room and food is taxed each semester",
+  "org": "Undergraduate Financial Aid, Princeton",
+  "topic": "papers",
+  "campus": "princeton",
+  "answer": "yes",
+  "who": "International undergraduates with a grant higher than the tuition, required fees and books",
+  "rule": "Princeton has to take US tax from what your grant pays beyond tuition, required fees and books. It puts that tax on your bill every semester. After the year you file a US tax return, and may get some of it back.",
+  "says": [
+    {
+      "quote": "Therefore, if you receive nonqualified scholarship, Princeton will post a charge for the applicable taxes on your student account each semester to cover the payment Princeton remits to the IRS on your behalf.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "The Internal Revenue Service (IRS) requires the University to withhold taxes on “nonqualified scholarship,” which represents any amount of grant aid you receive that exceeds the tuition, required fees, and books each term.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "While grants above tuition and required fees are often to pay for housing and food costs, the IRS considers them to be taxable income.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Depending on your total income for the year, you may or may not be eligible for a tax refund at that time.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Subsidized loans may also be available for expenses such as computers, or to pay the IRS tax on scholarship charge on the bill.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/sites/default/files/file/2728-PU-terms-of-your-offer.pdf",
+      "source": "Undergraduate Financial Aid, Princeton"
+    }
+  ],
+  "gives": "Can't pay that charge? Ask the aid office for a Princeton loan, for the spring by May 13. Interest of 5% begins nine months after you stop studying",
+  "needs": [
+    "Plan for it: the charge isn't in the price that the aid is worked out from, as far as the pages say",
+    "One of Princeton's pages leaves the books out of that sum: ask which holds"
+  ],
+  "ask": [
+    "Global Financial Services, globalfin@princeton.edu"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "brown-insurance",
+  "title": "New in the spring? Waive the insurance by January 25, never with a plan from abroad",
+  "org": "Student Health Insurance, Brown",
+  "topic": "money",
+  "campus": "brown",
+  "answer": "yes",
+  "who": "All students in a degree, full-time or part-time, except in programs that are only online",
+  "rule": "Brown puts you in its plan and bills you. You start in the spring? Leave it by January 25, and only with a plan from an American insurer that meets every point on Brown's list. In the plan since the fall? Then you stay in it until August.",
+  "says": [
+    {
+      "quote": "Participation in SHIP is required unless a waiver is submitted and approved each academic year by the waiver deadline.",
+      "lang": "en",
+      "url": "https://healthservices.brown.edu/fees-insurance/student-health-insurance-plan-ship",
+      "source": "Student Health Insurance, Brown"
+    },
+    {
+      "quote": "Spring Semester 1/1/2027 - 8/14/2027 $3270",
+      "lang": "en",
+      "url": "https://healthservices.brown.edu/fees-insurance/student-health-insurance-plan-ship",
+      "source": "Student Health Insurance, Brown"
+    },
+    {
+      "quote": "Students who are enrolled in SHIP and paid the premium have coverage while abroad.",
+      "lang": "en",
+      "url": "https://healthservices.brown.edu/fees-insurance/student-health-insurance-plan-ship",
+      "source": "Student Health Insurance, Brown"
+    },
+    {
+      "quote": "Please note that in order to be eligible for this scholarship, a student must submit a waiver and receive a denial.",
+      "lang": "en",
+      "url": "https://healthservices.brown.edu/fees-insurance/student-health-insurance-plan-ship",
+      "source": "Student Health Insurance, Brown"
+    },
+    {
+      "quote": "The following coverages do not meet the university’s waiver requirements and will not be approved:",
+      "lang": "en",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2627-Brown-Plan-FAQs-and-Waiver-Requirements.pdf",
+      "source": "Haylor, Freyer & Coon, the broker for Brown's plan"
+    },
+    {
+      "quote": "• International plans • Travel plans",
+      "lang": "en",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2627-Brown-Plan-FAQs-and-Waiver-Requirements.pdf",
+      "source": "Haylor, Freyer & Coon, the broker for Brown's plan"
+    },
+    {
+      "quote": "Underwritten and administered in the United States.",
+      "lang": "en",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2627-Brown-Plan-FAQs-and-Waiver-Requirements.pdf",
+      "source": "Haylor, Freyer & Coon, the broker for Brown's plan"
+    },
+    {
+      "quote": "You must go through the Waiver process each year.",
+      "lang": "en",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2627-Brown-Plan-FAQs-and-Waiver-Requirements.pdf",
+      "source": "Haylor, Freyer & Coon, the broker for Brown's plan"
+    },
+    {
+      "quote": "Prescription Drug Products dispensed outside the United States, except as required for a Medical Emergency.",
+      "lang": "en",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2026-464-1-Certificate.pdf",
+      "source": "UnitedHealthcare, the plan's certificate for 2026-27"
+    },
+    {
+      "quote": "International Students, insured spouse, Domestic Partner or Civil Union Partner and insured minor child(ren) are eligible to receive Assistance and Evacuation Benefits worldwide, except in their Home Country.",
+      "lang": "en",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2026-464-1-Certificate.pdf",
+      "source": "UnitedHealthcare, the plan's certificate for 2026-27"
+    },
+    {
+      "quote": "If you are a December graduate or your program ends in December and you wish to terminate your coverage early and request a refund of a portion of your insurance costs, please email studenthealthinsuranceplan@brown.edu",
+      "lang": "en",
+      "url": "https://healthservices.brown.edu/fees-insurance/student-health-insurance-plan-ship",
+      "source": "Student Health Insurance, Brown"
+    },
+    {
+      "quote": "Brown University will only accept mid-year or late terminations due to mid-year graduation or military deployment.",
+      "lang": "en",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2627-Brown-Plan-FAQs-and-Waiver-Requirements.pdf",
+      "source": "Haylor, Freyer & Coon, the broker for Brown's plan"
+    }
+  ],
+  "gives": "The plan also pays for care abroad, after the first US$300 a year. In Malaysia it pays no medical flight and brings nobody home, and medicine only in an emergency. January to August costs US$3,270; the page says that the state still has to approve the price",
+  "needs": [
+    "Undergraduate with need-based aid from Brown and no other plan? Send the waiver all the same. When it is refused, Brown pays its plan for you. Master's students: ask your aid office",
+    "Does JPA, MARA or another sponsor insure you? International plans are refused, so ask before the day",
+    "A waiver is for one year: send a new one each summer",
+    "You finished in December? Write to studenthealthinsuranceplan@brown.edu: you can ask to end the plan early and get a part back",
+    "Doctoral and MFA students have the plan paid by Brown, as part of their funding",
+    "From 19 it pays no ordinary dentist and no glasses. Brown sells a plan for each; PhD and MFA students with funding have the dental one"
+  ],
+  "dates": [
+    {
+      "label": "New in the spring: last day for the waiver",
+      "date": "2027-01-25",
+      "quote": "Fall: August 31, 2026 Spring: January 25, 2027",
+      "url": "https://haylor.com/wp-content/uploads/2023/04/2627-Brown-Plan-FAQs-and-Waiver-Requirements.pdf"
+    }
+  ],
+  "ask": [
+    "brownstudent@haylor.com"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "georgetown-prayer",
+  "title": "A mosque on campus: Friday prayer again from January 15",
+  "org": "Campus Ministry, Georgetown",
+  "topic": "campus",
+  "campus": "georgetown",
+  "answer": "yes",
+  "who": "Everyone who prays or eats halal",
+  "rule": "The Yarrow Mamout Masjid is in Village C, level 2, by the central outdoor staircase. Friday prayer starts again on January 15, and a Muslim chaplain works at Georgetown full-time. The menu at Leo's can be sorted by \"Halal\".",
+  "says": [
+    {
+      "quote": "Jum’ah Salah | 1 PM | Yarrow Mamout Masjid, Village C (Level 2, enter from the central outdoor staircase) | The last Jummah Prayer of the semester will be on Friday, December 18th. Jummah at Yarrow Mamout Masjid will resume on Friday, January 15th.",
+      "lang": "en",
+      "url": "https://campusministry.georgetown.edu/services/religious-services-calendar/",
+      "source": "Campus Ministry, Georgetown"
+    },
+    {
+      "quote": "Isha Salat Prayers | 9 PM | Yarrow Mamout Masjid, Village C (Level 2, enter from the central outdoor staircase)",
+      "lang": "en",
+      "url": "https://campusministry.georgetown.edu/services/religious-services-calendar/",
+      "source": "Campus Ministry, Georgetown"
+    },
+    {
+      "quote": "Friday prayer (or Jum’ah prayer) starts at 1:30 PM and ends at 2:10 PM.",
+      "lang": "en",
+      "url": "https://campusministry.georgetown.edu/faith-traditions/religious_holy_days/",
+      "source": "Campus Ministry, Georgetown"
+    }
+  ],
+  "needs": [
+    "One page says 1 pm, another 1:30 pm: come at 1",
+    "Leo's page doesn't say how the meat is certified, or how often there is some. Ask the kitchen"
+  ],
+  "ask": [
+    "The Muslim chaplain, Campus Ministry"
+  ],
+  "rank": 23,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

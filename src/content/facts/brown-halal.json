@@ -1,0 +1,66 @@
+{
+  "slug": "brown-halal",
+  "title": "Halal food at Sharpe from January 24, and a room for Muslim students",
+  "org": "Brown Dining",
+  "topic": "campus",
+  "campus": "brown",
+  "answer": "yes",
+  "who": "Everyone who eats or prays on campus",
+  "rule": "Sharpe Refectory has a halal counter with a menu that changes daily. It is closed until January 24; in the break Verney-Woolley cooks. Muslim students have a center in Champlin Hall, and rooms for prayer are all over the campus.",
+  "says": [
+    {
+      "quote": "The Sharpe Refectory dining hall offers a dedicated halal platform.",
+      "lang": "en",
+      "url": "https://dining.brown.edu/about-your-food/faith-based-dining-options/halal-dining",
+      "source": "Brown Dining"
+    },
+    {
+      "quote": "Brown Dining sources all fresh chicken from a local halal vendor, meaning that the majority of chicken dishes served on campus are certified halal.",
+      "lang": "en",
+      "url": "https://dining.brown.edu/about-your-food/faith-based-dining-options/halal-dining",
+      "source": "Brown Dining"
+    },
+    {
+      "quote": "To prevent cross-contamination, efforts are made to separate halal food preparation areas from non-halal ones in the kitchen.",
+      "lang": "en",
+      "url": "https://dining.brown.edu/about-your-food/faith-based-dining-options/halal-dining",
+      "source": "Brown Dining"
+    },
+    {
+      "quote": "The Blue Room will open and resume normal operations 8:00am-3pm Mon-Fri on 1/5/2027.",
+      "lang": "en",
+      "url": "https://dining.brown.edu/meal-plans/seasonal-meal-plans/winter-meal-plans",
+      "source": "Brown Dining"
+    },
+    {
+      "quote": "All other Dining locations will resume normal operations on 1/24/2027 for the Spring semester.",
+      "lang": "en",
+      "url": "https://dining.brown.edu/meal-plans/seasonal-meal-plans/winter-meal-plans",
+      "source": "Brown Dining"
+    },
+    {
+      "quote": "Brown Muslim Student Center",
+      "lang": "en",
+      "url": "https://chaplains.brown.edu/campus-spaces",
+      "source": "Chaplains, Brown"
+    },
+    {
+      "quote": "Prayer and Meditation Rooms are available across campus for the Brown University community to use.",
+      "lang": "en",
+      "url": "https://chaplains.brown.edu/campus-spaces",
+      "source": "Chaplains, Brown"
+    }
+  ],
+  "gives": "The center is room 018 in Champlin Hall. Room 412 in Page-Robinson Hall needs no booking: turn the sign on the door",
+  "needs": [
+    "In the break: Verney-Woolley from 10 am to 6:30 pm, and the Blue Room on weekdays from January 5. Most chicken dishes on campus are halal, but ask which",
+    "A meal plan for the winter costs extra and can't be given back. You can also pay for single meals"
+  ],
+  "ask": [
+    "Brown Dining",
+    "The Imam at the Chaplains' office"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

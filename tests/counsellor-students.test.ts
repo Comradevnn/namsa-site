@@ -486,6 +486,26 @@ describe("invented students at a campus we have read", () => {
     expect(own).toEqual(expect.arrayContaining(["purdue-indianapolis-insurance", "purdue-indianapolis-emergency-loan", "purdue-indianapolis-travel-grant"]));
     expect(own).not.toContain("purdue-emergency-loan");
   });
+  it("Aina, second year at Brown with JPA behind her: the insurance waiver by January 25, a paid summer with a professor, and CPT for some courses", () => {
+    const aina = { stage: "university", year: "second", field: "science", sponsor: "jpa", state: "RI", campus: "brown" } as const;
+    expect(atCampus({ after: "money", ...aina }).own).toEqual(expect.arrayContaining(["brown-insurance", "brown-emergency", "brown-fellowship"]));
+    expect(atCampus({ after: "summer", ...aina }).own).toEqual(expect.arrayContaining(["brown-fellowship", "brown-cpt"]));
+  });
+  it("Jia Wen, first year at Princeton on its own aid: the health plan it can pay, the form for next year, and the tax on the grant", () => {
+    const jiaWen = { stage: "university", year: "first", field: "engineering", sponsor: "self", state: "NJ", campus: "princeton" } as const;
+    expect(atCampus({ after: "money", ...jiaWen }).own).toEqual(expect.arrayContaining(["princeton-emergency", "princeton-insurance", "princeton-college-aid"]));
+    expect(atCampus({ after: "papers", ...jiaWen }).own).toContain("princeton-tax");
+  });
+  it("Farid, a Master's student at Georgetown: two small grants in February, the insurance by January 31, and CPT behind the login", () => {
+    const farid = { stage: "graduate", field: "other", sponsor: "self", state: "DC", campus: "georgetown" } as const;
+    expect(atCampus({ after: "money", ...farid }).own).toEqual(expect.arrayContaining(["georgetown-travel-grant", "georgetown-insurance"]));
+    expect(atCampus({ after: "work", ...farid }).own).toEqual(expect.arrayContaining(["georgetown-cpt", "georgetown-opt"]));
+  });
+  it("Shalini, third year at Maryland on her parents' money: the grant for a crisis, the insurance, and CPT only where the degree asks for it", () => {
+    const shalini = { stage: "university", year: "third", field: "business", sponsor: "self", state: "MD", campus: "maryland" } as const;
+    expect(atCampus({ after: "money", ...shalini }).own).toEqual(expect.arrayContaining(["maryland-emergency", "maryland-insurance"]));
+    expect(atCampus({ after: "summer", ...shalini }).own).toContain("maryland-cpt");
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });

@@ -1,0 +1,90 @@
+{
+  "slug": "georgetown-travel-grant",
+  "title": "Graduate students: up to US$500 for a conference, up to US$750 for research",
+  "org": "Graduate Studies, Georgetown",
+  "topic": "money",
+  "campus": "georgetown",
+  "also": [
+    "summer"
+  ],
+  "answer": "yes",
+  "who": "Conference: master's, doctoral and professional students, law and medicine too. Research: master's and doctoral students, main and medical campus",
+  "rule": "Two grants, each at most once a year, and not everyone who asks gets one. The conference one, by February 5, needs an invitation to speak, show a poster or sit on a panel. The research one, by February 19, needs a professor's letter.",
+  "says": [
+    {
+      "quote": "Student must have received an official invitation to present a paper or poster, or to participate in a panel discussion at the conference indicated",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/conference-travel-grants/",
+      "source": "Graduate Studies, Georgetown"
+    },
+    {
+      "quote": "One conference travel award per student, per academic year",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/conference-travel-grants/",
+      "source": "Graduate Studies, Georgetown"
+    },
+    {
+      "quote": "These grants may be used toward travel and other expenses associated with participation in a professional meeting, and may be requested in advance or retroactive one semester.",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/conference-travel-grants/",
+      "source": "Graduate Studies, Georgetown"
+    },
+    {
+      "quote": "Maximum Award: $500",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/conference-travel-grants/",
+      "source": "Graduate Studies, Georgetown"
+    },
+    {
+      "quote": "Maximum Award: $750",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/gradgov-res-proj-awards/",
+      "source": "Graduate Studies, Georgetown"
+    },
+    {
+      "quote": "Enrolled in a doctoral or master’s program on the Main Campus or Medical Campus",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/gradgov-res-proj-awards/",
+      "source": "Graduate Studies, Georgetown"
+    },
+    {
+      "quote": "Working on a thesis, dissertation or research project under the mentorship of a Georgetown faculty member",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/gradgov-res-proj-awards/",
+      "source": "Graduate Studies, Georgetown"
+    },
+    {
+      "quote": "Students are allowed only one award per academic year.",
+      "lang": "en",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/gradgov-res-proj-awards/",
+      "source": "Graduate Studies, Georgetown"
+    }
+  ],
+  "gives": "The conference grant can also pay for a trip you made last semester. Research can mean books, equipment, data, or the flight and room. No page names a citizenship",
+  "needs": [
+    "Both: be registered this semester, say on one page what the money is for, and add a budget. For the conference also a note from your department on what it pays",
+    "Research: a thesis or project with a Georgetown professor, and good standing",
+    "The professor sends the research letter to Graduate Studies by the same day",
+    "After research money: one page on what you did with it, within four months"
+  ],
+  "dates": [
+    {
+      "label": "The conference grant. Send it by 10:59 pm: the page writes 11:59 pm in summer time",
+      "date": "2027-02-05",
+      "quote": "Submission Deadline: Friday, February 5, 2027, 11:59 p.m. (EDT)",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/conference-travel-grants/"
+    },
+    {
+      "label": "The research grant, by 11:59 pm",
+      "date": "2027-02-19",
+      "quote": "Submission Deadline: Friday, February 19 at 11:59 p.m. EST",
+      "url": "https://grad.georgetown.edu/fellowships-and-awards/funding_grad_student/gradgov-res-proj-awards/"
+    }
+  ],
+  "ask": [
+    "gradresearch@georgetown.edu"
+  ],
+  "rank": 9,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

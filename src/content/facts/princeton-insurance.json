@@ -1,0 +1,61 @@
+{
+  "slug": "princeton-insurance",
+  "title": "On aid? Princeton can pay its health plan for you, if you choose it by June 30",
+  "org": "Undergraduate Financial Aid, Princeton",
+  "topic": "money",
+  "campus": "princeton",
+  "answer": "yes",
+  "who": "Undergraduates with need-based aid from Princeton and no plan of their own that is good enough",
+  "rule": "Choose the Student Health Plan on Aetna's website by June 30 and say there that you have no comparable insurance. Then Princeton's aid pays the standard fee. Miss the day, and the whole year's fee is on your bill, without aid for it.",
+  "says": [
+    {
+      "quote": "You must make a Student Health Plan enrollment election through the Aetna website by June 30th.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/policies-procedures/student-health-plan",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "You must certify your health insurance status when making your election within the Aetna website.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/policies-procedures/student-health-plan",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "The Undergraduate Financial Aid office will offer grant aid to cover the cost of the standard student health plan fee for aid eligible student without comparable coverage once enrollment and certification requirements are complete.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/policies-procedures/student-health-plan",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Failure to make your mandatory health insurance election will result in default into the Student Health Plan and a non-refundable 12-month plan fee billed to your student account.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/policies-procedures/student-health-plan",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Student defaulting into the Student Health Plan are not eligible for grant aid to cover the cost.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/policies-procedures/student-health-plan",
+      "source": "Undergraduate Financial Aid, Princeton"
+    },
+    {
+      "quote": "Students who are not covered by a family health insurance policy must enroll in the Student Health Plan, which is $4,220 for the 2026-27 academic year and $3,800 for the 2025–26 academic year.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/how-aid-works/student-budget",
+      "source": "Undergraduate Financial Aid, Princeton"
+    }
+  ],
+  "gives": "This year the plan costs US$4,220",
+  "needs": [
+    "The page gives June 30 without a year. Look in the spring whether it holds for 2027",
+    "Another of Princeton's pages names the MyUHS portal for the same step. Do both, or ask",
+    "In your offer in the summer, check that the fee is covered"
+  ],
+  "ask": [
+    "Undergraduate Financial Aid, Princeton",
+    "faoffice@princeton.edu"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

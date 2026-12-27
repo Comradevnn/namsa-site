@@ -1,0 +1,53 @@
+{
+  "slug": "georgetown-opt",
+  "title": "The two more years after OPT: US$300 for Georgetown, and 15 business days",
+  "org": "Office of Global Services (OGS), Georgetown",
+  "topic": "work",
+  "campus": "georgetown",
+  "answer": "yes",
+  "who": "Graduates on OPT with a STEM degree and a paid job of 20 hours or more, at an employer who uses E-Verify and signs Form I-983",
+  "rule": "For the STEM extension Georgetown takes US$300 and about 15 business days. It accepts your papers from ten business days before the last 90 days of your OPT: send them then. The government needs your form before the OPT ends.",
+  "says": [
+    {
+      "quote": "Effective July 1, 2026, a $300 fee will be required for all 24-Month STEM OPT Extension recommendation requests.",
+      "lang": "en",
+      "url": "https://internationalservices.georgetown.edu/students/employment/optstem/",
+      "source": "Office of Global Services (OGS), Georgetown"
+    },
+    {
+      "quote": "Email your STEM OPT request materials to OGS no earlier than 10 business days before you are within 90 calendar days before your post-completion OPT authorization end date.",
+      "lang": "en",
+      "url": "https://internationalservices.georgetown.edu/students/employment/optstem/",
+      "source": "Office of Global Services (OGS), Georgetown"
+    },
+    {
+      "quote": "The latest date for USCIS to receive your STEM OPT Extension application is the last day of your post-completion OPT authorization.",
+      "lang": "en",
+      "url": "https://internationalservices.georgetown.edu/students/employment/optstem/",
+      "source": "Office of Global Services (OGS), Georgetown"
+    },
+    {
+      "quote": "You must be physically present in the U.S. on the day you file Form I-765 with USCIS.",
+      "lang": "en",
+      "url": "https://internationalservices.georgetown.edu/students/employment/optstem/",
+      "source": "Office of Global Services (OGS), Georgetown"
+    },
+    {
+      "quote": "After OGS updates your I-20 to recommend STEM OPT, this I-20 is valid up to 60 days for the purpose of filing your USCIS application.",
+      "lang": "en",
+      "url": "https://internationalservices.georgetown.edu/students/employment/optstem/",
+      "source": "Office of Global Services (OGS), Georgetown"
+    }
+  ],
+  "needs": [
+    "OGS is closed until January 4: count the 15 days from then",
+    "The new I-20 is good for 60 days: send the form to the government in that time, and be in the US on the day you send it",
+    "The US$300 is Georgetown's. The government's own fee comes on top"
+  ],
+  "ask": [
+    "Office of Global Services (OGS), Georgetown"
+  ],
+  "rank": 15,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

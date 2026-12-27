@@ -1,0 +1,69 @@
+{
+  "slug": "maryland-a-level",
+  "title": "A-Levels and AS Levels both count, down to a C in many subjects",
+  "org": "Registrar, Maryland",
+  "topic": "campus",
+  "campus": "maryland",
+  "answer": "yes",
+  "who": "Undergraduates with A or AS Levels from Cambridge or another board that Maryland accepts",
+  "rule": "Maryland has a list by subject and exam board. Cambridge maths gives 6 credits at A-Level and 3 at AS, for an A, B or C. Have the board send your results when you get your offer. Exams taken after you start give nothing.",
+  "says": [
+    {
+      "quote": "The University of Maryland awards credit for A-Level/AS-Level exams taken through Cambridge International Exams (CIE) or one of the other approved boards.",
+      "lang": "en",
+      "url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
+      "source": "Undergraduate Catalog, Maryland"
+    },
+    {
+      "quote": "Students are not permitted to earn credit for both A-Level and AS-Level exams within the same subject areas.",
+      "lang": "en",
+      "url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
+      "source": "Undergraduate Catalog, Maryland"
+    },
+    {
+      "quote": "No credit will be awarded for AP, IB, or A-Level/AS-Level exams that are repeated or taken after a student has matriculated to the University of Maryland.",
+      "lang": "en",
+      "url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
+      "source": "Undergraduate Catalog, Maryland"
+    },
+    {
+      "quote": "The year in which the student took the A-Level/AS-Level exam will determine how the University of Maryland awards credit.",
+      "lang": "en",
+      "url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
+      "source": "Undergraduate Catalog, Maryland"
+    },
+    {
+      "quote": "Official scores must be sent by CIE or the approved exam board to the University of Maryland.",
+      "lang": "en",
+      "url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
+      "source": "Undergraduate Catalog, Maryland"
+    },
+    {
+      "quote": "A student who has earned any grade, passing or otherwise, in a course at the University of Maryland shall not subsequently receive credit for that course by AP, IB, A-Level/AS-Level, or CLEP.",
+      "lang": "en",
+      "url": "https://academiccatalog.umd.edu/undergraduate/registration-academic-requirements-regulations/prior-learning/",
+      "source": "Undergraduate Catalog, Maryland"
+    },
+    {
+      "quote": "Advanced Level A, B, C MATH140 6 FSMA and FSAR",
+      "lang": "en",
+      "url": "https://registrar.umd.edu/sites/default/files/2024-02/aas-level-chart-spring-2023.pdf",
+      "source": "Registrar, Maryland"
+    }
+  ],
+  "gives": "Up to 60 credits in all, together with AP, IB and credit by exam",
+  "needs": [
+    "Not the A-Level and the AS Level in the same subject",
+    "The list we read is for exams since the spring of 2023. An older exam has another one",
+    "Already here and never sent them? Ask the Registrar whether they still count",
+    "STPM and UEC aren't named: ask Admissions",
+    "Any grade in the same course at Maryland, even a fail, and the exam gives nothing for it. So check before you sign up"
+  ],
+  "ask": [
+    "Registrar, Maryland",
+    "Undergraduate Admissions"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

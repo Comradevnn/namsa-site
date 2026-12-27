@@ -1,0 +1,80 @@
+{
+  "slug": "brown-emergency",
+  "title": "Sudden costs: E-Gap money, and a loan of US$500 without interest",
+  "org": "The College and the Graduate School, Brown",
+  "topic": "money",
+  "campus": "brown",
+  "answer": "yes",
+  "who": "Undergraduates whom the aid office counts as low-income, and graduate students. The pages say nothing about international students: ask",
+  "rule": "Ask in UFunds. Undergraduates: for a sudden bill from a doctor or dentist, or a flight home when someone in your closest family is ill or has died. Graduate students: usually up to US$500, or meals. An answer takes about three working days.",
+  "says": [
+    {
+      "quote": "The Emergency Funds, Curricular and Co-curricular Gap Funds are available to help income-eligible students with navigating unique circumstances related to life, work, academics, curricular and co-curricular opportunities and to cover related financial gaps.",
+      "lang": "en",
+      "url": "https://college.brown.edu/seek-advising-support/types-advising-support/financial-advising/emergency-funds-curricular-and-co",
+      "source": "The College, Brown"
+    },
+    {
+      "quote": "Travel costs related to family and medical emergencies or a death in a student's immediate family",
+      "lang": "en",
+      "url": "https://college.brown.edu/seek-advising-support/types-advising-support/financial-advising/emergency-funds-curricular-and-co",
+      "source": "The College, Brown"
+    },
+    {
+      "quote": "Unanticipated health and medical care costs and copays (including dental)",
+      "lang": "en",
+      "url": "https://college.brown.edu/seek-advising-support/types-advising-support/financial-advising/emergency-funds-curricular-and-co",
+      "source": "The College, Brown"
+    },
+    {
+      "quote": "Some restrictions will apply based on federal and institutional financial aid regulations and guidelines.",
+      "lang": "en",
+      "url": "https://college.brown.edu/seek-advising-support/types-advising-support/financial-advising/emergency-funds-curricular-and-co",
+      "source": "The College, Brown"
+    },
+    {
+      "quote": "Students can expect to be contacted within 48-72 hours of submitting a request on UFunds for assistance, except on weekends or holidays.",
+      "lang": "en",
+      "url": "https://college.brown.edu/seek-advising-support/types-advising-support/financial-advising/emergency-funds-curricular-and-co",
+      "source": "The College, Brown"
+    },
+    {
+      "quote": "Emergency support may come in the form of a cash payment (typically capped at $500), meal credits, or other support as available and appropriate.",
+      "lang": "en",
+      "url": "https://graduateschool.brown.edu/financing-support/emergency-funding-programs",
+      "source": "Graduate School, Brown"
+    },
+    {
+      "quote": "Doctoral and MFA students are eligible to apply for e-gap funding once in their academic career, though additional applications from students in extenuating circumstances, particularly those related to food needs, will be considered.",
+      "lang": "en",
+      "url": "https://graduateschool.brown.edu/financing-support/emergency-funding-programs",
+      "source": "Graduate School, Brown"
+    },
+    {
+      "quote": "Students on leave are not eligible to apply.",
+      "lang": "en",
+      "url": "https://graduateschool.brown.edu/financing-support/emergency-funding-programs",
+      "source": "Graduate School, Brown"
+    },
+    {
+      "quote": "Brown University Short-Term Loan Program is a zero interest loan of $500 made available to students to assist in emergencies.",
+      "lang": "en",
+      "url": "https://graduateschool.brown.edu/living-resources/food-and-related-resources-graduate-students",
+      "source": "Graduate School, Brown"
+    }
+  ],
+  "gives": "Undergraduates can also ask for help with a broken laptop, or for the fees to apply to graduate school or sit an exam. The loan has a form of its own, on the Graduate School's page, for \"eligible students\": ask who that is, and when you pay it back",
+  "needs": [
+    "For undergraduates it pays nothing that is already in the cost of a year at Brown: no rent, food, tuition or phone. Graduate students get nothing back for a laptop they have bought",
+    "Whoever has the greatest need by the aid office's count goes first",
+    "PhD and MFA: as a rule once in your whole degree, and not on leave. In the first year, with the extra payment for beginners, as a rule only meals. In real need, write to the Graduate School's dean for student support all the same",
+    "The money is limited, and in the break answers take longer"
+  ],
+  "ask": [
+    "financial_advising@brown.edu",
+    "The Graduate School's Associate Dean of Student Support"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
