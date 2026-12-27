@@ -1,0 +1,86 @@
+{
+  "slug": "virginia-tech-new-students",
+  "title": "Virginia Tech: one form for scholarships of the colleges, by January 22",
+  "org": "University Scholarships and Financial Aid, Virginia Tech",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "First-years and transfers who have applied for admission, international ones too. Without the FAFSA only some awards that don't go by need are open",
+  "rule": "The General Scholarship Application opens once you have applied for admission: don't wait for the answer. Without a FAFSA you can ask for some awards of colleges and departments, but none of the aid office's own. No amounts are named.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "International students, whether they are eligible to complete a FAFSA or not, are still able to apply for both college and departmental scholarships at Virginia Tech.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/undergraduate/international-students.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "Incoming students, do not wait for an admission decision!",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "Remember, you will not be considered for USFA-Administered Scholarships if you do not submit a FAFSA.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "Scholarships that are not accepted within 30 days of being offered will be cancelled.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "College Applications: some colleges have a separate college application.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "First-Year Applicants must submit their application by January 15 for Regular Decision admission consideration.",
+      "lang": "en",
+      "url": "https://www.vt.edu/admissions/undergraduate-new.html",
+      "source": "Virginia Tech Admissions"
+    },
+    {
+      "quote": "Transfer Applicants must submit their application by March 1 for summer or fall admission consideration.",
+      "lang": "en",
+      "url": "https://www.vt.edu/admissions/undergraduate-new.html",
+      "source": "Virginia Tech Admissions"
+    }
+  ],
+  "needs": [
+    "Transferring? You have until March 1 to apply, but then January 22 is gone. Apply for admission some days before it, so that the portal is open to you",
+    "Some colleges have a form of their own as well, with its own day",
+    "You are offered one? Accept it within 30 days, or it is gone for good",
+    "Don't plan with this money: ask your college at Virginia Tech what its awards usually are"
+  ],
+  "dates": [
+    {
+      "label": "First-years: the application for admission",
+      "date": "2027-01-15",
+      "quote": "First-Year Applicants must submit their application by January 15 for Regular Decision admission consideration.",
+      "url": "https://www.vt.edu/admissions/undergraduate-new.html"
+    },
+    {
+      "label": "Send the General Scholarship Application by now",
+      "date": "2027-01-22",
+      "quote": "For maximum scholarship and financial aid consideration, first-year and transfer applicants must submit the General Scholarship Application and FAFSA by January 22.",
+      "url": "https://www.vt.edu/admissions/undergraduate-new.html"
+    }
+  ],
+  "ask": [
+    "University Scholarships and Financial Aid, Virginia Tech"
+  ],
+  "rank": 6,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

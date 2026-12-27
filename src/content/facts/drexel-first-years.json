@@ -1,0 +1,109 @@
+{
+  "slug": "drexel-first-years",
+  "title": "Drexel: US$10,000 to US$35,000 for some, and aid by need. Apply by January 15",
+  "org": "Drexel Admissions",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "First-years from every country for the fall of 2027, for a first degree",
+  "rule": "Drexel looks at every international applicant for its merit scholarship, with no form of its own. Aid by need is a second thing: for that you send the CSS Profile by February 1, or you get none of it.",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "All international students are automatically considered for merit aid during the application review process.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/international-instructions/faq",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Drexel is also proud to support international students with need-based aid.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/international-instructions/faq",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Regular Decision: $10,000–$35,000",
+      "lang": "en",
+      "url": "https://drexel.edu/drexelcentral/finaid/grants/undergraduate-scholarships",
+      "source": "Drexel Central"
+    },
+    {
+      "quote": "Scholarships are not available during terms of co-op.",
+      "lang": "en",
+      "url": "https://drexel.edu/drexelcentral/finaid/grants/undergraduate-scholarships",
+      "source": "Drexel Central"
+    },
+    {
+      "quote": "International applicants are required to submit the CSS Profile by the appropriate deadline to be considered for institutional need-based aid.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Please note that admission decisions may be impacted by a failure to submit the CSS Profile for those applicants who have indicated on their application that they are interested in receiving financial aid.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions/application-deadlines",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "January 15, 2027: We expect to reopen CSS Profile to students on a new platform.",
+      "lang": "en",
+      "url": "https://cssprofile.collegeboard.org/",
+      "source": "College Board"
+    },
+    {
+      "quote": "One letter of recommendation is required and should be completed by a school or college counselor.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "The application deadline is a received-by date, not a postmarked date, so please give yourself ample time to submit your documents prior to the deadline.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions/application-deadlines",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Official transcripts must be sent directly from your high school to Drexel. We cannot accept self-submitted transcripts.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "All students who attended any portion of secondary school outside of the U.S. are required to submit an official academic record (with notarized English translation) from every secondary or postsecondary school attended.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions",
+      "source": "Drexel Admissions"
+    }
+  ],
+  "gives": "Not everyone gets the merit scholarship, and only what you send with the application counts for it. It is renewed in later years while you study full-time. Nothing is paid in the terms you work in a co-op. The page doesn't say whether the amount is for a year: ask.",
+  "needs": [
+    "By January 15 everything has to be there, not only the form: your school sends the transcripts itself, with a notarized English translation if they are in Malay. One letter from your school counselor belongs to it too",
+    "You said in the application that you want aid? Then send the CSS Profile too: without it even the admission can suffer. The College Board has closed it until about January 15",
+    "An English test, unless English is your first language or you had three full years of school in English. The SAT and ACT are your choice",
+    "US$65, or a fee waiver through the Common Application if that is a hardship"
+  ],
+  "dates": [
+    {
+      "label": "The application, with every paper there",
+      "date": "2027-01-15",
+      "quote": "January 15 Applications due; decisions released by April 1.",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/first-year-instructions/application-deadlines"
+    },
+    {
+      "label": "The CSS Profile, for aid by need",
+      "date": "2027-02-01",
+      "quote": "Regular Decision February 1",
+      "url": "https://drexel.edu/admissions/financial-aid-affordability/undergrad/apply-for-aid"
+    }
+  ],
+  "ask": [
+    "enroll@drexel.edu"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "drexel-transfers",
+  "title": "Drexel: half the tuition for transfers with an associate degree",
+  "org": "Drexel Admissions",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "Transfers with an associate degree from an accredited community college, for a first bachelor's degree, full-time on campus. International students too",
+  "rule": "The Drexel Promise pays 50% of the tuition, for up to eight semesters of classes. No form of its own: say in the application that you have the associate degree, or will have it before you start. Without it there is no Promise.",
+  "for": {
+    "stage": [
+      "community_college"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The Drexel Promise provides students who have earned an associate degree at an accredited community college with a renewable scholarship for 50% of the cost of tuition as they complete their first bachelor's degree in a full-time on-campus program.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/undergrad/transfer/drexel-promise",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "International transfer students who qualify for the Drexel Promise do not need to submit the CSS Profile.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/international-instructions/faq",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "No, an associate degree is required to be eligible for The Drexel Promise.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/undergrad/transfer/drexel-promise",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "The scholarship will only be applied during class terms and for a maximum of eight academic semesters.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/undergrad/transfer/drexel-promise",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Please request more information to confirm your school is eligible.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/undergrad/transfer/drexel-promise",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Applicants residing in the United States may follow the general application deadlines.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/transfer-instructions/application-deadlines",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Yes, you must maintain full-time enrollment and be in good academic standing with the University.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/undergrad/transfer/drexel-promise",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Drexel Promise scholarship awardees do not need to submit the CSS profile and are not eligible for additional aid.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/transfer-instructions/application-deadlines",
+      "source": "Drexel Admissions"
+    },
+    {
+      "quote": "Applicants may also be required to submit official secondary academic records unless they have completed one year of full-time coursework from an accredited institution.",
+      "lang": "en",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/transfer-instructions",
+      "source": "Drexel Admissions"
+    }
+  ],
+  "gives": "The other half, the room, food and insurance stay with you. No tuition is charged in the terms you work in a co-op.",
+  "needs": [
+    "Ask Drexel to confirm that your college counts. The associate degree has to be finished, with the final transcript, before you start",
+    "Expect no other grant or merit award from Drexel beside it. One line still asks international students to send the CSS Profile: ask",
+    "To keep it, stay full-time and in good academic standing",
+    "In Phi Theta Kappa? Say so in the application: US$500 a term comes on top, and it can't be added later",
+    "No associate degree? You are still looked at for a merit scholarship. For aid by need Drexel wants the CSS Profile: by February 15 for March, a month before the term for August",
+    "To start in March you also confirm your place before January 24, for the I-20. Look first whether your major takes that start",
+    "Your room on campus isn't certain as a transfer"
+  ],
+  "dates": [
+    {
+      "label": "To start in March: without the US$65 fee. The last day if you live outside the US",
+      "date": "2027-01-15",
+      "quote": "January 15 International spring term admission applications due for applicants who do not currently live in the United States.",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/transfer-instructions/application-deadlines"
+    },
+    {
+      "label": "To start in August: the priority day, without the fee",
+      "date": "2027-04-15",
+      "quote": "April 15 Priority fall application deadline for transfer applicants.",
+      "url": "https://drexel.edu/admissions/apply/undergrad-instructions/transfer-instructions/application-deadlines"
+    }
+  ],
+  "ask": [
+    "enroll@drexel.edu",
+    "Your college's transfer adviser"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
