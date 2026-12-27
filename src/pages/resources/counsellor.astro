@@ -62,7 +62,9 @@ const more = Object.entries(MORE).map(([after, routes]) => ({ after, pages: rout
       <a class="worry-door" href={withBase("/resources/worries/")}>Something is worrying me <Icon name="arrow-right" size={18} /></a>
     </div>
 
-    <div id="your-list" class="results" data-app data-today={today} data-facts={JSON.stringify(facts.map(toListFact))} data-campus-cards={withBase(CAMPUS_CARDS)} data-pagefind-ignore hidden>
+    <div id="your-list" class="results" data-app data-today={today} data-campus-cards={withBase(CAMPUS_CARDS)} data-pagefind-ignore hidden>
+      {/* In an attribute every quote mark would take six characters. */}
+      <script is:inline id="list-facts" type="application/json" set:html={JSON.stringify(facts.map(toListFact)).replaceAll("<", "\\u003c")} />
       <p id="print-answers" class="print-answers"></p>
       <p id="list-count" class="count" role="status"></p>
       <div id="actions" class="actions" hidden>

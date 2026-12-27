@@ -17,7 +17,7 @@ const el = <T extends HTMLElement = HTMLElement>(id: string) => document.getElem
 const linesOf = (id: string) => document.querySelector<HTMLUListElement>(`#${id} > .lines`)!;
 
 function start(root: HTMLElement) {
-  const facts = JSON.parse(root.dataset.facts!) as ListFact[];
+  const facts = JSON.parse(el("list-facts").textContent!) as ListFact[];
   const form = el<HTMLFormElement>("questions");
   const narrow = el<HTMLDetailsElement>("narrow");
   const rendered = el<HTMLTemplateElement>("all-facts").content;
