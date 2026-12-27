@@ -99,16 +99,21 @@ for (const id of CLOSELY)
     }
   });
 
-test("every campus's page opens with its own facts and no error", async ({ page }, info) => {
-  test.skip(info.project.name === "mobile", "the same pages");
-  const errors: string[] = [];
-  page.on("pageerror", (e) => errors.push(e.message));
-  page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
-  for (const id of CAMPUS_IDS) {
-    expect((await page.goto(pageOf(id)))!.status(), id).toBe(200);
-    await expect(page.getByRole("heading", { level: 1 }), id).toHaveText(campusTitle(id));
-    const shown = await page.locator(".fact").evaluateAll((all) => all.map((li) => li.id.slice(2)));
-    expect(shown.sort(), id).toEqual(facts.filter((f) => f.campus === id).map((f) => f.slug).sort());
-  }
-  expect(errors).toEqual([]);
-});
+// A dozen to a test, side by side: one test for all of them took longer with every campus, until it ran out of time.
+const DOZEN = 12;
+for (let from = 0; from < CAMPUS_IDS.length; from += DOZEN) {
+  const some = CAMPUS_IDS.slice(from, from + DOZEN);
+  test(`every campus's page opens with its own facts and no error: ${some[0]} to ${some.at(-1)}`, async ({ page }, info) => {
+    test.skip(info.project.name === "mobile", "the same pages");
+    const errors: string[] = [];
+    page.on("pageerror", (e) => errors.push(e.message));
+    page.on("console", (m) => m.type() === "error" && errors.push(m.text()));
+    for (const id of some) {
+      expect((await page.goto(pageOf(id)))!.status(), id).toBe(200);
+      await expect(page.getByRole("heading", { level: 1 }), id).toHaveText(campusTitle(id));
+      const shown = await page.locator(".fact").evaluateAll((all) => all.map((li) => li.id.slice(2)));
+      expect(shown.sort(), id).toEqual(facts.filter((f) => f.campus === id).map((f) => f.slug).sort());
+    }
+    expect(errors).toEqual([]);
+  });
+}

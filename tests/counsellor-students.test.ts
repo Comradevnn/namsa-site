@@ -36,7 +36,7 @@ const students: Student[] = [
     who: "Hafiz, community college in Washington state, MARA pays, wants to transfer",
     taps: { after: "transfer", stage: "community_college", sponsor: "mara", state: "WA" },
     first: "mara-change-course",
-    coming: ["minnesota-new-students", "oregon-new-students", "css-profile-closed", "michigan-state-new-students", "oregon-state-new-students", "tulsa-new-students", "mit-new-students", "yale-new-students", "oklahoma-transfers", "michigan-new-students"],
+    coming: ["minnesota-new-students", "oregon-new-students", "css-profile-closed", "michigan-state-new-students", "oregon-state-new-students", "tulsa-new-students", "mit-new-students", "yale-new-students", "brown-transfers", "oklahoma-transfers", "princeton-transfers", "michigan-new-students"],
     has: ["iowa-state-merit"],
     never: ["ucla-tap"], // only for California's community colleges
     office: "office-los-angeles",
@@ -44,7 +44,7 @@ const students: Student[] = [
   {
     who: "Mei Ling, community college in California, her family pays, wants to transfer",
     taps: { after: "transfer", stage: "community_college", sponsor: "self", state: "CA" },
-    coming: ["minnesota-new-students", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "ucla-tap", "michigan-state-new-students", "oregon-state-new-students", "tulsa-new-students", "mit-new-students", "yale-new-students", "oklahoma-transfers", "michigan-new-students"],
+    coming: ["minnesota-new-students", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "ucla-tap", "michigan-state-new-students", "oregon-state-new-students", "tulsa-new-students", "mit-new-students", "yale-new-students", "brown-transfers", "oklahoma-transfers", "princeton-transfers", "michigan-new-students"],
     has: ["iowa-state-merit"],
     not: ["spm-to-us", "taylors-adtp"],
   },
@@ -103,7 +103,7 @@ const students: Student[] = [
   {
     who: "Amir, SPM done, wants a US engineering degree",
     taps: { after: "transfer", stage: "malaysia", sponsor: "self" },
-    coming: ["minnesota-new-students", "northeastern-first-years", "johns-hopkins-first-years", "northwestern-first-years", "caltech-first-years", "chicago-first-years", "nyu-first-years", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "michigan-state-new-students", "oregon-state-new-students", "tulsa-new-students", "mit-new-students", "yale-new-students", "oklahoma-transfers", "michigan-new-students", "iowa-state-adtp"],
+    coming: ["georgetown-first-years", "minnesota-new-students", "northeastern-first-years", "princeton-first-years", "johns-hopkins-first-years", "northwestern-first-years", "caltech-first-years", "chicago-first-years", "brown-first-years", "nyu-first-years", "asu-transfer-award", "oregon-new-students", "css-profile-closed", "michigan-state-new-students", "oregon-state-new-students", "tulsa-new-students", "mit-new-students", "yale-new-students", "brown-transfers", "oklahoma-transfers", "princeton-transfers", "michigan-new-students", "iowa-state-adtp"],
     has: ["spm-to-us", "taylors-adtp", "sunway-adtp"],
     not: ["ucla-tap"],
     never: ["mara-change-course"],
@@ -147,7 +147,7 @@ const students: Student[] = [
     who: "Ravi, second year in physics, JPA pays, doesn't know what he wants",
     taps: { after: "closing", stage: "university", year: "second", field: "science", sponsor: "jpa", state: "NV" },
     first: "jpa-rules",
-    coming: ["penang-zakat-grant", "minnesota-new-students", "cshl-urp", "oregon-new-students", "purdue-surf", "css-profile-closed", "cmu-riss", "stanford-summer-session", "mcw-spur", "michigan-state-new-students", "oregon-state-new-students", "rockefeller-surf", "stanford-engineering-surf", "tulsa-new-students", "mayo-surf", "mit-new-students", "yale-new-students", "caltech-surf", "isep-exchange", "oklahoma-transfers", "ies-abroad-aid", "michigan-new-students", ...TAX],
+    coming: ["penang-zakat-grant", "minnesota-new-students", "cshl-urp", "oregon-new-students", "purdue-surf", "css-profile-closed", "cmu-riss", "stanford-summer-session", "mcw-spur", "michigan-state-new-students", "oregon-state-new-students", "rockefeller-surf", "stanford-engineering-surf", "tulsa-new-students", "mayo-surf", "mit-new-students", "yale-new-students", "caltech-surf", "brown-transfers", "isep-exchange", "oklahoma-transfers", "princeton-transfers", "ies-abroad-aid", "michigan-new-students", ...TAX],
     never: ["khazanah-trainee", "global-ugrad"],
   },
   {

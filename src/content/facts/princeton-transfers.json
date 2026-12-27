@@ -1,0 +1,119 @@
+{
+  "slug": "princeton-transfers",
+  "title": "Princeton: grants for the whole need, for transfers too. Apply by March 1",
+  "org": "Princeton Admission",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "Transfers from every country for the fall of 2027, with one or two full years of college after school. Not with a bachelor's degree",
+  "rule": "Princeton takes a small group of transfers a year. It chooses without looking at your money, then meets the whole need it works out with a grant, not a loan. Its own form for aid opens after you have applied. It uses no CSS Profile.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "The full need of all admitted international students is met the same as it is for students from the United States.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/apply/international-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "Princeton has the same financial aid policy for all students regardless of citizenship, citizenship status and their ability to pay the cost of attendance.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/apply/international-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "Students who qualify for financial aid will receive a grant, rather than a loan that has to be repaid.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/apply/international-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "Princeton's Transfer Program looks for a small group of exceptionally well-prepared students from a range of backgrounds, and we particularly encourage applications from students from lower-income backgrounds, community college students and U.S. military veterans.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/transfer-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "Therefore, if you receive nonqualified scholarship, Princeton will post a charge for the applicable taxes on your student account each semester to cover the payment Princeton remits to the IRS on your behalf.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/financial-literacy/taxes",
+      "source": "Princeton Financial Aid"
+    },
+    {
+      "quote": "Students may transfer for fall entry if they have the equivalent of one or more years of full-time postsecondary transferrable credit by the spring prior to enrollment.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/transfer-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "Students may not transfer for higher standing than fall of junior year entry.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/transfer-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "However, students are eligible to apply for transfer admission if they have attained an associate’s degree.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/transfer-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "To be eligible to transfer for credit, a course must be completed at an accredited postsecondary institution.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/transfer-students",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "Please note that Princeton does not utilize IDOC, the CSS Profile, or any other College Board documents or waivers.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/apply-aid-prospective-students",
+      "source": "Princeton Financial Aid"
+    },
+    {
+      "quote": "For first-year and transfer applicants seeking to enroll in fall 2027, Princeton remains test optional.",
+      "lang": "en",
+      "url": "https://admission.princeton.edu/apply/standardized-testing",
+      "source": "Princeton Admission"
+    },
+    {
+      "quote": "It is Princeton’s policy to require information from both parents in order to determine eligibility for financial aid.",
+      "lang": "en",
+      "url": "https://finaid.princeton.edu/apply-aid-prospective-students",
+      "source": "Princeton Financial Aid"
+    }
+  ],
+  "needs": [
+    "At least a full year of college that Princeton can count, finished by the spring. It decides which courses count, and you enter year three at the latest",
+    "In a degree program in Malaysia? The pages don't say which colleges there count: ask uatransfer@princeton.edu",
+    "A marked essay from your studies, in English, belongs to the application. The SAT and ACT are your choice",
+    "The part of the grant above tuition and required fees, so what pays for your room and food, is taxed in the US. Princeton puts that tax on your bill each semester",
+    "The form for aid by March 9, with your parents' tax return for 2025, or a statement if they don't file one. In Malay, it needs a certified translation. Parents apart? The papers of both, or a request to leave one out",
+    "An English test, unless English is your native language or your college teaches in it"
+  ],
+  "dates": [
+    {
+      "label": "The application for admission",
+      "date": "2027-03-01",
+      "quote": "Transfer Application, Graded Written Paper and Princeton-specific Questions Due",
+      "url": "https://admission.princeton.edu/apply/application-dates-deadlines/transfer-application-dates-deadlines"
+    },
+    {
+      "label": "The form for aid, the PFAA",
+      "date": "2027-03-09",
+      "quote": "Princeton Financial Aid Application Due",
+      "url": "https://admission.princeton.edu/apply/application-dates-deadlines/transfer-application-dates-deadlines"
+    }
+  ],
+  "ask": [
+    "uatransfer@princeton.edu",
+    "Princeton Financial Aid"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

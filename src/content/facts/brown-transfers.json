@@ -1,0 +1,107 @@
+{
+  "slug": "brown-transfers",
+  "title": "Brown: aid for the whole need, for transfers too, if you ask by March 1",
+  "org": "Brown Undergraduate Admission",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "Transfers from every country for the fall of 2027, with two or four semesters of full-time college by then (or three, four or six quarters)",
+  "rule": "Ask for aid in the same round as admission. If Brown takes you, it meets all the need it works out, without a loan. But for transfers it looks at your money when it chooses, and who gets no aid on entry gets none later.",
+  "for": {
+    "stage": [
+      "malaysia",
+      "community_college",
+      "university"
+    ]
+  },
+  "says": [
+    {
+      "quote": "Brown's transfer admission process is need-aware, meaning that an applicant's ability to pay for tuition, room and board is considered when we make an admission decision.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/transfer/financial-aid",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Brown guarantees to meet the full demonstrated need (as determined by the Office of Financial Aid) of all admitted students.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/transfer/financial-aid",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Admitted transfer applicants who did not apply for aid in their original transfer application are not eligible to apply for financial aid at any point later in their time at Brown.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/transfer/financial-aid",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "To be considered for financial assistance during their time at Brown, transfer international students must apply for and receive University need-based scholarship at the time of admission.",
+      "lang": "en",
+      "url": "https://finaid.brown.edu/apply/transfer-international",
+      "source": "Brown Financial Aid"
+    },
+    {
+      "quote": "And we do this without including loans in University financial aid packages.",
+      "lang": "en",
+      "url": "https://finaid.brown.edu/",
+      "source": "Brown Financial Aid"
+    },
+    {
+      "quote": "In a limited number of isolated and extreme situations, an international student may petition to apply for financial aid, and if approved, submit appeal documentation to our office for consideration.",
+      "lang": "en",
+      "url": "https://finaid.brown.edu/apply/transfer-international",
+      "source": "Brown Financial Aid"
+    },
+    {
+      "quote": "Candidates who will have completed three (3) semesters or five (5) quarters by the time of entry are only eligible for spring entry.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/transfer/eligibility-requirements",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "English language proficiency must be achieved before you are admitted.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/international/english-proficiency",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Fall semester entry is available to US citizens, US permanent residents, and international students.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/transfer/eligibility-requirements",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Applicants from international universities that only provide year-end grades must have completed a year or more of their undergraduate education prior to applying.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/transfer/eligibility-requirements",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Brown is test optional for transfer applicants through the 2026-2027 admission cycle, meaning that test scores are not a required component of the transfer application this year.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/transfer/application-checklist",
+      "source": "Brown Undergraduate Admission"
+    }
+  ],
+  "needs": [
+    "With three semesters or five quarters you could only start in the spring, and that is only for US citizens and permanent residents. Summer terms usually don't count",
+    "The CSS Profile online by March 1 too, from each parent if they are divorced or separated. The College Board has closed it until about January 15",
+    "Later there is only an appeal, for a few extreme cases",
+    "An English test is highly recommended, unless English is your first or home language or all your secondary school was in it. Brown expects IELTS 8.0, Duolingo 130 or TOEFL 5.5 on the new scale in most cases",
+    "Your college abroad gives grades only at the end of the year? Then you need a finished year before you apply",
+    "SAT and ACT are your choice this year. US$80, or a letter from your college that the fee is a hardship"
+  ],
+  "dates": [
+    {
+      "label": "The application and the CSS Profile, by 11:59 pm where you are",
+      "date": "2027-03-01",
+      "quote": "Your Transfer Common Application and Brown Supplement must be submitted online by 11:59 p.m. (applicant's local time) on this date.",
+      "url": "https://admission.brown.edu/transfer/calendar"
+    }
+  ],
+  "ask": [
+    "transferadmission@brown.edu",
+    "Brown Financial Aid"
+  ],
+  "rank": 5,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

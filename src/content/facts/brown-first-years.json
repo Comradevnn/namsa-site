@@ -1,0 +1,106 @@
+{
+  "slug": "brown-first-years",
+  "title": "Brown: aid for the whole need, without loans. First-years apply by January 5",
+  "org": "Brown Undergraduate Admission",
+  "topic": "transfer",
+  "answer": "yes",
+  "who": "First-years from every country for the fall of 2027 who took the SAT or ACT by December. A finished semester at a college rules you out",
+  "rule": "Ask for aid when you apply, or the promise doesn't hold. If Brown takes you, it meets all the need it works out, without a loan. Asking doesn't count against you. The CSS Profile is due February 1; its closure won't be held against you.",
+  "for": {
+    "stage": [
+      "malaysia"
+    ]
+  },
+  "says": [
+    {
+      "quote": "We meet full demonstrated need for students who are admitted provided they apply for financial aid at the time they apply for admission.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/international/financial-aid",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Brown will be need-blind for international students beginning with the Class of 2029.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/international/financial-aid",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "The financial aid award will help with the cost of travel, books and personal expenses, but it does not assist with vacation and summer expenses.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/international/financial-aid",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "And we do this without including loans in University financial aid packages.",
+      "lang": "en",
+      "url": "https://finaid.brown.edu/",
+      "source": "Brown Financial Aid"
+    },
+    {
+      "quote": "Brown University will not penalize applicants for delays caused by this disruption.",
+      "lang": "en",
+      "url": "https://finaid.brown.edu/apply/first-year-international",
+      "source": "Brown Financial Aid"
+    },
+    {
+      "quote": "Our office does not accept the ISFAA form or a paper copy of the CSS Profile in lieu of the electronic CSS Profile.",
+      "lang": "en",
+      "url": "https://finaid.brown.edu/apply/first-year-international",
+      "source": "Brown Financial Aid"
+    },
+    {
+      "quote": "If you are applying Regular Decision, testing must be completed by the last December test date to ensure receipt of scores.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/first-year/standardized-tests",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "IELTS: minimum score of 8.0",
+      "lang": "en",
+      "url": "https://admission.brown.edu/international/english-proficiency",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Students who have enrolled at another college but completed less than one semester of academic coursework and withdrawn from their previous college or university at the time of application to Brown may apply for first-year admission.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/apply/how-apply/eligibility-guidelines",
+      "source": "Brown Undergraduate Admission"
+    },
+    {
+      "quote": "Students who have completed a semester or more of college but will have completed less than one year of university study by their intended semester of entry at Brown are not eligible to apply as first-year applicants and are encouraged to complete additional coursework to meet the transfer eligibility guidelines.",
+      "lang": "en",
+      "url": "https://admission.brown.edu/apply/how-apply/eligibility-guidelines",
+      "source": "Brown Undergraduate Admission"
+    }
+  ],
+  "gives": "It helps with travel, books and personal costs too, but not with the holidays or the summer",
+  "needs": [
+    "The SAT or ACT is required. Not taken by December? Then Brown is closed to you this round",
+    "An English test is highly recommended, unless English is your first or home language or all your secondary school was in it. Brown expects IELTS 8.0, Duolingo 130 or TOEFL 5.5 on the new scale in most cases",
+    "The CSS Profile online, from each parent if they are divorced or separated. The College Board has closed it until about January 15. Brown takes no paper copy and no ISFAA instead",
+    "US$80, or a fee waiver: choose it in the Common Application, with a letter from your school counselor",
+    "At a college already? With less than a semester done you count as a first-year only if you have left it. With one semester, but less than a year by the fall, you can't apply yet. With a year you are a transfer: Brown has a card of its own for them here",
+    "Brown's pages don't say how they see a foundation year in Malaysia. Ask admission@brown.edu today"
+  ],
+  "dates": [
+    {
+      "label": "The application, by 11:59 pm where you are",
+      "date": "2027-01-05",
+      "quote": "Most first-year students choose to apply under our Regular Decision plan, which requires applying by January 5 (11:59 p.m. applicant's local time).",
+      "url": "https://admission.brown.edu/first-year/regular-decision"
+    },
+    {
+      "label": "The CSS Profile",
+      "date": "2027-02-01",
+      "quote": "Regular Decision: February 1, 2027",
+      "url": "https://finaid.brown.edu/apply/first-year-international"
+    }
+  ],
+  "ask": [
+    "Brown Financial Aid",
+    "financial_aid@brown.edu"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
