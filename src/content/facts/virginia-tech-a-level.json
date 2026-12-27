@@ -1,0 +1,54 @@
+{
+  "slug": "virginia-tech-a-level",
+  "title": "A-Levels count, and AS Levels too: up to 38 credit hours",
+  "org": "Registrar, Virginia Tech",
+  "topic": "campus",
+  "campus": "virginia-tech",
+  "answer": "yes",
+  "who": "Undergraduates with Cambridge A-Levels who enter between the summer of 2026 and the spring of 2027. Earlier years have lists of their own",
+  "rule": "The Registrar has a list by subject and grade. Maths at A-Level, A to C, gives Calculus 1 and 2, eight credits; D or E still gives seven. Cambridge has to send the official results. STPM and UEC aren't named.",
+  "says": [
+    {
+      "quote": "Virginia Tech recognizes and gives credit for University of Cambridge International Exams based upon the receipt of an official certifying transcript.",
+      "lang": "en",
+      "url": "https://transferguide.registrar.vt.edu/Cambridge-Equivalencies.html",
+      "source": "Registrar, Virginia Tech"
+    },
+    {
+      "quote": "A maximum of 38 credit hours may be awarded.",
+      "lang": "en",
+      "url": "https://transferguide.registrar.vt.edu/Cambridge-Equivalencies.html",
+      "source": "Registrar, Virginia Tech"
+    },
+    {
+      "quote": "Credit will not be considered based on a high school transcript.",
+      "lang": "en",
+      "url": "https://transferguide.registrar.vt.edu/Cambridge-Equivalencies.html",
+      "source": "Registrar, Virginia Tech"
+    },
+    {
+      "quote": "Mathematics A A – C A – B MATH 1225 + MATH 1226 Calculus of a Single Variable (Calculus I) + Calculus of a Single Variable (Calculus II) 4+4",
+      "lang": "en",
+      "url": "https://transferguide.registrar.vt.edu/Cambridge-Equivalencies.html",
+      "source": "Registrar, Virginia Tech"
+    },
+    {
+      "quote": "Students must request an official transcript directly from Cambridge International Examinations or other designated testing agency (Edexcel, etc.) and have this sent to the Office of the University Registrar.",
+      "lang": "en",
+      "url": "https://transferguide.registrar.vt.edu/Cambridge-Equivalencies.html",
+      "source": "Registrar, Virginia Tech"
+    }
+  ],
+  "needs": [
+    "Edexcel or another board? The list is Cambridge's: ask the Registrar what you get",
+    "You came before the summer of 2026? Look at the list of your own year",
+    "Another page also wants the syllabus of each course: ask the Registrar",
+    "From a Malaysian college? Virginia Tech wants an evaluation of each course by a recognized service, and then decides itself"
+  ],
+  "ask": [
+    "Registrar, Virginia Tech"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

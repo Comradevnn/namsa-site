@@ -1,0 +1,57 @@
+{
+  "slug": "virginia-tech-grant",
+  "title": "One form for the scholarships of your college and department, by January 22",
+  "org": "University Scholarships and Financial Aid, Virginia Tech",
+  "topic": "money",
+  "campus": "virginia-tech",
+  "answer": "yes",
+  "who": "Students who are here already, and new ones through the applicant portal. Without the FAFSA only some awards of colleges and departments are open",
+  "rule": "Send the General Scholarship Application in Scholarship Central by January 22, and take that as the last day. International students need no FAFSA for it, but then only some awards of colleges and departments are open.",
+  "says": [
+    {
+      "quote": "International students, whether they are eligible to complete a FAFSA or not, are still able to apply for both college and departmental scholarships at Virginia Tech.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/undergraduate/international-students.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "Continuing students can apply by logging into Scholarship Central directly.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "Remember, you will not be considered for USFA-Administered Scholarships if you do not submit a FAFSA.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    },
+    {
+      "quote": "Scholarships that are not accepted within 30 days of being offered will be cancelled.",
+      "lang": "en",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html",
+      "source": "University Scholarships and Financial Aid, Virginia Tech"
+    }
+  ],
+  "needs": [
+    "The aid office's help page says that late applications aren't accepted",
+    "Some colleges have a form of their own as well, with its own day: ask yours",
+    "You get an offer? Accept it within 30 days, or it is gone",
+    "Does a sponsor pay your tuition? Ask it first whether you may have a scholarship beside it"
+  ],
+  "dates": [
+    {
+      "label": "Send the General Scholarship Application by now",
+      "date": "2027-01-22",
+      "quote": "Complete the General Scholarship Application by January 22.",
+      "url": "https://finaid.vt.edu/university-scholarships-and-financial-aid-home-page-Virginia-Tech-Scholarships.html"
+    }
+  ],
+  "ask": [
+    "University Scholarships and Financial Aid, Virginia Tech",
+    "Your college's scholarship office"
+  ],
+  "rank": 8,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

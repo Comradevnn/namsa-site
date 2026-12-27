@@ -1,0 +1,56 @@
+{
+  "slug": "drexel-emergency",
+  "title": "Lost your co-op, or a death at home? A grant, mostly under US$500, once",
+  "org": "Drexel Central",
+  "topic": "money",
+  "campus": "drexel",
+  "answer": "yes",
+  "who": "Every enrolled student. The page doesn't mention international students either way",
+  "rule": "The Student Emergency Fund helps once with a sudden cost that nobody could foresee: a flight home when someone in your closest family dies or is very ill, medicine, a room after a fire. You keep it. Try everything else first.",
+  "says": [
+    {
+      "quote": "The SEF is designed to provide one-time funding for expenses incurred due to temporary hardships such as accidents, illness, death of a family member, natural disasters, or loss of co-op.",
+      "lang": "en",
+      "url": "https://drexel.edu/drexelcentral/finaid/eligibility/student-emergency-fund",
+      "source": "Drexel Central"
+    },
+    {
+      "quote": "Funding is usually limited to under $1,000 and most grants are under $500, which are made payable via refund from the Office of the Bursar.",
+      "lang": "en",
+      "url": "https://drexel.edu/drexelcentral/finaid/eligibility/student-emergency-fund",
+      "source": "Drexel Central"
+    },
+    {
+      "quote": "Applicant cannot have previously received funding from the Student Emergency Fund.",
+      "lang": "en",
+      "url": "https://drexel.edu/drexelcentral/finaid/eligibility/student-emergency-fund",
+      "source": "Drexel Central"
+    },
+    {
+      "quote": "All other resources (i.e., emergency loans, scholarships, student aid) must have first been exhausted, or determined to be insufficient or unavailable.",
+      "lang": "en",
+      "url": "https://drexel.edu/drexelcentral/finaid/eligibility/student-emergency-fund",
+      "source": "Drexel Central"
+    },
+    {
+      "quote": "Mario's Market is accessible to all students, staff, and faculty with a valid DragonCard.",
+      "lang": "en",
+      "url": "https://drexel.edu/studentlife/student-success/inclusive-communities/feed-a-dragon",
+      "source": "Student Life, Drexel"
+    }
+  ],
+  "gives": "No food? Mario's Market in the Rush Building is open to every student with a DragonCard",
+  "needs": [
+    "Not for tuition, fees, the health insurance or your normal rent",
+    "Papers that show the cost, but no medical ones: the form doesn't want them",
+    "Set up Direct Deposit first, that is how the money comes",
+    "It counts as part of your aid for the year, so it can touch other aid",
+    "The money is limited, and a committee decides. The page names no time for it"
+  ],
+  "ask": [
+    "Drexel Central"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "rutgers-halal",
+  "title": "Fresh chicken in the dining halls is halal, nuggets and wings aren't",
+  "org": "Rutgers Dining",
+  "topic": "campus",
+  "campus": "rutgers",
+  "answer": "yes",
+  "who": "Everyone who eats or prays on campus",
+  "rule": "In the Busch, Neilson and Livingston dining halls and the Atrium all fresh chicken in the recipes is certified halal. Nuggets, fingers and wings aren't, unless the label says so. Livingston Student Center has a room to pray and to wash.",
+  "says": [
+    {
+      "quote": "All fresh chicken used in recipes at the Busch, Neilson, and Livingston Dining Halls and The Atrium is halal certified.",
+      "lang": "en",
+      "url": "https://food.rutgers.edu/sites/default/files/halal-kosher_flyer.pdf",
+      "source": "Rutgers Dining"
+    },
+    {
+      "quote": "Please note that processed chicken items, such as chicken fingers, nuggets, and wings, are not halal unless explicitly labeled as such within the dining facility.",
+      "lang": "en",
+      "url": "https://food.rutgers.edu/sites/default/files/halal-kosher_flyer.pdf",
+      "source": "Rutgers Dining"
+    },
+    {
+      "quote": "Dining Services is not a certified kosher or halal facility.",
+      "lang": "en",
+      "url": "https://food.rutgers.edu/sites/default/files/halal-kosher_flyer.pdf",
+      "source": "Rutgers Dining"
+    },
+    {
+      "quote": "Livingston Student Center (includes ablution station)",
+      "lang": "en",
+      "url": "https://ruoffcampus.rutgers.edu/basic-needs/mental-physical-and-spiritual-wellness/faith-and-spirituality-at-rutgers",
+      "source": "Off-Campus Living & Community Initiatives, Rutgers"
+    }
+  ],
+  "gives": "Other rooms for prayer: Busch Student Center 177, Alexander Library 343, Douglass Student Center 108E",
+  "needs": [
+    "Only chicken is on the halal list. Another page says the halls have other halal meat on request: ask, and don't assume it",
+    "Another page speaks of grilled chicken at Livingston, \"halal and non\": read the label there",
+    "The kitchens themselves aren't certified",
+    "The page gives no hours for the rooms"
+  ],
+  "ask": [
+    "Rutgers Dining"
+  ],
+  "rank": 22,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

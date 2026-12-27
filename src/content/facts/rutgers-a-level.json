@@ -1,0 +1,41 @@
+{
+  "slug": "rutgers-a-level",
+  "title": "A-Levels count from a C upward: maths 7 credits, biology 10. AS Levels don't",
+  "org": "School of Arts and Sciences, Rutgers",
+  "topic": "campus",
+  "campus": "rutgers",
+  "answer": "yes",
+  "who": "Undergraduates in Arts and Sciences. Engineering points to the same list; other schools have their own",
+  "rule": "The list names the credits for each subject: maths 7, further maths 4, physics 8, chemistry 9, biology 10, economics 6. You need a C or better. AS and O-Levels give nothing, and STPM and UEC aren't named.",
+  "says": [
+    {
+      "quote": "Degree credit is awarded for GCE Advanced Level examinations in select subjects with sufficient grades.",
+      "lang": "en",
+      "url": "https://sasundergrad.rutgers.edu/majors-and-core-curriculum/credits/pre-college-credits/pre-college-credit/a-levels",
+      "source": "School of Arts and Sciences, Rutgers"
+    },
+    {
+      "quote": "We do not award credit for Advanced Subsidiary (AS) Level or Ordinary (O) Level exams or for grades below C.",
+      "lang": "en",
+      "url": "https://sasundergrad.rutgers.edu/majors-and-core-curriculum/credits/pre-college-credits/pre-college-credit/a-levels",
+      "source": "School of Arts and Sciences, Rutgers"
+    },
+    {
+      "quote": "If your subject is not listed, please submit your examination report to the address above to facilitate faculty review of the work for transferability.",
+      "lang": "en",
+      "url": "https://sasundergrad.rutgers.edu/majors-and-core-curriculum/credits/pre-college-credits/pre-college-credit/a-levels",
+      "source": "School of Arts and Sciences, Rutgers"
+    }
+  ],
+  "needs": [
+    "The exam board has to send its official report to Undergraduate Admissions. Your own copy isn't enough",
+    "Your subject isn't on the list? Send the report all the same: the faculty looks at it",
+    "In Business or in Environmental and Biological Sciences? Ask your school for its list"
+  ],
+  "ask": [
+    "Your school's advising office"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

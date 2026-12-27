@@ -506,6 +506,21 @@ describe("invented students at a campus we have read", () => {
     expect(atCampus({ after: "money", ...shalini }).own).toEqual(expect.arrayContaining(["maryland-emergency", "maryland-insurance"]));
     expect(atCampus({ after: "summer", ...shalini }).own).toContain("maryland-cpt");
   });
+  it("Daniel, second year at Rutgers with MARA behind him: the insurance by February 10, sudden costs, and CPT by the older rules", () => {
+    const daniel = { stage: "university", year: "second", field: "engineering", sponsor: "mara", state: "NJ", campus: "rutgers" } as const;
+    expect(atCampus({ after: "money", ...daniel }).own).toEqual(expect.arrayContaining(["rutgers-insurance", "rutgers-emergency"]));
+    expect(atCampus({ after: "summer", ...daniel }).own).toContain("rutgers-cpt");
+  });
+  it("Kavitha, third year at Virginia Tech on her parents' money: the scholarship form by January 22, the insurance, and the trip to a conference", () => {
+    const kavitha = { stage: "university", year: "third", field: "engineering", sponsor: "self", state: "VA", campus: "virginia-tech" } as const;
+    expect(atCampus({ after: "money", ...kavitha }).own).toEqual(expect.arrayContaining(["virginia-tech-grant", "virginia-tech-insurance"]));
+    expect(atCampus({ after: "summer", ...kavitha }).own).toContain("virginia-tech-cpt");
+  });
+  it("Wei Jie, second year at Drexel before the second co-op: the days that can cost the OPT, CPT for each one, and the grant after losing it", () => {
+    const weiJie = { stage: "university", year: "second", field: "engineering", sponsor: "self", state: "PA", campus: "drexel" } as const;
+    expect(atCampus({ after: "work", ...weiJie }).own).toEqual(expect.arrayContaining(["drexel-opt", "drexel-cpt"]));
+    expect(atCampus({ after: "money", ...weiJie }).own).toEqual(expect.arrayContaining(["drexel-emergency", "drexel-insurance"]));
+  });
   it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });
