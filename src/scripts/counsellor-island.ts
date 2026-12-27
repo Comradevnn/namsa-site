@@ -2,7 +2,7 @@
 // rendered facts in place. The answers live only in the address after "#", which a browser never sends. Nothing is
 // stored, and no HTML is built from a visitor's words. One file is fetched, the campuses' cards: by everybody, once, before
 // any answer, so the request is the same whoever asks and whatever they pick.
-import { CAMPUSES } from "../lib/campuses";
+import { type Campus, CAMPUSES, fitsStage } from "../lib/campuses";
 import { buildList, officeFor, questionsFor, type Answers } from "../lib/counsellor";
 import { answersInWords, askedOnly, countText, QUESTIONS, readAnswers, writeAnswers, type ListFact } from "../lib/counsellor-page";
 import { formatDate, localDay, relativeDays } from "../lib/dates";
@@ -126,8 +126,17 @@ function start(root: HTMLElement) {
     return line;
   }
 
+  const campusSelect = form.elements.namedItem("campus") as HTMLSelectElement;
+  const campusOptions = [...campusSelect.options];
+  /** Offers only the campuses that fit where the student is now: the universities, or the community colleges. */
+  function showCampuses() {
+    const fit = campusOptions.filter(({ value }) => value === "" || fitsStage(value as Campus, answers.stage));
+    if (fit.length !== campusSelect.options.length || fit.some((o, i) => o !== campusSelect.options[i])) campusSelect.replaceChildren(...fit);
+  }
+
   function showQuestions() {
     const asked = questionsFor(facts, answers);
+    showCampuses();
     for (const { key } of QUESTIONS) {
       if (key !== "after") form.querySelector<HTMLElement>(`[data-question="${key}"]`)!.hidden = !asked.includes(key);
       const field = form.elements.namedItem(key);

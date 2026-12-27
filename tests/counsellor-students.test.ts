@@ -521,7 +521,24 @@ describe("invented students at a campus we have read", () => {
     expect(atCampus({ after: "work", ...weiJie }).own).toEqual(expect.arrayContaining(["drexel-opt", "drexel-cpt"]));
     expect(atCampus({ after: "money", ...weiJie }).own).toEqual(expect.arrayContaining(["drexel-emergency", "drexel-insurance"]));
   });
-  it("Mei, at a community college in California, isn't asked which university is hers (awkward: an old link says UCLA)", () => {
+  it("Jia Hui, second year at Foothill on her family's money, wants a UC: the TAG, UCLA through honors, leaving, and what closes on December 31", () => {
+    const jiaHui = { stage: "community_college", year: "second", field: "business", sponsor: "self", state: "CA", campus: "foothill" } as const;
+    expect(atCampus({ after: "transfer", ...jiaHui }).own).toEqual(expect.arrayContaining(["foothill-transfer-promise", "foothill-honors", "foothill-transfer-out"]));
+    expect(atCampus({ after: "money", ...jiaHui }).own).toEqual(expect.arrayContaining(["foothill-scholarships", "foothill-insurance"]));
+  });
+  it("Irfan, first year at Green River with MARA behind him: MARA's rule first, the promised places, his A-Levels, and the insurance", () => {
+    const irfan = { stage: "community_college", year: "first", field: "engineering", sponsor: "mara", state: "WA", campus: "green-river" } as const;
+    const transfer = atCampus({ after: "transfer", ...irfan });
+    expect(transfer.first).toEqual(["mara-change-course"]);
+    expect(transfer.own).toEqual(expect.arrayContaining(["green-river-transfer-promise", "green-river-degree", "green-river-a-level"]));
+    expect(atCampus({ after: "money", ...irfan }).own).toEqual(expect.arrayContaining(["green-river-insurance", "green-river-scholarships"]));
+  });
+  it("Priyanka, second year at Pima: Arizona's award, the promise at Arizona State, what Pima2NAU can cost, and an I-20 for one semester", () => {
+    const priyanka = { stage: "community_college", year: "second", field: "science", sponsor: "self", state: "AZ", campus: "pima" } as const;
+    expect(atCampus({ after: "transfer", ...priyanka }).own).toEqual(expect.arrayContaining(["pima-arizona-award", "pima-transfer-promise", "pima-nau-award"]));
+    expect(atCampus({ after: "papers", ...priyanka }).own).toContain("pima-i20");
+  });
+  it("Mei, at a community college in California (awkward: an old link says UCLA), sees no university's cards", () => {
     expect(atCampus({ after: "money", stage: "community_college", state: "CA", campus: "ucla" }).own).toEqual([]);
   });
 });

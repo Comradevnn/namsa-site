@@ -1,6 +1,6 @@
 // What the counsellor's page needs besides its rules (lib/counsellor.ts): the words of the questions, and the answers
 // as they stand in the address after "#". Free of the DOM and of zod, so the browser loads little and the tests share it.
-import { CAMPUS_IDS, CAMPUSES } from "./campuses";
+import { CAMPUS_IDS, CAMPUSES, fitsStage } from "./campuses";
 import { questionsFor, type Answers, type Question, type Sortable, type StudentList } from "./counsellor";
 import type { Fact } from "./schemas";
 import { STATE_NAMES } from "./us-states";
@@ -89,7 +89,7 @@ export const QUESTIONS: readonly QuestionText[] = [
   { key: "year", ask: "Which year?", options: YEAR },
   { key: "field", ask: "Which field?", options: FIELD },
   { key: "sponsor", ask: "Who pays?", options: SPONSOR },
-  { key: "campus", ask: "Which university?", options: Object.fromEntries(CAMPUS_IDS.map((id) => [id, CAMPUSES[id].name])) },
+  { key: "campus", ask: "Which campus?", options: Object.fromEntries(CAMPUS_IDS.map((id) => [id, CAMPUSES[id].name])) },
   { key: "state", ask: "Which US state do you live in?", options: STATE_NAMES },
 ];
 
@@ -110,14 +110,16 @@ export function writeAnswers(answers: Answers): string {
 }
 
 /**
- * Only the answers to questions that are being asked, so a hidden question never changes the list. A campus settles the
- * state; where the two disagree, the one that was `changed` last wins, and in an address the state does.
+ * Only the answers to questions that are being asked, so a hidden question never changes the list. A campus has to fit
+ * where the student is now, and settles the state; where those two disagree, the one that was `changed` last wins, and in
+ * an address the state does.
  */
 export function askedOnly(facts: Parameters<typeof questionsFor>[0], given: Answers, changed?: string): Answers {
   const { after } = given;
   const stage = questionsFor(facts, { after }).includes("stage") ? given.stage : undefined;
   const asked: readonly string[] = ["after", ...questionsFor(facts, { after, stage })];
   const answers = { ...given };
+  if (answers.campus && !fitsStage(answers.campus, stage)) answers.campus = undefined;
   if (answers.campus && asked.includes("campus")) {
     const { state } = CAMPUSES[answers.campus];
     if (changed === "campus" || (answers.state === undefined && changed !== "state")) answers.state = state;

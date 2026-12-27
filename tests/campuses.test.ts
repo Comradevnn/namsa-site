@@ -1,7 +1,7 @@
 // The campuses: one line each in src/lib/campuses.ts, and everything that is made from it.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { CAMPUS_IDS, CAMPUSES, campusAlso, campusRoute, campusState, campusTitle, findCampuses, movedTo } from "../src/lib/campuses";
+import { CAMPUS_IDS, CAMPUSES, campusAlso, campusRoute, campusState, campusTitle, findCampuses, fitsStage, isTwoYear, movedTo } from "../src/lib/campuses";
 import { campusFacts, factRead, oldestReading, STALE_AFTER_DAYS } from "../src/lib/facts";
 import { addDays } from "../src/lib/dates";
 import { freshness } from "../src/lib/freshness";
@@ -39,6 +39,18 @@ describe("every campus", () => {
   });
 });
 
+describe("a community college", () => {
+  it("is offered to its own students only, and a university to everybody else's", () => {
+    const at = (stage?: Parameters<typeof fitsStage>[1]) => CAMPUS_IDS.filter((id) => fitsStage(id, stage));
+    expect(at("community_college")).toEqual(CAMPUS_IDS.filter(isTwoYear));
+    expect(at("community_college")).toContain("green-river");
+    for (const stage of ["university", "graduate"] as const) expect(at(stage)).toEqual(CAMPUS_IDS.filter((id) => !isTwoYear(id)));
+    // Without an answer, and after a degree (an associate degree is one), any campus can be theirs.
+    for (const stage of [undefined, "graduated"] as const) expect(at(stage)).toEqual(CAMPUS_IDS);
+    expect(at("malaysia")).toEqual([]);
+  });
+});
+
 describe("an old address of the one page", () => {
   it("leads to the campus, or to the card on its page", () => {
     expect(movedTo("#penn-state")).toBe("penn-state/");
@@ -55,6 +67,7 @@ describe("the field on the way in", () => {
     expect(findCampuses("ohio")).toEqual(["ohio-state"]);
     expect(findCampuses("  Ohio St ")).toEqual(["ohio-state"]);
     expect(findCampuses("ames")).toEqual(["iowa-state"]);
+    expect(findCampuses("community college")).toEqual(CAMPUS_IDS.filter(isTwoYear));
     expect(findCampuses("UCSD")).toEqual(["uc-san-diego"]);
     expect(findCampuses("university of california, berkeley")).toEqual(["uc-berkeley"]);
     expect(findCampuses("california")).toEqual(expect.arrayContaining(["uc-berkeley", "uc-san-diego", "ucla"]));

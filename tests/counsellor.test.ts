@@ -184,12 +184,11 @@ describe("the questions", () => {
   });
   it("ask for the campus before the state, so that nobody has to choose a state to hear of it", () => {
     const asked = (stage: Answers["stage"]) => questionsFor(facts, { after: "money", stage });
-    for (const stage of [undefined, "university", "graduate", "graduated"] as const) {
+    for (const stage of [undefined, "community_college", "university", "graduate", "graduated"] as const) {
       expect(asked(stage), stage).toContain("campus");
       expect(asked(stage).indexOf("campus")).toBeLessThan(asked(stage).indexOf("state"));
     }
     expect(asked("malaysia")).not.toContain("campus");
-    expect(asked("community_college")).not.toContain("campus");
     for (const { state } of Object.values(CAMPUSES)) expect(US_STATES).toContain(state);
   });
   it("never go beyond seven with the first one, and never ask about a person's status or money", () => {

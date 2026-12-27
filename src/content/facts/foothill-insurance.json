@@ -1,0 +1,81 @@
+{
+  "slug": "foothill-insurance",
+  "title": "Insurance: US$555 a quarter, even if you have a plan of your own",
+  "org": "International Student Programs, Foothill",
+  "topic": "money",
+  "campus": "foothill",
+  "answer": "yes",
+  "who": "All F-1 students at Foothill, also those with JPA, MARA or another sponsor",
+  "rule": "Foothill puts you into its own plan every quarter. A plan of your own, from the US or from Malaysia, doesn't free you from it. A US plan of your parents, husband, wife or partner may, if you ask by the quarter's second Friday.",
+  "says": [
+    {
+      "quote": "All active F-1 students at Foothill College are automatically enrolled in our mandatory health plan.",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/insurance.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "$555.00 per quarter",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/tuition-and-fees.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "If you have another health insurance plan (US or foreign), you will still be required to purchase the Foothill health insurance.",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/insurance.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "The waiver form, along with all required documents, must be submitted to the ISP by the second Friday of each quarter (fall, winter, or spring).",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/insurance.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "If you complete your studies at Foothill College a month after the quarter has already begun, your insurance coverage will end on the last day of the last quarter for which you paid.",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/insurance.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "Spring Term: April 15–August 14",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/insurance.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "Additionally, you must purchase OPT coverage within 30 days of the expiration of your prior coverage.",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/insurance.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "If you do not pay the required fees, a hold will be placed on your student account.",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/resources/insurance.html",
+      "source": "International Student Programs, Foothill"
+    }
+  ],
+  "needs": [
+    "The page names no exception for sponsored students. Does JPA or MARA pay for this plan? Ask your sponsor",
+    "Leaving for a university? Your cover ends with the last term you paid for. The terms run to December 14, April 14 and August 14. Ask when the university's plan begins",
+    "On OPT nobody signs you up: do it yourself within 30 days of the end of your old cover, and stay in it for the whole OPT",
+    "Money back only within the first two weeks of the quarter, for example when you transfer or leave the US",
+    "Not paid? Then you can't sign up for the next quarter"
+  ],
+  "dates": [
+    {
+      "label": "Winter: the second Friday, to ask to be let off",
+      "date": "2027-01-15",
+      "quote": "The waiver form, along with all required documents, must be submitted to the ISP by the second Friday of each quarter (fall, winter, or spring).",
+      "url": "https://www.foothill.edu/international/resources/insurance.html"
+    }
+  ],
+  "ask": [
+    "International Student Programs, Foothill"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

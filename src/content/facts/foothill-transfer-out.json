@@ -1,0 +1,57 @@
+{
+  "slug": "foothill-transfer-out",
+  "title": "Leaving for a university: ask before you accept, if you've been here less than a year",
+  "org": "International Student Programs, Foothill",
+  "topic": "papers",
+  "campus": "foothill",
+  "also": [
+    "transfer"
+  ],
+  "answer": "yes",
+  "who": "F-1 students with a letter of admission from the next school",
+  "rule": "Foothill moves your SEVIS record, mostly on the last day of the quarter. After that day it can't change the school any more. Until then the university can't give you its I-20.",
+  "says": [
+    {
+      "quote": "If you have not yet completed a full academic year at Foothill or De Anza please contact the International Student Programs Office before beginning the transfer-out process to confirm your eligibility.",
+      "lang": "en",
+      "url": "https://international.fhda.edu/immigration-info/index.html",
+      "source": "Foothill-De Anza district, international students"
+    },
+    {
+      "quote": "If you are admitted and enter the U.S. on a Foothill or De Anza College I-20, you are required to enroll in and complete at least 1 term of study (full time - 12 units minimum) before requesting a transfer of your I-20 to a new institution.",
+      "lang": "en",
+      "url": "https://international.fhda.edu/admissions-requirements/index.html",
+      "source": "Foothill-De Anza district, international students"
+    },
+    {
+      "quote": "Most I-20s are transferred on the last day of the quarter",
+      "lang": "en",
+      "url": "https://www.foothill.edu/international/current/index.html",
+      "source": "International Student Programs, Foothill"
+    },
+    {
+      "quote": "The release date is the official last day of your last quarter as stated in the college schedule, and ISP cannot change your transfer after this date.",
+      "lang": "en",
+      "url": "https://international.fhda.edu/immigration-info/index.html",
+      "source": "Foothill-De Anza district, international students"
+    },
+    {
+      "quote": "If you plan to travel outside the U.S. before beginning classes at your new school, you must use the new school's I-20 to re-enter the country.",
+      "lang": "en",
+      "url": "https://international.fhda.edu/immigration-info/index.html",
+      "source": "Foothill-De Anza district, international students"
+    }
+  ],
+  "needs": [
+    "The two pages don't agree: one wants a full year at Foothill unless you are an exception, the other one term of at least 12 units",
+    "The Transfer Out form comes from the office by email. Send it back with your letter of admission, and with the university's own form if it has one",
+    "Be sure of the school first: it is hard to get the record back",
+    "Flying home in between? Come back with the university's I-20, not with Foothill's"
+  ],
+  "ask": [
+    "International Student Programs, Foothill"
+  ],
+  "rank": 18,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

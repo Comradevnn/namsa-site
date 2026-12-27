@@ -11,7 +11,7 @@ const pageOf = (id: Campus) => `/namsa-site${campusRoute(id)}`;
  * Looked at closely, at every width: one of each kind (only facts; our own sentences as well; a date to come), and the
  * campuses added last. The others are opened once, and the content, unit and link checks hold their facts.
  */
-const CLOSELY: Campus[] = ["ohio-state", "arizona-state", "rutgers", "virginia-tech", "drexel"];
+const CLOSELY: Campus[] = ["ohio-state", "arizona-state", "foothill", "green-river", "pima"];
 
 const facts = readdirSync("src/content/facts").map((f) => JSON.parse(readFileSync(`src/content/facts/${f}`, "utf8")) as Fact).filter((f) => f.status === "published");
 const widths = (project: string) => (project === "mobile" ? [375] : [1440, 1280, 1024, 768]);
@@ -27,7 +27,7 @@ async function fitsAndIsAccessible(page: Page, width: number) {
 test("the way in names every campus with its state, and each leads to its page", async ({ page }) => {
   await page.goto(WAY_IN);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("On your campus");
-  const rows = page.getByRole("list", { name: "Universities" }).getByRole("link");
+  const rows = page.getByRole("list", { name: "Campuses" }).getByRole("link");
   expect((await rows.allTextContents()).map((t) => t.replace(/\s+/g, " ").trim())).toEqual(CAMPUS_IDS.map((id) => `${CAMPUSES[id].name} ${campusState(id)}`));
   expect(await rows.evaluateAll((all) => all.map((a) => a.getAttribute("href")))).toEqual(CAMPUS_IDS.map(pageOf));
   await rows.filter({ hasText: /^\s*Purdue\s+Indiana\s*$/ }).click(); // not Purdue in Indianapolis
@@ -39,7 +39,7 @@ test("the way in names every campus with its state, and each leads to its page",
 
 test("a few letters find a campus, and nothing typed goes anywhere", async ({ page }) => {
   await page.goto(WAY_IN);
-  const field = page.getByRole("searchbox", { name: "Which university?" });
+  const field = page.getByRole("searchbox", { name: "Which campus?" });
   const rows = page.locator("[data-campus]:visible");
   await field.fill("asu");
   await expect(rows).toHaveCount(1);

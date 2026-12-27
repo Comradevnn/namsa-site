@@ -1,0 +1,47 @@
+{
+  "slug": "pima-work",
+  "title": "Work only on the campus itself. OPT later, but no STEM extension",
+  "org": "Center for International Education (CIE), Pima",
+  "topic": "work",
+  "campus": "pima",
+  "answer": "yes",
+  "who": "F-1 students at Pima",
+  "rule": "Pima's page allows a job on campus, at most 20 hours a week and in person: nothing online, nothing outside. After the degree there is OPT. The two more years for STEM don't exist for a degree from Pima.",
+  "says": [
+    {
+      "quote": "On-Campus Employment: F-1 students may not work off-campus but may accept on-campus employment subject to certain conditions and restrictions.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "Virtual or off-site work arrangements are not permissible for F-1 students.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "If you have received an on-campus job offer, you must contact the CIE and a DSO immediately to report On-Campus Employment.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "Pima Community College is a junior college and does not meet the eligibility criteria for the STEM OPT Extension.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    }
+  ],
+  "needs": [
+    "You have an offer on campus? Tell the CIE at once, and start only when a DSO has authorized it",
+    "We found nothing on CPT on Pima's pages. Ask a DSO before you count on an internship",
+    "Do you want OPT after your bachelor's too? The page doesn't say what this one does to it: ask before you apply"
+  ],
+  "ask": [
+    "international@pima.edu"
+  ],
+  "rank": 14,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

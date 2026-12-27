@@ -1,0 +1,68 @@
+{
+  "slug": "pima-transfer-promise",
+  "title": "Arizona State promises a place: associate degree and a GPA of 2.00",
+  "org": "Admission, Arizona State",
+  "topic": "transfer",
+  "campus": "pima",
+  "answer": "yes",
+  "who": "Transfers from any accredited community college. International students also have to meet ASU's conditions for international admission",
+  "rule": "ASU admits you with an associate degree and a GPA of 2.00, or with 24 credits that transfer, a 2.50 and proof that you finished school. Some majors ask for more. MyPath2ASU shows you, course by course, what counts for your major.",
+  "says": [
+    {
+      "quote": "Completion of an associate degree from a regionally accredited higher education institution with a minimum 2.00 cumulative GPA or",
+      "lang": "en",
+      "url": "https://admission.asu.edu/apply/transfer/MyPath2ASU",
+      "source": "Admission, Arizona State"
+    },
+    {
+      "quote": "completion of 24 or more transferable semester credits post-high school with a minimum cumulative transfer GPA of 2.50 (4.00=“A”) and verification of high school graduation or the equivalent.",
+      "lang": "en",
+      "url": "https://admission.asu.edu/apply/transfer/MyPath2ASU",
+      "source": "Admission, Arizona State"
+    },
+    {
+      "quote": "Some ASU colleges and schools have additional or higher requirements for admission into their majors.",
+      "lang": "en",
+      "url": "https://admission.asu.edu/apply/transfer/MyPath2ASU",
+      "source": "Admission, Arizona State"
+    },
+    {
+      "quote": "International students will need to meet international admission requirements.",
+      "lang": "en",
+      "url": "https://admission.asu.edu/apply/transfer/MyPath2ASU",
+      "source": "Admission, Arizona State"
+    },
+    {
+      "quote": "Transfer Out: To transfer to another school, you must maintain F-1 status at Pima until the transfer release date and be accepted by another SEVP-certified school.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "Credit transfer: Maximum of 64 credits accepted for most programs; 75 credits for BAS programs",
+      "lang": "en",
+      "url": "https://pima.edu/academics-programs/transfer-degrees-partners/partnering-institutions",
+      "source": "Transfer partners, Pima"
+    },
+    {
+      "quote": "Complete your steps to apply six months to a year before your intended start term at ASU.",
+      "lang": "en",
+      "url": "https://admission.asu.edu/apply/transfer/MyPath2ASU",
+      "source": "Admission, Arizona State"
+    }
+  ],
+  "needs": [
+    "At most 64 credits go with you in most programs, to ASU and to the University of Arizona. More of them at Pima cost you time and money",
+    "Sign up for MyPath2ASU in your first semester, so that you take the right courses. Apply six months to a year before you want to start",
+    "Pima's page names no such promise for the University of Arizona",
+    "Before you move, a DSO at Pima has to transfer your record. Stay in status here until the release date"
+  ],
+  "first": "Ask a Pima advisor which courses your major at ASU wants.",
+  "ask": [
+    "Transfer partners, Pima",
+    "Admission, Arizona State"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

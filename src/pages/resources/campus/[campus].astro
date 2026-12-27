@@ -5,7 +5,7 @@ import { getCollection } from "astro:content";
 import DocLayout from "../../../layouts/DocLayout.astro";
 import FactList from "../../../components/FactList.astro";
 import PageBody from "../../../components/PageBody.astro";
-import { CAMPUS_IDS, CAMPUS_INDEX, CAMPUSES, campusAlso, campusTitle } from "../../../lib/campuses";
+import { CAMPUS_IDS, CAMPUS_INDEX, CAMPUSES, campusAlso, campusTitle, isTwoYear } from "../../../lib/campuses";
 import { byWhen, campusFacts, oldestReading, REVIEW_CAMPUS_DAYS } from "../../../lib/facts";
 import { loadLive } from "../../../lib/live-data";
 import { renderBody } from "../../../lib/markdown-sections";
@@ -25,7 +25,7 @@ const { parts } = await renderBody(own?.body ?? "", `campus/${campus}.md`, []);
 
 <DocLayout
   title={name}
-  description={`Only what is different at ${name} for a Malaysian student. Each line has the university's own page and the day we read it.`}
+  description={`Only what is different at ${name} for a Malaysian student. Each line has the ${isTwoYear(campus) ? "college" : "university"}'s own page and the day we read it.`}
   lastVerified={oldestReading(facts)}
   reviewEveryDays={REVIEW_CAMPUS_DAYS}
   sources={[]}
@@ -38,6 +38,11 @@ const { parts } = await renderBody(own?.body ?? "", `campus/${campus}.md`, []);
     Only what is <strong>different here</strong> for a Malaysian student. What holds everywhere, such as no work before the card comes, at most
     90 days without a job on OPT, and no OPT after a year of full-time CPT, is in <a href={withBase("/resources/immigration/working-on-f1/")}>Working on F-1</a>.
   </p>
+  {isTwoYear(campus) && (
+    <p>
+      Where to go next, and which universities have money for transfers from abroad: <a href={withBase("/resources/pathways/transfer/")}>Transfer to a US university</a>.
+    </p>
+  )}
   <h2 class="visually-hidden">What is different here</h2>
   <FactList facts={facts} today={today} asWritten />
   <PageBody parts={parts} today={today} />

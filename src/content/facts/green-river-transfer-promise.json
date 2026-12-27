@@ -1,0 +1,90 @@
+{
+  "slug": "green-river-transfer-promise",
+  "title": "A promised place: Washington State with a Green River GPA of 2.5, UW Tacoma with 2.75",
+  "org": "International Programs, Green River",
+  "topic": "transfer",
+  "campus": "green-river",
+  "answer": "yes",
+  "who": "Students who choose a partner when they apply to Green River. Already here without a letter? Ask whether you can still get one",
+  "rule": "Green River's University Transfer Pathway has agreements with over 40 universities. Some promise a place if you meet their conditions, with others it is only very likely. The promise never covers the most popular (\"impacted\") majors.",
+  "says": [
+    {
+      "quote": "Over 40 universities have offered the University Transfer Pathway (UTP) option to any student who is admitted to Green River.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/transfer-pathway-faq.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "Conditional Guaranteed Admission (CGA) means admission is guaranteed if the conditions listed are fulfilled.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/university-transfer-pathway-glossary.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "A Designated Pathway (DP) means that the university has designated conditions by which admission is very likely, but not guaranteed, if the conditions are fulfilled.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/university-transfer-pathway-glossary.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "If you are a current Green River student, you can use this list as a guide to general admissions criteria at these partner schools.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/index.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "Minimum Green River Grade Point Average (GPA) is 2.5",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/washington-state-university.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "Minimum Green River Grade Point Average (GPA) is 2.75",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/university-of-washington-tacoma.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "Minimum Green River Grade Point Average (GPA) is 3.0",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/university-of-washington-bothell.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "NOTE: This conditional guarantee pertains to general Western Washington University admission, but not necessarily to all majors at the university.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/western-washington-university.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "The guarantee does not apply to “impacted” majors.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/transfer-pathway-faq.html",
+      "source": "International Programs, Green River"
+    },
+    {
+      "quote": "The conditions of admission can change without notice, and take precedence over the information contained on this website.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/international/programs/university-transfer/university-transfer-pathway/washington-state-university.html",
+      "source": "International Programs, Green River"
+    }
+  ],
+  "needs": [
+    "Washington State: an associate degree and a GPA of 2.5",
+    "UW Tacoma: an associate degree, a GPA of 2.75, 3.0 in two English courses, and Math 97",
+    "Western Washington: an associate degree, a GPA of 3.0, and one of these: 3.0 in both English courses, TOEFL 80, or IELTS 6.5",
+    "UW Bothell: a GPA of 3.0, proof of your English, and intermediate algebra",
+    "UW in Seattle isn't on the list",
+    "Popular majors, often architecture and nursing, have conditions of their own. Check yours",
+    "The university's own letter counts, not this list: the conditions can change, the pages carry no date, and another page of Green River's promises nobody a place",
+    "For students who are already here, the list is a guide to what each university wants",
+    "It costs nothing, you can change to another partner later, and you don't have to go there"
+  ],
+  "first": "Ask International Programs for this year's conditions before you choose your courses.",
+  "ask": [
+    "International Programs, Green River"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

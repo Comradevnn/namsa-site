@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
-import { CAMPUS_IDS, CAMPUSES } from "../src/lib/campuses";
+import { CAMPUS_IDS, CAMPUSES, fitsStage } from "../src/lib/campuses";
 import { buildList, type Answers } from "../src/lib/counsellor";
 import { answersInWords, QUESTIONS, writeAnswers } from "../src/lib/counsellor-page";
 import type { Fact } from "../src/lib/schemas";
@@ -324,14 +324,33 @@ test("work: what a student may do in the US comes first, and leads to the guide"
   for (const id of parts) await expect(page.locator(`#${id}`), id).toHaveCount(1);
 });
 
+const namesFor = (stage: Answers["stage"]) => CAMPUS_IDS.filter((id) => fitsStage(id, stage)).map((id) => CAMPUSES[id].name);
+
+test("a community college student is offered the colleges, and a university student the universities", async ({ page }) => {
+  await page.goto(`${URL_}#after=transfer&stage=community_college&campus=ucla`);
+  if (!(await page.locator("#narrow").evaluate((d: HTMLDetailsElement) => d.open))) await page.locator("#narrow > summary").click();
+  const which = page.getByLabel("Which campus?");
+  await expect(which.locator("option")).toHaveText(["Skip, or not here", ...namesFor("community_college")]);
+  await expect(which).toHaveValue(""); // UCLA in an old address is no answer here
+  await which.selectOption(CAMPUSES["green-river"].name);
+  await expect(page.getByLabel("Which US state do you live in?")).toHaveValue("WA");
+  await expectList(page, { after: "transfer", stage: "community_college", state: "WA", campus: "green-river" });
+  await page.getByRole("group", { name: "Where are you now?" }).locator("label", { hasText: "US university" }).click();
+  await expect(which.locator("option")).toHaveText(["Skip, or not here", ...namesFor("university")]);
+  await expect(which).toHaveValue("");
+  await expect(page.locator("#s-campus")).toBeHidden();
+  await page.goBack();
+  await expect(which).toHaveValue("green-river");
+});
+
 test("a campus: asked without a state, its own lines, and the way to all of them", async ({ page }) => {
   await page.goto(`${URL_}#after=money&stage=university&year=third&sponsor=self`);
   // On a phone the questions are folded into one line.
   if (!(await page.locator("#narrow").evaluate((d: HTMLDetailsElement) => d.open))) await page.locator("#narrow > summary").click();
-  const which = page.getByLabel("Which university?");
+  const which = page.getByLabel("Which campus?");
   const state = page.getByLabel("Which US state do you live in?");
   await expect(state).toHaveValue("");
-  await expect(which.locator("option")).toHaveText(["Skip, or not here", ...CAMPUS_IDS.map((id) => CAMPUSES[id].name)]);
+  await expect(which.locator("option")).toHaveText(["Skip, or not here", ...namesFor("university")]);
   await expect(page.locator("#s-campus")).toBeHidden();
   await which.selectOption("Ohio State");
   // The campus settles the state, and with it the Malaysian office.

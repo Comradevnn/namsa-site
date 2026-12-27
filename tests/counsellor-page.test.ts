@@ -62,6 +62,10 @@ describe("the answers in the address", () => {
     expect(at({ state: "TX" })).toEqual([undefined, "TX"]);
     expect(at({}, "state")).toEqual([undefined, undefined]); // "Skip" at the state, with a campus still chosen
     for (const stage of ["malaysia", "community_college"]) expect(at({ state: "CA", stage })[0]).toBeUndefined();
+    // A university in an old address leaves no state behind for somebody at a community college, and the other way round.
+    expect(at({ stage: "community_college" })).toEqual([undefined, undefined]);
+    expect(at({ stage: "community_college", campus: "green-river" })).toEqual(["green-river", "WA"]);
+    expect(at({ stage: "university", campus: "green-river" })).toEqual([undefined, undefined]);
   });
   it("read as words on paper", () => {
     expect(answersInWords({ after: "summer", stage: "university", state: "CA" })).toBe("Summer research · US university · California");

@@ -1,0 +1,73 @@
+{
+  "slug": "pima-i20",
+  "title": "Your I-20 is for one semester: ask for more time every semester",
+  "org": "Center for International Education (CIE), Pima",
+  "topic": "papers",
+  "campus": "pima",
+  "answer": "yes",
+  "who": "F-1 students at Pima",
+  "rule": "Pima gives the I-20 for one semester at a time, not until your degree. Every semester you have to ask the Center for International Education (CIE) to extend it.",
+  "says": [
+    {
+      "quote": "The I-20 form is issued on a semester basis.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/how-to-apply",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "You must request to extend your I-20 every semester.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/how-to-apply",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "Extend I-20: If your I-20 expires soon, please contact the CIE office to submit an I-20 Extension Request, and a DSO will follow up with you.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "F-1 students must take at least 6 face-to-face credits per semester on campus.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/how-to-apply",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "F-1 students must take at least 9 face-to-face credits per semester on campus.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/how-to-apply",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "International students must enroll in a minimum of 12 credits per semester in Fall and Spring.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/apply-pima-docs/affidavit-support.pdf",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "The RCL must be approved by the CIE before you are authorized to drop or withdraw from a course.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "Pay all tuition and fees in full by the payment deadline before classes start; otherwise, your registration could be dropped/deleted.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    }
+  ],
+  "needs": [
+    "Look at the end date on your I-20 today",
+    "Full-time is 12 credits in the fall and the spring. Plan on at least 9 of them in the classroom: in general only one online class counts. Pima's page asks new students from abroad for 6 and F-1 students from another US school for 9",
+    "Drop a course only after the CIE has agreed",
+    "No paying in instalments. What isn't paid by the day can cost you your courses. With a sponsor, its authorization has to be in by then"
+  ],
+  "first": "Ask well before the date on your I-20. The page doesn't say how long it takes.",
+  "ask": [
+    "international@pima.edu"
+  ],
+  "rank": 18,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

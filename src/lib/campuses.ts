@@ -1,5 +1,6 @@
 // The campuses we have read (HANDOFF §6), one line each: everything that lists them is made from here. A fact that names one
 // shows only on that campus's page and in the list of a student who picked it. Free of zod, so the browser can load it.
+import type { FACT_STAGES } from "./schemas";
 import { STATE_NAMES } from "./us-states";
 
 interface CampusLine {
@@ -9,6 +10,8 @@ interface CampusLine {
   place?: string;
   /** What students call it, for the field on the way in and for the search. */
   also?: readonly string[];
+  /** A community college: whoever studies there moves on to a university. */
+  twoYear?: true;
 }
 
 /** By name. The key stands in the address and in front of the campus's facts: `ohio-state` has `ohio-state-grant.json`. */
@@ -24,8 +27,10 @@ export const CAMPUSES = {
   columbia: { name: "Columbia", state: "NY", place: "New York", also: ["Columbia University"] },
   cornell: { name: "Cornell", state: "NY", place: "Ithaca" },
   drexel: { name: "Drexel", state: "PA", place: "Philadelphia", also: ["Drexel University"] },
+  foothill: { name: "Foothill College", state: "CA", place: "Los Altos Hills", twoYear: true },
   georgetown: { name: "Georgetown", state: "DC", place: "Washington DC", also: ["GU", "Georgetown University"] },
   "georgia-tech": { name: "Georgia Tech", state: "GA", place: "Atlanta", also: ["GT", "Georgia Institute of Technology"] },
+  "green-river": { name: "Green River College", state: "WA", place: "Auburn", also: ["GRC"], twoYear: true },
   harvard: { name: "Harvard", state: "MA" },
   illinois: { name: "Illinois", state: "IL", place: "Urbana-Champaign", also: ["UIUC", "U of I"] },
   indiana: { name: "Indiana", state: "IN", place: "Bloomington", also: ["IU"] },
@@ -46,6 +51,7 @@ export const CAMPUSES = {
   "oregon-state": { name: "Oregon State", state: "OR", place: "Corvallis", also: ["OSU"] },
   penn: { name: "Penn (University of Pennsylvania)", state: "PA", also: ["UPenn", "Philadelphia"] },
   "penn-state": { name: "Penn State", state: "PA", also: ["PSU", "Pennsylvania State"] },
+  pima: { name: "Pima Community College", state: "AZ", place: "Tucson", also: ["PCC"], twoYear: true },
   princeton: { name: "Princeton", state: "NJ", also: ["Princeton University"] },
   purdue: { name: "Purdue", state: "IN", place: "West Lafayette" },
   "purdue-indianapolis": { name: "Purdue in Indianapolis", state: "IN", also: ["Purdue Indianapolis", "Purdue Indy"] },
@@ -81,6 +87,13 @@ export const campusRoute = (id: Campus): string => `${CAMPUS_INDEX}${id}/`;
 export const campusTitle = (id: Campus): string => [line(id).name, line(id).place].filter(Boolean).join(", ");
 export const campusState = (id: Campus): string => STATE_NAMES[line(id).state]!;
 export const campusAlso = (id: Campus): readonly string[] => line(id).also ?? [];
+export const isTwoYear = (id: Campus): boolean => line(id).twoYear === true;
+
+/** Whether somebody at this stage can study there: nobody at a community college is at UCLA. Without a stage, or just graduated, any will do. */
+export function fitsStage(id: Campus, stage: (typeof FACT_STAGES)[number] | undefined): boolean {
+  if (stage === "community_college") return isTwoYear(id);
+  return stage === "university" || stage === "graduate" ? !isTwoYear(id) : stage !== "malaysia";
+}
 
 /**
  * Until December 2026 all campuses stood on one page: `#ohio-state`, and `#f-ohio-state-grant` for one card. Where such an
@@ -102,7 +115,7 @@ export function findCampuses(typed: string): Campus[] | undefined {
   if (asked.length === 0) return undefined;
   return CAMPUS_IDS.filter((id) => {
     const { name, place = "", state, also = [] } = line(id);
-    const has = words([name, place, state, campusState(id), ...also].join(" "));
+    const has = words([name, place, state, campusState(id), ...also, isTwoYear(id) ? "community" : ""].join(" "));
     return asked.every((w) => has.some((h) => h.startsWith(w)));
   });
 }

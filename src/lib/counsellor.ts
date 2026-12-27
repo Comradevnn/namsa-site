@@ -134,7 +134,7 @@ export function questionsFor(facts: Pick<Fact, "topic" | "campus" | "also" | "fo
     // Who pays decides whom to ask first, after the degree too: a bond starts then. For papers it changes nothing.
     ...(after === "papers" ? [] : (["sponsor"] as const)),
     // Before the state, and without it: somebody who skips the state must still learn that we have read their campus.
-    ...(stage === "malaysia" || stage === "community_college" ? [] : (["campus"] as const)),
+    ...(stage === "malaysia" ? [] : (["campus"] as const)),
     // The state decides which Malaysian office to call, whatever the wish.
     ...(stage === "malaysia" ? [] : (["state"] as const)),
   ];

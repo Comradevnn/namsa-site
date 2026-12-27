@@ -1,0 +1,67 @@
+{
+  "slug": "pima-insurance",
+  "title": "Insurance: US$133 a month. With a sponsor's group plan you can ask to be let off",
+  "org": "Center for International Education (CIE), Pima",
+  "topic": "money",
+  "campus": "pima",
+  "answer": "yes",
+  "who": "All F-1 students at Pima",
+  "rule": "Pima's plan is added when you register, and you pay it with the tuition. Only students in a group plan of a sponsor, such as a foreign government, or of a US employer can ask for a waiver, and only for that semester.",
+  "says": [
+    {
+      "quote": "Health Insurance: F1 international students are required to purchase Pima's mandatory international student health insurance.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "If you are an F1 student sponsored by a foreign government recognized by the United States, or by certain international, government-sponsored, or non-governmental organizations (such as SACM, SABIC, etc.), and are covered by the sponsor's group health plan, or if you are an F1 student enrolled in a US employer-provided group health plan, you may request a health insurance waiver for the semester.",
+      "lang": "en",
+      "url": "https://pima.edu/admission/apply-to-pima/international-program/f-1-students",
+      "source": "Center for International Education (CIE), Pima"
+    },
+    {
+      "quote": "$133.00 (per month) - effective July 1, 2026 - June 30, 2027.",
+      "lang": "en",
+      "url": "https://pima.edu/paying-for-college/tuition-fees/fees",
+      "source": "Pima, fees"
+    },
+    {
+      "quote": "Pre-existing conditions $5,000 for first 6 months",
+      "lang": "en",
+      "url": "https://www.isoa.org/schools/pima-community-college",
+      "source": "ISO, the insurer of Pima's plan"
+    },
+    {
+      "quote": "Coinsurance out-of-network 60%",
+      "lang": "en",
+      "url": "https://www.isoa.org/schools/pima-community-college",
+      "source": "ISO, the insurer of Pima's plan"
+    },
+    {
+      "quote": "Annual deductible out-of-network $750",
+      "lang": "en",
+      "url": "https://www.isoa.org/schools/pima-community-college",
+      "source": "ISO, the insurer of Pima's plan"
+    },
+    {
+      "quote": "Dedicated plan for Pima Community College. Spring 2027: 1/1/2027 to 7/31/2027",
+      "lang": "en",
+      "url": "https://www.isoa.org/schools/pima-community-college",
+      "source": "ISO, the insurer of Pima's plan"
+    }
+  ],
+  "needs": [
+    "JPA or MARA? The page names neither. Ask the CIE whether your sponsor's plan counts, before you register",
+    "A plan that you or your family bought isn't on the list",
+    "For an illness you had before, the plan pays at most US$5,000 in the first six months",
+    "Outside its network you pay the first US$750, then the plan pays 60%",
+    "The insurer's spring plan runs from January 1 to July 31: ask what you will be charged"
+  ],
+  "ask": [
+    "international@pima.edu"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

@@ -19,13 +19,13 @@ const after = await Promise.all(sections.map(async (s) => ({ ...s, html: await r
   <div class="wrap campuses">
     <h1>{title}</h1>
     <div class="lead" set:html={lead} />
-    <div id="campus-find" class="find" role="search" aria-label="Find a university" data-pagefind-ignore hidden>
-      <label for="campus-words">Which university?</label>
+    <div id="campus-find" class="find" role="search" aria-label="Find a campus" data-pagefind-ignore hidden>
+      <label for="campus-words">Which campus?</label>
       <p id="campus-hint" class="hint">A name, a state or what you call it: Ohio, ASU, Berkeley</p>
       <input id="campus-words" type="search" autocomplete="off" spellcheck="false" aria-describedby="campus-hint" />
       <p id="campus-count" class="count" role="status"></p>
     </div>
-    <ul class="rows" role="list" aria-label="Universities">
+    <ul class="rows" role="list" aria-label="Campuses">
       {/* The id is where an old address stops when there are no scripts. */}
       {CAMPUS_IDS.map((id) => (
         <li id={id} data-campus={id}>

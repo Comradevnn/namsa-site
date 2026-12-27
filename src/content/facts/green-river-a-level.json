@@ -1,0 +1,60 @@
+{
+  "slug": "green-river-a-level",
+  "title": "A-Level and AS: credit from grade E. The university counts again",
+  "org": "Registrar, Green River",
+  "topic": "transfer",
+  "campus": "green-river",
+  "answer": "yes",
+  "who": "Students with official Cambridge results. STPM, UEC and SPM aren't on the page",
+  "rule": "At A Level, mathematics brings 15 credits here, accounting 15 and chemistry 18. AS mostly brings 7.5. But where you transfer, the university's own rules decide what counts there, for general courses and for your major.",
+  "says": [
+    {
+      "quote": "Green River College will award unrestricted elective credit for a Cambridge (CI) score of E on A- and AS- level exams.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/students/academics/office-of-the-registrar/transcripts/cambridge-international-credit.html",
+      "source": "Registrar, Green River"
+    },
+    {
+      "quote": "Credit will be awarded on the basis of official CI results, not transcript notation.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/students/academics/office-of-the-registrar/transcripts/cambridge-international-credit.html",
+      "source": "Registrar, Green River"
+    },
+    {
+      "quote": "Credits granted for general education or major requirements will be specified by the receiving institution's CI credit policies; otherwise, elective credit will be granted.",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/students/academics/office-of-the-registrar/transcripts/cambridge-international-credit.html",
+      "source": "Registrar, Green River"
+    },
+    {
+      "quote": "Mathematics A Level MATH& 151 (5), MATH& 152 (5), and MATH 900 (5) Mathematics distribution (10) and Mathematics electives (5)",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/students/academics/office-of-the-registrar/transcripts/cambridge-international-credit.html",
+      "source": "Registrar, Green River"
+    },
+    {
+      "quote": "Accounting A Level ACCT& 201 (5), ACCT& 202 (5), and ACCT& 203 (5)",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/students/academics/office-of-the-registrar/transcripts/cambridge-international-credit.html",
+      "source": "Registrar, Green River"
+    },
+    {
+      "quote": "Chemistry A Level CHEM& 161 (6), CHEM& 162 (6), and CHEM& 163 (6) Natural Science distribution in Chemistry, with lab (18)",
+      "lang": "en",
+      "url": "https://www.greenriver.edu/students/academics/office-of-the-registrar/transcripts/cambridge-international-credit.html",
+      "source": "Registrar, Green River"
+    }
+  ],
+  "needs": [
+    "For an E the page promises only credit as an elective. Ask which grade counts as the course itself, for example in mathematics",
+    "The official Cambridge results: what a transcript says isn't enough",
+    "Before you skip a course because of an A-Level, ask the university you want whether it accepts that"
+  ],
+  "ask": [
+    "Registrar, Green River",
+    "International Programs, Green River"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
