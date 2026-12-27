@@ -1,0 +1,3 @@
+**Not here yet?** For the fall of 2027 [transfers](https://cge.fresnostate.edu/international/future/undergrad-transfer.html) and [first-years](https://cge.fresnostate.edu/international/future/undergrad/index.html) apply by July 1 from abroad and by August 1 from inside the US. For the first semester only, the [Muhareb Family Grant](https://cge.fresnostate.edu/international/future/fees/financialassistance.html) gives some newly admitted international students US$1,000 to US$1,500. Send a letter that you are interested by May 15, so apply for admission well before that.
+
+We found no credit for A-Level, STPM or UEC on Fresno State's pages, no Malaysian group, no halal food, no prayer room and nothing on the halls in the winter break. Ask the International Office.

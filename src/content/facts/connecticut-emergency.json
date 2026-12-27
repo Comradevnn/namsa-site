@@ -1,0 +1,74 @@
+{
+  "slug": "connecticut-emergency",
+  "title": "In trouble: a grant of up to US$1,500, or a loan of up to US$500",
+  "org": "Dean of Students, UConn",
+  "topic": "money",
+  "campus": "connecticut",
+  "answer": "yes",
+  "who": "Enrolled students. The pages don't mention F-1 either way",
+  "rule": "The Students First Fund helps when something nobody could foresee threatens your studies. You keep the money. An answer usually takes four to six weeks. The loan is for degree students at Storrs while classes run, for one to three months.",
+  "says": [
+    {
+      "quote": "Students may request up to $1,500; please note requested amounts are not guaranteed.",
+      "lang": "en",
+      "url": "https://dos.uconn.edu/students-first-fund-nomination-form/",
+      "source": "Dean of Students, UConn"
+    },
+    {
+      "quote": "Demonstrate financial hardship due to an emergency situation, or for unanticipated and compelling circumstances that jeopardize the student’s ability to successfully continue at UConn",
+      "lang": "en",
+      "url": "https://dos.uconn.edu/students-first-fund-nomination-form/",
+      "source": "Dean of Students, UConn"
+    },
+    {
+      "quote": "Accessing all other possible funding sources as appropriate including student loans",
+      "lang": "en",
+      "url": "https://dos.uconn.edu/students-first-fund-nomination-form/",
+      "source": "Dean of Students, UConn"
+    },
+    {
+      "quote": "The process to review requests and notify a student of the decision typically takes four to six weeks.",
+      "lang": "en",
+      "url": "https://dos.uconn.edu/students-first-fund-nomination-form/",
+      "source": "Dean of Students, UConn"
+    },
+    {
+      "quote": "Supporting documentation (e.g., receipts showing date of purchase, breakdown of expenses, etc.) must be included with the request.",
+      "lang": "en",
+      "url": "https://dos.uconn.edu/students-first-fund-nomination-form/",
+      "source": "Dean of Students, UConn"
+    },
+    {
+      "quote": "Loans are for a maximum of $500 and are expected to be repaid within one to three months.",
+      "lang": "en",
+      "url": "https://dos.uconn.edu/short-term-loans/",
+      "source": "Dean of Students, UConn"
+    },
+    {
+      "quote": "STELF cannot be used to pay an outstanding balance on your University fee bill.",
+      "lang": "en",
+      "url": "https://dos.uconn.edu/short-term-loans/",
+      "source": "Dean of Students, UConn"
+    },
+    {
+      "quote": "The Graduate Student Senate (GSS) offers short-term, interest-free emergency loans to a maximum of $2,000 to any graduate student who is in good financial standing with the University of Connecticut.",
+      "lang": "en",
+      "url": "https://grad.uconn.edu/graduate-students/emergency-funding/",
+      "source": "Graduate School, UConn"
+    }
+  ],
+  "gives": "Graduate students without a hold on their account: a loan without interest of up to US$2,000 from the Graduate Student Senate, for 60 days",
+  "needs": [
+    "Send receipts and a list of the costs with the form",
+    "Try everything else first, the page says",
+    "Everyday bills alone don't count: something you couldn't foresee has to be behind them",
+    "The loan isn't for your university bill"
+  ],
+  "ask": [
+    "Dean of Students, UConn",
+    "International Student and Scholar Services (ISSS), UConn"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

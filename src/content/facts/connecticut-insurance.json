@@ -1,0 +1,76 @@
+{
+  "slug": "connecticut-insurance",
+  "title": "Insurance: new in the spring? Show your own plan by February 5",
+  "org": "Student Health, UConn",
+  "topic": "money",
+  "campus": "connecticut",
+  "answer": "yes",
+  "who": "Most full-time students. Not graduate assistants: they sign up for a plan of their own",
+  "rule": "UConn puts you into its plan and on your bill. With insurance of your own you can take it off in your Student Administration account. New in the spring: by February 5, and then like everybody else every year by September 15.",
+  "says": [
+    {
+      "quote": "Most full-time students are enrolled automatically in the UConn student health insurance plan (SHIP).",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/health-insurance-for-international-students/",
+      "source": "Student Health, UConn"
+    },
+    {
+      "quote": "Spring new admitted students have until February 5th to waive their health insurance for the remaining academic year.",
+      "lang": "en",
+      "url": "https://kb.uconn.edu/space/SAS/10769925299/Waiving+UConn+Sponsored+Health+Insurance",
+      "source": "UConn Knowledge Base"
+    },
+    {
+      "quote": "Students have until September 15th of the Fall semester to waive their health insurance for the academic year.",
+      "lang": "en",
+      "url": "https://kb.uconn.edu/space/SAS/10769925299/Waiving+UConn+Sponsored+Health+Insurance",
+      "source": "UConn Knowledge Base"
+    },
+    {
+      "quote": "The health insurance waiver must be completed every year in the Fall.",
+      "lang": "en",
+      "url": "https://kb.uconn.edu/space/SAS/10769925299/Waiving+UConn+Sponsored+Health+Insurance",
+      "source": "UConn Knowledge Base"
+    },
+    {
+      "quote": "Waiting to waive the coverage until after the SHIP becomes active can cause issues with your private insurance as the SHIP will become primary to any other coverage you have",
+      "lang": "en",
+      "url": "https://studenthealth.uconn.edu/health-information/fees-billing-insurance/",
+      "source": "Student Health, UConn"
+    },
+    {
+      "quote": "GAs have 31 days from their start date to enroll in the health insurance – those who do not will have to wait until open enrollment the following August",
+      "lang": "en",
+      "url": "https://studenthealth.uconn.edu/health-information/fees-billing-insurance/",
+      "source": "Student Health, UConn"
+    },
+    {
+      "quote": "Amount reported is the 2025-2026 rate.",
+      "lang": "en",
+      "url": "https://financialaid.uconn.edu/cost/",
+      "source": "Financial Aid, UConn"
+    }
+  ],
+  "gives": "The plan cost US$3,214 for the last academic year. We didn't find this year's price",
+  "needs": [
+    "No page says what a plan from Malaysia, JPA or MARA has to cover. Ask before the day",
+    "Take it off early: once UConn's plan has paid something for you, you pay that back or you pay for the plan",
+    "Missed the day? Then you pay for the plan for that academic year",
+    "Graduate assistant? Sign up for the assistants' plan within 31 days of your first day at work, and buy cover for the time until it begins"
+  ],
+  "dates": [
+    {
+      "label": "For who is new in the spring",
+      "date": "2027-02-05",
+      "quote": "Spring new admitted students have until February 5th to waive their health insurance for the remaining academic year.",
+      "url": "https://kb.uconn.edu/space/SAS/10769925299/Waiving+UConn+Sponsored+Health+Insurance"
+    }
+  ],
+  "ask": [
+    "Student Health, UConn",
+    "International Student and Scholar Services (ISSS), UConn"
+  ],
+  "rank": 16,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

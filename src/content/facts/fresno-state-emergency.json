@@ -1,0 +1,61 @@
+{
+  "slug": "fresno-state-emergency",
+  "title": "A sudden cost: ask about the emergency grant, one condition is a problem",
+  "org": "Center for Essential Needs, Fresno State",
+  "topic": "money",
+  "campus": "fresno-state",
+  "answer": "ask",
+  "who": "The page names international students. It also wants a federal loan, and F-1 students can't get those",
+  "rule": "The Center for Essential Needs gives grants for rent, electricity and other sudden costs, to students with 9 units and a GPA of 2.0. It also asks that you have taken out a subsidized loan. Ask whether that holds for you too.",
+  "says": [
+    {
+      "quote": "Emergency grants are available to: Undergraduate students. Graduate students. International students.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/essentialneeds/finances.html",
+      "source": "Center for Essential Needs, Fresno State"
+    },
+    {
+      "quote": "This short term help can be used for essential items, including housing, utilities, and other unexpected expenses.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/essentialneeds/finances.html",
+      "source": "Center for Essential Needs, Fresno State"
+    },
+    {
+      "quote": "Be currently enrolled in 9+ units at Fresno State.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/essentialneeds/finances.html",
+      "source": "Center for Essential Needs, Fresno State"
+    },
+    {
+      "quote": "Have a minimum 2.0 GPA.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/essentialneeds/finances.html",
+      "source": "Center for Essential Needs, Fresno State"
+    },
+    {
+      "quote": "Have taken out subsidized loans through Financial Aid.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/essentialneeds/finances.html",
+      "source": "Center for Essential Needs, Fresno State"
+    },
+    {
+      "quote": "You will be asked to provide an itemized list and to upload the receipts you are asking for assistance with.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/essentialneeds/finances.html",
+      "source": "Center for Essential Needs, Fresno State"
+    }
+  ],
+  "needs": [
+    "A list of the costs, with receipts",
+    "Two forms: the application and a consent form",
+    "How much there is depends on what is left"
+  ],
+  "first": "Write to the center before you fill in the form, and say that you are on F-1.",
+  "ask": [
+    "Center for Essential Needs, Fresno State",
+    "International Office, Fresno State"
+  ],
+  "rank": 4,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

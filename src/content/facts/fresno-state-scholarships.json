@@ -1,0 +1,54 @@
+{
+  "slug": "fresno-state-scholarships",
+  "title": "One form for the university's scholarships, by March 2",
+  "org": "Financial Aid, Fresno State",
+  "topic": "money",
+  "campus": "fresno-state",
+  "answer": "yes",
+  "who": "International students once they are enrolled at Fresno State. If you begin in the fall of 2027, this round closes before that",
+  "rule": "One online form covers most of the university's own scholarships. For international students the International Office speaks of US$50 to US$1,000. Some have a day or a form of their own, and days can change without notice.",
+  "says": [
+    {
+      "quote": "International students who are currently enrolled at Fresno State can apply for institutional scholarships using our online application.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/financialaid/scholarships/faq/index.html",
+      "source": "Financial Aid, Fresno State"
+    },
+    {
+      "quote": "The scholarship application period for Fresno State starts October 1, 2026 and ends on March 2, 2027.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/financialaid/scholarships/faq/index.html",
+      "source": "Financial Aid, Fresno State"
+    },
+    {
+      "quote": "Please note there are different deadline dates for the various scholarship opportunities offered at Fresno State.",
+      "lang": "en",
+      "url": "https://studentaffairs.fresnostate.edu/financialaid/scholarships/faq/index.html",
+      "source": "Financial Aid, Fresno State"
+    },
+    {
+      "quote": "Students are eligible to apply for other Fresno State scholarships, which generally range in amounts from $50 to $1,000.",
+      "lang": "en",
+      "url": "https://cge.fresnostate.edu/international/future/fees/financialassistance.html",
+      "source": "International Office, Fresno State"
+    }
+  ],
+  "needs": [
+    "Read your university email: an offer has to be accepted within a week"
+  ],
+  "dates": [
+    {
+      "label": "The form closes",
+      "date": "2027-03-02",
+      "quote": "The scholarship application period for Fresno State starts October 1, 2026 and ends on March 2, 2027.",
+      "url": "https://studentaffairs.fresnostate.edu/financialaid/scholarships/faq/index.html"
+    }
+  ],
+  "ask": [
+    "Financial Aid, Fresno State",
+    "International Office, Fresno State"
+  ],
+  "rank": 3,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

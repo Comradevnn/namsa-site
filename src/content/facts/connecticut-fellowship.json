@@ -1,0 +1,85 @@
+{
+  "slug": "connecticut-fellowship",
+  "title": "SURF: up to US$5,500 for your own research in the summer, by February 1",
+  "org": "Office of Undergraduate Research, UConn",
+  "topic": "summer",
+  "campus": "connecticut",
+  "answer": "yes",
+  "who": "Full-time undergraduates at any UConn campus, in any subject. The page doesn't mention citizenship or F-1 either way",
+  "rule": "You plan a project with someone who teaches at UConn, and the university pays you US$5,000 for the summer and up to US$500 for materials. A committee chooses. You can get it once.",
+  "says": [
+    {
+      "quote": "SURF awards are available to students in all majors at all UConn campuses.",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    },
+    {
+      "quote": "Beginning in Summer 2025, the maximum total amount awarded for SURF awards has been increased to $5,500 ($5,000 stipend for the student researcher and up to $500 for consumables associated with the research project).",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    },
+    {
+      "quote": "The deadline to submit a complete application is Monday, February 1, 2027.",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    },
+    {
+      "quote": "Currently be pursuing a bachelor’s degree at UConn, and plan to graduate with that bachelor's degree no earlier than December 2027.",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    },
+    {
+      "quote": "Be supervised by a UConn faculty member.",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    },
+    {
+      "quote": "SURF awardees cannot receive additional support from any other funding source that would duplicate the fiscal support from SURF (support for living expenses during SURF project weeks and the research expenses covered by the SURF Award).",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    },
+    {
+      "quote": "All weeks of summer research must be completed between May 10 and August 27, 2027.",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    },
+    {
+      "quote": "The Faculty Recommendation task (questions and letter) should be completed online no later than Monday, February 1, 2027.",
+      "lang": "en",
+      "url": "https://ugradresearch.uconn.edu/surf/",
+      "source": "Office of Undergraduate Research, UConn"
+    }
+  ],
+  "needs": [
+    "Before you apply, ask ISSS how the money works with F-1. Tax may come off it",
+    "With JPA, MARA or another sponsor that pays your living costs: ask first. SURF can't pay for the same weeks twice",
+    "Not together with an IDEA Grant or the Health Research Program in the same summer",
+    "Good academic standing",
+    "Your supervisor's letter has to be in by February 1 too",
+    "You finish your degree in December 2027 or later",
+    "Afterwards: a report by August 31, and a poster at the university's exhibition"
+  ],
+  "dates": [
+    {
+      "label": "Your application and your supervisor's letter",
+      "date": "2027-02-01",
+      "quote": "The deadline to submit a complete application is Monday, February 1, 2027.",
+      "url": "https://ugradresearch.uconn.edu/surf/"
+    }
+  ],
+  "first": "Ask a professor this week whether they would supervise you.",
+  "ask": [
+    "Office of Undergraduate Research, UConn",
+    "International Student and Scholar Services (ISSS), UConn"
+  ],
+  "rank": 10,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

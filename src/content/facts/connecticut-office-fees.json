@@ -1,0 +1,65 @@
+{
+  "slug": "connecticut-office-fees",
+  "title": "Fees only international students pay: US$450 a semester, US$150 for OPT",
+  "org": "International Student and Scholar Services (ISSS), UConn",
+  "topic": "money",
+  "campus": "connecticut",
+  "answer": "yes",
+  "who": "Students with an I-20 from UConn. Not graduate assistants: they get the US$450 back",
+  "rule": "Every fall and spring US$450 is on your bill for the visa office. OPT costs US$150 at UConn, the STEM extension US$300. The government's own fees come on top of that.",
+  "says": [
+    {
+      "quote": "The assessed fee is $450 per semester, assessed in Fall and Spring semesters only.",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/visa-compliance-fee-vcf-faq/",
+      "source": "International Student and Scholar Services (ISSS), UConn"
+    },
+    {
+      "quote": "Students who finish their degree, withdraw from the University or change visa status by the 10th day of the semester (add-drop deadline) for which the fee is applicable will have the fee removed/reimbursed.",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/visa-compliance-fee-vcf-faq/",
+      "source": "International Student and Scholar Services (ISSS), UConn"
+    },
+    {
+      "quote": "Students who have a Graduate Assistantship will have the fee waived or reimbursed (if already paid), based on a collective bargaining agreement between the UConn Graduate Employee Union and the University.",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/visa-compliance-fee-vcf-faq/",
+      "source": "International Student and Scholar Services (ISSS), UConn"
+    },
+    {
+      "quote": "If you are not an active student and are on post-completion OPT, you will not be required to pay the VCF.",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/visa-compliance-fee-vcf-faq/",
+      "source": "International Student and Scholar Services (ISSS), UConn"
+    },
+    {
+      "quote": "If your post-OPT start date falls after 10th day of the semester, you will be responsible to pay the VCF for that semester.",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/visa-compliance-fee-vcf-faq/",
+      "source": "International Student and Scholar Services (ISSS), UConn"
+    },
+    {
+      "quote": "This $150 fee is paid online through the UConn Bursar website.",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/opt/",
+      "source": "International Student and Scholar Services (ISSS), UConn"
+    },
+    {
+      "quote": "Pay ISSS 24 Month STEM OPT Processing Fee, $300.",
+      "lang": "en",
+      "url": "https://international.global.uconn.edu/stem-opt/",
+      "source": "International Student and Scholar Services (ISSS), UConn"
+    }
+  ],
+  "needs": [
+    "With JPA, MARA or another sponsor: ask whether it pays this fee, and send it the bill",
+    "You finish by the tenth day of the semester? Then the US$450 comes off",
+    "On OPT after your degree you don't pay it. Still enrolled for your thesis, and OPT begins after the tenth day of a semester? Then you pay for that one"
+  ],
+  "ask": [
+    "International Student and Scholar Services (ISSS), UConn"
+  ],
+  "rank": 7,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

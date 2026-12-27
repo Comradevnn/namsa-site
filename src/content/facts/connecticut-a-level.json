@@ -1,0 +1,48 @@
+{
+  "slug": "connecticut-a-level",
+  "title": "A-Level: credit from grade C in most subjects, not for AS",
+  "org": "Admissions, UConn",
+  "topic": "campus",
+  "campus": "connecticut",
+  "answer": "yes",
+  "who": "Students with A-Levels. STPM and UEC aren't on the lists of credit",
+  "rule": "An A or B brings 7 credits in mathematics, 8 in physics and 8 in biology. A C brings 3 in mathematics, 4 in physics and 8 in biology. History brings 6. Chemistry is only certain with an A, economics needs a B.",
+  "says": [
+    {
+      "quote": "Credit will only be considered for A Levels (Advanced Levels) with a grade of A, B, or C.",
+      "lang": "en",
+      "url": "https://admissions.uconn.edu/apply/first-year/special-programs/ap-ib-and-a-level-credit/",
+      "source": "Admissions, UConn"
+    },
+    {
+      "quote": "Advanced Subsidiary Level (AS Level) does not transfer.",
+      "lang": "en",
+      "url": "https://admissions.uconn.edu/apply/first-year/special-programs/ap-ib-and-a-level-credit/",
+      "source": "Admissions, UConn"
+    },
+    {
+      "quote": "Other A Level subjects with a grade of A, B, or C will be considered on a case-by-case basis, with credit awarded at the discretion of the individual academic department.",
+      "lang": "en",
+      "url": "https://admissions.uconn.edu/apply/first-year/special-programs/ap-ib-and-a-level-credit/",
+      "source": "Admissions, UConn"
+    },
+    {
+      "quote": "Provisional certificate is not acceptable.",
+      "lang": "en",
+      "url": "https://admissions.uconn.edu/apply/first-year/special-programs/ap-ib-and-a-level-credit/",
+      "source": "Admissions, UConn"
+    }
+  ],
+  "needs": [
+    "Other subjects are looked at one by one, and you need the syllabus",
+    "The final certificate, straight from the exam board. A provisional one doesn't count",
+    "Economics: one page of UConn's gives 3 credits, the other 4. Ask",
+    "The lists are for 2025-26"
+  ],
+  "ask": [
+    "Admissions, UConn"
+  ],
+  "rank": 20,
+  "readOn": "2026-12-26",
+  "status": "published"
+}

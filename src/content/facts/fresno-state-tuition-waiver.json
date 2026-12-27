@@ -1,0 +1,76 @@
+{
+  "slug": "fresno-state-tuition-waiver",
+  "title": "The Dean's waiver: about US$1,250 to US$3,750 off the tuition, by April 15",
+  "org": "International Office, Fresno State",
+  "topic": "money",
+  "campus": "fresno-state",
+  "answer": "yes",
+  "who": "International students and students from other US states. The page doesn't say which grades or how many units it asks for",
+  "rule": "Once a year you can ask Fresno State to take off a part of the tuition for people from outside California. Last year more than 70 international students got it. It holds for one semester. Drop too many units, and you pay it back.",
+  "says": [
+    {
+      "quote": "The Dean’s Scholarship Tuition Waiver is for international students and residents of other U.S. states.",
+      "lang": "en",
+      "url": "https://cge.fresnostate.edu/international/future/fees/financialassistance.html",
+      "source": "International Office, Fresno State"
+    },
+    {
+      "quote": "Individual DSTW awards range from approximately $1,250 to $3,750 per student.",
+      "lang": "en",
+      "url": "https://cge.fresnostate.edu/international/future/fees/financialassistance.html",
+      "source": "International Office, Fresno State"
+    },
+    {
+      "quote": "Last year, more than 70 international students at Fresno State earned a Dean’s Scholarship Tuition Waiver.",
+      "lang": "en",
+      "url": "https://cge.fresnostate.edu/international/future/fees/financialassistance.html",
+      "source": "International Office, Fresno State"
+    },
+    {
+      "quote": "Please note that this waiver is NOT transferable to a future semester, and that if, at any time during the semester, you partially or fully drop your classes and fall below the minimum required units outlined above, the waiver will be removed from your account, and you will be financially responsible for any remaining balance.",
+      "lang": "en",
+      "url": "https://cge.fresnostate.edu/international/future/fees/financialassistance.html",
+      "source": "International Office, Fresno State"
+    },
+    {
+      "quote": "April 15 Dean's Scholarship Tuition Waiver (DSTW): Application Deadline",
+      "lang": "en",
+      "url": "https://cge.fresnostate.edu/international/calendar.html",
+      "source": "International Office, Fresno State"
+    },
+    {
+      "quote": "March 29 International Student Leaders (Tuition Waiver): Application Deadline",
+      "lang": "en",
+      "url": "https://cge.fresnostate.edu/international/calendar.html",
+      "source": "International Office, Fresno State"
+    }
+  ],
+  "gives": "There is a second waiver for International Student Leaders, by March 29. No page names its amount or conditions",
+  "needs": [
+    "The call with the conditions comes out on March 30, the one for leaders on February 27",
+    "The answers come out on May 26",
+    "The calendar names no year: ask whether the days hold for 2027. Ask too whether somebody who hasn't begun yet can apply"
+  ],
+  "dates": [
+    {
+      "label": "The waiver for International Student Leaders",
+      "date": "2027-03-29",
+      "quote": "March 29 International Student Leaders (Tuition Waiver): Application Deadline",
+      "url": "https://cge.fresnostate.edu/international/calendar.html"
+    },
+    {
+      "label": "The Dean's waiver",
+      "date": "2027-04-15",
+      "quote": "April 15 Dean's Scholarship Tuition Waiver (DSTW): Application Deadline",
+      "url": "https://cge.fresnostate.edu/international/calendar.html"
+    }
+  ],
+  "first": "Write to newbulldog@csufresno.edu for the grades and units it asks for.",
+  "ask": [
+    "newbulldog@csufresno.edu",
+    "International Office, Fresno State"
+  ],
+  "rank": 1,
+  "readOn": "2026-12-26",
+  "status": "published"
+}
