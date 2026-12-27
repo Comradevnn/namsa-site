@@ -6,7 +6,7 @@
   "campus": "drexel",
   "answer": "yes",
   "who": "F-1 graduate students and J-1 undergraduates. The flyer doesn't name F-1 undergraduates: ask which rule is yours",
-  "rule": "F-1 graduate students are put into Drexel's plan unless they show one that is as good: from a company licensed in the US, for all care near Drexel, the mind and illnesses from before too, for the whole year, up to at least US$500,000.",
+  "rule": "F-1 graduate students are put into Drexel's plan unless they show one that is as good: from a company licensed in the US, for all care near Drexel, the mind and illnesses from before too, all year, up to at least US$500,000.",
   "says": [
     {
       "quote": "International graduate students holding a F-1 visa are automatically enrolled in this insurance plan unless proof of comparable coverage is furnished.",
@@ -53,6 +53,7 @@
   ],
   "gives": "US$2,035 runs from January 1 to July 31. Who starts in the spring quarter pays US$1,221 and has until April 30",
   "needs": [
+    "The company needs an office for claims and a phone number in the US",
     "A plan that you pay first and that pays you back later is refused. So a plan from Malaysia will hardly do",
     "Does JPA, MARA or another sponsor insure you? The flyer accepts an embassy's insurance for J-1 undergraduates, and nothing else from them. For F-1 it names no such way: ask before January 31",
     "Your husband, wife or children can't be in Drexel's plan",
