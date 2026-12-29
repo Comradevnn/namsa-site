@@ -1,4 +1,57 @@
 {
+  "guide:ice-travel": {
+    "url": "https://www.ice.gov/sevis/travel",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "31a7ecbd1df2688d1197822e74fbef4b8c96113bb0004abfd0a1c5709e68871e",
+    "consecutiveFailures": 0
+  },
+  "guide:kln-washington": {
+    "url": "https://www.kln.gov.my/web/usa_washington/home",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "3a51fe711cde170087d4ae8ddb34da148e27a0ac55d95be2984951828c03bc25",
+    "consecutiveFailures": 0
+  },
+  "guide:sits-maintaining": {
+    "url": "https://studyinthestates.dhs.gov/students/maintaining-status",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "d17f0c9758167c46f0c565c23131b2971eade31fae1b866d22e20633d4bd815c",
+    "consecutiveFailures": 0
+  },
+  "guide:sits-transfer": {
+    "url": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student",
+    "finalUrl": "https://studyinthestates.dhs.gov/students/study/instructions-for-transferring-to-another-school-as-an-f-1-student",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "b496fc0cb5a8d4c5ecc6502dece2f4742f95fea4dda76474fe39facd18bc7fb6",
+    "consecutiveFailures": 0
+  },
+  "guide:uscis-opt": {
+    "url": "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "98ef08ded1f8bdac05e8ec8b72d9e0c207921e2b02bad54e4dedd34869a76efe",
+    "consecutiveFailures": 0
+  },
+  "guide:usembassy-kl-visas": {
+    "url": "https://my.usembassy.gov/visas/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "consecutiveFailures": 1,
+    "needsManualCheck": "robots"
+  },
   "policy:aip-bans": {
     "url": "https://www.aip.org/research/visa-immigration/country-specific-bans",
     "fetcher": "fetch",
@@ -90,6 +143,120 @@
     "lastOkAt": "2026-12-28T23:40:58.315Z",
     "httpStatus": 200,
     "latestEvidenceHash": "838ae1c86d1c705b4150f2859d6ae8545b8250f9707c274d18de6fe737ee16f2",
+    "consecutiveFailures": 0
+  },
+  "program:caltech-surf": {
+    "url": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "e06a3faa735dd8d64438f1e960ef3b0677aa2a40f93940324c4ac557526c9721",
+    "consecutiveFailures": 0
+  },
+  "program:cmu-riss": {
+    "url": "https://riss.ri.cmu.edu",
+    "finalUrl": "https://riss.ri.cmu.edu/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "f5e7b7dec68c852dddfabbbb87bf0cbcb23cd4aa3388f8f127c17e8aad290b24",
+    "consecutiveFailures": 0
+  },
+  "program:cshl-urp": {
+    "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "d6dc9b955be2fed0cc385feb534fd61a7f397aea748a30201d92e2f19e0f4e0b",
+    "consecutiveFailures": 0
+  },
+  "program:ies-scholarships": {
+    "url": "https://www.iesabroad.org/scholarships-aid",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "ceb21bd7862a2f12eb323cd27da151e0bff3f3d63cf6afeae2f6f2655d96b290",
+    "consecutiveFailures": 0
+  },
+  "program:iowa-state-adtp": {
+    "url": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "072ddf3c200c285fffa14df07669ffd2c742bd70054b8b36df7bf1c4961d5da2",
+    "consecutiveFailures": 0
+  },
+  "program:isep-exchange": {
+    "url": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "204f3af7a4b2608e68c368874bca2b032be81eaf911d8af282174cc79e96aa7f",
+    "consecutiveFailures": 0
+  },
+  "program:mayo-surf": {
+    "url": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process",
+    "finalUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "2b52378f3524e4353f446c3476dda6ec1fa700b2bbf464bd35b9ff4a8c3ffb24",
+    "consecutiveFailures": 0
+  },
+  "program:rockefeller-surf": {
+    "url": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "01c880f7443505e662daedeba2de98b28f12ba554390a8a6761e19ebb0b999ab",
+    "consecutiveFailures": 0
+  },
+  "program:stanford-summer-session": {
+    "url": "https://summer.stanford.edu",
+    "finalUrl": "https://summer.stanford.edu/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "32f3069ce597c1a23368a896f45d082f729b40b0a74df20823818c999feeb50c",
+    "consecutiveFailures": 0
+  },
+  "program:sunway-asu-pathway": {
+    "url": "https://sunwayuniversity.edu.my/school-of-american-education/courses/asu-pathway-program",
+    "finalUrl": "https://sunwayuniversity.edu.my/school-of-global-futures-and-sustainable-innovation/courses/asu-pathway-program",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "13013c782065dcfe9b2cbc48376a1f4a115537fdbb81d0c178ede1e4027a4eb2",
+    "consecutiveFailures": 0
+  },
+  "program:ucla-summer-sessions": {
+    "url": "https://summer.ucla.edu",
+    "finalUrl": "https://summer.ucla.edu/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "bd915cf9e1a443d3c44c8cc825fc4f84bd997b4597beb7232e2b141a9c8e0391",
+    "consecutiveFailures": 0
+  },
+  "program:ucla-tap": {
+    "url": "https://tap.ucla.edu/about-tap-transfer-and-admission",
+    "finalUrl": "https://tap.ucla.edu/about-tap-transfer-and-admission/",
+    "fetcher": "fetch",
+    "lastFetchedAt": "2026-12-29T00:02:08.214Z",
+    "lastOkAt": "2026-12-29T00:02:08.214Z",
+    "httpStatus": 200,
+    "latestEvidenceHash": "4240ba35a81870d21aa756bba2750e0849568c1f7c1f4ebc31adae1fb6c70a8c",
     "consecutiveFailures": 0
   }
 }
