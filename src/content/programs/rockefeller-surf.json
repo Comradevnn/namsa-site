@@ -6,12 +6,30 @@
   "kind": "program",
   "officialUrl": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
   "summary": "Summer Undergraduate Research Fellowship (SURF), run by The Rockefeller University.",
-  "deadlines": [],
+  "stipend": {
+    "text": "$6,500.00",
+    "amount": 6500,
+    "currency": "USD",
+    "quote": "The 25 students accepted into the SURF program will receive a stipend of $6,500.00 for the 10-week period of June 7 through August 13, 2027."
+  },
+  "deadlines": [
+    {
+      "label": "Application deadline",
+      "date": "2027-02-01",
+      "rolling": false,
+      "rawText": "February 1, 2027",
+      "quote": "Applications must be submitted no later than February 1, 2027."
+    }
+  ],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "open",
+    "quote": "International students are eligible to apply.",
+    "sourceUrl": "https://www.rockefeller.edu/education-and-training/surf/application-information/"
   },
-  "status": "draft",
+  "status": "published",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "01c880f7443505e662daedeba2de98b28f12ba554390a8a6761e19ebb0b999ab",
   "tags": [
     "paid",
     "summer",

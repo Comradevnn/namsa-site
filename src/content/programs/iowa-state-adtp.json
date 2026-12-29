@@ -6,12 +6,21 @@
   "kind": "scholarship",
   "officialUrl": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program",
   "summary": "ADTP–Malaysia transfer agreements and International Transfer Student Award, run by Iowa State University.",
+  "stipend": {
+    "text": "$4,000/year",
+    "amount": 4000,
+    "currency": "USD",
+    "quote": "International students transferring from INTI University College, Methodist College Kuala Lumpur, Sunway University, and Taylor's University College who have been offered admission will automatically receive a $4,000/year stackable award."
+  },
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://www.iastate.edu/admission-and-aid/admissions/international-admissions/american-degree-transfer-program"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "072ddf3c200c285fffa14df07669ffd2c742bd70054b8b36df7bf1c4961d5da2",
   "tags": [
     "adtp",
     "scholarship",

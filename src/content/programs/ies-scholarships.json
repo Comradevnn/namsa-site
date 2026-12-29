@@ -6,12 +6,21 @@
   "kind": "scholarship",
   "officialUrl": "https://www.iesabroad.org/scholarships-aid",
   "summary": "IES Abroad scholarships and aid, run by IES Abroad.",
+  "stipend": {
+    "text": "$1,000",
+    "amount": 1000,
+    "currency": "USD",
+    "quote": "Private school students: $1,000 stipend for need-based students; others eligible for up to $7,000 in aid."
+  },
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://www.iesabroad.org/scholarships-aid"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "ceb21bd7862a2f12eb323cd27da151e0bff3f3d63cf6afeae2f6f2655d96b290",
   "tags": [
     "scholarship",
     "abroad"

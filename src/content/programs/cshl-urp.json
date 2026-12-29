@@ -6,12 +6,31 @@
   "kind": "program",
   "officialUrl": "https://www.cshl.edu/education/undergraduate-research-program/",
   "summary": "Undergraduate Research Program (URP), run by Cold Spring Harbor Laboratory.",
-  "deadlines": [],
-  "applicationStatus": "unknown",
-  "f1": {
-    "label": "unclear"
+  "stipend": {
+    "text": "$7,000",
+    "amount": 7000,
+    "currency": "USD",
+    "quote": "Students receive a stipend of $7,000."
   },
-  "status": "draft",
+  "deadlines": [
+    {
+      "label": "Application deadline",
+      "date": null,
+      "rolling": false,
+      "rawText": "January 15",
+      "quote": "Applications must be submitted online by January 15."
+    }
+  ],
+  "applicationStatus": "open",
+  "applicationStatusQuote": "Applications are now open",
+  "f1": {
+    "label": "open",
+    "quote": "Students of any nationality are eligible for the program.",
+    "sourceUrl": "https://www.cshl.edu/education/undergraduate-research-program/"
+  },
+  "status": "published",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "d6dc9b955be2fed0cc385feb534fd61a7f397aea748a30201d92e2f19e0f4e0b",
   "tags": [
     "paid",
     "summer",

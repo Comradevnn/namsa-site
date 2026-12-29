@@ -6,12 +6,21 @@
   "kind": "program",
   "officialUrl": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange",
   "summary": "ISEP Exchange, run by ISEP.",
+  "cost": {
+    "text": "$100 USD",
+    "amount": 100,
+    "currency": "USD",
+    "quote": "ISEP Exchange Application Fee $100 USD When applying for ISEP Exchange, a non-refundable application fee of US$100 is due with your application."
+  },
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://www.isepstudyabroad.org/programs/program-types-and-deadlines/isep-exchange"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "204f3af7a4b2608e68c368874bca2b032be81eaf911d8af282174cc79e96aa7f",
   "tags": [
     "exchange",
     "abroad"

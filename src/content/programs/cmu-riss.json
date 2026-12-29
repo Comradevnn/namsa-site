@@ -9,9 +9,12 @@
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://riss.ri.cmu.edu/"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "f5e7b7dec68c852dddfabbbb87bf0cbcb23cd4aa3388f8f127c17e8aad290b24",
   "tags": [
     "paid",
     "summer",

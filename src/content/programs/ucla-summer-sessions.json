@@ -9,9 +9,12 @@
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://summer.ucla.edu/"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "bd915cf9e1a443d3c44c8cc825fc4f84bd997b4597beb7232e2b141a9c8e0391",
   "tags": [
     "summer",
     "visiting-student"

@@ -9,9 +9,12 @@
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://summer.stanford.edu/"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "32f3069ce597c1a23368a896f45d082f729b40b0a74df20823818c999feeb50c",
   "tags": [
     "summer",
     "visiting-student"

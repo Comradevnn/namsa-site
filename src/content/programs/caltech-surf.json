@@ -6,12 +6,21 @@
   "kind": "program",
   "officialUrl": "https://sfp.caltech.edu/undergraduate-research/programs/surf",
   "summary": "Summer Undergraduate Research Fellowships (SURF), run by Caltech.",
+  "stipend": {
+    "text": "$8,354",
+    "amount": 8354,
+    "currency": "USD",
+    "quote": "In 2027, Fellows will receive an $8,354 award for the ten-week period."
+  },
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://sfp.caltech.edu/undergraduate-research/programs/surf"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "e06a3faa735dd8d64438f1e960ef3b0677aa2a40f93940324c4ac557526c9721",
   "tags": [
     "paid",
     "summer",

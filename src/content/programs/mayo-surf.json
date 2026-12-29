@@ -6,12 +6,24 @@
   "kind": "program",
   "officialUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process",
   "summary": "Summer Undergraduate Research Fellowship (SURF), run by Mayo Clinic College of Medicine and Science.",
-  "deadlines": [],
+  "deadlines": [
+    {
+      "label": "Application deadline",
+      "date": "2027-02-03",
+      "rolling": false,
+      "rawText": "Nov. 1, 2026 - Feb. 3, 2027",
+      "quote": "Application window: Nov. 1, 2026 - Feb. 3, 2027"
+    }
+  ],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "check_with_program",
+    "quote": "Mayo Clinic does not provide visa sponsorship for SURF participants.",
+    "sourceUrl": "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process/"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "2b52378f3524e4353f446c3476dda6ec1fa700b2bbf464bd35b9ff4a8c3ffb24",
   "tags": [
     "paid",
     "summer",

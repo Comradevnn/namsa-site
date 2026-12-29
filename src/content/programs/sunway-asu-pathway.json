@@ -9,9 +9,12 @@
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://sunwayuniversity.edu.my/school-of-global-futures-and-sustainable-innovation/courses/asu-pathway-program"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "13013c782065dcfe9b2cbc48376a1f4a115537fdbb81d0c178ede1e4027a4eb2",
   "tags": [
     "adtp",
     "malaysia"

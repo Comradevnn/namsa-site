@@ -10,9 +10,12 @@
   "deadlines": [],
   "applicationStatus": "unknown",
   "f1": {
-    "label": "unclear"
+    "label": "unclear",
+    "sourceUrl": "https://tap.ucla.edu/about-tap-transfer-and-admission/"
   },
   "status": "draft",
+  "verifiedAt": "2026-12-29",
+  "approvedEvidenceHash": "4240ba35a81870d21aa756bba2750e0849568c1f7c1f4ebc31adae1fb6c70a8c",
   "tags": [
     "transfer",
     "uc",
