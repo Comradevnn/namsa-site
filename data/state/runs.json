@@ -79,5 +79,14 @@
     "changed": 1,
     "failures": 4,
     "manualChecks": 4
+  },
+  {
+    "startedAt": "2026-12-30T23:59:53.356Z",
+    "finishedAt": "2026-12-31T00:01:03.037Z",
+    "stream": "policy",
+    "fetched": 8,
+    "changed": 1,
+    "failures": 4,
+    "manualChecks": 4
   }
 ]
