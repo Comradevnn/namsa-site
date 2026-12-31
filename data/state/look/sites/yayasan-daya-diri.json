@@ -1,0 +1,62 @@
+{
+  "looked": "2026-12-30",
+  "by": "sitemap",
+  "partial": true,
+  "files": [
+    "6d088301db94"
+  ],
+  "setting": "d4f21b950da64f0f120abda4f58af7f1",
+  "failures": 0,
+  "known": [
+    "492d1c7a3f8a",
+    "65cbd254dbe5",
+    "7297add2fb31",
+    "b46c7905d109",
+    "c72092279805",
+    "cb338d96c3d6",
+    "e5c960725866"
+  ],
+  "told": [
+    "32a193e6c576",
+    "906a85e56c70"
+  ],
+  "pages": {
+    "https://ydd.org.my/biasiswa-ipta/": {
+      "text": "729b1a6857982d33c2ff290b97c8cee2",
+      "read": "2026-12-30",
+      "score": 8
+    },
+    "https://ydd.org.my/biasiswa-ipta/biasiswa-ipta-faqs/": {
+      "lastModified": "Fri, 25 Dec 2026 16:52:20 GMT",
+      "text": "50d02774f832c3d0d3a9f01ebaebc56d",
+      "read": "2026-12-30",
+      "score": 11
+    },
+    "https://ydd.org.my/our-programmes/scholarship/": {
+      "text": "1f682e9263db32cb92320723f84cf5ff",
+      "read": "2026-12-30",
+      "score": 8
+    },
+    "https://ydd.org.my/overseas-university-scholarship/": {
+      "text": "9e5dd612be7513e39af54eec873aeecb",
+      "read": "2026-12-30",
+      "score": 8
+    },
+    "https://ydd.org.my/overseas-university-scholarship/overseas-scholarships-faqs/": {
+      "text": "14eaac72717ffa46f3d563cd1f2fbe21",
+      "read": "2026-12-30",
+      "score": 11
+    },
+    "https://ydd.org.my/post-spm-scholarship-faqs/": {
+      "lastModified": "Fri, 25 Dec 2026 16:52:21 GMT",
+      "text": "96b419480389f011345fe29c055900df",
+      "read": "2026-12-30",
+      "score": 11
+    },
+    "https://ydd.org.my/post-spm-scholarships/": {
+      "text": "88ff3f5032aa37d5f4f27c6fc9b330f3",
+      "read": "2026-12-30",
+      "score": 8
+    }
+  }
+}

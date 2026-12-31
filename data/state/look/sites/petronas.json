@@ -1,0 +1,184 @@
+{
+  "looked": "2026-12-30",
+  "by": "sitemap",
+  "setting": "46f95d6e45e19cb3bb9ffe2c14c37b23",
+  "failures": 0,
+  "known": [
+    "00642a0fa30a",
+    "02168de62350",
+    "0a4bf03e4e34",
+    "0d5722b77b03",
+    "10a904d063a2",
+    "1bab256d0c59",
+    "273063201014",
+    "2b5a0caaf57f",
+    "2e0f8b30fc8f",
+    "34922e8d222a",
+    "36236e53e016",
+    "3a0561b23273",
+    "3f6a06ae4cc4",
+    "40f77612ceff",
+    "41a76aa187a7",
+    "47c773733a59",
+    "4b907f2edb09",
+    "540bc40e6f8d",
+    "5699b670cf4b",
+    "593ed9a95535",
+    "5dd41c5c7e1e",
+    "6bbee86ba873",
+    "7519140766ed",
+    "7ae3b36e28ef",
+    "7b4962efa9b2",
+    "8b8b05d58c0a",
+    "92bad1a3bb4c",
+    "92ccc76f788a",
+    "9950599ebcbb",
+    "9d3ff330bb00",
+    "9d843ec837c5",
+    "a2a5f514416e",
+    "a669e474af5d",
+    "a8444d0b1b62",
+    "b1eac2a7f0d8",
+    "bf05ffb00c56",
+    "d1c79065e145",
+    "da89712230c1",
+    "e0e9d8ade307",
+    "e576c9912f60",
+    "e5b586aaf763",
+    "ee0814a3fdad",
+    "ee96758b226e",
+    "f7cdf9d20e24"
+  ],
+  "told": [
+    "1bbbf4a0ce12",
+    "429a2ce2c3ab",
+    "49164c0e619e",
+    "510811d7a4c7"
+  ],
+  "pages": {
+    "https://www.petronas.com/bm/careers/people-petronas": {
+      "etag": "\"1798674480\"",
+      "lastModified": "Wed, 30 Dec 2026 23:48:00 GMT",
+      "text": "36f9d9be842181f47133b24497c1ff9f",
+      "read": "2026-12-30",
+      "score": 3
+    },
+    "https://www.petronas.com/bm/careers/students-graduates": {
+      "etag": "\"1798675799\"",
+      "text": "ba4d19e4e6ae2edac2483fb6cfadb980",
+      "read": "2026-12-30",
+      "score": 3
+    },
+    "https://www.petronas.com/careers/people-petronas": {
+      "etag": "\"1798674470\"",
+      "lastModified": "Wed, 30 Dec 2026 23:47:50 GMT",
+      "text": "bfcfd814ebe8b954c4ecbb3abe4cfb35",
+      "read": "2026-12-30",
+      "score": 3
+    },
+    "https://www.petronas.com/careers/students-graduates": {
+      "etag": "\"1798674474\"",
+      "lastModified": "Wed, 30 Dec 2026 23:47:54 GMT",
+      "text": "1349022680325b28febc332851e30bc0",
+      "read": "2026-12-30",
+      "score": 3
+    },
+    "https://www.petronas.com/media/media-releases/health-and-safety-measures-petronas-education-sponsorship-programme-pesp": {
+      "etag": "\"1798675796\"",
+      "text": "c514c7f4c6983b6ec0df07ad5f3b99db",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/more-hundred-sarawakian-students-receive-petronas-education-sponsorships": {
+      "etag": "\"1798675788\"",
+      "text": "4ed0f72b1fb9744a5e5642a698d7d775",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-awards-education-sponsorship-worth-rm110-million-391-spm-high": {
+      "etag": "\"1798675791\"",
+      "text": "4ed20f325b3f5c4649451a3ff6a9c92e",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-awards-education-sponsorships-more-100-sabah-students": {
+      "etag": "\"1798675782\"",
+      "text": "b9871b65e0f7d04eed4fe0b43e479913",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-awards-scholarships-213-students": {
+      "etag": "\"1798675798\"",
+      "text": "aa5a02a613ad5759b76a48b40a4d25d7",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-awards-scholarships-spm-high-achievers-sarawak": {
+      "etag": "\"1798675792\"",
+      "text": "2735807c5ff03f2d47f6a82b3fd6a266",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-awards-sponsorship-worth-over-rm120-million-301-spm-top-scorers": {
+      "etag": "\"1798675790\"",
+      "text": "869d0c883739f282913dbfb64c77db86",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-continues-assist-ailing-sponsored-student": {
+      "etag": "\"1798675801\"",
+      "text": "c0272a578a7f3432d4bdb7e42bf9bc39",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-invests-future-talent-through-education-sponsorship": {
+      "etag": "\"1798675272\"",
+      "lastModified": "Thu, 31 Dec 2026 00:01:12 GMT",
+      "text": "890c708d0c6459e4f64007bb166b233f",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-menyampaikan-tajaan-pendidikan-kepada-lebih-100-pelajar-sabah": {
+      "etag": "\"1798675790\"",
+      "text": "e5d27e667a98b95698e0989026959247",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-partners-yayasan-sabah-group-education-sponsorship-programme": {
+      "etag": "\"1798675784\"",
+      "text": "eb665979461152d36ceba851c8839b6e",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-pdb-sign-sponsorship-deal-badminton-association-malaysia": {
+      "etag": "\"1798675795\"",
+      "text": "6c8be523438564149f3fa051a6dc4a17",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-sponsors-rm320-million-education-sponsorships-600-high-achieving": {
+      "etag": "\"1798675787\"",
+      "text": "573d997a13fc99ce899f239608760e4c",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/media/media-releases/petronas-terus-hulur-bantuan-kepada-pelajar-tajaan-terlantar": {
+      "etag": "\"1798675784\"",
+      "text": "4a7f560296f09e31603e0fc8c79023dd",
+      "read": "2026-12-30",
+      "score": 12
+    },
+    "https://www.petronas.com/media/media-releases/sabah-cm-commends-outstanding-petronas-education-sponsorship-recipients": {
+      "etag": "\"1798675786\"",
+      "text": "22cce35550f2a322820ece22ddf49c40",
+      "read": "2026-12-30",
+      "score": 6
+    },
+    "https://www.petronas.com/partner-us/vendor-announcements/notice-entry-requirements-petronas-facilitiespremises": {
+      "etag": "\"1798675802\"",
+      "text": "7fb4b30bc75a23db013d04f571d69930",
+      "read": "2026-12-30",
+      "score": 4
+    }
+  }
+}

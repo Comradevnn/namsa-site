@@ -1,0 +1,68 @@
+{
+  "looked": "2026-12-30",
+  "by": "sitemap",
+  "setting": "32b9c861251c87ab4274cc706f30ba09",
+  "failures": 0,
+  "known": [
+    "0186b6a4c0c9",
+    "27bd9abbbb15",
+    "4506879db6dc",
+    "5e1a477074d1",
+    "962042c0a885",
+    "9d9040b2c514",
+    "b080a155c402",
+    "c0c2b1bbd630",
+    "ea3d73222a6b"
+  ],
+  "told": [
+    "f8c94fa24c2b",
+    "795f40787870"
+  ],
+  "pages": {
+    "https://gamuda.com/2017/08/the-gamuda-scholarship-offers-bright-minds-a-chance-to-make-a-difference/news/": {
+      "text": "509fa84b3ffecfc726801aafb03e5b89",
+      "read": "2026-12-30",
+      "score": 1
+    },
+    "https://gamuda.com/2018/02/cidb-certifies-the-gamuda-construction-safety-and-health-passport/blog/": {
+      "text": "231afa34f047b8f11c12181873c6d76b",
+      "read": "2026-12-30",
+      "score": 4
+    },
+    "https://gamuda.com/2018/04/scholarship-success-stories/news/": {
+      "text": "23f95cc28cc714374d2fe09f2002ceeb",
+      "read": "2026-12-30",
+      "score": 1
+    },
+    "https://gamuda.com/2022/03/leading-tomorrows-talents-through-gamuda-scholarship/blog/": {
+      "text": "367f13af7586bd7e79535d8a2e3bfc92",
+      "read": "2026-12-30",
+      "score": 8
+    },
+    "https://gamuda.com/2022/09/foundation-raises-funding-for-tertiary-education-scholarships/news/": {
+      "text": "6ef861191dcb01e530397b009267a414",
+      "read": "2026-12-30",
+      "score": 1
+    },
+    "https://gamuda.com/2025/09/gamuda-pledges-rm31-million-in-scholarships-to-support-183-students-education/press-releases/": {
+      "text": "fa240732113113e15492ff2c9671a567",
+      "read": "2026-12-30",
+      "score": 1
+    },
+    "https://gamuda.com/2026/08/50-years-of-gamuda-30-years-of-scholarships-expanding-talent-engine-to-drive-long-term-regional-growth/press-releases/": {
+      "text": "4b049d25050c6e113c11cdea75a28a79",
+      "read": "2026-12-30",
+      "score": 1
+    },
+    "https://gamuda.com/our-people/careers-gamuda/": {
+      "text": "9ba1e1c14b8676089797dc8ca0fcdd4d",
+      "read": "2026-12-30",
+      "score": 3
+    },
+    "https://gamuda.com/yayasan-gamuda/scholarship/": {
+      "text": "a200c787c183d9bea7dcf60e020a9e10",
+      "read": "2026-12-30",
+      "score": 8
+    }
+  }
+}
